@@ -30,7 +30,7 @@ SET_SCRIPT = 0x1C40C         # set (file, mode, ?, ?) for the script mode
 NEWGAME_RA = 0x18FAC         # return address of the New Game path's call
 TITLE_NEWGAME = [(2000, 'start'), (2300, 'start'), (2510, 'circle')]   # cold boot -> title menu -> New Game
 SC_DIR = os.path.join(ROOT, 'work', 'cpk', 'sc')
-DEFAULT_KEYS = '10 circle;300 -'     # past FF69 waits (fade, ~90 frames) to the first message
+DEFAULT_KEYS = '10 circle;600 -'     # past FF69 waits and long fades (sc02 L84/L329 were black at 300) to the text
 
 
 def scenes(extra=None):
@@ -81,9 +81,18 @@ def script(fid):
     return Script(open(p, 'rb').read())
 
 
-def run_keys(d, keys):
+def run_keys(d, keys, every=0, shot_base=None):
+    """Run a route string. With EVERY, also shoot SHOT_BASE_<n>.png every EVERY frames (e.g. the credits roll)."""
+    n = 0
     for frames, k in psp.parse_route(keys.replace(';', '\n')):
-        d.r.press(k); d.wait(frames)
+        d.r.press(k)
+        if not every:
+            d.wait(frames); continue
+        left = frames
+        while left > 0:
+            step = min(every, left); d.wait(step); left -= step
+            if step == every:
+                d.shot(f'{shot_base}_{n:03d}.png'); n += 1
     d.r.press(set())
 
 
@@ -111,12 +120,13 @@ def boot_script(d, fid):
     raise RuntimeError(f'VM never settled in sc {fid}: {last}')
 
 
-def warp(sc, iso, out, save_state=True):
+def warp(sc, iso, out, save_state=True, every=0):
     d = Dbg(iso, os.path.join(out, '_run', sc['name']))
     ok, note = True, ''
+    roll = os.path.abspath(os.path.join(out, sc['name']))
     try:
         if sc['kind'] == 'route':
-            run_keys(d, sc['args'])
+            run_keys(d, sc['args'], every, roll)
         else:
             fid, _, x = sc['args'].partition(':')
             fid = int(fid); s = script(fid)
@@ -127,7 +137,7 @@ def warp(sc, iso, out, save_state=True):
             ctx = boot_script(d, fid)
             lt = d.u32(ctx)
             if target is not None: d.w32(ctx + 4, lt + target)
-            run_keys(d, sc['keys'] or DEFAULT_KEYS)
+            run_keys(d, sc['keys'] or DEFAULT_KEYS, every, roll)
             pc = d.u32(ctx + 4) - d.u32(ctx); cur = d.u16(ctx + 0x14E4)
             note = f'sc {cur} pc {pc:#x}'
             if sc['kind'] == 'script' and target is not None:
@@ -136,6 +146,8 @@ def warp(sc, iso, out, save_state=True):
                 ok = cur == fid and target <= pc <= end + 4
             elif sc['kind'] == 'script':
                 ok = cur == fid
+            else:                            # pc: the VM ran on from the target in FILE, or left the script
+                ok = (cur == fid and pc >= target) or cur == 0xFFFF   # (save screen after a route end)
         shot = d.shot(os.path.abspath(os.path.join(out, sc['name'] + '.png')))
         if save_state and ok:
             d.save_state(os.path.join(ROOT, 'work', 'states', sc['name'] + '.ppst'))
@@ -153,6 +165,8 @@ def main(argv=None):
     ap.add_argument('--script', help='FILE:LABEL, an unnamed script warp'); ap.add_argument('--keys', default='')
     ap.add_argument('--scenes', help='extra scene TSV (same columns), e.g. for exploring')
     ap.add_argument('--match', help='with --all: only scenes whose name starts with this')
+    ap.add_argument('--shot-every', type=int, default=0, metavar='N',
+                    help='also shoot OUT/<scene>_<n>.png every N frames while the keys run (credits roll: ending)')
     a = ap.parse_args(argv)
     sc = scenes(a.scenes)
     if a.list:
@@ -166,7 +180,7 @@ def main(argv=None):
     bad = 0
     for s in todo:
         try:
-            ok, note = warp(s, a.iso, a.out, not a.no_state)
+            ok, note = warp(s, a.iso, a.out, not a.no_state, a.shot_every)
         except Exception as e:
             ok, note = False, f'error: {e}'
         bad += not ok

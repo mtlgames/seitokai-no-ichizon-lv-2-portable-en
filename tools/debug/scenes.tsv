@@ -19,3 +19,4 @@ card_screen	pc	1:0x3df18	10 circle;400 -	route-end card screen (FFF7 0008 after 
 card_end_prompt	pc	1:0x3df18	10 circle;400 -;10 cross;120 -	card screen: end? prompt
 save_after_route	pc	1:0x3df18	10 circle;400 -;10 cross;120 -;10 left;30 -;10 circle;300 -	save screen after a route
 end_mark	pc	6:0x5a4c	10 circle;900 -	finale end mark (sc 6 L0 end, before its card screen)
+ending	pc	5:0x4d6fa	10 circle;3600 -	ED movie ed.pmf with the burned-in staff credits (FFEC 0001 in route 5 true end, before the route-6 card screen); last frame = copyright. --shot-every 120 for the whole roll

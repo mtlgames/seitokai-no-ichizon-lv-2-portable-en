@@ -2,14 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool in progress (warp done; credits scene and save editor left). No build yet.
+- **Phase:** 3. Identity build next (phase 2 debug tool done 2026-12-12). No build yet.
 - **Done:**
   - Phase 2 (2026-12-12): `tools/debug/warp.py` (+ `pspdbg.py` debugger helpers, `scdis.py` sc disassembler,
     `scenes.tsv`). Cold boot -> any sc file:label by hijacking New Game's set-script call (EBOOT 0x1C40C) and
     poking the VM pc; 107 auto story sections (every route body and ending branch, all 32 files) + title, menus,
-    options, extras (CG, sound, card deck), install, system menu, backlog, save, card screen, end mark.
-    `warp.py --all` regenerates every shot (work/qa/warp) and state (work/states/<scene>.ppst). Runtime map and
-    game flow: `docs/re/script.md` §Runtime addresses.
+    options, extras (CG, sound, card deck), install, system menu, backlog, save, card screen, end mark, and
+    `ending` (ed.pmf staff credits: VM op FFEC 0001 at sc/0005 0x4D6FA; `--shot-every 120` shoots the roll).
+    `warp.py --all` regenerates every shot (work/qa/warp) and state (work/states/<scene>.ppst): 126/126 ok
+    (2026-12-12; save_after_route re-run after a check fix). Story shots
+    reviewed by the review agent (sheets in work/qa/warp_sheets): the 25 card events sc07-31 all open on the same
+    line by design; two black sc02 shots fixed by a longer default wait (600 frames). Runtime map and game flow:
+    `docs/re/script.md` §Runtime addresses.
+  - Save editor `tools/debug/save.py` (+ `save_layout.tsv`, `tests/test_save.py`): plain saves through
+    `--appendconfig` EncryptSave=False; checksums mapped (EBOOT 0x3F9E4) and fixed on every edit; resume file
+    (+0x112), message id (+0x04) and play time (+0x08) edited and load-tested (`save.py test` asserts the VM lands
+    on the saved file and message). `save.py stress` -> work/saves/stress_full (100 slots, 99:59) and
+    stress_zero_time, both load. Notes: `docs/re/script.md` §Saves.
   - Step 0: tools, pre-commit hook (`core.hooksPath tools/hooks`, runs `tools/check.py`), guard hook from the
     plugin, `rom.sha1`, AGENTS.md, decisions D1-D9. Emulator: PPSSPPHeadless qa-3 (shared install); routes
     `tools/routes/boot.txt` (to title menu), `tools/routes/newgame.txt` (title -> New Game -> first lines).
@@ -27,19 +36,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (finish phase 2):** (1) ending movie ed.pmf with burned-in credits: find what plays it (movie table
-  static 0x12A9A0, entry 1; player near EBOOT 0x52980; try a bp there in normal play, or the true-end flag the
-  card screen checks) and add an `ending` scene. (2) `tools/debug/save.py`: saves are sceSavedata-encrypted;
-  try `EncryptSave = False` in the run's memstick `PSP/SYSTEM/ppsspp.ini`, map SAVE.BIN by diffing two saves,
-  check any checksum, prove an edited save loads. (3) `warp.py --all` passed 125/125 RAM checks (2026-12-12); menu
-  shots checked by eye, the 107 story shots only spot-checked: look over work/qa/warp, then phase 3 (identity build; ITOC in `cpk.py rebuild`).
-- **Old phase 2 plan (done as above):** a way to reach any scene from a cold boot without playing: likely poke the VM
-  (context at EBOOT 0x188C18: +4 = pc; script buffer pointer, label table at +0x14A0) to jump to a chosen
-  file/label, or set story flags; plus a save editor if the save format is simple. Write the scene list (each
-  route 1-5 start, chapter cards, choices, card screens, minigames, ending/credits) in `tools/debug/`, one shot
-  each from a cold boot. Then phase 3 (identity build) needs ITOC support in `cpk.py rebuild`.
+- **Next (phase 3, identity build):** unpack -> repack the ISO with no edits, byte-identical, as a test. Needs
+  ITOC-only support in `cpk.py rebuild` (skill gotcha: rebuild() assumes a TOC; copy the fixed cpk.py into
+  `tools/`), `iso9660.py` patch/rebuild, and a `tools/build.py` that checks `rom.sha1` first. Then phase 4
+  (extract: scvm walk -> script/ TSVs, roundtrip test).
 - **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
-  version: decide in phase 8 under D5.
+  version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
+  variable warps never set; needed for phase 8's load-list stress save (`docs/re/script.md` §Saves). SYSTEM.BIN
+  unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
+  clear. Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
 - **Open bugs:** none (no build).
 - **Waiting on the user:** nothing.

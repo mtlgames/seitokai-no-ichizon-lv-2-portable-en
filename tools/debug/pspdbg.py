@@ -18,8 +18,8 @@ ISO = os.path.join(ROOT, 'rom', 'Seitokai no Ichizon Lv. 2 Portable (Japan).iso'
 
 
 class Dbg:
-    def __init__(self, iso=ISO, out='work/qa/dbg', state=None, memstick=None):
-        self.r = psp.Run(psp.find_emu(None), iso, out, state=state, memstick=memstick)
+    def __init__(self, iso=ISO, out='work/qa/dbg', state=None, memstick=None, extra=()):
+        self.r = psp.Run(psp.find_emu(None), iso, out, state=state, memstick=memstick, extra=extra)
         atexit.register(self._kill)   # a crashed script must not leave PPSSPPHeadless running
         self.ws = self.r.ws
         self.out = out

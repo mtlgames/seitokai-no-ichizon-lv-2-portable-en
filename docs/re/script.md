@@ -105,10 +105,23 @@ offset fixed (message table, record table, 0x8000 table, jump operands).
   Every route body and every ending branch ends `FFF7 0008` = the route-end card screen (G/N/E rows of 5 cards);
   then end -> save screen -> back to title. FF5F = show a choice, FF7C/FF7D/FF7E = jump on its result.
 - Buttons in story: START = system menu (save, load, title, card, s.shot, option), TRIANGLE = backlog.
-- **Saves** (`NPJH50766ICHIZON2P_DATA/SAVE.BIN` 417,808 bytes, SYSTEM.BIN 8,208) are sceSavedata-encrypted: a
-  save editor needs PPSSPP's `EncryptSave = False` or editing the decrypted buffer in RAM (not done yet).
-- Ending movie: ed.pmf is entry 1 of the movie table at static 0x12A9A0 (0x3C bytes each; EBOOT 0x5247C tests
-  a flag in it, 0x52980 plays). Not reached by any warp yet: neither sc/0006 section end plays it.
+- **Saves** (`NPJH50766ICHIZON2P_DATA/SAVE.BIN` 417,808 bytes, SYSTEM.BIN 8,208) are sceSavedata-encrypted.
+  PPSSPPHeadless ignores `memstick/PSP/SYSTEM/ppsspp.ini`; pass `--appendconfig=<ini>` with `[SystemParam]
+  EncryptSave = False` and it writes and reads plain files (0x66000 / 0x2000, 16 bytes shorter). Editor:
+  `tools/debug/save.py` (make / show / set / test / stress), fields in `tools/debug/save_layout.tsv`.
+  - SAVE.BIN = 100 directory entries of 0x40 (what the load list reads) + 100 slots of 0x1000 from 0x2000. Checksum
+    (EBOOT 0x3F9E4) = rol4((0x5555 + byte sum) & 0xFFFF): slot +0xFFE over +0..+0xFFD, copied to its directory
+    entry +0x3C; directory entry +0x3E over its +0..+0x3D; SYSTEM.BIN +0x1FFE over +0..+0x1FFD (checked by
+    0x3FA1C). The save builder is the loop at 0x3FAD4.
+  - Slot: +0x04 resume **message id** (FFF0 operand, not a pc: saves survive bytecode re-layout), +0x08 play time
+    in frames, +0x112 resume sc file. Verified by editing both and loading (`save.py test`).
+  - The load list's chapter label (プロローグ / route titles from pr 6) is not +0x10, +0x14.. or directory +0x28:
+    probably a story variable a warp never sets (every warp-made save shows プロローグ). Find it before phase 8's
+    load-list stress saves (play a route in from sc/0000's choices, save, diff).
+- The VM opcode **FFEC n** shows visual n through the player at 0x5278C (n < 4: movie table entries op/ed.pmf at
+  static 0x12A9A0; else an image id). Jump table at static 0x113FA8, indexed by opcode - 0xFEFF. `FFEC 0001`
+  (ed.pmf, the staff credits) occurs once: sc/0005 0x4D6FA, route 5's true end, before `FFEF 0006` (the route-6
+  card screen); the game then moves on to sc/0006 by itself. Warp scene `ending` (`--shot-every 120` for the roll).
 
 ## EBOOT
 
