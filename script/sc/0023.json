@@ -6,320 +6,320 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（こ、これは……この組み合わせは……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Th-This is... this combination is...)",
+   "status": "done"
   },
   {
    "id": "0023:m00001",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（スーツ姿の会長か……ＯＬってことかな？[n]　なら、会社の先輩後輩という設定で……！）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(The President in a suit... an office lady, I guess? Then the setting is senpai and junior at a company...!)",
+   "status": "done"
   },
   {
    "id": "0023:m00002",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うーん、何かおかしいなこれ。[n]何度計算しても数字がおかしくなる……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, something's off here. No matter how many times I calculate it, the numbers come out wrong...",
+   "status": "done"
   },
   {
    "id": "0023:m00003",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もう、購買稟議書を作成してるだけでしょ？[n]そんなこともできないの？[n]社会人失格だよ、杉崎。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Geez, it's just a purchase request, right? You can't even do that? You're a failure as a working adult, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "0023:m00004",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うぅ、すみません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh, I'm sorry.",
+   "status": "done"
   },
   {
    "id": "0023:m00005",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いつまで学生気分でいるのかしら。[n]はぁ、教育係も骨が折れるわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How long are you going to act like a student? Sigh, being your trainer is such hard work.",
+   "status": "done"
   },
   {
    "id": "0023:m00006",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あの、会長。[n]ちょっと見てもらえませんかね……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, President. Could you take a look at this...?",
+   "status": "done"
   },
   {
    "id": "0023:m00007",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "会長じゃなくて先輩っ！[n]そういうところが学生気分だって言ってるの！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Not President, Senpai! That's exactly what I mean by acting like a student!",
+   "status": "done"
   },
   {
    "id": "0023:m00008",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "す、すみません！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-Sorry!",
+   "status": "done"
   },
   {
    "id": "0023:m00009",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "で、どこを見て欲しいって？[n]しょうがないから、[n]心が広くて優しい私が教えてあ・げ・る。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So, where do you want me to look? Oh well, generous and kind me will te-ach you.",
+   "status": "done"
   },
   {
    "id": "0023:m00010",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それ、自分で言うことじゃありませんよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not something you say about yourself...",
+   "status": "done"
   },
   {
    "id": "0023:m00011",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "むっ、何か言った！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmph, did you say something?!",
+   "status": "done"
   },
   {
    "id": "0023:m00012",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "い、いえ！　何も！[n]それで、あの、ここなんですが。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-No! Nothing! So, um, it's this part here.",
+   "status": "done"
   },
   {
    "id": "0023:m00013",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふむふむ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, hmm...",
+   "status": "done"
   },
   {
    "id": "0023:m00014",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "んん？[n]待って杉崎、どうしてこんな数字になるのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm? Wait, Sugisaki, how did you get this number?",
+   "status": "done"
   },
   {
    "id": "0023:m00015",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "でも、発注計画書通りに計算すると――[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But if I calculate it exactly as the order plan says--",
+   "status": "done"
   },
   {
    "id": "0023:m00016",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それって、計画書が間違ってるんじゃない？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then isn't the plan wrong?",
+   "status": "done"
   },
   {
    "id": "0023:m00017",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "これ作ったの……先輩ですけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The one who made it... was you, Senpai...",
+   "status": "done"
   },
   {
    "id": "0023:m00018",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ええ！？　嘘っ！？　ちょっと見せて！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat?! No way?! Let me see!",
+   "status": "done"
   },
   {
    "id": "0023:m00019",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "実はこれ、少し変だなとは思ってたんです。[n]ここの単価が高すぎるっていうか、[n]一桁間違えてるんじゃないかって……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Actually, I did think it was a little weird. The unit price here is way too high, like it's off by a digit...",
+   "status": "done"
   },
   {
    "id": "0023:m00020",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あう、本当だ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Auu, you're right...",
+   "status": "done"
   },
   {
    "id": "0023:m00021",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あとついでに聞きますけど、[n]この部分、数は合ってるんですか？[n]量が多すぎると思うんですけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And while I'm at it, is the quantity in this part right? I think it's way too much...",
+   "status": "done"
   },
   {
    "id": "0023:m00022",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、そうかなぁ？[n]売れ筋っぽいし、これくらい[n]仕入れてもいいかなって……駄目？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-Is it? It looked like a bestseller, so I figured stocking this many would be okay... No good?",
+   "status": "done"
   },
   {
    "id": "0023:m00023",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺に聞かれても。[n]ていうか、もしかして……勘でやってません？[n]在庫の確認とかしました？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't ask me. Actually, could it be... you just went with your gut? Did you even check the inventory?",
+   "status": "done"
   },
   {
    "id": "0023:m00024",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、それはぁ……状況によりけりっていうか、[n]今回はたまたましてないかもしれないけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well... it depends on the situation, and this time I maybe just happened not to.",
+   "status": "done"
   },
   {
    "id": "0023:m00025",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……してないんですね。[n]このまま稟議書上げて怒られるのは先輩ですよ？[n]俺は書類を作成してるだけですから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...So you didn't. If I submit the request like this, you're the one who'll get chewed out, Senpai. I'm just filling in forms.",
+   "status": "done"
   },
   {
    "id": "0023:m00026",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃ、じゃあ、杉崎はどうしたらいいと思うの？[n]これは意見を聞いてるんじゃなくて、[n]杉崎を試してるんだからね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-Then what do you think we should do, Sugisaki? I'm not asking your opinion, I'm testing you, okay?",
+   "status": "done"
   },
   {
    "id": "0023:m00027",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……俺は自分の仕事がありますので。[n]この発注計画書、早く直してくださいね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...I've got my own work. Please fix this order plan quickly.",
+   "status": "done"
   },
   {
    "id": "0023:m00028",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うわっ！　首を突っ込んでおいて放棄した！[n]社会人失格だよ！　薄情者だよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa! You stuck your nose in and then ditched it! You're a failure as a working adult! You're heartless!",
+   "status": "done"
   },
   {
    "id": "0023:m00029",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だって、それは先輩の仕事でしょう！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But that's your job, Senpai, isn't it?!",
+   "status": "done"
   },
   {
    "id": "0023:m00030",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ひいては杉崎にも関係あるんだから、[n]最後まで協力しなさいよ！[n]それが大人のやり方ってものなのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It concerns you too in the end, Sugisaki, so help me to the very end! That's how grown-ups do things!",
+   "status": "done"
   },
   {
    "id": "0023:m00031",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "言ってて悲しくなりませんか？[n]手伝って欲しいなら素直にそう言ってください。[n]まぁ、遅くまで残業したいなら止めませんが。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Doesn't saying that make you sad? If you want help, just say so. Well, if you want to work overtime till late, I won't stop you.",
+   "status": "done"
   },
   {
    "id": "0023:m00032",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うぅ、杉崎ぃ～。[n]お願い、手伝ってぇ～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu, Sugisakiii~. Please, help meee~.",
+   "status": "done"
   },
   {
    "id": "0023:m00033",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "では、明日の昼飯で手を打ちましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then let's call it even with lunch tomorrow.",
+   "status": "done"
   },
   {
    "id": "0023:m00034",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うぐ！[n]……給料日前なんだから、[n]高いのは駄目だからね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Urk! ...It's right before payday, so nothing expensive.",
+   "status": "done"
   },
   {
    "id": "0023:m00035",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はいはい。[n]はぁ、俺も甘いなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, yes. Sigh, I'm such a softie.",
+   "status": "done"
   },
   {
    "id": "0023:m00036",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やっぱり、頼りになる先輩社会人ってのは[n]無理がありそうだな……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, a dependable senpai at work might be a stretch for her...",
+   "status": "done"
   },
   {
    "id": "0023:m00037",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちょっと……何を哀れむような目で見てるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey... why are you looking at me with pity?",
+   "status": "done"
   },
   {
    "id": "0023:m00038",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いえ、会長って、[n]どうしてこうも放っておけないんだろうって[n]思いましてね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, I was just thinking, why is it I can never leave you alone, President?",
+   "status": "done"
   },
   {
    "id": "0023:m00039",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なによ、その上から目線！[n]杉崎のくせに生意気だよっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's with that condescending look?! You're so cheeky, for a Sugisaki!",
+   "status": "done"
   },
   {
    "id": "0023:m00040",
@@ -327,8 +327,8 @@
    "speaker": "杉崎鍵",
    "jp": "ふふ、そういうところも可愛いですよ。[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Heh, that side of you is cute too.",
+   "status": "done"
   }
  ]
 }

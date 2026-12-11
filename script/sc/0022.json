@@ -6,280 +6,280 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（こ、これは……この組み合わせは……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Th-This is... this combination is...)",
+   "status": "done"
   },
   {
    "id": "0022:m00001",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（なかなか難易度が高いな……動物園で[n]　どんな格好をさせるべきか……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(This one's pretty tricky... what should I have them wear at a zoo...)",
+   "status": "done"
   },
   {
    "id": "0022:m00002",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（いや、もっと単純に考えるんだ。[n]　いっそ、皆を動物にしてしまえばいい！）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(No, think simpler. I'll just turn everyone into animals!)",
+   "status": "done"
   },
   {
    "id": "0022:m00003",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "もきゅ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mokyu?",
+   "status": "done"
   },
   {
    "id": "0022:m00004",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "おおおおっ！　もこもこ知弦さん！[n]ほら、おいでおいで～？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ooooooh! Fluffy Chizuru-san! Come on, come here, come here~?",
+   "status": "done"
   },
   {
    "id": "0022:m00005",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "も、もきゅぅ～……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "M-Mokyuuu~...",
+   "status": "done"
   },
   {
    "id": "0022:m00006",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ふにゃー！？[n]これはどういうことですかにゃ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Funyaa?! What's the meaning of this, nya!",
+   "status": "done"
   },
   {
    "id": "0022:m00007",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "お、真冬ちゃんは喋れるのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, Mafuyu-chan can talk?",
+   "status": "done"
   },
   {
    "id": "0022:m00008",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ま、真冬は人間ですから、[n]喋れて当然ですにゃ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "M-Mafuyu is human, so of course she can talk, nya!",
+   "status": "done"
   },
   {
    "id": "0022:m00009",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ほほう、猫耳で猫キャラとは手堅いな。[n]知弦さんも捨て難いけど、[n]真冬ちゃんもなかなかイイ線いってるぞ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ho ho, cat ears and a cat character, playing it safe. Chizuru-san is hard to pass up, but Mafuyu-chan's doing pretty well too!",
+   "status": "done"
   },
   {
    "id": "0022:m00010",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "はっはっは！[n]そんな軟弱な生き物のどこがいいんだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hahaha! What's so great about such wimpy creatures?!",
+   "status": "done"
   },
   {
    "id": "0022:m00011",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うお！？　なんだそれ！[n]ど、動物……なのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa?! What is that?! I-Is that... an animal?",
+   "status": "done"
   },
   {
    "id": "0022:m00012",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "見て分からないか？[n]ドラゴンだよ、ドラゴン！[n]漢だったらやっぱりドラゴンだよなっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Can't you tell by looking? It's a dragon, a dragon! Any real man would go with a dragon!",
+   "status": "done"
   },
   {
    "id": "0022:m00013",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、お前、女だろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh, you're a girl.",
+   "status": "done"
   },
   {
    "id": "0022:m00014",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "んにゃー！？[n]お姉ちゃん、女の子を[n]やめてしまったのかにゃ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnyaa?! Big Sis, did you quit being a girl, nya?",
+   "status": "done"
   },
   {
    "id": "0022:m00015",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "もきゅ！　もきゅぅぅ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mokyu! Mokyuuu!",
+   "status": "done"
   },
   {
    "id": "0022:m00016",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬、悲しいけど……大丈夫にゃ！[n]お姉ちゃんが男の子になっても、[n]大好きな気持ちは変わらにゃいのにゃ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu is sad, but... it's okay, nya! Even if Big Sis becomes a boy, Mafuyu's love for her won't change, nya.",
+   "status": "done"
   },
   {
    "id": "0022:m00017",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "んにゃ、むしろ萌えるのにゃ。[n]ふにゃぁ～～ん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnya, if anything, it's moe, nya. Funyaaa~n.",
+   "status": "done"
   },
   {
    "id": "0022:m00018",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お、おい、真冬？[n]とりあえずこっちの世界に[n]戻って来てくれないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-Hey, Mafuyu? Could you come back to this world for now?",
+   "status": "done"
   },
   {
    "id": "0022:m00019",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "しかし、知弦さんが羊、真冬ちゃんが猫、[n]そして深夏がドラゴン。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Still, Chizuru-san's a sheep, Mafuyu-chan's a cat, and Minatsu's a dragon.",
+   "status": "done"
   },
   {
    "id": "0022:m00020",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "こうなると、オチの会長には[n]俄然期待をしちゃうなー。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "With all that, I've got really high hopes for the President as the punchline.",
+   "status": "done"
   },
   {
    "id": "0022:m00021",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ぎ、ぎく！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eek!",
+   "status": "done"
   },
   {
    "id": "0022:m00022",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あー、楽しみだなー。[n]会長は、どんなラブリーな姿を[n]俺に見せてくれるんだろーなー。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, I can't wait. I wonder what lovely form the President will show me.",
+   "status": "done"
   },
   {
    "id": "0022:m00023",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちょ、ちょっと！[n]無駄にハードル上げないでよ！！[n]なんだか出づらくなったでしょ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-Hey! Don't raise the bar for no reason!! Now it's harder to come out, isn't it?!",
+   "status": "done"
   },
   {
    "id": "0022:m00024",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うわぁ！？　会長、それは駄目！[n]そのネズミのかぶりものは駄目ですって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa?! President, that's a no! Not that mouse headgear, absolutely not!",
+   "status": "done"
   },
   {
    "id": "0022:m00025",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そうだよ、アウトだろアウト！[n]グレーどころか真っ黒だよ会長さん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, that's out, out! That's not even gray, it's pitch black, Prez!",
+   "status": "done"
   },
   {
    "id": "0022:m00026",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "早くなんとかしないとですにゃぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We have to do something fast, nya!",
+   "status": "done"
   },
   {
    "id": "0022:m00027",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "もきゅぅ～ん……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mokyuuu~n...",
+   "status": "done"
   },
   {
    "id": "0022:m00028",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　え？　何？[n]だってこれは、あの有名な――[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Huh? What? But this is the famous--",
+   "status": "done"
   },
   {
    "id": "0022:m00029",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やーーーめーーーてーーーーーーー！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Doooooon't saaaaay iiiiiit!!",
+   "status": "done"
   },
   {
    "id": "0022:m00030",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はっ！？[n]あ、危ない危ない……今の、セーフだよな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh?! Ph-Phew, that was close... That was safe, right?",
+   "status": "done"
   },
   {
    "id": "0022:m00031",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "杉崎、凄い汗じゃない！[n]どうしたの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki, you're sweating buckets! What's wrong?",
+   "status": "done"
   },
   {
    "id": "0022:m00032",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長！　世間知らずにも程がありますよ！[n]危うく、この生徒会……いや、[n]学園ごと潰されるところでしたよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "President! There's a limit to how naive you can be! You almost got this council... no, the whole academy crushed!",
+   "status": "done"
   },
   {
    "id": "0022:m00033",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　何それ？[n]全然状況が飲み込めないんだけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? What are you talking about? I have no idea what's going on...",
+   "status": "done"
   },
   {
    "id": "0022:m00034",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "とにかく、反省してください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, please reflect on what you did!",
+   "status": "done"
   },
   {
    "id": "0022:m00035",
@@ -287,8 +287,8 @@
    "speaker": "桜野くりむ",
    "jp": "な、なんでよーっ！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "B-But whyyy?!",
+   "status": "done"
   }
  ]
 }
