@@ -86,6 +86,30 @@ Options: a VWF hack in the EBOOT renderer, or digraph glyphs (two 9 px letters p
 the 3.6k cells). Either way English runs longer than the Japanese, so the bytecode must be re-laid-out with every
 offset fixed (message table, record table, 0x8000 table, jump operands).
 
+## Runtime addresses and warping (phase 2) - verified in PPSSPP qa-3
+
+- Module base 0x08804000. **Static data addresses (lui/addiu immediates into segment 1) are relative to the data
+  segment's vaddr 0x146CA8**: runtime = 0x08804000 + 0x146CA8 + static. So the VM context 0x188C18 is at
+  0x08AD38C0 (code addresses are plain base + offset). Found by searching RAM for pointers to the script buffer.
+- VM context: +0 label-table pointer (buffer + 0x8000), +4 pc (absolute), +0x1486/+0x1488 the two FFEF operands
+  (route number for the card screen, 0), +0x1498 buffer, +0x14A0 label table, +0x14E4 u16 loaded sc file id
+  (0xFFFF outside the script mode).
+- **Poking pc works**: write `labels[L] + labeltable` to ctx+4 while the VM waits at a message; the next OK press
+  runs from there (`tools/debug/warp.py`).
+- **Loading another file**: EBOOT 0x1C40C `set_script(file, mode, ?, ?)` fills the struct at static 0x18A0F8
+  (+4 file id), then 0x1C314 switches the game mode; the loader (0x17AEC -> 0x17634) loads sc `file` and the VM
+  starts at labels[0]. New Game calls it from 0x18FA4 (ra 0x18FAC) with file 0; the warp breaks there and swaps
+  a0. A save load restores file id and pc (Continue on a clear-data save resumed sc/0000 at 0x32E).
+- Game flow: sc/0000 = prologue + common trunk (starts with a skip-prologue choice); sc/0001-0005 = the five
+  routes; sc/0006 = finale (L0 ends on the 終 end mark); sc/0007-0031 = one short "card combination" event each.
+  Every route body and every ending branch ends `FFF7 0008` = the route-end card screen (G/N/E rows of 5 cards);
+  then end -> save screen -> back to title. FF5F = show a choice, FF7C/FF7D/FF7E = jump on its result.
+- Buttons in story: START = system menu (save, load, title, card, s.shot, option), TRIANGLE = backlog.
+- **Saves** (`NPJH50766ICHIZON2P_DATA/SAVE.BIN` 417,808 bytes, SYSTEM.BIN 8,208) are sceSavedata-encrypted: a
+  save editor needs PPSSPP's `EncryptSave = False` or editing the decrypted buffer in RAM (not done yet).
+- Ending movie: ed.pmf is entry 1 of the movie table at static 0x12A9A0 (0x3C bytes each; EBOOT 0x5247C tests
+  a flag in it, 0x52980 plays). Not reached by any warp yet: neither sc/0006 section end plays it.
+
 ## EBOOT
 
 Decrypted with PPSSPP (`DumpFileTypes = 7`), saved as `work/re/eboot/EBOOT.ELF` (1,671,968 bytes, relocatable,

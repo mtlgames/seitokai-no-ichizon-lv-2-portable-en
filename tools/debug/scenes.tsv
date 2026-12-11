@@ -1,0 +1,21 @@
+# name	kind	args	keys after	what it shows
+# Story sections (every FFF7-ended section of every sc file) are added by warp.py itself as scFF_LNNN.
+# Title menu order (no saves): New Game, Continue, Option, Extra, Install. OK = circle, cancel = cross.
+title	route	2000 -;10 start;120 -		title screen, Press START
+title_menu	route	2000 -;10 start;290 -;10 start;120 -		title menu (New Game ... Install)
+prologue_skip	route	2000 -;10 start;290 -;10 start;200 -;10 circle;600 -		New Game: skip-prologue choice
+load_empty	route	2000 -;10 start;290 -;10 start;200 -;10 down;30 -;10 circle;240 -		load screen, no data
+options	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;30 -;10 circle;240 -		option screen
+extras	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -		extras menu (CG album, sound mode, card deck)
+extras_cg	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -;10 circle;240 -		extras: CG album
+extras_sound	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -;10 down;30 -;10 circle;240 -		extras: sound mode
+extras_deck	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -;10 down;20 -;10 down;30 -;10 circle;240 -		extras: card deck
+install	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -		install progress
+system_menu	script	1:4	10 circle;300 -;10 start;120 -	in-story system menu (START): save, load, title, card, s.shot, option
+backlog	script	1:4	10 circle;300 -;10 triangle;120 -	backlog (TRIANGLE)
+sys_save	script	1:4	10 circle;300 -;10 start;120 -;10 up;30 -;10 circle;240 -	system menu -> save screen
+sys_card	script	1:4	10 circle;300 -;10 start;120 -;10 right;30 -;10 right;30 -;10 circle;240 -	system menu -> card screen (the menu is a wheel: RIGHT = one step anticlockwise)
+card_screen	pc	1:0x3df18	10 circle;400 -	route-end card screen (FFF7 0008 after route 1 body)
+card_end_prompt	pc	1:0x3df18	10 circle;400 -;10 cross;120 -	card screen: end? prompt
+save_after_route	pc	1:0x3df18	10 circle;400 -;10 cross;120 -;10 left;30 -;10 circle;300 -	save screen after a route
+end_mark	pc	6:0x5a4c	10 circle;900 -	finale end mark (sc 6 L0 end, before its card screen)
