@@ -2,9 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: not started (phase 5 done 2026-12-12: marker build boots, every group measured,
-  `boxes.py` exits 0 and gates commits).
+- **Phase:** 6. Translate in progress (batches b001-b003 merged: system strings, CG titles, prologue sc/0000).
 - **Done:**
+  - Phase 6, session 1 (2026-12-12):
+    - `tools/batches.py` (split/check/merge/fit/stats; check.py runs `check` on all shipped English). Batches
+      b001-b220 split in work/tl (gitignored; b-numbers are stable while work/ survives; `split` refuses to
+      overwrite). `docs/translator-brief.md`, `docs/synopsis.md`, `docs/style-reference.md` (DS voices + this
+      game's pilot pairs), `glossary.md` (seeded from the DS glossary).
+    - b001 (system strings, CG titles, save labels), b002-b003 (sc/0000 prologue, all 217 entries) merged.
+    - `eboot.patch_strings`: card titles that outgrow 0x4FA spill into the save labels' area (never drawn; labels
+      kept short). Test added. English CG titles need ~1,560 of the 1,562 pooled bytes: keep any title edit short.
+    - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
+- **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
+  in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
+  b004 (sc/0001 starts). Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a
       marker `--qa` save from the card screen (new warp scene `card_save`) and read watchpoints (`bphit.py --read N`,
@@ -110,6 +121,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
   clear. Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
 - **Open bugs:**
+  - Pair font: faint vertical marks in space halves after some letters ("game|where", "! Games" in
+    work/qa/pilot/zoom.png): probably the left letter's column-7 shadow. Font polish (phase 7/8).
+  - Pair budget: 653 of 3,116 pair glyphs used after 330 lines. Watch it per batch (build prints it); if the full
+    script would pass 3,116, move to VWF (`docs/re/font.md`) or share pairs across case.
   - Backlog shows page 1's text for every continuation page of a split message (the backlog looks the text up by
     message number; insert.py's pages share it). Fix in phase 7 once the number of 2+ page messages is known:
     (a) give continuation pages new message numbers (check the read-flag bitmap and voice lookup by number first),

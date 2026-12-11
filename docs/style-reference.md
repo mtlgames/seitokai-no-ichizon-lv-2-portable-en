@@ -23,3 +23,23 @@ from the DS prequel's patch (D9: same cast, same voices); the pilot pairs at the
   (Mafuyu), "Sugisaki-kun" (Zenki).
 - 『生徒会の一存』 = "The Student Council's Discretion" (in quotes).
 - No translator notes. Adapt Japanese-only jokes so the joke still lands.
+- Ken calls Chizuru "Chizuru-san", Mafuyu "Mafuyu-chan"; Mafuyu calls Chizuru "Akaba-senpai", Minatsu "Big Sis".
+- Kurimu's opening maxim + "As usual, the President puffed out her little chest and smugly recited something she'd
+  read in a book." (the stock narration line; reuse verbatim).
+
+## Pilot pairs (sc/0000 prologue, phase 6 session 1; in-game shot work/qa/pilot)
+| JP | EN |
+|---|---|
+| くりむ: ずっと俺のターンなんてありえないの！ 皆で遊んでこそのゲームなのよ！ | Kurimu: A game where it's always my turn is unthinkable! Games are only fun when everyone plays together! |
+| 真冬: 会長さん、真冬は賛成です！ 一人より二人、二人より百人！ | Mafuyu: President, Mafuyu agrees! Two are better than one, and a hundred are better than two! |
+| 深夏: つーかさ、ネトゲって ガチャとか追加アイテムとかあんじゃん？ | Minatsu: Like, online games have gacha and paid add-on items and stuff, right? |
+| 知弦: そしてリアルマネートレード。意外と馬鹿にならない稼ぎがあるのよね。 | Chizuru: And then there's real-money trading. You'd be surprised how much you can make. |
+| くりむ: 世界中のろーにゃくにゃんにょ―― / 鍵: また噛んだ。 | Kurimu: Loved by young and old, men and wuh-wom all over the-- / Ken: Flubbed it again. |
+| 鍵: ここがハーレムです。そして俺が王です。 | Ken: This is the harem. And I'm the king. |
+| くりむ: うう……。杉崎がいじめりゅ……。 | Kurimu: Uuu... Sugisaki's being meaaan... |
+| 深夏: あたしのこの拳なら、お前を微粒子レベルにまで分解可能だ。 | Minatsu: With this fist of mine, I can break you down to the level of fine particles. |
+| 真冬: 中目黒先輩のカードと杉崎先輩のカードを……。うふふふふふ…… | Mafuyu: A Nakameguro-senpai card and a Sugisaki-senpai card... ufufufufu... |
+
+Corrected example (flat -> voiced): 深夏「……よーし、分かった。じゃあまずは鍵に身を粉にしてもらおうじゃねーか。」
+"Okay. Then Ken should work hard first." (flat) -> "...Alriiight, fine. Then first, let's have Ken work himself to
+the bone." (Minatsu's drawn-out threat, and Ken's own idiom thrown back at him).
