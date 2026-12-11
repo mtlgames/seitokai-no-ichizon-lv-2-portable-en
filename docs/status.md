@@ -2,9 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b054 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
-  m06436; next b055).
+- **Phase:** 6. Translate in progress (b001-b064 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001, sc/0002 to m00681; 8,087/24,584 lines; next b065).
 - **Done:**
+  - Phase 6, session 8 (2026-12-12): b055-b064 merged. sc/0001 finished (King of Terror, Kurimu's amnesia,
+    dirty-words quiz adapted to English double entendres, Mafuyu's BL request, dream world). sc/0002 begun: the MMO
+    episode (title, classes Hero/Goof-Off/Jobless, real-name play, shop, delivery quests). Names in glossary.md
+    §Decisions. All kept to one page. sc/0001 now needs its story pass (review_agent.py, D8) before release.
   - Phase 6, session 7 (2026-12-12): b046-b054 merged (sc/0001 m05198-m06436, choices c036-c040: Avatar Minutes,
     Moshidora homage, erotica/baby-talk minutes, "games are harmful" debate, Ken's dating-sim fantasy, end of the
     world / King of Terror, ballpoint-pen death threats). Names in glossary.md §Decisions. All kept to one page.
@@ -36,7 +40,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b055 (sc/0001 m06437-, mid-scene: council plans to fight the "King of Terror"). Batches are read in parts (Read offset/limit ~45 lines: files
+  b065 (sc/0002 m00682-, mid-scene: Minatsu "negotiates" with a stall owner, G Gundam Shining Finger gag). Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a

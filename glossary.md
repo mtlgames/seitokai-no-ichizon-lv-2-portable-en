@@ -136,4 +136,8 @@ spellings when a term from that game comes up here.
   entendres (Uranus, sextant, great tit, moist, woodpecker, erection); her robot voice = ALL CAPS; ┌（┌ ＾○＾）┐ホモォ
   = "/(/ ^o^)\ Homooo...", upside-down = "\(\ .A. )/ Bridge Homooo..."; ブタさん piggy bank = "Mister Piggy".
 - sc/0002 MMO arc (b059-): 魔女っ子に萌えたら俺の負け！オンライン = "Magical-girl Moe Means I Lose! Online" (MMO for
-  short); 職業 = "class"; ＳＤ = "SD" (chibi).
+  short); 職業 = "class"; ＳＤ = "SD" (chibi). Classes: 勇者 "Hero", 魔王 "Demon Lord", 遊び人 "Goof-Off" (DQ),
+  賢者 "Sage", 魔法使い "Wizard" (the 30-year-old-virgin joke), 僧侶 "priest", 戦士 "warrior", ジョブレス/無職
+  "Jobless"/"unemployed". Goof-Off skills くすぐり "Tickle", 寒いギャグ "Lame Joke"; 悟りの書 "Book of
+  Enlightenment". Doraemon items: 四次元ポケット "4D pocket", どこでしょドア "Wherever Door", トベコプター
+  "Fly-Copter". Kurimu's デイトレーダー mix-up トラ = "Trader Tiger". Currency "500G".
