@@ -33,9 +33,20 @@ def read_iso_file(iso, path):
     raise KeyError(path)
 
 
-def collect_edits():
-    """-> ({cpk name: {file id str: bytes}}, {iso path: bytes}). Empty until insertion exists (phase 7)."""
-    return {name: {} for name in CPKS}, {}
+def collect_edits(marker=False):
+    """-> ({cpk name: {file id str: bytes}}, {iso path: bytes}): sc files and lt.bin from tools/insert.py, the
+    EBOOT patched (tools/eboot.py) and re-signed. The built sc files also go to build/sc (tools/debug/warp.py)."""
+    import eboot
+    import insert
+    sc, lt, ins = insert.insert(marker)
+    scdir = ROOT / "build" / "sc"
+    scdir.mkdir(parents=True, exist_ok=True)
+    for k, v in sc.items():
+        (scdir / f"{int(k):04d}.bin").write_bytes(v)
+    elf = eboot.decrypt(read_iso_file(ISO, "/PSP_GAME/SYSDIR/EBOOT.BIN"))
+    elf = eboot.patch(elf, [len(sc[str(i)]) for i in range(32)])
+    print(f"{len(sc)} sc files (largest {max(len(v) for v in sc.values()):#x}), {len(ins.pairs.ids)} letter pairs")
+    return {"sc": sc, "union": {}}, {f"{DATA}/lt.bin": lt, "/PSP_GAME/SYSDIR/EBOOT.BIN": eboot.sign(elf)}
 
 
 def build(out, cpk_edits, iso_edits, force_cpks=(), work=ROOT / "build" / "tmp"):
@@ -61,6 +72,7 @@ def sha1(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true", help="unpack and repack every CPK with no edits; must match the dump")
+    ap.add_argument("--marker", action="store_true", help="untranslated lines become `<id> The quick brown fox...`")
     ap.add_argument("--out", type=Path, default=OUT)
     a = ap.parse_args()
     check_rom.check()
@@ -68,7 +80,7 @@ def main():
     if a.identity:
         out = build(a.out, {name: {} for name in CPKS}, {}, force_cpks=CPKS)
     else:
-        out = build(a.out, *collect_edits())
+        out = build(a.out, *collect_edits(a.marker))
     got = sha1(out)
     print(f"{out.relative_to(ROOT)}  {out.stat().st_size} bytes  sha1 {got}  ({time.time() - t:.1f}s)")
     if a.identity:

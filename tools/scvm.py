@@ -58,7 +58,7 @@ class Script:
         n = struct.unpack_from('<I', data, BASE)[0] // 4
         self.labels = list(struct.unpack_from('<%dI' % n, data, BASE))
         self.code_start = self.labels[0]
-        self.end = len(data) - BASE
+        self.end = len(data) - 16 - BASE   # the last 16 bytes are the checksum trailer (tools/datasum.py), not code
 
     def word(self, pc):
         return struct.unpack_from('<H', self.d, BASE + pc)[0]

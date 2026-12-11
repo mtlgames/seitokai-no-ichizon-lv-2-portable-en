@@ -2,8 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next (phase 4 extract done 2026-12-12).
+- **Phase:** 5. Engine spike and marker build in progress (2026-12-12: insertion, EBOOT re-sign, pair font done;
+  marker build boots and shows English; box measurement and boxes.py not started).
 - **Done:**
+  - Phase 5 so far (2026-12-12; notes `docs/re/font.md`, decision D10):
+    - `tools/sclayout.py` re-lays out an sc file with new text (label table, message table, choice records moved;
+      resealed); `tests/test_insert.py`: identity on all 32 files, growth keeps every non-text instruction.
+    - `tools/insert.py` (JSON -> sc files + lt.bin; `en` else marker `<id> The quick brown fox...` with `--marker`,
+      else JP), word wrap 44 x 3, pages joined by `FFFB FFF0 no spk FFFF` (unverified in-game).
+    - `tools/enfont.py`: two-letter pair glyphs (PT Sans Narrow Bold, `fonts/`), allocated from glyph 0x200 by use.
+      In-game check: alphabet + digits + punctuation all readable with LEFT=3.
+    - `tools/eboot.py` (pyeboot: `pip install pyeboot`): decrypt from the ISO, patch (script buffer size; **sc sector
+      table 0x12AF98**, which the game reads sc files by), re-sign; `tests/test_eboot.py`.
+    - `build.py --marker` -> build/seitokai2_en.iso (+ build/sc/ for warp); smoke ok. `warp.py --iso build/...`
+      now reads build/sc and maps `pc` scenes to the built file. `scvm.Script.end` now stops before the trailer.
   - Phase 4 (2026-12-12): `tools/extract.py` (+ codec and string finders `tools/sctext.py`, speakers
     `tbl/speakers.tsv`) -> `script/sc/NNNN.json` x32 + `script/system.json`: 24,595 entries = 24,056 messages,
     300 choice options (150 blocks, placed in story order at their FF5F, `after` = preceding message), 13 EBOOT
@@ -52,12 +64,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 5, engine spike + marker build):** (1) insertion: re-lay out each sc file from the JSON (rebuild
-  message table, label table, choice records; every jump is a label index, so only those three tables move),
-  reseal (`tools/datasum.py`), feed `build.collect_edits()`; EBOOT strings via their pointer tables (needs a
-  re-signed EBOOT). (2) Raise the 0x120000 script buffer (EBOOT 0x1B3B8) or split files. (3) Font: English glyphs
-  in lt.bin + VWF or digraphs (`docs/re/script.md` §Font). (4) Marker build: every line `[id] marker`, boot it,
-  measure every box (message, choice, save label, card title, system dialog) for `docs/boxes.tsv`, `boxes.py`.
+- **Next (phase 5, rest):** (1) Page breaks: warp to a 2-page marker message, confirm page 2 shows, no voice
+  replay, backlog OK; else switch PAGE form in insert.py. (2) Marker shots of every box: choices (CHOICE_WIDTH is
+  a guess), backlog, nameplates, system menu/save/load lists; measure widths from pixels -> `docs/boxes.tsv`; add
+  `boxes.py` (export id/group/jp/en TSV) to check.py. (3) EBOOT strings (save labels 11 cells, card titles, UTF-8
+  dialogs) into insert/eboot (in place, or relocate their pointer tables). (4) Glyph torture line in-game (done for
+  ASCII via warp sc01_L004 with a temp marker; make it a repeatable `--qa ID=text` option in build.py). (5)
+  `warp.py --all` on the marker build to check heap headroom with the bigger script buffer. Font polish later
+  (letters are tall/narrow; a VWF in 0x4E9A0/0x30A0C is the upgrade path if the user wants it).
 - **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story

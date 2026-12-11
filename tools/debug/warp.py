@@ -75,10 +75,23 @@ def sections():
     return res
 
 
-def script(fid):
-    p = os.path.join(SC_DIR, f'{fid:04d}.bin')
-    if not os.path.exists(p): sys.exit(f'{p} missing: run tools/unpack.py first')
+ORIG_SC = SC_DIR
+BUILT_SC = os.path.join(ROOT, 'build', 'sc')   # tools/build.py writes the sc files of build/*.iso here
+
+
+def script(fid, d=None):
+    p = os.path.join(d or SC_DIR, f'{fid:04d}.bin')
+    if not os.path.exists(p): sys.exit(f'{p} missing: run tools/unpack.py (or tools/build.py) first')
     return Script(open(p, 'rb').read())
+
+
+def map_pc(fid, pc):
+    """An instruction offset in the ORIGINAL sc file -> the same instruction in SC_DIR's (built) file. Text words
+    are the only instructions insertion adds or drops, so the n-th non-text instruction maps to the n-th."""
+    if SC_DIR == ORIG_SC: return pc
+    def nontext(s): return [p for p, _ in s.walk() if not (s.word(p) < 0xFEFF or s.word(p) == 0xFFFE)]
+    a, b = nontext(script(fid, ORIG_SC)), nontext(script(fid))
+    return b[a.index(pc)]
 
 
 def run_keys(d, keys, every=0, shot_base=None):
@@ -133,7 +146,7 @@ def warp(sc, iso, out, save_state=True, every=0):
             if sc['kind'] == 'script':
                 lab = int(x or 0); target = s.labels[lab] if x else None
             else:
-                target = int(x, 0)
+                target = map_pc(fid, int(x, 0))
             ctx = boot_script(d, fid)
             lt = d.u32(ctx)
             if target is not None: d.w32(ctx + 4, lt + target)
@@ -168,6 +181,9 @@ def main(argv=None):
     ap.add_argument('--shot-every', type=int, default=0, metavar='N',
                     help='also shoot OUT/<scene>_<n>.png every N frames while the keys run (credits roll: ending)')
     a = ap.parse_args(argv)
+    global SC_DIR
+    if os.path.abspath(a.iso) != os.path.abspath(ISO):
+        SC_DIR = BUILT_SC          # a built ISO: labels and offsets come from its own sc files
     sc = scenes(a.scenes)
     if a.list:
         for s in sc.values(): print(f"{s['name']:24} {s['kind']:6} {s['args'][:40]:40} {s['what']}")

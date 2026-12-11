@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| fonts/PT_Sans-Narrow-Web-Bold.ttf + fonts/OFL-PTSans.txt | github.com/google/fonts `ofl/ptsansnarrow` (copied from the sibling project himiko-den-renge-en, 2026-12-12) | OFL 1.1 | yes, as rendered pixels | every in-game English letter: pair glyphs in lt.bin (`tools/enfont.py`, 17 px, squeezed to 7 px) | none |

@@ -16,4 +16,5 @@ All of D1-D9 came with the one-shot harness's dispatch (2026-12-12), answered by
 | D6 | 2026-12-12 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-12-12 | Existing saves / savestates | user's, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-12 | Review agent | agent[:model[:effort]] | `claude` (the harness's setting, which wins over any other). |
+| D10 | 2026-12-12 | English font engine (pre-approved run, agent's call under D4/D6) | VWF hack in the EBOOT renderer; two-letter pair glyphs in lt.bin; half-width | Pair glyphs: no renderer code, works in every path that draws lt.bin glyphs (box, backlog, choices, EBOOT strings), 44 letters x 3 lines a box; long lines go to extra pages, never abbreviated. VWF stays the upgrade path (`docs/re/font.md`). |
 | D9 | 2026-12-12 | Reference project | - | Sequel to the DS game; reuse `../seitokai-no-ichizon-ds-suru-seitokai-en` (glossary, style, names) as reference. |
