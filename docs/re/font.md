@@ -9,6 +9,16 @@
 - **The first ~3 columns of every glyph are not shown** (the JP glyphs keep that margin). Pair cells put ink at
   columns 3-9 and 11-17 (`enfont.LEFT = 3`); with LEFT 0 the left letter of each pair lost its left half, with 2 one
   column. Shot: work/qa/marker/sc01_L004.png (alphabet line, 2026-12-12).
+- **Column mapping** (phase 8, session 27; `tools/debug/colprobe.py`, shot work/qa/colprobe/sc0_L0_005.png,
+  prologue box, text starts near x 62, cell k base = 62 + 16k): a single-column probe at cell column c shows at
+  base + c for c 1-8 and at base + c - 2 for c 9-17 (columns 9/10 land on 7/8's x: the 18 px row is squeezed into
+  the 16 px advance). Normal letters agree: "e#" left letter at c 3 -> base+3, right letter c 11 -> base+9.
+  Column 0 of the first cell was not seen (clip or hidden). **The marks bug:** in a pair whose LEFT half is blank
+  and whose right letter has ink in its first column(s) (" w", " A", " b"; not " t"), a full-bright copy of that
+  first ink column also shows at about base + 3 (6 px left of the letter); a lone probe line at c 11 or c 17 makes
+  no such copy, so it depends on more than one column (next: probe pairs with ink at c 11 plus c 12-17, and with
+  the left half blank vs not; then look at the blitter 0x30A0C for a "first ink column"/bearing computation).
+  work/qa/marks/sc0_L0_005.png shows the marks with real pairs (`build.py --qa "0000:m00001=me wme w..."`).
 - Blitter special cases (0x30A0C) for glyph ids < 0x2B and < 0x112, and 0xD80 in the glyph path: pairs avoid ids
   below 0x200 (`enfont.FIRST`), so the digits, symbols and fullwidth Latin there stay intact.
 

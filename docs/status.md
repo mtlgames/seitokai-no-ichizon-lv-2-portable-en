@@ -10,7 +10,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tests/test_wrap.py`. EBOOT writes go through `eboot.put` into `eboot.LOG`; build.py saves it beside the ISO
     (`<iso>.eboot-writes.txt`) and romcheck passes it to `romdiff.check` (116 writes, each inside an allowed
     range). romcheck checks lt.bin (glyphs below 0x200 and the tail unchanged, trailer sealed). `check.py --slow`
-    runs `markercheck.py` after the build. Pair font: 1,692 letter pairs.
+    runs `markercheck.py` after the build. Pair font: 1,692 letter pairs. build/seitokai2_en.iso at 60a43fb: smoke
+    ok. Phase 8 started on the pair-font marks bug (Open bugs); nothing else of phase 8 done.
   - Phase 7, session 26 (2026-12-12): phase-6 review fixed first (commit 643f6fb): docs/polish.md settled
     (`tools/polish.py`: review agent fix/waive per line, 859 lines fixed, all 838 ticked); 85 recurring terms moved
     into glossary.md §Recurring terms (lint-enforced; drift fixed: King's Game, wizard in training, otokonoko,
@@ -296,7 +297,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:**
   - Pair font: faint light vertical marks where a space is the LEFT half of a cell right after a letter in the
     previous cell's right half ("game|where", "unthinkable!|Games" in work/qa/pilot/zoom.png); those halves are
-    blank in lt.bin, so it is not the left letter's shadow. Find which cell columns the game really draws (marker
-    build, zoomed shot vs `enfont.py sample`) and fix enfont.cell. Phase 8.
+    blank in lt.bin, so it is not the left letter's shadow. Session 27 measured the column mapping and narrowed
+    the trigger (blank left half + right letter with ink in its first column: " w", " A", " b", not " t"):
+    docs/re/font.md §Column mapping, probe builder `tools/debug/colprobe.py`. Next: the probes listed there, then
+    fix enfont.cell (or the blitter) and re-check with work/qa/marks. Phase 8, first job.
   - (closed) Pair budget: 1,692 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).
 - **Waiting on the user:** nothing.
