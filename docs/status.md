@@ -2,9 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b083 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001, sc/0002 to m02954; 10,383/24,584 lines; next b084).
+- **Phase:** 6. Translate in progress (b001-b091 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001, sc/0002 to m03921; 11,356/24,584 lines; next b092).
 - **Done:**
+  - Phase 6, session 11 (2026-12-12): b084-b091 merged (sc/0002 m02955-m03921, choices c015-c016: PK and the
+    Captain Tsubasa "Morisaki" branch, operator-inflation theory, photo contest, Chizuru's stock trading and the
+    rollback, rodeo-machine corner, mountain training (Momotaro, bananas, Benkei's sword hunt, typed special moves,
+    acc-BAN, debugger mail), Ken vs Minatsu duel, dogeza choice, "Proof of Unity" Dragon Pretty Girl mission).
+    Names in glossary.md §Decisions (MMO arc, cont. b084-b091). All kept to one page.
   - Phase 6, session 10 (2026-12-12): b074-b083 merged (sc/0002 m01769-m02954, choices c010-c014: skill movies,
     Kurimu's flat-chest weak point and character delete, Kaibutsu-kun boss, Burst Time, job changes, the
     Beast Tamer job-hunting quest and its fail branches, the inflation mystery, photo contest). Names in
@@ -48,7 +53,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b084 (sc/0002 m02955-, the false-information scheme / photo-contest branches). Batches are read in parts (Read offset/limit ~45 lines: files
+  b092 (sc/0002 m03922-, after the Dragon Pretty Girl fight). Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a

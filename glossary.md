@@ -158,3 +158,13 @@ spellings when a term from that game comes up here.
   【スリスリ】 "[Snuggle]", 【服従する】 "[Submit]"; ざわ…ざわ… = "zawa... zawa..."; インフラ/インフレ = "infrastructure"/
   "inflation" ("Infra, infla, what's the difference!"); 白湯 = "white water" (Kurimu thinks it's sweet and milky);
   アイスソード = "Ice Sword" ("I'll kill him and take it"); 腐った杖 = "Rotten Staff", 棘の鞭 = "Thorn Whip"; ♪ = "~".
+- MMO arc, cont. (b084-b091): ＰＫ = "PK" / "player killing" (Kurimu hears penalty kick: Captain Tsubasa's
+  Morisaki-kun, Hyuga-kun, Wakashimazu, Wakabayashi-kun kept); ヘタレ = "wimp", ３大ヘタレ主人公 = "Big Three Wimpy
+  Protagonists"; 株 = "stocks" (Kurimu: "Stock?" -> soup-stock gag); 巻き戻し = "rollback"; 買い占め = "corner the
+  market"; ロデオマシン = "rodeo machine"; 弁慶の刀狩り = "Benkei's sword hunt"; 追いはぎ/おはぎ = "highway robbery"/
+  "highway raspberry"; typed moves: まどうけん "M-A-D-O-K-E-N", ちちゆらし "B-O-O-B-J-I-G-G-L-E", わきくすぐり
+  "T-I-C-K-L-E-A-R-M-P-I-T-S", ぜんはかい "F-U-L-L-B-R-E-A-K", じゅうまんボルト "T-H-U-N-D-E-R-B-O-L-T",
+  エターナルフォースブリザード "Eternal Force Blizzard"; 垢ＢＡＮ = "acc-BAN" ("Akaba"/"acc-ban"); 爆乳ハイパーバトル =
+  "Busty Hyper Battle"; 土下座 = "dogeza" (Jumping/Sliding/Back-Rolling Dogeza, c016); 団結の証 = "Proof of Unity";
+  ドラゴン美少女 = "Dragon Pretty Girl"; skills 下手なダンス "Bad Dancing", 剣の舞 "Sword Dance", 魔法の歌 "Magic
+  Song", 祈る "Pray", 応援 "Cheer", ど根性 "Endure"; 本アカ = "main account"; 車破壊 = "Car Smash".

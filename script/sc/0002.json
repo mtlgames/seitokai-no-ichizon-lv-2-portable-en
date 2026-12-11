@@ -30796,160 +30796,160 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ここからじゃ、よく見えませんね。[n]もう少し近付かないと……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu can't see it well from here. We need to get a little closer...",
+   "status": "done"
   },
   {
    "id": "0002:m03799",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "よし……飛び込んでそのまま戦闘だ！[n]行くぞっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "All right... we jump in and fight it right away! Let's go!!",
+   "status": "done"
   },
   {
    "id": "0002:m03800",
    "kind": "msg",
    "speaker": "みんな",
    "jp": "とりゃあああああああああっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Toryaaaaaaaaaah!!",
+   "status": "done"
   },
   {
    "id": "0002:m03801",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh...?",
+   "status": "done"
   },
   {
    "id": "0002:m03802",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "えーと……何だこれ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh... what is this?",
+   "status": "done"
   },
   {
    "id": "0002:m03803",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ドット絵……だね。[n]一応、ちゃんとキャラ名も表示されてる。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's... pixel art. It does show a character name, at least.",
+   "status": "done"
   },
   {
    "id": "0002:m03804",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、ドラゴン美少女って書いてあるわ。[n]あまりにも適当すぎる名前だけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, it says \"Dragon Pretty Girl.\" What a lazy name...",
+   "status": "done"
   },
   {
    "id": "0002:m03805",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "何ですと！　美少女！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's that!? A pretty girl!?",
+   "status": "done"
   },
   {
    "id": "0002:m03806",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そこだけに反応するとは、さすが鍵。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Only reacting to that part. Classic Ken.",
+   "status": "done"
   },
   {
    "id": "0002:m03807",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "どうやら……ドラゴンを擬人化して、[n]更に美少女にしたキャラクターみたいですね。[n]なぜか荒いドット絵で表現されてますけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It seems to be... a dragon turned into a human, and a pretty girl at that. In rough pixel art, for some reason...",
+   "status": "done"
   },
   {
    "id": "0002:m03808",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "何てことだ！　折角の美少女が！[n]仕方ない、見た目は脳内補完するしか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How awful! A pretty girl, wasted! Oh well, I'll just have to fill in her looks with my imagination...",
+   "status": "done"
   },
   {
    "id": "0002:m03809",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "きっと、こいつが真のボスなのよ！[n]こいつを倒せば、ミッションクリアに[n]違いないわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This must be the true boss! If we beat it, we'll clear the mission for sure!",
+   "status": "done"
   },
   {
    "id": "0002:m03810",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "強さはどうなのかしら？[n]グラフィックがこれでは、想像もつかないわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder how strong it is. With graphics like these, I can't even guess.",
+   "status": "done"
   },
   {
    "id": "0002:m03811",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いいえ、彼女は間違いなく強敵です！[n]なぜなら……たとえドット絵でも俺には美少女を[n]攻撃することなんて出来ないから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, she's definitely a tough enemy! Because... even in pixel art, I could never attack a pretty girl!",
+   "status": "done"
   },
   {
    "id": "0002:m03812",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いや、そこは割り切って戦えよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dude, just get over it and fight.",
+   "status": "done"
   },
   {
    "id": "0002:m03813",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "待ってください。[n]このキャラ、何か喋ってます。[n]メッセージ表示が……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, please. This character is saying something. There's a message...",
+   "status": "done"
   },
   {
    "id": "0002:m03814",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ええと、オニイチャン、ワタシトアソンデ。[n]……これって、杉崎に言ってるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, \"BIG BROTHER, PLAY WITH ME.\" ...Is she talking to Sugisaki?",
+   "status": "done"
   },
   {
    "id": "0002:m03815",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "び、美少女が……俺に？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-A pretty girl... talking to me?",
+   "status": "done"
   },
   {
    "id": "0002:m03816",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "冷静になってください、杉崎先輩！[n]ドラゴン美少女と書いてあっても、[n]相手はただのドット絵です！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Please calm down, Sugisaki-senpai! It may say \"Dragon Pretty Girl,\" but it's just pixel art!",
+   "status": "done"
   },
   {
    "id": "0002:m03817",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そうだ、脳内補完はよせ！[n]遊んでと言ってるのも、戦えって意味だ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, stop imagining things! When she says \"play,\" she means \"fight\"!",
+   "status": "done"
   },
   {
    "id": "0002:m03818",
@@ -30957,832 +30957,832 @@
    "speaker": "桜野くりむ",
    "jp": "応戦するのよ、杉崎！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Fight back, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "0002:m03819",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "仕方がない！[n]遊び人の必殺技「寒いギャグ」で[n]足止めしてやる！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No choice! I'll stop her in her tracks with the Goof-Off's special move, \"Lame Joke\"!",
+   "status": "done"
   },
   {
    "id": "0002:m03820",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "これでどうだっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How's this!",
+   "status": "done"
   },
   {
    "id": "0002:m03821",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そして追い討ちだ！　喰らえっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And a follow-up! Take this!",
+   "status": "done"
   },
   {
    "id": "0002:m03822",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "更にもう一発っ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And one more!",
+   "status": "done"
   },
   {
    "id": "0002:m03823",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おい？　なんだそりゃ？[n]肝心のギャグが分からねーぞ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey? What's that? I can't tell what the actual joke is.",
+   "status": "done"
   },
   {
    "id": "0002:m03824",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "コマンドを実行したらこう表示されるんだよ！[n]でもこれで、あまりの寒さに凍りついて[n]敵の足が止まるんだろ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's what it shows when you use the command! But now she'll freeze from the sheer cold and stop, right!?",
+   "status": "done"
   },
   {
    "id": "0002:m03825",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "確かに内容は分からないけれど、[n]脳内で補完されて、伝わってくる気がするわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's true I can't tell what the jokes are, but somehow my mind fills them in and I get the idea.",
+   "status": "done"
   },
   {
    "id": "0002:m03826",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "私も。ここに表示されてる通り、[n]寒くて笑えないものばかり思い出すなあ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Me too. Just like it says, I keep remembering ones that were so lame they weren't funny.",
+   "status": "done"
   },
   {
    "id": "0002:m03827",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "名誉毀損で訴えますよ！[n]俺のギャグ、そんなに打率低かったんですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll sue you for defamation! Was my joke batting average really that low!?",
+   "status": "done"
   },
   {
    "id": "0002:m03828",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そんなことより先輩、相手が止まりません！[n]「モット、アソンデ」って言いながら[n]どんどん近寄って来てますよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind that, Senpai, she's not stopping! She keeps saying \"PLAY MORE\" and getting closer!?",
+   "status": "done"
   },
   {
    "id": "0002:m03829",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "こ、怖っ！？[n]ドット絵だから余計怖いよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-Scary!? It's even scarier because it's pixel art!",
+   "status": "done"
   },
   {
    "id": "0002:m03830",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "くそっ、どうすればいい！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dammit, what do I do!?",
+   "status": "done"
   },
   {
    "id": "0002:m03831",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵、寒いギャグをもっと連発しろ！[n]とにかく相手の足を止めるんだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ken, spam more Lame Jokes! Just stop her in her tracks!",
+   "status": "done"
   },
   {
    "id": "0002:m03832",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "分かった！[n]喰らえ、寒いギャグッ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Got it! Take this, Lame Joke!",
+   "status": "done"
   },
   {
    "id": "0002:m03833",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "更にギャグッ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Another joke!",
+   "status": "done"
   },
   {
    "id": "0002:m03834",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ギャグギャグギャグっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Joke joke joke!",
+   "status": "done"
   },
   {
    "id": "0002:m03835",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "知弦、どうしよう。[n]寒さでリアルに指がかじかんできたよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru, what do I do? My fingers are going numb from the cold for real...",
+   "status": "done"
   },
   {
    "id": "0002:m03836",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、身も心も凍りつきそうね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, I feel like I'm freezing, body and soul...",
+   "status": "done"
   },
   {
    "id": "0002:m03837",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だからギャグの内容は言ってないでしょうが！[n]なにがなんでも俺のギャグが寒いことに[n]したいわけですね！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I told you, I haven't even said what the jokes are! You're determined to call my jokes lame no matter what, aren't you!?",
+   "status": "done"
   },
   {
    "id": "0002:m03838",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ドラゴン美少女は全然凍りついてませんよ！[n]「モット、アソンデ」って、[n]まだ言い続けてます！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dragon Pretty Girl isn't frozen at all! She's still saying \"PLAY MORE\"!",
+   "status": "done"
   },
   {
    "id": "0002:m03839",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵、もうすぐそこまで来てるぞ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ken, she's almost on top of you!",
+   "status": "done"
   },
   {
    "id": "0002:m03840",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "どうして！？[n]私達はこんなに凍えてるのにっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why!? When we're freezing this badly!",
+   "status": "done"
   },
   {
    "id": "0002:m03841",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長！　まだ言いますかっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "President! You're still going on about that!?",
+   "status": "done"
   },
   {
    "id": "0002:m03842",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "キー君、こうなったら正攻法で戦うしかないわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Key-kun, now we have no choice but to fight her head-on!",
+   "status": "done"
   },
   {
    "id": "0002:m03843",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺には戦う方法なんてありませんよ！[n]てか、美少女に手は出せません！[n]煮るなり焼くなり、もう好きにしてくれーっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I've got no way to fight! Besides, I can't lay a hand on a pretty girl! Do whatever you want with me!",
+   "status": "done"
   },
   {
    "id": "0002:m03844",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "…………。[n]",
-   "en": "",
-   "status": "todo"
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "0002:m03845",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……って、あれ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Wait, huh?",
+   "status": "done"
   },
   {
    "id": "0002:m03846",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "何だか様子が変です。[n]ほら……ゴロゴロ言いながら[n]先輩になついてますよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Something's strange. Look... she's purring and cuddling up to you, Senpai!?",
+   "status": "done"
   },
   {
    "id": "0002:m03847",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まさか、マジで遊んで欲しいって[n]意味だったのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way, did she actually mean she wants to play?",
+   "status": "done"
   },
   {
    "id": "0002:m03848",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え？　じゃあ、遊び人のスキル[n]「くすぐり」を使って……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Then I'll use the Goof-Off skill \"Tickle\"...",
+   "status": "done"
   },
   {
    "id": "0002:m03849",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うそ……すっごい喜んでる！[n]ケラケラ笑ってるよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way... she's so happy! She's cackling!",
+   "status": "done"
   },
   {
    "id": "0002:m03850",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ならもうひとつ……「下手なダンス」だ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then one more... \"Bad Dancing\"!",
+   "status": "done"
   },
   {
    "id": "0002:m03851",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "本当にウケてるみたいね。[n]残念ながら、グラフィックがちっとも[n]可愛くないけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "She really does seem to love it. Unfortunately, the graphics aren't the least bit cute.",
+   "status": "done"
   },
   {
    "id": "0002:m03852",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうですか？[n]俺には、無邪気な笑顔で笑っている[n]美少女に見えてきましたよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You think so? To me, she's starting to look like a pretty girl laughing with an innocent smile.",
+   "status": "done"
   },
   {
    "id": "0002:m03853",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お前の脳内補完能力ってすげーな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Your imagination is something else.",
+   "status": "done"
   },
   {
    "id": "0002:m03854",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ていうかこの子、もっともっとって[n]キリがないんだけど……お前も何かスキルを[n]使って遊んでやってくれよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I mean, this girl just keeps wanting more and more... You use some skills and play with her too.",
+   "status": "done"
   },
   {
    "id": "0002:m03855",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "う～ん……そうだなあ。[n]戦士のスキルで使えそうなのは「剣の舞」かな？[n]舞だから踊ってるように見えるだろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm... let's see. The warrior skill that might work is \"Sword Dance\"? It's a dance, so it'll look like dancing, right?",
+   "status": "done"
   },
   {
    "id": "0002:m03856",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "じゃあ真冬も！[n]「魔法の歌」を使ってみますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then Mafuyu too! Mafuyu will try \"Magic Song.\"",
+   "status": "done"
   },
   {
    "id": "0002:m03857",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私は「祈る」を使ってみようかしら。[n]効果があるかどうかは分からないけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I suppose I'll try \"Pray.\" I don't know if it'll have any effect, though.",
+   "status": "done"
   },
   {
    "id": "0002:m03858",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあ私は「応援」する！[n]これしかスキルがないけど、[n]応援してる時のポーズが面白いし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then I'll \"Cheer\"! It's my only skill, but my cheering pose is funny.",
+   "status": "done"
   },
   {
    "id": "0002:m03859",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "おおっ！？[n]皆、滅茶苦茶ウケてますよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa!? She's loving it, everyone!",
+   "status": "done"
   },
   {
    "id": "0002:m03860",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、まだ満足してないみたいですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But it looks like she's still not satisfied?",
+   "status": "done"
   },
   {
    "id": "0002:m03861",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "はぁぁぁっ！？　マジでしつけぇな！[n]これじゃキリがねーぞ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaaat!? She's seriously relentless! This'll never end!",
+   "status": "done"
   },
   {
    "id": "0002:m03862",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "とにかく、今は繰り返すしかない。[n]この子が納得するまで……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, all we can do is keep at it. Until she's satisfied...!",
+   "status": "done"
   },
   {
    "id": "0002:m03863",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はぁ……はぁ……もう駄目です……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hah... hah... Mafuyu can't go on...",
+   "status": "done"
   },
   {
    "id": "0002:m03864",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "間違いなく強敵ね。[n]い、いくらゲームの中でも限度があるわ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "She's a tough enemy, no doubt. E-Even in a game, there are limits...",
+   "status": "done"
   },
   {
    "id": "0002:m03865",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うう……まだやるの？[n]私もう無理ぃぃぃ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh... we're still going? I can't do it anymooore...",
+   "status": "done"
   },
   {
    "id": "0002:m03866",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あたしもだ……鍵、後は頼んだぞ……ガクリ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Me neither... Ken, I'm counting on you... *collapse*",
+   "status": "done"
   },
   {
    "id": "0002:m03867",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "こうなったら……今思いついた最終奥義だ！[n]「くすぐり」「下手なダンス」「寒いギャグ」の[n]合せ技！　名付けて「くすぐりダンスギャグ」！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then my brand-new ultimate move! \"Tickle,\" \"Bad Dancing\" and \"Lame Joke\" combined: the \"Tickle Dance Joke\"!",
+   "status": "done"
   },
   {
    "id": "0002:m03868",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だ、だめ……か……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-No... good...?",
+   "status": "done"
   },
   {
    "id": "0002:m03869",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、ストーリーミッションクリアの表示が！[n]ドラゴン美少女も消えました！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, it says Story Mission cleared! Dragon Pretty Girl disappeared too!",
+   "status": "done"
   },
   {
    "id": "0002:m03870",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えっ？[n]これでクリアなの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? That's it, we cleared it!?",
+   "status": "done"
   },
   {
    "id": "0002:m03871",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そう言えば……これは「団結の証」という[n]ミッションだったわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Come to think of it... this mission was called \"Proof of Unity.\"",
+   "status": "done"
   },
   {
    "id": "0002:m03872",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "皆で協力して遊んであげたから[n]クリア出来た……ということかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We worked together to play with her, so we cleared it... I suppose?",
+   "status": "done"
   },
   {
    "id": "0002:m03873",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なるほど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see...",
+   "status": "done"
   },
   {
    "id": "0002:m03874",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、依頼主のお婆さんからの[n]メッセージが表示されましたよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, there's a message from the old woman who gave us the job!",
+   "status": "done"
   },
   {
    "id": "0002:m03875",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ええと……わしの代わりに[n]相手をしてくれてありがとう。満足して[n]元の世界に戻ったようじゃ……だって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh... \"Thank ye for keeping her company in my stead. It seems she's gone home satisfied,\" she says.",
+   "status": "done"
   },
   {
    "id": "0002:m03876",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "確か、大きくなって手に余り、[n]やむなく荒野の塔へ閉じ込めたって[n]言ってたわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If I recall, she said it grew too big for her, so she locked it in the tower in the wastes.",
+   "status": "done"
   },
   {
    "id": "0002:m03877",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "確かに、あれは手に余るよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, she was definitely too much to handle...",
+   "status": "done"
   },
   {
    "id": "0002:m03878",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ああもしつこくまとわりつかれたら、[n]飼育放棄もしたくなりますよね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If something clung to you that relentlessly, you'd want to abandon it too...",
+   "status": "done"
   },
   {
    "id": "0002:m03879",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ、今になって[n]あの婆さんの気持ちが分かったよ。[n]殴って悪いことしたな……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, now I get how that old lady felt. I feel bad for punching her...",
+   "status": "done"
   },
   {
    "id": "0002:m03880",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "何せよ、無事にミッションをクリアできて[n]良かったよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, I'm glad we cleared the mission safely.",
+   "status": "done"
   },
   {
    "id": "0002:m03881",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おおっ！？　宝箱が出現したぞ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa!? A treasure chest appeared!",
+   "status": "done"
   },
   {
    "id": "0002:m03882",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "中身は何かしら。[n]開けてみるわね……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder what's inside. Let me open it...?",
+   "status": "done"
   },
   {
    "id": "0002:m03883",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "何これ……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's this...?",
+   "status": "done"
   },
   {
    "id": "0002:m03884",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "これは「反転のキューブ」です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This is the \"Reversal Cube.\"",
+   "status": "done"
   },
   {
    "id": "0002:m03885",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "このストーリーミッションの[n]報酬アイテムだね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's this Story Mission's reward item.",
+   "status": "done"
   },
   {
    "id": "0002:m03886",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "美少女にやられるのなら本望！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If I'm going to be beaten by a pretty girl, I'd die happy!",
+   "status": "done"
   },
   {
    "id": "0002:m03887",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あ、そう。[n]じゃあそこで見てろ。[n]あたし達が勝手に倒すから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, okay. Then just watch from over there. We'll beat her ourselves.",
+   "status": "done"
   },
   {
    "id": "0002:m03888",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "待て！　皆、待つんだ！[n]ここは剣を引いてくれ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait! Everyone, wait! Sheathe your swords!",
+   "status": "done"
   },
   {
    "id": "0002:m03889",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "キー君、まさか寝返るつもり？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Key-kun, don't tell me you're switching sides?",
+   "status": "done"
   },
   {
    "id": "0002:m03890",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "違いますって！　たとえドラゴンでも、[n]この子は可愛い女の子なんです！[n]俺達の敵じゃない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not it! Even if she's a dragon, she's a cute girl! She's not our enemy!",
+   "status": "done"
   },
   {
    "id": "0002:m03891",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩、目を覚ましてください。[n]見た目はただのドット絵ですよ！[n]可愛くも何ともありません！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki-senpai, please wake up. She's just pixel art! She's not cute at all!",
+   "status": "done"
   },
   {
    "id": "0002:m03892",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だって、ドラゴン美少女って[n]書いてあるじゃないか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But it says \"Dragon Pretty Girl\" right there!",
+   "status": "done"
   },
   {
    "id": "0002:m03893",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵、お前は「美少女」って書いてあったら[n]相手が怪物でも可愛く見えるのか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ken, if it says \"pretty girl,\" does even a monster look cute to you!?",
+   "status": "done"
   },
   {
    "id": "0002:m03894",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そっ、それは……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, that's...",
+   "status": "done"
   },
   {
    "id": "0002:m03895",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "どうなんだっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well!?",
+   "status": "done"
   },
   {
    "id": "0002:m03896",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "み、見える……ような気がする。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sh-She does... I think.",
+   "status": "done"
   },
   {
    "id": "0002:m03897",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "駄目だこいつ……早くなんとかしないと……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This guy's hopeless... I've gotta do something about him, fast...!",
+   "status": "done"
   },
   {
    "id": "0002:m03898",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もういいよ。杉崎は無視で。[n]ていうか、見えないことにするよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Forget it. Let's ignore Sugisaki. Actually, let's just pretend we can't see him.",
+   "status": "done"
   },
   {
    "id": "0002:m03899",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どういうイジメですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of bullying is this!?",
+   "status": "done"
   },
   {
    "id": "0002:m03900",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あーあー、聞こえなーい。[n]姿も見えなーい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "La la la, I can't heeear you. I can't see you eitheeer.",
+   "status": "done"
   },
   {
    "id": "0002:m03901",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "じゃあキー君はここにいないってことで。[n]皆、全力で敵をやっつけるわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then Key-kun isn't here. Everyone, let's take down the enemy with everything we've got.",
+   "status": "done"
   },
   {
    "id": "0002:m03902",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やめてください！[n]美少女達がお互いに傷つけ合う姿なんて、[n]俺は見たくないんだぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Stop it! I don't want to see pretty girls hurting each other!",
+   "status": "done"
   },
   {
    "id": "0002:m03903",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩、聞こえませんし見えません。[n]そんな風に立ち塞がってたら、[n]戦闘に巻き込まれちゃいますよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki-senpai, we can't hear or see you. If you block the way like that, you'll get caught up in the fight, you know?",
+   "status": "done"
   },
   {
    "id": "0002:m03904",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "見えてるじゃねぇか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So you CAN see me!",
+   "status": "done"
   },
   {
    "id": "0002:m03905",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あーもーうるさい！　突撃ーっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh, you're so noisy! Chaaarge!",
+   "status": "done"
   },
   {
    "id": "0002:m03906",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やめろ、やめるんだーっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Stop, stop iiit!",
+   "status": "done"
   },
   {
    "id": "0002:m03907",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "くたばれっ！　鍵！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Die! Ken!",
+   "status": "done"
   },
   {
    "id": "0002:m03908",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "げふあっ！？[n]お……おい、深夏！　何しやがる！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Gwahh!? H-Hey, Minatsu! What the hell!?",
+   "status": "done"
   },
   {
    "id": "0002:m03909",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あ、悪りぃ悪りぃ。[n]見えなかったから気付かなかった。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, sorry, sorry. Couldn't see you, so I didn't notice.",
+   "status": "done"
   },
   {
    "id": "0002:m03910",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "思いっきり俺の名前を呼んでたろ！[n]ていうか、完璧に俺だけを狙ってたよなぁ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You yelled my name loud and clear! And you were totally aiming only at me, weren't you!?",
+   "status": "done"
   },
   {
    "id": "0002:m03911",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "敵がひるんだ！　今がチャンスだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The enemy flinched! Now's our chance!",
+   "status": "done"
   },
   {
    "id": "0002:m03912",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ひるんだのは敵じゃなくて俺ですよっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The one who flinched is me, not the enemy!",
+   "status": "done"
   },
   {
    "id": "0002:m03913",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私は深夏に、対人攻撃ダメージ２倍の[n]補助魔法をかけるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll cast a support spell on Minatsu that doubles her damage against players.",
+   "status": "done"
   },
   {
    "id": "0002:m03914",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "範囲攻撃魔法の詠唱を開始します！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu is starting to chant an area attack spell!",
+   "status": "done"
   },
   {
    "id": "0002:m03915",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どうあっても俺を巻き込むつもりかー！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're determined to drag me into this no matter what!?",
+   "status": "done"
   },
   {
    "id": "0002:m03916",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いくぞ、てゃあああああああああああっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Here goes, Teyaaaaaaaaaaaaah!",
+   "status": "done"
   },
   {
    "id": "0002:m03917",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "任務完了！　ざっとこんなもんだぜ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mission complete! Piece of cake.",
+   "status": "done"
   },
   {
    "id": "0002:m03918",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やった、ドラゴン美少女を撃破！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yay, Dragon Pretty Girl defeated!",
+   "status": "done"
   },
   {
    "id": "0002:m03919",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どう見ても、俺のついでに倒したって[n]感じでしたけどね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It sure looked like you beat her on the way to beating me, though...",
+   "status": "done"
   },
   {
    "id": "0002:m03920",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら、キー君どうしたの？[n]こんなところに瀕死の状態で横たわって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, what's wrong, Key-kun? Lying here half dead in a place like this.",
+   "status": "done"
   },
   {
    "id": "0002:m03921",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それが俺にも分からないんですよねぇ。[n]さっきまで仲間だと思ってた人達に[n]袋叩きにされましてねぇ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know either, really. The people I thought were my friends just beat me to a pulp...",
+   "status": "done"
   },
   {
    "id": "0002:m03922",
