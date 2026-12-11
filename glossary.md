@@ -141,3 +141,10 @@ spellings when a term from that game comes up here.
   "Jobless"/"unemployed". Goof-Off skills くすぐり "Tickle", 寒いギャグ "Lame Joke"; 悟りの書 "Book of
   Enlightenment". Doraemon items: 四次元ポケット "4D pocket", どこでしょドア "Wherever Door", トベコプター
   "Fly-Copter". Kurimu's デイトレーダー mix-up トラ = "Trader Tiger". Currency "500G".
+- MMO arc, cont. (b065-b073): オーダーメイド/織田のメイド = "made to order"/"Maid to Oda?" (-> Mori Ranmaru, page boy);
+  説教部屋 = "the Lecture Room"; 野球拳 = "strip rock-paper-scissors" ("Out! Safe! Rock, paper, scissors!");
+  ネカマ = "net okama" (a guy playing a girl online); ビキニアーマー = "bikini armor"; 重甲拳士くりむ = "Kurimu, the
+  Heavy-Armor Fist Fighter"; お使いクエスト = "errand quest"; 子龍 = "baby dragon"; ＭＰＫ = "MPK" (Monster Player
+  Killing); ＧＭ = "GM"; 妖精の竪琴 = "Fairy Harp"; Ken's DQ-ish list: "Sun Staff, Rain Cloud Pot, Hero's Crest,
+  Rainbow Shard"; Kurimu's flipped 百聞は一見にしかず = "a word is worth a thousand pictures" (choice c008.0 "It's
+  backwards! Backwards!"); カチカチ = "click click"; オナ…オナラ = "your b... your butt... farting".
