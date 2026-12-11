@@ -4,6 +4,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 28 (2026-12-12): **pair-font marks fixed** (a38b09d): the 18x18 blitter path (0x30C30) reads
+    glyph rows from byte g*162 + 2, 9 contiguous bytes a row, so file columns 0-3 showed as columns 14-17 of the
+    row above (the JP font is stored that way). `enfont.pack_cell` writes at SKEW 2, LEFT 3 -> 1, display columns
+    now map 1:1 (colprobe), prologue text clean (work/qa/marks2); `tests/test_enfont.py` models the blitter;
+    docs/re/font.md §Renderer. **Speaker nameplates (pr 13) in English** (b95420d): `tools/prgfx.py` (pr.bin
+    layouts: 4bpp 128x512 swizzled, palette pr 97; decode/encode/quantise, in-place replace + reseal),
+    `tools/gfx.py` (text from `script/gfx/nameplates.tsv`, PT Sans Narrow Bold 16 px + 1 px shadow), build.py
+    swaps pr.bin (not with --marker), romcheck allows only prgfx.LAYOUT resources to change; `tests/test_gfx.py`.
+    In game: work/qa/np/sc0_L0_005.png. Smoke ok, check.py green.
   - Phase 8, session 27 (2026-12-12): phase-7 review fixed first. `insert.wrap` balances each paragraph's lines
     (same line count as first fit, least raggedness): the 943 messages that ended on an orphaned word now don't;
     `batches.py check` fails a stub last line (< `insert.STUB` = 6 letters; a single unbreakable run is exempt);
@@ -277,7 +286,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `qa_gate.py check` exits 0); every graphics-text row English in a zoomed cold-boot shot (union atlases 1221-1224
   incl. the save-slot labels in union 1222, pr images, chapter cards, game over, credits movie ed.pmf), each
   reached by warping; `inkbox.py` on choices and centred menus; stress saves (`tools/debug/save.py stress`);
-  `textcover.py` exits 0. Start with the pair-font marks (open bug below): every screen shows them. Any English
+  `textcover.py` exits 0. Marks bug and nameplates done (session 28). Graphics next, using prgfx.py/gfx.py
+  (add each measured layout to prgfx.LAYOUT, text to script/gfx/*.tsv): pr 12 system menu help lines, pr 6 route
+  titles, pr 0 dialog atlas, pr 1, pr 4, pr 15 card names, pr 20-96 cards (gz resources: prgfx handles raw only
+  so far, add gzip chunk re-pack), then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
+  needs an encoder + union.cpk rebuild, cpk.py supports it), ed.pmf credits. For each palette, match the in-game
+  shot (palettes pr 97-199; see graphics.md §pr.bin layouts). Any English
   line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
   work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `story_review.py run --fixed CH` and
   `parse --fixed CH` (work/ is gitignored: if work/qa/story is gone, rerun the whole pass). New Minors go to
@@ -288,18 +302,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (insert.py wraps and pages; keep messages to one page where the meaning allows, see the backlog bug), choice 44,
   card (CG titles) 44 within the pool (0x4FA bytes for 81 titles), save 22 (never shown), utf8/sfo byte max. Font
   polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).
-- **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
+- **Open questions (non-blocking):** pr.bin palette assignment: found for pr 13 (pr 97), others open; MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
   variable warps never set; needed for phase 8's load-list stress save (`docs/re/script.md` §Saves). SYSTEM.BIN
   unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
   clear. Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
 - **Open bugs:**
-  - Pair font: faint light vertical marks where a space is the LEFT half of a cell right after a letter in the
-    previous cell's right half ("game|where", "unthinkable!|Games" in work/qa/pilot/zoom.png); those halves are
-    blank in lt.bin, so it is not the left letter's shadow. Session 27 measured the column mapping and narrowed
-    the trigger (blank left half + right letter with ink in its first column: " w", " A", " b", not " t"):
-    docs/re/font.md §Column mapping, probe builder `tools/debug/colprobe.py`. Next: the probes listed there, then
-    fix enfont.cell (or the blitter) and re-check with work/qa/marks. Phase 8, first job.
+  - (closed, session 28) Pair-font marks: glyph rows are read skewed by 2 bytes (docs/re/font.md §Renderer).
   - (closed) Pair budget: 1,692 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).
 - **Waiting on the user:** nothing.
