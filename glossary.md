@@ -123,3 +123,12 @@ spellings when a term from that game comes up here.
   "Ancient Ken Sugisaki"; 聖王の鎧 = "Holy King's Armor"; くりむ神様 = "Kurimu the God"; 奴隷崎 = "Slavezaki"; Chizuru's
   dog name キー公 = "Keychiko" (Hachiko); ☆ = "*twinkle*" (as b031). Parties: 美少女党 "Pretty Girl Party", 自由恋愛党
   "Free Love Party", 少年バトル党 "Shonen Battle Party", 甘党 "Sweet Tooth Party", ＦＸ党 "Forex Party".
+- Minutes makeover arc (b046-b048): アバター議事録 = "Avatar Minutes"; パク……オマージュ = "rip-o... homage"; the
+  Moshidora parody title = "What If the Student Council Members Became Managers of the Baseball Team"; 官能 =
+  "erotica"; チラリズム = "the art of the 'peek'"; 八十禁版 = "Rated 80+ edition" (as b039), 戦前 option = "Prewar
+  Style" (text shown reversed); 赤ちゃん言葉 = baby talk ("wate", "widdle"), Aka-chan = the baby pun.
+- Games debate (b049-b053): ペロ/ｐｒ = "lick", ペロリスト = "lick-terrorism"; ルイズ copypasta = "fluff fluff / sniff
+  sniff / inhale, exhale"; 閃閃風神 = "Flashing Wind God" (DS glossary); 恐怖の大魔王 = "King of Terror"; クソゲー =
+  "crap game", 神ゲー = "god-tier game"; ハメ技 = "infinite combo"; BL titles "Dance on Top of Me", "If There's a
+  Hole, I'll Fill It", "Male Etude". Ken's dating-sim fantasy (b050-b051): Mafuyu = stepsister, お義兄ちゃん "big
+  brother"; Chizuru = homeroom teacher "Chizuru-sensei".
