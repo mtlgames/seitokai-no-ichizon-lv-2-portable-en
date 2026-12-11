@@ -148,3 +148,13 @@ spellings when a term from that game comes up here.
   Killing); ＧＭ = "GM"; 妖精の竪琴 = "Fairy Harp"; Ken's DQ-ish list: "Sun Staff, Rain Cloud Pot, Hero's Crest,
   Rainbow Shard"; Kurimu's flipped 百聞は一見にしかず = "a word is worth a thousand pictures" (choice c008.0 "It's
   backwards! Backwards!"); カチカチ = "click click"; オナ…オナラ = "your b... your butt... farting".
+- MMO arc, cont. (b074-b083): ぺったんこ = "flat as a board"; 貧乳はステータス = "a flat chest is a status symbol";
+  （棒） = "(monotone)"; 金の針 = "Gold Needle"; ポロリン落とし = "Wardrobe-Malfunction Drop"; 邪王凍殺白龍波 = "Wicked King
+  Frost-Slaying White Dragon Wave"; 怪獣ランドの王子様 = "the Prince of Monster Land" (Kaibutsu-kun: "zamasu", "gansu",
+  "Fungaaa"); マッスル/シャインスパーク = "Muscle Spark"/"Shine Spark"; 僕と契約して = "Make a contract with me";
+  辻回復 = "drive-by heal"; ケモナー = "furries"; ゲラ動 = "GuffawTube" (as b035); BOSS-coffee boss; パンストタイム =
+  "Bust Time" (vs Burst Time); カンスト = "max out"; 転職 = "changing jobs", 上位職 = "advanced class"; 就活クエスト =
+  "job-hunting quest", 職業斡旋所 = "job center"; 反転のキューブ = "Reversal Cube"; emotes 【喜ぶ】 "[Happy]",
+  【スリスリ】 "[Snuggle]", 【服従する】 "[Submit]"; ざわ…ざわ… = "zawa... zawa..."; インフラ/インフレ = "infrastructure"/
+  "inflation" ("Infra, infla, what's the difference!"); 白湯 = "white water" (Kurimu thinks it's sweet and milky);
+  アイスソード = "Ice Sword" ("I'll kill him and take it"); 腐った杖 = "Rotten Staff", 棘の鞭 = "Thorn Whip"; ♪ = "~".
