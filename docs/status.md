@@ -2,9 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b109 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001 and sc/0002; 13,524/24,584 lines; next b110 = sc/0003 from c000.0).
+- **Phase:** 6. Translate in progress (b001-b119 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001 and sc/0002, sc/0003 to m01131; 14,685/24,584 lines; next b120 = sc/0003 from m01132).
 - **Done:**
+  - Phase 6, session 14 (2026-12-12): b110-b119 merged (sc/0003 m00000-m01131, choices c000-c010: route 3 "The
+    Council Aims Higher", Kurimu wants the whole school's trust: incentives and the money/EXP gag, wizards and the
+    Such-and-Such Club, the council's fake Lost Hundred Years and Heroic Spirits, dark-to-bright histories, Ken's
+    doujin game "The Student Council's Indiscretion" and yankee-dere Minatsu, Chizuru's thousand-year plan and
+    real-money trading, the council-invented-civilization riff, saviors, prophets and masterminds, newsletter idea).
+    Names in glossary.md §Decisions (sc/0003). All kept to one page. Note: sc/0003 branches jump back and forth;
+    lines repeating a choice (e.g. m00294 = c003.0, m00334 = c003.1, m00855 = c002.0) keep its exact wording.
   - Phase 6, session 13 (2026-12-12): b101-b109 merged; sc/0002 (the MMO episode) finished (m05054-m06050,
     choices c024-c029: character-shuffle talk and the 5-7-5 haiku gag, NEET Goblin and the Mail-Order Catalog,
     bait-train plan, random-jump dungeon rescue, party names (Chizuru and Her Obedient Servants), the special
@@ -63,7 +70,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b110 (sc/0003 c000.0-, the next episode). Batches are read in parts (Read offset/limit ~45 lines: files
+  b120 (sc/0003 m01132-, the fortune-telling branch). Guard hook blocks `check ... | tail && commit`: run check
+  and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a

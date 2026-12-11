@@ -188,3 +188,12 @@ spellings when a term from that game comes up here.
   = "lag"/"leg"; Brontes memes 確定的に明らか "that is a decisive fact", 怒りが有頂天 "anger has reached the pinnacle of
   bliss"; 阿修羅をも凌駕 / 道理を無理で = "surpasses even the Asura" / "kick reason aside with sheer will"; 攻め/受け =
   "seme"/"uke"; モブキャラ = "background character".
+- sc/0003 "winning the school's trust" (b110-b119): 黒歴史/白歴史 = "dark history"/"bright history"; 魔法使い (30+
+  virgin) = "wizard", 魔法使い予備軍 = "wizard in training"; ホニャララ部 = "Such-and-Such Club"; 学債 = "school bonds";
+  百年の孤独 = "One Hundred Years of Solitude", 遺失した百年 = "the Lost Hundred Years"; 英霊 = "Heroic Spirit" (Crimson
+  = Kurimu, Carmine = Chizuru, Lapis Lazuli = Mafuyu, Water Lily = Minatsu); Ken's ＤＤ/ＤＴ = "Double-D"/"Double-V ...
+  Very Virgin"; 生徒会の一噂 (Ken's game) = "The Student Council's Indiscretion"; 瑠璃色の堕天使 (Mafuyu's MMO title) =
+  "Lapis Fallen Angel"; わらしべ長者 = "trading one red paperclip up to a house"; 盗人猛々しい = "the pot calling the
+  kettle black" (Kurimu: "back? Like, on the phone?"); 情弱乙 = "Clueless noob, lol."; ヤンキーデレ = "yankee-dere";
+  月の目計画 = "Moon's Eye Plan", 万華鏡紗輪眼 = "Mangekyou Sharingun"; 会報 = "newsletter"; 小さなことからコツコツと =
+  "start small and work your way up".
