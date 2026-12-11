@@ -6,272 +6,272 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（こ、これは……この組み合わせは……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Th-This is... this combination is...)",
+   "status": "done"
   },
   {
    "id": "0014:m00001",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（俺が怪物になって皆と戦う、[n]　というのも面白そうだが……あえて[n]　守られる立場というのもありだな）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Me becoming a monster and fighting everyone sounds fun too... but being the one who gets protected works as well.)",
+   "status": "done"
   },
   {
    "id": "0014:m00002",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うわぁぁぁぁぁ！[n]誰か、助けてくれぇぇぇぇぇ！[n]魔物が、魔物がぁぁぁぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Waaaaaah! Somebody, heeeelp! A monster, a monsterrrr!",
+   "status": "done"
   },
   {
    "id": "0014:m00003",
    "kind": "msg",
    "speaker": "？？？",
    "jp": "……まあ、品のない。聞くに堪えないわ。[n]さっさと片付けましょ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...My, how vulgar. I can't bear to listen. Let's finish this quickly.",
+   "status": "done"
   },
   {
    "id": "0014:m00004",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そ、その声は……もしかして！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That voice... could it be?!",
+   "status": "done"
   },
   {
    "id": "0014:m00005",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そこまでよ、魔物め！[n]観念しなさい！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's far enough, monster! Give up!",
+   "status": "done"
   },
   {
    "id": "0014:m00006",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ、ああ、皆！[n]来てくれたんだな！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, everyone! You came for me!",
+   "status": "done"
   },
   {
    "id": "0014:m00007",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おいおい、情けねーなぁ。[n]涙目じゃねーか、鍵。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, that's pathetic. You're all teary-eyed, Ken.",
+   "status": "done"
   },
   {
    "id": "0014:m00008",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、もう大丈夫ですよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But it's okay now!",
+   "status": "done"
   },
   {
    "id": "0014:m00009",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうそう、私に任せて[n]おけばいいのよ――ていっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, just leave it to me-- hyah!",
+   "status": "done"
   },
   {
    "id": "0014:m00010",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "これでよしっと、片付いたわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And that's that. All taken care of!",
+   "status": "done"
   },
   {
    "id": "0014:m00011",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんだよ、会長さん。[n]あたしの出番がなくなっちまったじゃねーか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aw, come on, Prez. You didn't leave me anything to do.",
+   "status": "done"
   },
   {
    "id": "0014:m00012",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、なんて凜々しく美しい魔法少女達……！[n]君達がいる限り、この世界の平和は安泰だ！[n]本当にありがとう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, what gallant and beautiful magical girls...! As long as you're here, this world's peace is secure! Thank you so much!",
+   "status": "done"
   },
   {
    "id": "0014:m00013",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふふーん、まあ当然だけどね？[n]強すぎるって罪よね～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmhmm, well, naturally! Being too strong is such a sin~!",
+   "status": "done"
   },
   {
    "id": "0014:m00014",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、調子に乗らないの。[n]ちゃんと魔物にトドメは刺した？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan, don't get carried away. Did you finish off the monster properly?",
+   "status": "done"
   },
   {
    "id": "0014:m00015",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もちろんっ！[n]二度と悪さができないように、[n]お説教をしてあげたんだから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course! I gave it a good lecture so it'll never do anything bad again!",
+   "status": "done"
   },
   {
    "id": "0014:m00016",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "説教って……え？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A lecture... huh?",
+   "status": "done"
   },
   {
    "id": "0014:m00017",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、あの……会長さん、[n]それはトドメを刺していないということですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-Um... President, does that mean you didn't finish it off?",
+   "status": "done"
   },
   {
    "id": "0014:m00018",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "眼を見れば分かるわ。[n]ちゃんと反省してる眼をしてたもん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I could tell from its eyes. It had the eyes of someone who's truly sorry!",
+   "status": "done"
   },
   {
    "id": "0014:m00019",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やっぱり暴力はいけないわ。[n]心を通わせれば、言葉が通じなくても[n]なんとかなるものなのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Violence really is wrong. If your hearts connect, things work out even if you can't understand each other's words!",
+   "status": "done"
   },
   {
    "id": "0014:m00020",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "その名言は、魔物に対しても[n]有効なのでしょうかっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Does that wise saying really work on monsters?!",
+   "status": "done"
   },
   {
    "id": "0014:m00021",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いやあ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Weeell...",
+   "status": "done"
   },
   {
    "id": "0014:m00022",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そんなわけ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way it...",
+   "status": "done"
   },
   {
    "id": "0014:m00023",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ありませんよね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...does, right...",
+   "status": "done"
   },
   {
    "id": "0014:m00024",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やっぱりーっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I knew iiit?!",
+   "status": "done"
   },
   {
    "id": "0014:m00025",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ああっ！？　杉崎が食べられたっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aaah?! Sugisaki got eaten!",
+   "status": "done"
   },
   {
    "id": "0014:m00026",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "魔物さんの中、あったかいなりぃぃ！[n]って、なんでそうなるんですか！？[n]おかしいでしょ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's so warm and cozy inside Mr. Monster! ...Wait, how did it come to this?! That's not right!!",
+   "status": "done"
   },
   {
    "id": "0014:m00027",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "な、何よ、杉崎！[n]急に叫ばないでよ、びっくりするでしょ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-What, Sugisaki! Don't suddenly yell, you startled me!",
+   "status": "done"
   },
   {
    "id": "0014:m00028",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "詰めが甘いですよ、会長っ！[n]魔物は、人間を捕食するために[n]この世に湧いて出てきているんですっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You didn't finish the job, President! Monsters crawl out into this world to prey on humans!",
+   "status": "done"
   },
   {
    "id": "0014:m00029",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それを説得しようとするなんて、[n]会長は甘い！　大甘だっ！[n]でも……そんな会長が大好きだぁぁぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Trying to talk one around? You're soft, President! Super soft! But... I love that about you, Presideeent!",
+   "status": "done"
   },
   {
    "id": "0014:m00030",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……どうしよう？[n]とうとう杉崎が壊れちゃった。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...What do we do? Sugisaki's finally broken.",
+   "status": "done"
   },
   {
    "id": "0014:m00031",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "試しに頭を斜め４５度の角度で叩いてみるか？[n]ショックで治るかもしれねーぜ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wanna try whacking his head at a 45-degree angle? The shock might fix him, y'know?",
+   "status": "done"
   },
   {
    "id": "0014:m00032",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "どうせ壊れてるなら、[n]試してみてもいいんじゃないかな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If he's broken anyway, it couldn't hurt to try, right?",
+   "status": "done"
   },
   {
    "id": "0014:m00033",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね。[n]深夏、やっちゃってちょうだい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Indeed. Minatsu, go right ahead.",
+   "status": "done"
   },
   {
    "id": "0014:m00034",
@@ -279,8 +279,8 @@
    "speaker": "杉崎鍵",
    "jp": "よ、よせぇぇぇぇぇぇ！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "S-Stoooooop!",
+   "status": "done"
   }
  ]
 }
