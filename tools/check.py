@@ -1,7 +1,7 @@
 """check.py: the repo's one-command check (tests + text lint). The pre-commit hook runs it.
 
     python -X utf8 tools/check.py            # fast tests (ROM tests skip when rom/ is absent)
-    python -X utf8 tools/check.py --slow     # also the slow tests (full rebuilds)
+    python -X utf8 tools/check.py --slow     # also the slow tests (full rebuilds) and a fresh build + romcheck.py
 
 Exit code is pytest's, then each later gate's (lint, width gate, batch check) once it exists."""
 import subprocess
@@ -35,6 +35,12 @@ def main():
             rc = run([str(tool)] + (["check"] if extra == "batches.py" else []))
             if rc:
                 return rc
+    if "--slow" in sys.argv:
+        # ROM-level gate on a fresh build: nothing changed outside the allowed files, leaves and EBOOT ranges
+        out = ROOT / "build" / "check" / "seitokai2_en.iso"
+        rc = run([str(ROOT / "tools" / "build.py"), "--out", str(out)]) or run([str(ROOT / "tools" / "romcheck.py"), str(out)])
+        if rc:
+            return rc
     return 0
 
 

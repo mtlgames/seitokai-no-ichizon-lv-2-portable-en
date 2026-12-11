@@ -12,14 +12,14 @@
    "id": "eboot:save.01",
    "kind": "eboot",
    "jp": "【自己紹介する生徒会】",
-   "en": "Council Introductions",
+   "en": "Council Intros",
    "status": "done"
   },
   {
    "id": "eboot:save.02",
    "kind": "eboot",
    "jp": "【ＲＰＧする生徒会】　",
-   "en": "Council Plays an RPG",
+   "en": "Council RPG",
    "status": "done"
   },
   {
@@ -33,7 +33,7 @@
    "id": "eboot:save.04",
    "kind": "eboot",
    "jp": "【張り込みする生徒会】",
-   "en": "Council on Stakeout",
+   "en": "Council Stakeout",
    "status": "done"
   },
   {
@@ -61,7 +61,7 @@
    "id": "eboot:save.08",
    "kind": "eboot",
    "jp": "クリアデータ　　　　　",
-   "en": "Game Cleared",
+   "en": "Cleared",
    "status": "done"
   },
   {
@@ -89,7 +89,7 @@
    "id": "eboot:save.12",
    "kind": "eboot",
    "jp": "クリア情報",
-   "en": "Completion Record",
+   "en": "Completion",
    "status": "done"
   },
   {
@@ -201,7 +201,7 @@
    "id": "eboot:card.15",
    "kind": "eboot",
    "jp": "抱きしめたいくらいに",
-   "en": "So Cute I Could Hug You",
+   "en": "Cute Enough to Hug",
    "status": "done"
   },
   {
@@ -236,14 +236,14 @@
    "id": "eboot:card.20",
    "kind": "eboot",
    "jp": "流派・砲塔不敗",
-   "en": "School of the Undefeated Turret",
+   "en": "Undefeated Turret Style",
    "status": "done"
   },
   {
    "id": "eboot:card.21",
    "kind": "eboot",
    "jp": "チヅえもん式ひみつ道具",
-   "en": "Chizu-emon's Secret Gadget",
+   "en": "Chizu-emon's Gadget",
    "status": "done"
   },
   {
@@ -264,7 +264,7 @@
    "id": "eboot:card.24",
    "kind": "eboot",
    "jp": "世界の終わりに",
-   "en": "At the World's End",
+   "en": "World's End",
    "status": "done"
   },
   {
@@ -306,7 +306,7 @@
    "id": "eboot:card.30",
    "kind": "eboot",
    "jp": "月すら撃ちぬく",
-   "en": "Can Even Shoot Down the Moon",
+   "en": "Could Shoot the Moon",
    "status": "done"
   },
   {
@@ -341,7 +341,7 @@
    "id": "eboot:card.35",
    "kind": "eboot",
    "jp": "予約済みの心の空席",
-   "en": "A Reserved Seat in My Heart",
+   "en": "Heart's Reserved Seat",
    "status": "done"
   },
   {
@@ -397,7 +397,7 @@
    "id": "eboot:card.43",
    "kind": "eboot",
    "jp": "我慢の限界",
-   "en": "Patience at Its Limit",
+   "en": "At My Wit's End",
    "status": "done"
   },
   {
@@ -411,7 +411,7 @@
    "id": "eboot:card.45",
    "kind": "eboot",
    "jp": "水を得た魚のような",
-   "en": "Like a Fish Back in Water",
+   "en": "In Her Element",
    "status": "done"
   },
   {
@@ -467,14 +467,14 @@
    "id": "eboot:card.53",
    "kind": "eboot",
    "jp": "深淵を覗くとき",
-   "en": "When You Gaze into the Abyss",
+   "en": "Gazing into the Abyss",
    "status": "done"
   },
   {
    "id": "eboot:card.54",
    "kind": "eboot",
    "jp": "謎の美少女出現",
-   "en": "A Mysterious Beauty Appears!",
+   "en": "Mystery Beauty Appears!",
    "status": "done"
   },
   {
@@ -502,7 +502,7 @@
    "id": "eboot:card.58",
    "kind": "eboot",
    "jp": "碧陽学園生徒会室殺人事件",
-   "en": "Hekiyou Academy Council Room Murder Case",
+   "en": "Council Room Murder Case",
    "status": "done"
   },
   {

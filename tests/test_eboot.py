@@ -41,6 +41,14 @@ def test_sign_roundtrip(elf):
     assert eboot.decrypt(signed) == patched
 
 
+def test_shipped_strings_fit(elf):
+    """The shipped system.json English fits the EBOOT string pool (card titles + save labels share 1562 bytes)."""
+    import insert
+    ins = insert.Inserter(False)
+    ins.system()
+    eboot.patch_strings(elf, ins.glyph, ins.utf8)   # raises ValueError past the pooled room
+
+
 def test_strings_identity_and_repack(elf):
     """patch_strings with each string's own words changes nothing; new words repack the table, pointers follow."""
     import sctext

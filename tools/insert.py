@@ -128,6 +128,10 @@ class Inserter:
                 cells = len(self.codec.encode(e["jp"]))
                 if not cells:
                     continue                      # empty card slot: stays FFFF
+                if not e["jp"].strip("　 ") and not self.marker:
+                    name, idx = e["id"].split(":", 1)[1].split(".")
+                    self.glyph[(name, int(idx))] = []   # all-blank (save.10, never drawn): FFFF only, frees room
+                    continue
                 text, english = self.text_of(e, 2 * cells)
                 if english:
                     name, idx = e["id"].split(":", 1)[1].split(".")
