@@ -4,11 +4,16 @@ The user's rulings on scope, style and trade-offs, newest last. Read before aski
 decision replaces one, mark the old one "replaced by D<n>" instead of deleting it. Binding term spellings live in
 `glossary.md`; this file holds the why.
 
+All of D1-D9 came with the one-shot harness's dispatch (2026-12-12), answered by the owner for every game.
+
 | # | Date | Question | Options offered | Decision and reason |
 |---|---|---|---|---|
-| D1 | <yyyy-mm-dd> | Honorifics and name order | keep (-san), drop; JP or Western order | <...> |
-| D2 | <yyyy-mm-dd> | Romanization source for names | official art, earlier patch, Hepburn | <...> |
-| D3 | <yyyy-mm-dd> | Credits | stay Japanese, translate | <...> |
-| D4 | <yyyy-mm-dd> | Abbreviations | engine work first (default), abbreviate | <...> |
-| D5 | <yyyy-mm-dd> | Graphics text left in Japanese | none (default), list | <...> |
-| D6 | <yyyy-mm-dd> | Specs and plans | need approval, pre-approved | <...> |
+| D1 | 2026-12-12 | Honorifics and name order | keep (-san), drop; JP or Western order | Keep honorifics; Western order (given name first). Owner default. |
+| D2 | 2026-12-12 | Romanization source for names | official art, earlier patch, Hepburn | Official English names where they exist (the game's own art spells e.g. "Chizuru Akaba", "Mafuyu Shiina"), else an earlier fan patch (our DS prequel `seitokai-no-ichizon-ds-suru-seitokai-en`, whose glossary we reuse), else Hepburn without macrons. |
+| D3 | 2026-12-12 | Credits | stay Japanese, translate | English. |
+| D4 | 2026-12-12 | Abbreviations | engine work first (default), abbreviate | Engine work first; abbreviate only as a flagged last resort (skill default, pre-approved run). |
+| D5 | 2026-12-12 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the Japanese logo only if it has no official English version. |
+| D6 | 2026-12-12 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
+| D7 | 2026-12-12 | Existing saves / savestates | user's, none | None provided; build the debug tool as usual. |
+| D8 | 2026-12-12 | Review agent | agent[:model[:effort]] | `claude` (the harness's setting, which wins over any other). |
+| D9 | 2026-12-12 | Reference project | - | Sequel to the DS game; reuse `../seitokai-no-ichizon-ds-suru-seitokai-en` (glossary, style, names) as reference. |

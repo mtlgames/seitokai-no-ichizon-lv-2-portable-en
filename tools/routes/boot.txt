@@ -1,0 +1,7 @@
+# cold boot -> attract loop (logos, quote, OP movie) -> START skips to title -> START opens the main menu
+# (はじめから / つづきから / オプション / エクストラ / インストール). OK = circle, cancel = cross.
+2000 -
+10 start
+290 -
+10 start
+200 -
