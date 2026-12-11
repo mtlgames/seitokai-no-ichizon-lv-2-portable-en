@@ -4,6 +4,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 29 (2026-12-12): **gz pr resources** re-pack (`prgfx.is_gz/gz_parse/gz_pack`, layout in
+    graphics.md). **pr 12 system menu** in English (d0d8b68): help lines, S.SHOT bar (Shoot / Window Off|On /
+    Exit, 4 sprite pieces), copyright (palette pr 102); in game work/qa/sm12. **pr 6 card screen** (3155f2b): 5
+    route titles ("The Council Introduces Itself / Plays an RPG / Aims Higher / on a Stakeout / The Council's Last
+    Day"), 7 bottom-bar hints, Route 1-5 labels, 済 seal -> red DONE hanko (palette pr 116); in game work/qa/cs6.
+    Tools: `gfx.redraw` (item TSVs in script/gfx, `gfx.ITEMS`, layered STYLEs with per-side pad), `gfx.probe` +
+    `GFX_PROBE=1 build.py --out build/probe.iso` (paints blocks to see which atlas pixels a sprite rect shows),
+    `tools/palfind.py` (palette by screenshot match). NB: `warp.py` defaults to the original JP ISO: pass
+    `--iso build/seitokai2_en.iso`. check.py green.
   - Phase 8, session 28 (2026-12-12): **pair-font marks fixed** (a38b09d): the 18x18 blitter path (0x30C30) reads
     glyph rows from byte g*162 + 2, 9 contiguous bytes a row, so file columns 0-3 showed as columns 14-17 of the
     row above (the JP font is stored that way). `enfont.pack_cell` writes at SKEW 2, LEFT 3 -> 1, display columns
@@ -286,10 +295,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `qa_gate.py check` exits 0); every graphics-text row English in a zoomed cold-boot shot (union atlases 1221-1224
   incl. the save-slot labels in union 1222, pr images, chapter cards, game over, credits movie ed.pmf), each
   reached by warping; `inkbox.py` on choices and centred menus; stress saves (`tools/debug/save.py stress`);
-  `textcover.py` exits 0. Marks bug and nameplates done (session 28). Graphics next, using prgfx.py/gfx.py
-  (add each measured layout to prgfx.LAYOUT, text to script/gfx/*.tsv): pr 12 system menu help lines, pr 6 route
-  titles, pr 0 dialog atlas, pr 1, pr 4, pr 15 card names, pr 20-96 cards (gz resources: prgfx handles raw only
-  so far, add gzip chunk re-pack), then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
+  `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12 and pr 6 done. Graphics next, using
+  prgfx.py/gfx.py (find the palette with palfind.py, add the layout to prgfx.LAYOUT, an item TSV to gfx.ITEMS;
+  probe rects with gfx.probe when a sprite rect is unclear): pr 1 (only ◎決定 ✕終了 at x ~40-125 y 3-15 is JP;
+  not on the save screen: find the dialog that shows it, maybe card_save's confirm), pr 0 dialog atlas, pr 4,
+  pr 3/14, pr 15 card names, pr 16-19, pr 20-96 cards, then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
   needs an encoder + union.cpk rebuild, cpk.py supports it), ed.pmf credits. For each palette, match the in-game
   shot (palettes pr 97-199; see graphics.md §pr.bin layouts). Any English
   line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
