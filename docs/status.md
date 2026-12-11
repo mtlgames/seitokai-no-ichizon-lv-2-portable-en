@@ -2,9 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b039 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
-  m04411; next b040).
+- **Phase:** 6. Translate in progress (b001-b045 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
+  m05197; next b046).
 - **Done:**
+  - Phase 6, session 6 (2026-12-12): b040-b045 merged (sc/0001 m04412-m05197, choices c033-c035: Hekiyou Kingdom
+    coup, Kurimu the God, Chizuru's maid/queen, party election, literary/anime parodies for the minutes, gyaru text).
+    Names in glossary.md §Decisions (Hekiyou Kingdom arc). `batches.py check` now lists the ids that run to 2+ pages.
   - Phase 6, session 5 (2026-12-12): b031-b039 merged (sc/0001 m03422-m04411, choices c025-c032: Chizuru's safe and
     Ken's forged will, the council's personal stuff, Mutter/SNS/message board/GuffawTube, the micro-nation). Web and
     game parody names in glossary.md §Decisions. All batches kept to one page per message.
@@ -28,7 +31,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b040 (sc/0001 m04412-, Kurimu's micro-nation: Ken picks slave or dungeon prisoner). Batches are read in parts (Read offset/limit ~45 lines: files
+  b046 (sc/0001 m05198-, back on track: first-person voice for the minutes). Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a
