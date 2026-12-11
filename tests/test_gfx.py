@@ -1,4 +1,5 @@
 """Graphics text: pr.bin layouts round-trip, redraws stay inside their resources and slots."""
+import os
 import sys
 from pathlib import Path
 
@@ -33,21 +34,31 @@ def test_pr_edits_in_place_and_sealed():
     assert changed <= set(prgfx.LAYOUT)
 
 
-def test_sysmenu_changes_only_inside_item_boxes():
+def items():
+    return [(idx, r) for idx, tsv in gfx.ITEMS.items() for r in gfx.read_tsv(os.path.join(gfx.GFX, tsv))]
+
+
+def test_redraws_change_only_inside_item_boxes():
     p = pr()
-    old, new = prgfx.indices(p, 12), prgfx.indices(prgfx.replace(p, gfx.pr_edits(p)), 12)
-    inside = np.zeros(old.shape, bool)
-    for r in gfx.read_tsv(gfx.SYSMENU):
-        assert r["style"] in gfx.STYLE and r["align"] in "lrjc", r
-        inside[int(r["y0"]):int(r["y1"]) + 1, int(r["x0"]):int(r["x1"]) + 1] = True
-    assert not (old != new)[~inside].any()
+    new = prgfx.replace(p, gfx.pr_edits(p))
+    for idx in gfx.ITEMS:
+        old = prgfx.indices(p, idx)
+        inside = np.zeros(old.shape, bool)
+        if idx == 6:
+            x0, y0, x1, y1 = gfx.STAMP_BOX
+            inside[y0:y1 + 1, x0:x1 + 1] = True
+        for i, r in items():
+            if i == idx:
+                assert r["style"] in gfx.STYLE and r["align"] in "lrjc", r
+                inside[int(r["y0"]):int(r["y1"]) + 1, int(r["x0"]):int(r["x1"]) + 1] = True
+        assert not (old != prgfx.indices(new, idx))[~inside].any(), idx
 
 
-def test_sysmenu_text_not_squeezed_much():
-    for r in gfx.read_tsv(gfx.SYSMENU):
+def test_redraw_text_not_squeezed_much():
+    for _, r in items():
         st = gfx.STYLE[r["style"]]
         f = gfx.ImageFont.truetype(gfx.FONT, st["size"])
-        room = int(r["x1"]) - int(r["x0"]) + 1 - st["pad"]
+        room = int(r["x1"]) - int(r["x0"]) + 1 - sum(st["pad"])
         assert f.getlength(r["en"]) <= room / 0.7, r   # copyright lines are squeezed; nothing below 70 %
 
 

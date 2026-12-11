@@ -10,7 +10,7 @@ import os
 import sys
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import prgfx  # noqa: E402
@@ -72,17 +72,25 @@ def nameplates(pr):
     return {idx: prgfx.pack(idx, arr, pr)}
 
 
-SYSMENU = os.path.join(ROOT, "script", "gfx", "sysmenu.tsv")
-# pr 12 text styles (measured from the JP atlas): help lines = white at alpha 204 (the engine adds the shadow);
-# S.SHOT bar = dark grey on the pill (palette (255,255,255,179)); copyright = white, 1 px black outline.
-# pad: blank columns kept inside the cleared box on the aligned side. The help-line rects (x 0-167) and the
-# copyright rects (from x 165) overlap by 3 columns, so neither draws ink there.
+GFX = os.path.join(ROOT, "script", "gfx")
+SYSMENU = os.path.join(GFX, "sysmenu.tsv")
+# Text styles, measured from the JP images. Layers bottom to top: bg (the whole box), outline (the text stroked
+# `stroke` px), fill (the text). Colours are RGBA. pad (left, right): blank columns kept inside the cleared box,
+# where two sprite rects overlap (pr 12: help lines x 0-167 / copyright from x 165; pr 6: hints to x 337 / route
+# labels from x 336), so neither shows the other's ink.
 STYLE = {
-    "help": dict(size=12, base=9, stroke=0, pad=3),
-    "bar": dict(size=12, base=9, stroke=0, pad=2),
-    "copy": dict(size=14, base=14, stroke=1, pad=3),
+    # pr 12 system menu: help lines white at alpha 204 (the engine adds the shadow); S.SHOT bar dark grey on the
+    # pill; copyright white, 1 px black outline
+    "help": dict(size=12, base=9, stroke=0, pad=(0, 3), fill=(255, 255, 255, 204)),
+    "bar": dict(size=12, base=9, stroke=0, pad=(2, 0), fill=(52, 48, 48, 255), bg=(255, 255, 255, 179)),
+    "copy": dict(size=14, base=14, stroke=1, pad=(3, 0), fill=(255, 255, 255, 255), outline=(0, 0, 0, 255)),
+    # pr 6 card screen: route titles white, 2 px pink outline; hints black; route labels white
+    "title": dict(size=19, base=19, stroke=2, pad=(0, 0), fill=(255, 255, 255, 255), outline=(235, 98, 117, 255)),
+    "hint": dict(size=11, base=9, stroke=0, pad=(0, 2), fill=(0, 0, 0, 255)),
+    "route": dict(size=13, base=10, stroke=0, pad=(6, 10), fill=(255, 255, 255, 255)),   # hints to ~340, 済 from 385
 }
-PILL, BAR_INK, HELP_ALPHA = (255, 255, 255, 179), (52, 48, 48), 204
+# Which TSV redraws which pr resource (palette: prgfx.LAYOUT).
+ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv"}
 
 
 def place(text, size, base, stroke, w, h, align):
@@ -109,40 +117,57 @@ def place(text, size, base, stroke, w, h, align):
     return out
 
 
-def styled(style, fill, outline):
-    """Masks -> RGBA float array in the item's style (straight alpha, 0..255)."""
-    if style == "help":
-        return np.stack([np.full_like(fill, 255)] * 3 + [fill * HELP_ALPHA], -1)
-    if style == "bar":
-        pa = PILL[3] / 255
-        a = pa * (1 - fill) + fill
-        rgb = [(255 * pa * (1 - fill) + c * fill) / a for c in BAR_INK]
-        return np.stack(rgb + [a * 255], -1)
-    a = np.maximum(outline, fill)
-    v = np.where(a > 0, fill / np.maximum(a, 1e-6), 0) * 255
-    return np.stack([v, v, v, a * 255], -1)
+def styled(st, fill, outline):
+    """Masks -> RGBA uint8 array: bg, then outline, then fill, composited (premultiplied 'over')."""
+    pm = np.zeros(fill.shape + (4,))
+    for colour, mask in ((st.get("bg"), np.ones_like(fill)), (st.get("outline"), outline), (st.get("fill"), fill)):
+        if colour is None:
+            continue
+        a = mask * colour[3] / 255
+        src = np.stack([a * c for c in colour[:3]] + [a * 255], -1)
+        pm = src + pm * (1 - a[..., None])
+    alpha = pm[..., 3:]
+    rgb = np.where(alpha > 0, pm[..., :3] * 255 / np.maximum(alpha, 1e-6), 0)
+    return np.concatenate([rgb, alpha], -1).clip(0, 255).astype(np.uint8)
 
 
-def sysmenu(pr):
-    idx = 12
+STAMP_BOX, STAMP_RED, STAMP_TEXT = (385, 125, 429, 174), (207, 5, 5, 255), "DONE"
+
+
+def stamp(arr, pal):
+    """pr 6 済 seal (x 385-429, y 125-174): a red hanko ring with DONE, white 1 px edge, slightly tilted."""
+    x0, y0, x1, y1 = STAMP_BOX
+    w, h, s = x1 - x0 + 1, y1 - y0 + 1, 4
+    im = Image.new("L", (w * s, h * s), 0)
+    d = ImageDraw.Draw(im)
+    cx, cy, r = w * s / 2, h * s / 2, 19 * s
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=255, width=3 * s)
+    f = ImageFont.truetype(FONT, 12 * s)
+    d.text((cx, cy), STAMP_TEXT, font=f, fill=255, anchor="mm")
+    im = im.rotate(12, resample=Image.BICUBIC).resize((w, h), Image.LANCZOS)
+    ink = np.asarray(im, float) / 255
+    edge = np.asarray(im.filter(ImageFilter.MaxFilter(3)), float) / 255
+    px = styled(dict(fill=STAMP_RED, outline=(255, 255, 255, 255)), ink, edge)
+    arr[y0:y1 + 1, x0:x1 + 1] = prgfx.quantize(Image.fromarray(px, "RGBA"), pal)
+
+
+def redraw(pr, idx, tsv):
+    """Clear each TSV item's box and draw its English in its style; -> {idx: resource bytes}."""
     arr = prgfx.indices(pr, idx).copy()
     pal = prgfx.palette(pr, idx)
-    pill = int(((pal - PILL) ** 2).sum(1).argmin())
-    for r in read_tsv(SYSMENU):
+    for r in read_tsv(os.path.join(GFX, tsv)):
         if not r["en"]:
             continue
         x0, y0, x1, y1 = (int(r[k]) for k in ("x0", "y0", "x1", "y1"))
         st = STYLE[r["style"]]
-        w, p = x1 - x0 + 1, st["pad"]
-        fill, outline = (np.pad(m, ((0, 0), (0, p)) if r["align"] == "r" else ((0, 0), (p, 0)))
-                         for m in place(r["en"], st["size"], st["base"], st["stroke"], w - p, y1 - y0 + 1,
-                                        r["align"]))
-        px = styled(r["style"], fill, outline).clip(0, 255).astype(np.uint8)
-        if r["style"] == "bar":   # the pill under the text, not transparency
-            px[(fill == 0)] = PILL
+        lp, rp = st["pad"]
+        fill, outline = (np.pad(m, ((0, 0), (lp, rp)))
+                         for m in place(r["en"], st["size"], st["base"], st["stroke"], x1 - x0 + 1 - lp - rp,
+                                        y1 - y0 + 1, r["align"]))
+        px = styled(st, fill, outline)
         arr[y0:y1 + 1, x0:x1 + 1] = prgfx.quantize(Image.fromarray(px, "RGBA"), pal)
-        if r["style"] == "bar":
-            arr[y0:y1 + 1, x0:x1 + 1][fill == 0] = pill
+    if idx == 6:   # after the route labels: their boxes reach into the seal's columns
+        stamp(arr, pal)
     return {idx: prgfx.pack(idx, arr, pr)}
 
 
@@ -168,7 +193,8 @@ PROBE_12 = [   # system menu atlas: the gaps around each Japanese item
 def pr_edits(pr=None):
     pr = pr or open(prgfx.PR, "rb").read()
     out = nameplates(pr)
-    out.update(sysmenu(pr))
+    for idx, tsv in ITEMS.items():
+        out.update(redraw(pr, idx, tsv))
     if os.environ.get("GFX_PROBE"):
         out.update(probe(pr, 12, PROBE_12))
     return out

@@ -1,0 +1,18 @@
+id	x0	y0	x1	y1	align	style	jp	en
+title.1	298	0	484	25	c	title	自己紹介する生徒会	The Council Introduces Itself
+title.2	309	26	474	51	c	title	RPGする生徒会	The Council Plays an RPG
+title.3	307	52	474	77	c	title	上を目指す生徒会	The Council Aims Higher
+title.4	297	78	484	103	c	title	張り込みする生徒会	The Council on a Stakeout
+title.5	307	104	472	129	c	title	生徒会最後の一日	The Council's Last Day
+hint.hold	293	130	337	141	l	hint	HOLDする	Hold
+hint.release	293	142	331	153	l	hint	解除する	Release
+hint.event	293	154	337	165	l	hint	イベントへ	Event
+hint.list	293	166	337	177	l	hint	リスト表示	Show List
+hint.select	293	178	337	189	l	hint	選択画面へ	Selection
+hint.back	293	190	337	201	l	hint	前の画面へ	Back
+hint.exit	293	202	331	213	l	hint	終了する	Exit
+route.1	336	130	394	142	l	route	第1ルート	Route 1
+route.2	336	143	394	154	l	route	第2ルート	Route 2
+route.3	336	155	394	166	l	route	第3ルート	Route 3
+route.4	336	167	394	178	l	route	第4ルート	Route 4
+route.5	336	179	394	190	l	route	第5ルート	Route 5

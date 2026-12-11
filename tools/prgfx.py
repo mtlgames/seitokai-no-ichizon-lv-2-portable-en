@@ -29,6 +29,7 @@ TABLE = 0x12AAD0
 # Measured layouts (raw resources only). Palette: the resource the game colours it with (white text, black alpha
 # shadow ramp; 99-101 are the same ramp in magenta / cyan / green).
 LAYOUT = {
+    6: (8, 512, 256, True, 116),   # card screen atlas (gz): route titles, button hints, route labels, 済 stamp
     12: (8, 512, 272, True, 102),  # system menu atlas (gz): SAVE..TITLE, help lines, S.SHOT button bar, copyright
     13: (4, 128, 512, True, 97),   # speaker nameplates: 28 slots of 128 x 18, text centred on x ~50, <= 100 px
 }

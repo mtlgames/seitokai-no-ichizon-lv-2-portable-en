@@ -41,6 +41,16 @@ copyright line 1 x 165-403 rows 213-231, line 2 x 165-347 rows 232-251 (S.SHOT m
 [表示] 325-~354 (show state, drawn where 消去 was), [✕終了] from ~355. Deck help line デッキ画面に戻ります
 x 217-335 rows 252-263 (not seen in game yet). Text in `script/gfx/sysmenu.tsv`; in game work/qa/sm12.
 
+**Palettes**: `tools/palfind.py IDX BPP W H SHOT x,y,w,h sx,sy` matches an atlas crop against a screenshot under
+every palette (pick an untinted element: the route title gave pr 6 -> pr 116 at error 0.0).
+
+**pr 6** = 8bpp 512 x 256 swizzled (gz x4), palette pr 116: the card screen. Route titles x ~298-484 at rows
+26k..26k+25 (white, 2 px pink outline, centred); bottom-bar hints x 293-337 at rows 130 + 12k (black; their rects
+reach x ~340, so route-label ink starts at 342); 第Nルート labels x 336-394 rows 130 + 12k (white); 済 seal
+x 385-429 rows 125-174 (redrawn as a red DONE hanko, `gfx.stamp`, drawn after the route labels, whose boxes reach
+into its columns). Text in `script/gfx/cardscreen.tsv`; in game work/qa/cs6 (route 1 title, Hold / Show List /
+Exit). Not yet seen in game: titles 2-5, the other hints, the seal.
+
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
 ## Japanese graphics text (to redraw; D5: all of it)
