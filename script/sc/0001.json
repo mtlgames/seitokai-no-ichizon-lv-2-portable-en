@@ -13811,40 +13811,40 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "当然の結果だよ。[n]私達、普段の杉崎を知ってるんだもん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's only natural. We know what you're usually like, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "0001:m01685",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "イヤな予感しかしないもんな、[n]鍵を入れての王様ゲームなんて。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A King's Game with Ken in it? I've got nothing but a bad feeling about that.",
+   "status": "done"
   },
   {
    "id": "0001:m01686",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなことねーよ！[n]俺だって、わきまえる時はわきまえるよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not true! Even I know when to behave!",
+   "status": "done"
   },
   {
    "id": "0001:m01687",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "じゃあ聞くけど、王様になったら[n]どういう命令をするつもりなんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then let me ask: if you become king, what kind of orders are you planning to give?",
+   "status": "done"
   },
   {
    "id": "0001:m01688",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それは、王様ゲームをする意図を[n]しっかり汲み取ってだな[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I'll make sure to fully respect the spirit of the King's Game, and--",
+   "status": "done"
   },
   {
    "id": "0001:m01689",
@@ -13852,432 +13852,432 @@
    "speaker": "椎名真冬",
    "jp": "つ、つまり……[n]不潔な命令はしないということでしょうか？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "S-So... you mean you won't give any dirty orders?",
+   "status": "done"
   },
   {
    "id": "0001:m01690",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "当然じゃないか！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course not!!",
+   "status": "done"
   },
   {
    "id": "0001:m01691",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そこまでいうのなら、[n]信じてあげてもいいかしらね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If you go that far, I suppose we could trust you.",
+   "status": "done"
   },
   {
    "id": "0001:m01692",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちょっと、知弦ぅ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, Chizuruuu?",
+   "status": "done"
   },
   {
    "id": "0001:m01693",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "だって、このままだと話が進まないわよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, we won't get anywhere like this, will we?",
+   "status": "done"
   },
   {
    "id": "0001:m01694",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "むぅ、それはそうだけどさ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mmh, that's true, but...",
+   "status": "done"
   },
   {
    "id": "0001:m01695",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "けど、けど、土俵に上がったら最後、[n]後には引けないわけですよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But, but once you step into the ring, there's no backing out, right?",
+   "status": "done"
   },
   {
    "id": "0001:m01696",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "肉を体中に巻き付けて[n]自ら猛獣の檻に飛び込むようなもんだぞ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's like wrapping your whole body in meat and jumping into a wild beast's cage, y'know?",
+   "status": "done"
   },
   {
    "id": "0001:m01697",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "皆酷いよ！[n]俺達、生徒会の仲間だろ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're all so mean! Aren't we student council comrades?!",
+   "status": "done"
   },
   {
    "id": "0001:m01698",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "口癖のようにハーレムハーレム言ってる人の[n]何を信用しろっていうの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How are we supposed to trust someone who says \"harem, harem\" like it's his catchphrase?",
+   "status": "done"
   },
   {
    "id": "0001:m01699",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "諦めろ。[n]これが日頃の行いってやつだ、鍵。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Give it up. This is what you get for how you act every day, Ken.",
+   "status": "done"
   },
   {
    "id": "0001:m01700",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うぅ、知弦さぁん、[n]こいつらに何か言ってやってくださいよぉ～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu, Chizuru-saaan, please say something to these guys~.",
+   "status": "done"
   },
   {
    "id": "0001:m01701",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はいはい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, yes.",
+   "status": "done"
   },
   {
    "id": "0001:m01702",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ねえ、皆。[n]ここは私に任せてくれないかしら。[n]何かあった時の責任は私が持つわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Listen, everyone. Won't you leave this to me? If anything happens, I'll take responsibility.",
+   "status": "done"
   },
   {
    "id": "0001:m01703",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……まあ、知弦がそこまで言うなら。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Well, if you go that far, Chizuru.",
+   "status": "done"
   },
   {
    "id": "0001:m01704",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "女神だ！[n]俺は生まれて初めて女神を見ている！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A goddess! For the first time in my life, I'm looking at a goddess!!",
+   "status": "done"
   },
   {
    "id": "0001:m01705",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "というわけで、キー君？[n]私を裏切ったらどうなるか……[n]ふふ、分かっているわよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And so, Key-kun? You do understand what will happen if you betray me... Ufufu, don't you?",
+   "status": "done"
   },
   {
    "id": "0001:m01706",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "えっ？[n]あ、はい、当然じゃないですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eh? Ah, yes, of course I do!",
+   "status": "done"
   },
   {
    "id": "0001:m01707",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "はい、それじゃ杉崎！[n]早くクジを作って！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, then, Sugisaki! Hurry up and make the lots!",
+   "status": "done"
   },
   {
    "id": "0001:m01708",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はい、それくらいお安いご用です！[n]俺、こう見えても王様ゲームが[n]得意なタイプなんですよ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, that's easy! I may not look it, but I'm the type who's great at the King's Game!!",
+   "status": "done"
   },
   {
    "id": "0001:m01709",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "なんですか、それ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's that supposed to mean?",
+   "status": "done"
   },
   {
    "id": "0001:m01710",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ねえ知弦、本当に大丈夫なの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, Chizuru, is this really okay?",
+   "status": "done"
   },
   {
    "id": "0001:m01711",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私達は仲間でしょ。[n]少しくらいは信じてあげないと。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We're comrades, aren't we? We have to trust him at least a little.",
+   "status": "done"
   },
   {
    "id": "0001:m01712",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それに裏切られても……それはそれで……ふふ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And even if he betrays me... that would be fine in its own way... ufufu.",
+   "status": "done"
   },
   {
    "id": "0001:m01713",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "お待たせしました！！[n]どうですか、このクジの出来栄えは！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry to keep you waiting!! How about the craftsmanship on these lots?!",
+   "status": "done"
   },
   {
    "id": "0001:m01714",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おぉ……。[n]なんつーか、無駄に手がかかってるな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ooh... How do I put it, you put a pointless amount of work into these.",
+   "status": "done"
   },
   {
    "id": "0001:m01715",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "割りばしから作ったんですよね？[n]全部、同じ形に見えます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You made them from disposable chopsticks, right? They all look exactly the same.",
+   "status": "done"
   },
   {
    "id": "0001:m01716",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "不正が起きないように、[n]細心の注意を払って作ったからね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I took great care making them so there wouldn't be any cheating.",
+   "status": "done"
   },
   {
    "id": "0001:m01717",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃ、早速やろうか！[n]私、これっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then let's do it already! I pick this one!",
+   "status": "done"
   },
   {
    "id": "0001:m01718",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "えっと、あたしは……これだ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uhh, I'll take... this one!!",
+   "status": "done"
   },
   {
    "id": "0001:m01719",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺はこれをいただきますね。[n]さて……何を引いたのかな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll take this one. Now... what did I draw?",
+   "status": "done"
   },
   {
    "id": "0001:m01720",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ハッ！　これは！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah! This is!!",
+   "status": "done"
   },
   {
    "id": "0001:m01721",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "杉崎、まさか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki, don't tell me...",
+   "status": "done"
   },
   {
    "id": "0001:m01722",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ふっ、そのまさかですよ、会長。[n]ついに来たんですよ、この時が！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Heh, I'm telling you, President. The time has finally come!",
+   "status": "done"
   },
   {
    "id": "0001:m01723",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "全ての生徒が……いや、学園全てが！[n]この俺、第六天魔王、杉崎鍵に跪くのです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Every student... no, the whole academy! Shall kneel before me, the Demon King of the Sixth Heaven, Ken Sugisaki!",
+   "status": "done"
   },
   {
    "id": "0001:m01724",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "はしゃぎすぎだぞ、鍵。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're getting way too carried away, Ken.",
+   "status": "done"
   },
   {
    "id": "0001:m01725",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そこまで行くとうっとうしいわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "At that point, you're just annoying.",
+   "status": "done"
   },
   {
    "id": "0001:m01726",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はっ、申し訳ございません！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, my deepest apologies!",
+   "status": "done"
   },
   {
    "id": "0001:m01727",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "とにかく、引いたものは仕方ないわね。[n]王様はキー君ということで。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, what's drawn is drawn. Key-kun is king.",
+   "status": "done"
   },
   {
    "id": "0001:m01728",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さあ、俺の命令に従って貰いますよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, you'll all be following my orders!",
+   "status": "done"
   },
   {
    "id": "0001:m01729",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "くうっ、会長の私を差し置いて……[n]何よ、その偉そうな態度！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ngh, cutting ahead of me, the president... What's with that bossy attitude?!",
+   "status": "done"
   },
   {
    "id": "0001:m01730",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "残念ですが会長、このゲームでの王の権限は[n]生徒会長のそれを凌ぐんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sorry, President, but in this game, the king's authority surpasses the student council president's.",
+   "status": "done"
   },
   {
    "id": "0001:m01731",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うぅ、何だか凄く気に食わない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu, I really, really don't like this!",
+   "status": "done"
   },
   {
    "id": "0001:m01732",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "会長の権限を凌ぐと言っても、[n]一回だけだしさ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "He might outrank the Prez, but it's just for one round.",
+   "status": "done"
   },
   {
    "id": "0001:m01733",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それでも納得できないよ！[n]どうして私が王様じゃなくて一番なの！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I still can't accept it! Why am I number one and not the king?!",
+   "status": "done"
   },
   {
    "id": "0001:m01734",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ああっ！？[n]会長さん、それを言ってしまっては……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh?! President, if you say that...",
+   "status": "done"
   },
   {
    "id": "0001:m01735",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えっ？　何？？　どうしたの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eh? What?? What's wrong?",
+   "status": "done"
   },
   {
    "id": "0001:m01736",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……会長さん、[n]自分の番号を言っちゃってましたよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...President, you just told everyone your number.",
+   "status": "done"
   },
   {
    "id": "0001:m01737",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "会長さんのそういう[n]命知らずなところ、嫌いじゃないぜ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't hate that reckless side of you, Prez!",
+   "status": "done"
   },
   {
    "id": "0001:m01738",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちょ、ちょっと待って！　やり直し！[n]こんなの駄目だよ！　八百長だよ～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Wait a minute! Do-over! This isn't fair! It's rigged~!",
+   "status": "done"
   },
   {
    "id": "0001:m01739",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "八百長だとアカちゃんも悪いことになるけれど？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If it's rigged, that would make you guilty too, Aka-chan.",
+   "status": "done"
   },
   {
    "id": "0001:m01740",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そんな冷静なツッコミいらないよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't need such a calm retort!",
+   "status": "done"
   },
   {
    "id": "0001:m01741",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まっ、墓穴を掘ったって諦めるんだな、[n]会長さん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, you dug your own grave, so just give up, Prez.",
+   "status": "done"
   },
   {
    "id": "0001:m01742",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そうですね……。[n]さすがに、これは擁護できません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right... Mafuyu can't defend you on this one.",
+   "status": "done"
   },
   {
    "id": "0001:m01743",
@@ -14285,64 +14285,64 @@
    "speaker": "桜野くりむ",
    "jp": "くぅぅぅっ～！[n]杉崎！　絶対一番に命令したら駄目だからね！！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Grrrrr~! Sugisaki! Don't you dare give number one an order!!",
+   "status": "done"
   },
   {
    "id": "0001:m01744",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長には日頃からお世話になってますからね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You do look after me every day, President.",
+   "status": "done"
   },
   {
    "id": "0001:m01745",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうだよ！[n]今こそ、その恩に報いる時よ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! Now is the time to repay that debt!",
+   "status": "done"
   },
   {
    "id": "0001:m01746",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、一番とニ番は……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then, numbers one and two...",
+   "status": "done"
   },
   {
    "id": "0001:m01747",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちょっと、杉崎！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, Sugisaki?!",
+   "status": "done"
   },
   {
    "id": "0001:m01748",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺の前で、にゃんにゃんする！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...will go nyan-nyan in front of me!!",
+   "status": "done"
   },
   {
    "id": "0001:m01749",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "にゃんにゃん！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nyan-nyan?!",
+   "status": "done"
   },
   {
    "id": "0001:m01750",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そう、にゃんにゃん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, nyan-nyan!",
+   "status": "done"
   },
   {
    "id": "0001:m01751",
@@ -14350,440 +14350,440 @@
    "speaker": "椎名真冬",
    "jp": "まさか……[n]ふ、不潔な意味じゃ……ないですよね？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "D-Don't tell me... you don't mean it the dirty way... do you?",
+   "status": "done"
   },
   {
    "id": "0001:c014.0",
    "kind": "choice",
    "jp": "皆さんの想像にお任せします！",
    "after": "0001:m01751",
-   "en": "",
-   "status": "todo"
+   "en": "I'll leave it to your imagination!",
+   "status": "done"
   },
   {
    "id": "0001:c014.1",
    "kind": "choice",
    "jp": "可愛い猫ちゃんを見たいだけだよ。",
    "after": "0001:m01751",
-   "en": "",
-   "status": "todo"
+   "en": "I just want to see some cute kitties.",
+   "status": "done"
   },
   {
    "id": "0001:c014.2",
    "kind": "choice",
    "jp": "ぐふふ、そのまさかなのさ！",
    "after": "0001:m01751",
-   "en": "",
-   "status": "todo"
+   "en": "Guhuhu, that's exactly what I mean!",
+   "status": "done"
   },
   {
    "id": "0001:m01752",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "皆さんの想像にお任せします！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll leave it to your imagination!",
+   "status": "done"
   },
   {
    "id": "0001:m01753",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "上手く逃げたわね、杉崎。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nice dodge, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "0001:m01754",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それってつまり、あたし達に[n]決定権があるわけだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So that means it's up to us to decide.",
+   "status": "done"
   },
   {
    "id": "0001:m01755",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……ハッ！　しまった！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Ah! Crap!",
+   "status": "done"
   },
   {
    "id": "0001:m01756",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "で、でも、どうしますか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But what should we do?",
+   "status": "done"
   },
   {
    "id": "0001:m01757",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うぐぅ、普通に猫の真似をするとか？[n]それはそれで屈辱だけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh, just act like a cat, normally? That's humiliating in its own way, though...",
+   "status": "done"
   },
   {
    "id": "0001:m01758",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "可愛い猫ちゃんを見たいだけだよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I just want to see some cute kitties.",
+   "status": "done"
   },
   {
    "id": "0001:m01759",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "なるほど、それなら納得です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see, then that makes sense.",
+   "status": "done"
   },
   {
    "id": "0001:m01760",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "にゃんにゃんする会長さんか。[n]確かに可愛いだろうな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The Prez going nyan-nyan, huh? Yeah, that'd be cute.",
+   "status": "done"
   },
   {
    "id": "0001:m01761",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だろ？　だろ？[n]会長だからこその指定なんだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right? Right? It's an order made just for the President!",
+   "status": "done"
   },
   {
    "id": "0001:m01762",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ば、馬鹿じゃないの！[n]そんな風に可愛いなんて言われても[n]嬉しくないんだからね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-Are you stupid?! Even if you call me cute like that, it doesn't make me happy, okay?!",
+   "status": "done"
   },
   {
    "id": "0001:m01763",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ホ、ホントに……[n]嬉しくないんだから……もうっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-It really... doesn't make me happy... Geez!",
+   "status": "done"
   },
   {
    "id": "0001:m01764",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ぐふふ、そのまさかなのさ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Guhuhu, that's exactly what I mean!",
+   "status": "done"
   },
   {
    "id": "0001:m01765",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ふふふ、勇気があるのねぇ、キー君。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ufufufu, how brave of you, Key-kun.",
+   "status": "done"
   },
   {
    "id": "0001:m01766",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あっ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah...",
+   "status": "done"
   },
   {
    "id": "0001:m01767",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "いいわ、たっぷりお仕置きしてあげる。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Very well. I'll give you a thorough punishment.",
+   "status": "done"
   },
   {
    "id": "0001:m01768",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやいやいや！　今のは嘘！　冗談です！[n]俺はただ、にゃんにゃんと[n]猫の真似している会長を見たかっただけです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, no, no! That was a lie! A joke! I just wanted to see the President go nyan-nyan like a cat!",
+   "status": "done"
   },
   {
    "id": "0001:m01769",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "いいえ、違うわ。[n]キー君には下心があった。[n]目を見れば分かるもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, you didn't. Key-kun had ulterior motives. I can tell by your eyes.",
+   "status": "done"
   },
   {
    "id": "0001:m01770",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そ、そんなことないですって。ははは……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That's not true at all. Hahaha...",
+   "status": "done"
   },
   {
    "id": "0001:m01771",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そういえば、ニ番って誰なのさ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Come to think of it, who's number two?",
+   "status": "done"
   },
   {
    "id": "0001:m01772",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私よ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Me.",
+   "status": "done"
   },
   {
    "id": "0001:m01773",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、紅葉先輩なんですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, it's you, Akaba-senpai?!",
+   "status": "done"
   },
   {
    "id": "0001:m01774",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……知弦さんには申し訳ないけど、[n]あたし、凄く見てみたい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Sorry, Chizuru-san, but I really want to see this.",
+   "status": "done"
   },
   {
    "id": "0001:m01775",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ま、真冬、猫ちゃんな紅葉先輩に[n]きゅんきゅんしちゃうかもしれません！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "M-Mafuyu's heart might go pitter-patter for a kitty Akaba-senpai!",
+   "status": "done"
   },
   {
    "id": "0001:m01776",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はっはっは！　見たか俺の引きの強さを！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hahaha! Behold the power of my draw!",
+   "status": "done"
   },
   {
    "id": "0001:m01777",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あえて言いましょう。[n]杉崎先輩、グッジョブであると！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Allow Mafuyu to say it boldly. Sugisaki-senpai, good job!",
+   "status": "done"
   },
   {
    "id": "0001:m01778",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "では、今から会長をアカにゃん、[n]知弦さんをちづにゃんと呼びましょう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "From now on, let's call the President Aka-nyan and Chizuru-san Chizu-nyan!",
+   "status": "done"
   },
   {
    "id": "0001:m01779",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちょっと、何よそれ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, what's that supposed to be?!",
+   "status": "done"
   },
   {
    "id": "0001:m01780",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "王様の命令ですよアカにゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's the king's order, Aka-nyan.",
+   "status": "done"
   },
   {
    "id": "0001:m01781",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "なかなかの暴君っぷりね、キー君。[n]いいわ、その挑戦受けてあげましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Quite the tyrant, aren't you, Key-kun? Very well, I accept your challenge.",
+   "status": "done"
   },
   {
    "id": "0001:m01782",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "語尾ににゃんをつけてください、[n]ちづにゃん先輩。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Please end your sentences with \"nyan,\" Chizu-nyan-senpai.",
+   "status": "done"
   },
   {
    "id": "0001:m01783",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……わ、分かった、にゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...F-Fine, nyan.",
+   "status": "done"
   },
   {
    "id": "0001:m01784",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ふわぁぁぁぁ～。[n]ちづにゃんさん可愛いですぅ～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Fwaaaaah~. Chizu-nyan-san is so cuuute~.",
+   "status": "done"
   },
   {
    "id": "0001:m01785",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "さあ、アカちゃん。[n]憎き暴君に、私達の愛らしさを[n]見せつけてやりましょう……にゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Come, Aka-chan. Let's show the hateful tyrant just how adorable we are... nyan.",
+   "status": "done"
   },
   {
    "id": "0001:m01786",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "う、うん……頑張る、にゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "O-Okay... I'll do my best, nyan.",
+   "status": "done"
   },
   {
    "id": "0001:m01787",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "え、えっと、にゃ……くぅぅ、にゃぁん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-Um, nya... ngh, nyaaan.",
+   "status": "done"
   },
   {
    "id": "0001:m01788",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ち、知弦さ……[n]いや、ちづにゃんがにゃんにゃんしてる！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ch-Chizuru-sa... no, Chizu-nyan is going nyan-nyan!",
+   "status": "done"
   },
   {
    "id": "0001:m01789",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "にゃん、にゃんにゃんにゃん♪[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nyan, nyan-nyan-nyan!",
+   "status": "done"
   },
   {
    "id": "0001:m01790",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "アカにゃん会長もかわゆすですねぇ～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "President Aka-nyan is so cutesy-wootsy too~.",
+   "status": "done"
   },
   {
    "id": "0001:m01791",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "でも、目が怖いというか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But their eyes are kinda scary...",
+   "status": "done"
   },
   {
    "id": "0001:m01792",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……えーっと、杉崎先輩、[n]これが終わったら覚悟をしておいた方が[n]いいと思いますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Um, Sugisaki-senpai, Mafuyu thinks you'd better brace yourself for when this is over.",
+   "status": "done"
   },
   {
    "id": "0001:m01793",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうよ、後でたっぷり[n]お説教してやるんだから！　……にゃん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, I'm gonna give you a long lecture later! ...Nyan!",
+   "status": "done"
   },
   {
    "id": "0001:m01794",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ふふふ、私が王様になったら……[n]覚えておきなさい……にゃんにゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ufufufu, when I become king... just you remember... nyan-nyan.",
+   "status": "done"
   },
   {
    "id": "0001:m01795",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "二人とも顔が怖いですよ！[n]もっと愛らしく笑って！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You both have scary faces! Smile more adorably!",
+   "status": "done"
   },
   {
    "id": "0001:m01796",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "んにゃぁん……こうかにゃ～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnnyaaan... like thiiis, nya~?",
+   "status": "done"
   },
   {
    "id": "0001:m01797",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "にゃぅ～ん、私、笑えてるかにゃ～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nyauuu~n, am I smiling, nya~?",
+   "status": "done"
   },
   {
    "id": "0001:m01798",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ハァハァハァ！！[n]幸せすぎてどうにかなってしまいそうだ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "*pant pant pant*!! I'm so happy I might lose my mind!!",
+   "status": "done"
   },
   {
    "id": "0001:m01799",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うにゅぅん、杉崎の顔がだらしがないにゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Unyuuun, Sugisaki's face is all droopy, nyan.",
+   "status": "done"
   },
   {
    "id": "0001:m01800",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "にゃんにゃん、ニヤニヤして[n]いけないキー君なんだにゃん♪[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nyan-nyan, Key-kun's grinning, what a naughty boy, nyan!",
+   "status": "done"
   },
   {
    "id": "0001:m01801",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんかノってきてる！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "They're getting into it?!",
+   "status": "done"
   },
   {
    "id": "0001:m01802",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬、お家で[n]アカにゃんとちづにゃん飼いたいですぅ～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu wants to keep Aka-nyan and Chizu-nyan at home~.",
+   "status": "done"
   },
   {
    "id": "0001:m01803",
@@ -14791,224 +14791,224 @@
    "speaker": "椎名深夏",
    "jp": "確かに、なんかこのままずっと[n]見ていたいような気も……。[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, part of me kinda wants to keep watching this forever...",
+   "status": "done"
   },
   {
    "id": "0001:m01804",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "よし、二人はそのまま猫モードで！！[n]次の王様を決めましょう！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, you two stay in cat mode!! Let's pick the next king!!",
+   "status": "done"
   },
   {
    "id": "0001:m01805",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふにゃ！？　ひどいにゃ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Funya?! That's mean, nya!!",
+   "status": "done"
   },
   {
    "id": "0001:m01806",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "んにゃ～……もう恥ずかしくて[n]頭が沸騰しちゃいそうだにゃ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnnya~... I'm so embarrassed my head's about to boil over, nya...",
+   "status": "done"
   },
   {
    "id": "0001:m01807",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "キシャー！！　すぎしゃき！[n]後で覚えておくにゃ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hissss!! Shugishaki! You'll pay for this later, nya!!",
+   "status": "done"
   },
   {
    "id": "0001:m01808",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "言葉遣いが幼児化してる！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "She's talking like a little kid?!",
+   "status": "done"
   },
   {
    "id": "0001:m01809",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はぅんはぅぅん。[n]アカにゃ～ん、ぎゅってさせてくださ～い。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Haun, hauuun. Aka-nya~n, please let Mafuyu squeeze you~.",
+   "status": "done"
   },
   {
    "id": "0001:m01810",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "んにゃ～！！[n]くっちゅかにゃいでよ～！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnyaaa!! Don't cwing to meee!!",
+   "status": "done"
   },
   {
    "id": "0001:m01811",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さっ、皆クジを引き直しますよ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, everyone, redraw your lots!!",
+   "status": "done"
   },
   {
    "id": "0001:m01812",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "んにゃー！[n]王様っ、王様っ、私に王様来いにゃ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnyaa! King, king, let me be the king, nya!",
+   "status": "done"
   },
   {
    "id": "0001:m01813",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "せーのっ、王様誰だ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ready, set, who's the king?!",
+   "status": "done"
   },
   {
    "id": "0001:m01814",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "んにゃーーー、外れたにゃーーー！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnyaaaaa, I missed, nyaaaaa!!",
+   "status": "done"
   },
   {
    "id": "0001:m01815",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あたしも違う。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Not me either.",
+   "status": "done"
   },
   {
    "id": "0001:m01816",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬も外れです……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu missed too...",
+   "status": "done"
   },
   {
    "id": "0001:m01817",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "にゃ！？[n]もしかしてまたすぎしゃき！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nya?! Don't tell me it's Shugishaki again!!",
+   "status": "done"
   },
   {
    "id": "0001:m01818",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……王が……魔王が……降臨する。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...The king... the Demon King... descends.",
+   "status": "done"
   },
   {
    "id": "0001:m01819",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "は？　魔王？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Demon King?",
+   "status": "done"
   },
   {
    "id": "0001:m01820",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ふ、ふふ、ふふふ、来たにゃ……[n]ちづにゃんの時代到来だにゃ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Fu, fufu, ufufufu, it's here, nya... The age of Chizu-nyan has arrived, nya.",
+   "status": "done"
   },
   {
    "id": "0001:m01821",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "可愛いけどなんか怖い！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Cute, but kinda scary!",
+   "status": "done"
   },
   {
    "id": "0001:m01822",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "もしかして、ちづにゃんさんが王様ですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Could it be, Chizu-nyan-san is the king?!",
+   "status": "done"
   },
   {
    "id": "0001:m01823",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "とりあえず、キー君。[n]窓から飛び降りるにゃ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "First things first, Key-kun. Jump out the window, nya.",
+   "status": "done"
   },
   {
    "id": "0001:m01824",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ええ！　いきなり！？[n]てか、それ人生が終わりますよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaa! Right off the bat?! Wait, that would end my life!",
+   "status": "done"
   },
   {
    "id": "0001:m01825",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それに王様ゲームなんですから、[n]何番と何番がほにゃららするって命令の[n]仕方じゃないと[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, it's the King's Game, so you have to give orders like \"number such-and-such does so-and-so with number--\"",
+   "status": "done"
   },
   {
    "id": "0001:m01826",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "んにゃ？　王様は誰かにゃ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnya? Who is the king, nya?",
+   "status": "done"
   },
   {
    "id": "0001:m01827",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ち、ちづにゃんです……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ch-Chizu-nyan is...",
+   "status": "done"
   },
   {
    "id": "0001:m01828",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうにゃ、今この場を支配している王は私にゃ。[n]つまり、私こそがルール。[n]私こそがこの空間で絶対的存在なのにゃ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, nya. The king ruling this place right now is me, nya. So I am the rules. I am the absolute being in this space, nya?",
+   "status": "done"
   },
   {
    "id": "0001:m01829",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "うわー、マジで魔王だ、この人。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, she's a real Demon King, this one.",
+   "status": "done"
   },
   {
    "id": "0001:m01830",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら、深夏？[n]何か意見があるのかにゃ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, Minatsu? Do you have an opinion, nya?",
+   "status": "done"
   },
   {
    "id": "0001:m01831",

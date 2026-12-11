@@ -97,3 +97,8 @@ spellings when a term from that game comes up here.
 - 気を練る = "focus my ki"; Minatsu's umbrella special move = "STRAAAASH!!" (b007).
 - sc/0001 四字熟語 gag (Chizuru's profile): "fair and lovely / Cool and collected / Prim and proper / Surf and turf",
   Kurimu explains it as "this and that" phrases (b009); keep if the gag returns.
+- 0001:c000 乗る/乗らない = "Go along with it" / "Don't go along with it"; Ken's lead-in thought matches ("go along with
+  it or not") (b014-b015).
+- King's Game: アカにゃん = "Aka-nyan", ちづにゃん = "Chizu-nyan", にゃんにゃん = "nyan-nyan", すぎしゃき = "Shugishaki"
+  (b018). ツブヤイター (Twitter parody) = "Mutter" (b017). Wedding priest おまえ/あなた = "Honey"/"darling" (b014).
+- RPG-narrator lines (＊...＊ in hiragana) = one line starting "* ", Dragon Quest English style (b016-b017).
