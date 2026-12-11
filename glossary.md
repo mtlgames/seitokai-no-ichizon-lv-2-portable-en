@@ -248,3 +248,10 @@ spellings when a term from that game comes up here.
   視界ジャック / 赤い水 = "sightjack" / "the red water"; 美少女探偵 = "beautiful girl detective"; トイズ = "Toys" ("What
   kind of Holmes are you?!"); お前の罪を数えろ = "Now, count up your sins!"; しごこーちょこ = "rigor mor-tella"
   ("Mortella").
+- sc/0004 end, Lilicia culprit / mystery toys (b170-b174): 杉崎先輩危機一髪 = "Sugisaki-senpai's Close Shave"; いろはかるた
+  = "iroha karuta", cards named by English letter (犬も歩けば = "D... A dog that goes walking will run into a stick",
+  芸は身を助く = "T... Talent is a lifesaver"); ボキャブラリー / ホニャララリー = "vocabulary" / "whatchamacallary".
+  Toy letters (anagram): JP 18 kana 議題は楽しい世界崩壊 (+た left) / 正解 菓子の方はいただいた 真儀瑠 became 26 letters (26
+  games): found order "THE CUTEST RAGNAROK IS NIGH" + I, A, M left over; number order "RIGHT ON. I ATE THE SNACKS.
+  MAGIRU". Per-game letters: jigsaw S, 3D puzzle I, crossword centre U, karuta extra card H. Crossword Q1 = 14 squares,
+  only "Kurimu Sakurano" fits.

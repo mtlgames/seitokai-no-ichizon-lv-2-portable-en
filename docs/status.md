@@ -2,9 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b169 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001, sc/0002 and sc/0003, sc/0004 to m03033; 20,665/24,584 lines; next b170 = sc/0004 from m03034).
+- **Phase:** 6. Translate in progress (b001-b174 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001-sc/0004; 21,183/24,584 lines; next b175 = sc/0005 from m00000).
 - **Done:**
+  - Phase 6, session 20 (2026-12-12): b170-b174 merged; sc/0004 finished (m03034-m03548, choice c015: Lilicia in
+    the locker and her fake murder for a scoop, Chizuru's cliffside talk, Kurimu's Toys / profiling, the mystery
+    toys (jigsaw, 3D puzzle, crossword, King Game, "Sugisaki-senpai's Close Shave", iroha karuta) whose letters
+    reveal Magiru ate the snacks). The toy-letter anagram was rebuilt in English (glossary.md §Decisions, sc/0004
+    end). All kept to one page. sc/0004 now needs its story pass (review_agent.py, D8) before release.
   - Phase 6, session 19 (2026-12-12): b160-b169 merged (sc/0004 m01810-m03033, choices c012-c014: the "Night
     Council" arc pitches (Deep Summer, post-apocalypse, glued lips), Mafuyu's Night Council doujinshi, mystery hot
     pot and the sugar curry, sleeping-face war (floozy pun, Kill Ken / Kill Akaba, Minatsu's dream story), Kurimu's
@@ -102,7 +107,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b170 (sc/0004 m03034-, the detective branch: Minatsu frisks everyone for poison, Ken sent to the locker). Guard hook blocks `check ... | tail && commit`: run check
+  b175 (sc/0005 m00000-, route 5). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
