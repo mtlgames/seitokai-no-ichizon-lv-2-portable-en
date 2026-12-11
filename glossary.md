@@ -229,3 +229,13 @@ spellings when a term from that game comes up here.
   スト＞ = Ghost Hunter "Glint Blast"; Mafuyu's story uses "Ken-kun" and "Yoshiki-kun" (a thin disguise for Zenki);
   こっくりさん = "Kokkuri-san" (ten-yen coin; し・ん・だ = "D-E-A-D"; Ａ子/Ｃ君 = "Girl A"/"C"); のっぺらぼう =
   "noppera-bo"; Kurimu's cat-stutter い、にゃい = "n-nyo such thing", 噛んでにゃい = "didn't nyot".
+- sc/0004, stakeout branches (b148-b159): 古今東西ゲーム = "the Categories game" (chant ハイハイ = "Hey, hey!"); 肝試し =
+  "test of courage"; 合宿 = "training camp"; 宝本 (橘さん) = "treasure book" ("the gentleman Tachibana-san"); ロンパ =
+  "Rebuttal Showdown"; 公安(９課) = "Public Security" ("the one with the number 9"); アサシン教団 = "the Assassin Order";
+  所見/食券 pun = "hypothesis"/"hippo-thesis"; いんぼー = "con-spi-ra-cy" (Kurimu can't spell it); 閃閃風神 = "Flashing Wind
+  God"; 団 list = "A Certain Scientific Clearance Sale" / Doctors Without Borders / "the Antiques Roadshow crew" / Boxer
+  Rebellion / "Team Pocket" (Team Rock--); 今でしょ meme = Chizuru's "Never, obviously." / "..., obviously."; オーガ =
+  "Ogre"; 情報生命体 = "information life-form"; メン・イン・ブラック/ホワイト = "Men in Black (MIB)" / "Men in White (MIW)";
+  萌え兵器 = "moe weapon"; ゲロイン = "barf-heroine"; 情弱乙 = "info-noob, lol"; 備えあれば嬉しいな = "better snacked than
+  sorry"; 腐っていても純粋 = "Even rotten girls are pure!"; 少し嘘な嘘 + ラー油 = "a slightly lying lie" / "some chili oil
+  ad"; 幻想殺し = "Imagine Breaker"; おねむの時間 = "beddy-bye time".
