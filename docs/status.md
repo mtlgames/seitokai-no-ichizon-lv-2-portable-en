@@ -2,9 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b100 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001, sc/0002 to m05053; 12,509/24,584 lines; next b101).
+- **Phase:** 6. Translate in progress (b001-b109 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001 and sc/0002; 13,524/24,584 lines; next b110 = sc/0003 from c000.0).
 - **Done:**
+  - Phase 6, session 13 (2026-12-12): b101-b109 merged; sc/0002 (the MMO episode) finished (m05054-m06050,
+    choices c024-c029: character-shuffle talk and the 5-7-5 haiku gag, NEET Goblin and the Mail-Order Catalog,
+    bait-train plan, random-jump dungeon rescue, party names (Chizuru and Her Obedient Servants), the special
+    quest's apathy movies and Chizuru's call to the operator's president). Names in glossary.md §Decisions (MMO arc,
+    end b101-b109). All kept to one page. sc/0002 now needs its story pass (review_agent.py, D8) before release.
   - Phase 6, session 12 (2026-12-12): b092-b100 merged (sc/0002 m03922-m05053, choices c017-c023: Proof of Unity
     retries (revive, start over, dragon puppet), the castle queue and line-cutting PK, trap castle, Reversal Cube
     and the Underworlds (casino and debt, Warring States with Monkeysaki, Cthulhu SAN, Psycho-Pass, FPS with
@@ -58,7 +63,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b101 (sc/0002 m05054-, the debugger character-shuffle talk). Batches are read in parts (Read offset/limit ~45 lines: files
+  b110 (sc/0003 c000.0-, the next episode). Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a

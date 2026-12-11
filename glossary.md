@@ -178,3 +178,13 @@ spellings when a term from that game comes up here.
   world: 犯罪係数 = "Crime Coefficient" (Kurimu's "Sex Crime Coefficient"), 潜在犯 = "latent criminal"; FPS world:
   "Medic!", 死亡フラグ = "death flag"; アッーー = "AHHHHHHHHHHH--!!"; デバッガー = "debugger", 運営 = "the operators",
   テストサーバー = "test server", 買い逃した嫁 = "the wife I missed buying".
+- MMO arc, end (b101-b109): character shuffle: Minatsu-as-Kurimu's ってばよ = "believe it!" (Naruto); 五七五縛り =
+  "only talk in five-seven-five" (Ken's haiku keep 5-7-5 English syllables), 字余り = "Extra syllables!";
+  ニートゴブリン = "NEET Goblin", 通販カタログ = "Mail-Order Catalog"; 薄い本 = "doujinshi"; しゅせんど (Kurimu's 守銭奴) =
+  "money-grubbler"; party names 僕のエクスカリバー "My Excalibur", 好色☆草食男子 "Lusty *twinkle* Herbivore Boys", 淫らな過激
+  ＢＯＹＳ "Naughty Extreme BOYS", 桜野くりむとその他４名 "Kurimu Sakurano and 4 Others", 血盟戦士団 "Blood Pact Warriors",
+  知弦と従順な下僕達 "Chizuru and Her Obedient Servants", 生徒会の愉快な仲間達 "The Council's Merry Band"; 仕様です =
+  "it's working as intended"; デスペナ = "death penalty"; ＮＩＮＪＡ装備 = "NINJA gear"; エロ崎 = "Pervzaki"; ラグ/らくだ
+  = "lag"/"leg"; Brontes memes 確定的に明らか "that is a decisive fact", 怒りが有頂天 "anger has reached the pinnacle of
+  bliss"; 阿修羅をも凌駕 / 道理を無理で = "surpasses even the Asura" / "kick reason aside with sheer will"; 攻め/受け =
+  "seme"/"uke"; モブキャラ = "background character".
