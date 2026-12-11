@@ -51,14 +51,21 @@ gave a black screen right at boot). Box: 44 letters x 3 lines.
   SAVE.BIN gives u129358 (shot utf8_msgdialog.png). The game's own save-check box (記録メディアをチェック...) is a
   graphic. The save PARAM.SFO strings (u1290B0/D8/F0) are only seen in the XMB save manager.
 
-## Open (phase 5)
+## Save labels and XMB title (session 4, closed)
 
-- **Save labels** (`eboot:save.NN`, table 0x140028): the only real reader is 0x3DAA8-0x3DB8C in 0x3D9EC, the text
-  builder of a window grid (2 x 5 windows of 0xCA4 at static 0x1721D0; 0x3C764 -> 0x3D9EC; dispatcher 0x3DE5C
-  called from 0x9828 (pointer at 0x13D8F4), 0x4BF14, 0x4C30C). It copies 22 cells per line (0x4DDF8, width 0x16)
-  and adds play time / clear info: a save-slot detail panel of some screen. Other xrefs (0x3B88, 0x1899C, 0x255D0,
-  0x29138, 0x3744) are other structs. bphit on 0x3DE5C/0x3D9EC: no hit on title, load (with saves), save, system
-  menu, card screen, extras, options, install, backlog, end mark. Next: bp 0x3DE5C on the S.SHOT entry of the system
-  menu and from a choice (FF5F calls 0x3C95C(1,0,1)), or find who calls 0x9828 via table 0x13D8F4.
-- XMB title (`sfo:TITLE`): written into PARAM.SFO by build.py; no in-game shot is possible (PPSSPPHeadless has no
-  XMB): needs a `px` row whose shot is the windowed PPSSPP game list, or a byte-max-only ruling.
+- **Save labels** (`eboot:save.NN`, table 0x140028) are **never shown**. The save/load slot labels (第1ルート ..
+  第5ルート, エピローグ, デッキ作成中, クリアデータ, 妄想中, プロローグ, NODATA) are pictures in **union 1222** (the
+  save atlas; load uses its blue twin): phase-8 graphics. Proof: marker build with `--qa eboot:save.07=FILL:30`, card
+  screen -> START -> SAVE (`warp.py card_save`): slot 001 still shows the デッキ作成中 picture
+  (save_slot_graphic_label_marker.png). Read breakpoints on the table (`bphit.py --read 0x34`): 0 hits while saving
+  from the card screen and the system menu, and on the load list with the stress_full and e_labels saves (CG titles
+  as a control: the same probe hits 0x439F8). The table's only code reader is 0x3DAA8 in 0x3D9EC (a 2 x 5 window
+  grid text builder at static 0x1721D0); its dispatcher 0x3DE5C is called from a static constructor (0x9828 sits in
+  the ctor list at 0x13D8E8..), from 0x4BF14 and from the menu-dialog state machine 0x4C30C (state byte
+  0x180818+0x34; the card screen's update 0x59910, state table 0x12B4B8, calls it every frame), but 0x3D9EC never
+  ran on any screen: leftover code. Translated anyway within the JP budget (row `save`, 22 letters).
+- RAM after a card-screen save holds デッキ作成中 only at the EBOOT copy (`tools/debug/ramfind.py`).
+- `eboot.patch_strings` leaves the old JP bytes after the repacked strings in each pool (harmless; it misled this
+  probe for a moment).
+- XMB title (`sfo:TITLE`): the windowed PPSSPP shows it in its window title (`tools/debug/winshot.ps1 -Id PID`,
+  shot sfo_window_title.png on the marker build); row `sfo` (`px`, byte max 127 enforced by insert).

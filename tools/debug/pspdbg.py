@@ -91,9 +91,9 @@ class Dbg:
         if on: self.ws.call('cpu.breakpoint.add', address=addr, enabled=True)
         else: self.ws.call('cpu.breakpoint.remove', address=addr)
 
-    def wbp(self, addr, size, on=True):
+    def wbp(self, addr, size, on=True, read=False, write=True):
         if on:
-            self.ws.call('memory.breakpoint.add', address=addr, size=size, read=False, write=True, change=False,
+            self.ws.call('memory.breakpoint.add', address=addr, size=size, read=read, write=write, change=False,
                          enabled=True, log=False)
         else:
             self.ws.call('memory.breakpoint.remove', address=addr, size=size)

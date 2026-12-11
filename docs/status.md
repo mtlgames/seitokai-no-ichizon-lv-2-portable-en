@@ -2,9 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build in progress (2026-12-12: msg, choice, card (= CG titles), utf8
-  measured; `boxes.py` reports 2 problems: `save` and `sfo` rows still missing).
+- **Phase:** 6. Translate: not started (phase 5 done 2026-12-12: marker build boots, every group measured,
+  `boxes.py` exits 0 and gates commits).
 - **Done:**
+  - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
+    - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a
+      marker `--qa` save from the card screen (new warp scene `card_save`) and read watchpoints (`bphit.py --read N`,
+      `pspdbg.wbp(read=True)`). Row `save` (22 letters, the JP budget).
+    - Row `sfo`: windowed PPSSPP window title shows PARAM.SFO TITLE (`tools/debug/winshot.ps1`).
+    - `boxes.py` exits 0; `check.py` now runs `boxes_export.py` + `boxes.py` (width gate in the pre-commit hook).
+    - `tools/markercheck.py`: on a marker build, no message/choice run equals an original JP run and every message
+      number survives (24,479 runs, 0 problems). jp_left.py on built sc files is noise (pair font reuses JP glyph
+      numbers). `tools/debug/ramfind.py`: find bytes / `jp:` text in RAM after a route.
+    - `warp.py --all --iso build/seitokai2_en.iso` (marker build, bigger script buffer): 127/127 ok, no blank shot
+      (work/qa/warp_marker). Marker build sha1 24693bed..., smoke ok.
+    - Backlog with a 2-page message (`--qa 0001:m00000=FILL:200`): both pages are listed, the voice icon only on
+      page 1, but page 2's entry repeats page 1's text (shot docs/screenshots/boxes/backlog_page2_repeats_page1.png):
+      see Open bugs.
   - Phase 5, session 3 (2026-12-12; notes `docs/re/font.md` §Measured/§Open):
     - `eboot:card.NN` are the **CG album titles** (title bar, 44 letters; row `card`). Backlog shows marker pages.
     - OS dialog shot (row `utf8`, `px`): truncated SAVE.BIN (work/saves/bad_size) -> Continue -> MsgDialog.
@@ -84,18 +98,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 5, rest):** (1) Find where `eboot:save.NN` draws (font.md §Open has the window-grid leads and every
-  screen already ruled out); measure -> row `save` (copy width is 22 cells = 44 letters, like `card`). (2) `sfo`
-  row: shot the title in the windowed PPSSPP game list (tools/ppsspp) or rule it byte-max-only (`px`). (3) Then
-  `python -X utf8 tools/boxes_export.py && python -X utf8 tools/boxes.py work/boxes_text.tsv docs/boxes.tsv`
-  exits 0: add both to check.py (not before: the pre-commit hook would block). (4) Backlog with a 2-page message
-  (both pages listed? voice replay on page 2?). (5) `warp.py --all` on the marker build (heap headroom with the
-  bigger script buffer) and `jp_left.py` on it. Font polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).
+- **Next (phase 6):** translate in batches per `references/translation.md` (glossary from the DS game
+  `../seitokai-no-ichizon-ds-suru-seitokai-en`). Box budgets in `docs/boxes.tsv`: msg 44 letters x 3 lines a page
+  (insert.py wraps and pages; keep messages to one page where the meaning allows, see the backlog bug), choice 44,
+  card (CG titles) 44 within the pool (0x4FA bytes for 81 titles), save 22 (never shown), utf8/sfo byte max. Font
+  polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).
 - **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
   variable warps never set; needed for phase 8's load-list stress save (`docs/re/script.md` §Saves). SYSTEM.BIN
   unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
   clear. Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
-- **Open bugs:** none (no build).
+- **Open bugs:**
+  - Backlog shows page 1's text for every continuation page of a split message (the backlog looks the text up by
+    message number; insert.py's pages share it). Fix in phase 7 once the number of 2+ page messages is known:
+    (a) give continuation pages new message numbers (check the read-flag bitmap and voice lookup by number first),
+    (b) patch the backlog to keep the page's pc, or (c) list the page-1 text joined with page 2 in a wider entry.
+    Repro: `build.py --marker --qa 0001:m00000=FILL:200`, `warp.py --script 1:4 --keys "10 circle;400 -;10
+    circle;400 -;10 circle;400 -;10 triangle;150 -;10 up;60 -"`.
 - **Waiting on the user:** nothing.

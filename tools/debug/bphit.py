@@ -22,6 +22,8 @@ def main():
     ap.add_argument('state'); ap.add_argument('addrs')
     ap.add_argument('--keys', default='60 -'); ap.add_argument('--out', default='work/qa/bphit')
     ap.add_argument('--iso', default=warp.ISO)
+    ap.add_argument('--read', type=lambda s: int(s, 0), default=0,
+                    help='N: ADDRs are data; break on any read of the N bytes there (memory breakpoint) instead')
     ap.add_argument('--save', help='STATE is "-": cold boot with this save folder (save.py plain saves) instead')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -35,7 +37,10 @@ def main():
         B = d.base
         addrs = [int(x, 0) for x in a.addrs.split(',')]
         for x in addrs:
-            d.bp(B + x)
+            if a.read:
+                d.wbp(B + x, a.read, read=True, write=False)
+            else:
+                d.bp(B + x)
         for frames, k in warp.psp.parse_route(a.keys.replace(';', '\n')):
             d.r.press(k)
             end = d.frame() + frames

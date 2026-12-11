@@ -22,6 +22,13 @@ def main():
     rc = run(args)
     if rc:
         return rc
+    # width gate: every text group has a measured box (docs/boxes.tsv) and no English runs past it
+    rc = run([str(ROOT / "tools" / "boxes_export.py")])
+    if rc:
+        return rc
+    rc = run([str(ROOT / "tools" / "boxes.py"), "work/boxes_text.tsv", "docs/boxes.tsv"])
+    if rc:
+        return rc
     for extra in ("lint.py", "batches.py"):
         tool = ROOT / "tools" / extra
         if tool.exists():
