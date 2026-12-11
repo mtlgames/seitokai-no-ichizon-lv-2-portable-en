@@ -2,9 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (phase 6 done: every line translated, story pass gate exits 0 on all 64
-  chapters).
+- **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 7, session 26 (2026-12-12): phase-6 review fixed first (commit 643f6fb): docs/polish.md settled
+    (`tools/polish.py`: review agent fix/waive per line, 859 lines fixed, all 838 ticked); 85 recurring terms moved
+    into glossary.md §Recurring terms (lint-enforced; drift fixed: King's Game, wizard in training, otokonoko,
+    dogeza, "working as intended"); name+さん/くん/君/ちゃん honorific lint (batches.NAMES, HONORIFIC_OK);
+    system.json reviewed (`tools/system_review.py`, report work/qa/system/report.md; 6 Important fixed, Minors
+    applied where the EBOOT pool allows). Phase 7: `tools/romcheck.py` (ISO file set, only EBOOT/SFO/lt.bin/sc.cpk
+    change; sc.cpk leaves; EBOOT diff inside its allowed ranges; SFO keys), wired into `check.py --slow`. Backlog
+    bug closed by D11: all 69 two-page messages tightened to one page (`tools/onepage.py`), lint PAGES_MAX = 1.
+    Card titles + save labels share 1,562 bytes of EBOOT pool (save.10 now FFFF only); test_shipped_strings_fit
+    gates it. Pair font: 1,695 of 3,116 pairs. Story pass re-run on every changed chapter: qa_gate 64/64.
+    Smoke passes.
   - Phase 6, session 25 (2026-12-12): story pass rounds 3-4. 0003-p02, 0004-p09, 0005-p05 re-reviewed `fixed`;
     0001-p16's round-2 fix of m06028 was wrong (Ken's "LOL" mocks Kurimu's own argument, see m06034), so s003
     restored "Sugisaki, I'm being serious here!" and the re-review passed. `qa_gate.py check
@@ -254,15 +264,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 7, insert, fit, check):** build green with width/overflow lint clean, control codes matched and
-  `romdiff.py` showing no writes outside allowed ranges (`references/pipeline.md` §Checks). Open phase-7 items
-  from the bugs below: the backlog continuation-page bug (pick a/b/c), the pair-font column-7 shadow and the pair
-  budget on the full script. Any English line changed from here on costs its chapter its story verdict: after an
-  edit, rerun `tools/story.py` + `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`
-  and re-review the changed chapters (`story_review.py run --fixed CH`, which feeds reports/CH.md's findings back
-  and rotates it to CH.prev.md; then `parse --fixed CH`). work/ is gitignored: if work/qa/story is gone, rerun
-  the whole pass. `docs/polish.md` holds 838 unticked Minors that phase 9's release check requires cleared
-  (fix or tick each). Known pattern among them: Mafuyu's English sometimes calls herself "she" after "Mafuyu".
+- **Next (phase 8, QA in the emulator):** per the skill's phase-8 done-when: smoke; routes through changed scenes
+  via `tools/debug/warp.py` with contact sheets and visual-QA verdicts (review agent `claude` via review_agent.py,
+  `qa_gate.py check` exits 0); every graphics-text row English in a zoomed cold-boot shot (union atlases 1221-1224
+  incl. the save-slot labels in union 1222, pr images, chapter cards, game over, credits movie ed.pmf), each
+  reached by warping; `inkbox.py` on choices and centred menus; stress saves (`tools/debug/save.py stress`);
+  `textcover.py` exits 0. Start with the pair-font marks (open bug below): every screen shows them. Any English
+  line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
+  work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `story_review.py run --fixed CH` and
+  `parse --fixed CH` (work/ is gitignored: if work/qa/story is gone, rerun the whole pass). New Minors go to
+  docs/polish.md (`tools/polish.py run/apply`; 0 open now). Messages must stay one page (D11, lint). Card-title
+  Minors not applied for EBOOT pool room (card.20/24/30/35/43/45/54/58 kept short; work/qa/system/report.md).
 - **Translation notes (phase 6, done):** glossary from the DS game
   `../seitokai-no-ichizon-ds-suru-seitokai-en`. Box budgets in `docs/boxes.tsv`: msg 44 letters x 3 lines a page
   (insert.py wraps and pages; keep messages to one page where the meaning allows, see the backlog bug), choice 44,
@@ -275,14 +287,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
   clear. Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
 - **Open bugs:**
-  - Pair font: faint vertical marks in space halves after some letters ("game|where", "! Games" in
-    work/qa/pilot/zoom.png): probably the left letter's column-7 shadow. Font polish (phase 7/8).
-  - Pair budget: 653 of 3,116 pair glyphs used after 330 lines. Watch it per batch (build prints it); if the full
-    script would pass 3,116, move to VWF (`docs/re/font.md`) or share pairs across case.
-  - Backlog shows page 1's text for every continuation page of a split message (the backlog looks the text up by
-    message number; insert.py's pages share it). Fix in phase 7 once the number of 2+ page messages is known:
-    (a) give continuation pages new message numbers (check the read-flag bitmap and voice lookup by number first),
-    (b) patch the backlog to keep the page's pc, or (c) list the page-1 text joined with page 2 in a wider entry.
-    Repro: `build.py --marker --qa 0001:m00000=FILL:200`, `warp.py --script 1:4 --keys "10 circle;400 -;10
-    circle;400 -;10 circle;400 -;10 triangle;150 -;10 up;60 -"`.
+  - Pair font: faint light vertical marks where a space is the LEFT half of a cell right after a letter in the
+    previous cell's right half ("game|where", "unthinkable!|Games" in work/qa/pilot/zoom.png); those halves are
+    blank in lt.bin, so it is not the left letter's shadow. Find which cell columns the game really draws (marker
+    build, zoomed shot vs `enfont.py sample`) and fix enfont.cell. Phase 8.
+  - (closed) Pair budget: 1,695 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).
 - **Waiting on the user:** nothing.
