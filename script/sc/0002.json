@@ -23994,48 +23994,48 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "偽情報？　どんなの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "False information? Like what?",
+   "status": "done"
   },
   {
    "id": "0002:m02956",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "今、武器の強化をしておけば、[n]バージョンアップした時に[n]２倍の強化値になる、とかですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like, \"If you upgrade your weapons now, the bonus will be doubled when the next version comes out.\"",
+   "status": "done"
   },
   {
    "id": "0002:m02957",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そうなれば、皆さん今の価格でも[n]強化に勤しむと思います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then everyone would keep upgrading like crazy, even at today's prices.",
+   "status": "done"
   },
   {
    "id": "0002:m02958",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "なるほど。[n]偽の情報でプレイヤーにお金を[n]消費させるのね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see. We use false information to get players to spend their money?",
+   "status": "done"
   },
   {
    "id": "0002:m02959",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "でもそれって、皆を騙すってことだよね？[n]それは……気分が良くないよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But that means tricking everyone, right? That... doesn't feel good.",
+   "status": "done"
   },
   {
    "id": "0002:m02960",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そ、それでは、いっそ開き直って[n]ＰＫでもして全てを奪いとるのです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-Then let's just stop caring and PK people and take everything they have!",
+   "status": "done"
   },
   {
    "id": "0002:m02961",
@@ -24043,2488 +24043,2488 @@
    "speaker": "桜野くりむ",
    "jp": "ＰＫ？　ＰＫって、[n]「おーっと、モリサキくんふっとばされたー」[n]ってのだよね？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "PK? You mean like, \"Ooooh, and Morisaki-kun gets blown right off his feet!\"?",
+   "status": "done"
   },
   {
    "id": "0002:m02962",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うーん、それはさすがに。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Umm, that's going a bit far.",
+   "status": "done"
   },
   {
    "id": "0002:m02963",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　モリサキくんが役立たずでも[n]一応、キーパーは必要でしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Even if Morisaki-kun is useless, you still need a goalkeeper, right?",
+   "status": "done"
   },
   {
    "id": "0002:m02964",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、今言っているＰＫは[n]プレイヤーキルの略。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan, the PK she means is short for \"player killing.\"",
+   "status": "done"
   },
   {
    "id": "0002:m02965",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "これは、モンスターではなく[n]プレイヤーを攻撃して倒すことね。[n]金品略奪を目的で行われることが多いのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's attacking and defeating other players instead of monsters. People usually do it to steal their money and items.",
+   "status": "done"
   },
   {
    "id": "0002:m02966",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えええっ！？[n]そんなことをしてもいいの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat!? You're allowed to do that?",
+   "status": "done"
   },
   {
    "id": "0002:m02967",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "一応、ゲームのルールでは認められています。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Technically, the game's rules allow it.",
+   "status": "done"
   },
   {
    "id": "0002:m02968",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "言ってみりゃ、弱肉強食ってことか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So basically, survival of the fittest, huh?",
+   "status": "done"
   },
   {
    "id": "0002:m02969",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、ＰＫももちろん悪いことですから[n]名前が赤く表示されて、[n]賞金首になってしまいます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But of course PK is still a bad thing, so your name turns red and you get a bounty on your head.",
+   "status": "done"
   },
   {
    "id": "0002:m02970",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、これをやっちゃうと[n]名前が赤く表示されて、[n]犯罪者扱いされてしまうんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But if you do it, your name turns red and you get treated like a criminal.",
+   "status": "done"
   },
   {
    "id": "0002:m02971",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "なおかつ、賞金首になって、[n]他のプレイヤーからも追い回されることに[n]なりますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "On top of that, you get a bounty on your head, and other players hunt you down.",
+   "status": "done"
   },
   {
    "id": "0002:m02972",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やっぱり、いけないことなんじゃない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "See, it IS a bad thing!",
+   "status": "done"
   },
   {
    "id": "0002:m02973",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね、ゲームの世界とはいえ、[n]私達は碧陽学園生徒会の役員だものね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True. Even if it's only a game world, we are still officers of the Hekiyou Academy student council.",
+   "status": "done"
   },
   {
    "id": "0002:m02974",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあ、悪役にも良さはあるけど、[n]正義の味方の方が気持ちはいいよなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, being the bad guy has its charm, but being a hero of justice feels way better.",
+   "status": "done"
   },
   {
    "id": "0002:m02975",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それじゃ、私が正義の味方をやる！[n]杉崎は悪役ね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then I'll be the hero of justice! Sugisaki, you're the bad guy.",
+   "status": "done"
   },
   {
    "id": "0002:m02976",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょっと、どういうことですか会長？[n]なんで俺が悪役なんですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hold on, what's that supposed to mean, President? Why am I the bad guy!?",
+   "status": "done"
   },
   {
    "id": "0002:m02977",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "まず、杉崎がプレイヤーを襲うの。[n]それを私が正義の味方として助けてあげて、[n]お礼にお金をもらうのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "First, Sugisaki attacks a player. Then I save them as the hero of justice, and they pay me as thanks!",
+   "status": "done"
   },
   {
    "id": "0002:m02978",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なるほど[0D80][0D80][n]って、それじゃヤラセですから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see-- Wait, that's a total setup!",
+   "status": "done"
   },
   {
    "id": "0002:m02979",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えっ？　駄目なの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? We can't?",
+   "status": "done"
   },
   {
    "id": "0002:m02980",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "駄目に決まっているじゃないですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course we can't!",
+   "status": "done"
   },
   {
    "id": "0002:m02981",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんで俺が犯人なんですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why am I the culprit!?",
+   "status": "done"
   },
   {
    "id": "0002:m02982",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えーと……なんとなく？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ummm... just because?",
+   "status": "done"
   },
   {
    "id": "0002:m02983",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんとなくで犯人に仕立て上げないでください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't frame me as the culprit \"just because\"!",
+   "status": "done"
   },
   {
    "id": "0002:m02984",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "さあ、動機はなんなの、キー君？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now then, what was your motive, Key-kun?",
+   "status": "done"
   },
   {
    "id": "0002:m02985",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さんまで！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You too, Chizuru-san!?",
+   "status": "done"
   },
   {
    "id": "0002:m02986",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "この犯行、鍵にしては[n]なかなかのものだったよな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "For a crime by Ken, this one was pretty slick.",
+   "status": "done"
   },
   {
    "id": "0002:m02987",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬も、杉崎先輩がどうやったのか[n]興味津々です！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu is dying to know how you pulled it off too, Sugisaki-senpai!",
+   "status": "done"
   },
   {
    "id": "0002:m02988",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だから俺は何もやってないし、[n]むしろ被害者ですよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like I said, I didn't do anything! If anything, I'm the victim!",
+   "status": "done"
   },
   {
    "id": "0002:m02989",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "初めは皆そう言うのよ！[n]さあ、観念しなさい！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's what they all say at first! Now, confess!",
+   "status": "done"
   },
   {
    "id": "0002:m02990",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あれですよね？[n]なんかもう面倒だから、俺を犯人にして[n]丸く収めようとしてますよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I get it, okay? This is too much hassle, so you're pinning it on me to wrap everything up neatly, right?",
+   "status": "done"
   },
   {
    "id": "0002:m02991",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そんなこと[0D80][0D80]あるわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That is not-- ...Okay, it is!",
+   "status": "done"
   },
   {
    "id": "0002:m02992",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "開き直ったぁ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "She owned it!?",
+   "status": "done"
   },
   {
    "id": "0002:m02993",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "さあ、話は署で聞こうか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "All right, let's continue this down at the station.",
+   "status": "done"
   },
   {
    "id": "0002:m02994",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょ、待て、おい！！[n]そんな馬鹿なことあるかぁぁぁぁ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-Wait, hey!! How does this even make sense!?",
+   "status": "done"
   },
   {
    "id": "0002:m02995",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（こうして俺は濡れ衣を着せられて、[n]　このインフレの犯人に[n]　仕立て上げられてしまった）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(And so I was framed, and branded the culprit behind the inflation.)",
+   "status": "done"
   },
   {
    "id": "0002:m02996",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（風の噂で、今度はデフレになっていると[n]　聞いたが、もうＭＭＯに触ることはないだろう[n]　俺にとっては、どうでもよいことだった……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Word on the wind says it's deflation now, but I'll never touch an MMO again. It doesn't matter to me anymore...)",
+   "status": "done"
   },
   {
    "id": "0002:m02997",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "インフレにして得をするのは、[n]このゲームの運営者じゃないですかね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Isn't the one who profits from inflation the company running this game?",
+   "status": "done"
   },
   {
    "id": "0002:m02998",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "た、確かに運営さんなら、金額を[n]勝手に書き換えたりできますけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, it's true the operators could rewrite the prices whenever they want...",
+   "status": "done"
   },
   {
    "id": "0002:m02999",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、そんなの、あり得ません！[n]ただでさえゲーム内のお金を[n]減らそうとしてる人達なのですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But there's no way! They're the people trying to reduce the in-game money in the first place, you know?",
+   "status": "done"
   },
   {
    "id": "0002:m03000",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　何で減らすの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Why would they reduce it?",
+   "status": "done"
   },
   {
    "id": "0002:m03001",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "インフレになると、後から始める人が[n]不利になってしまうので、[n]ゲーム内のお金は調整するのが一般的なんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Inflation puts people who start later at a disadvantage, so operators normally keep the in-game money in check.",
+   "status": "done"
   },
   {
    "id": "0002:m03002",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そう、そこだ！[n]このゲームは、テストの段階で[n]お金が増えすぎてバランスが崩壊してしまった。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Exactly, that's it! In testing, this game ended up with too much money and the balance fell apart.",
+   "status": "done"
   },
   {
    "id": "0002:m03003",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そこでユーザーからお金を徴収するために[n]物価を高くして、その差額を消してしまおう、[n]という考えなのでは？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So to collect money back from the players, they raised prices to make the extra disappear. Isn't that the idea?",
+   "status": "done"
   },
   {
    "id": "0002:m03004",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "キー君にしては珍しく的を射た考えね。[n]でも、そこまでするものなのかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's unusually on target for you, Key-kun. But would they really go that far?",
+   "status": "done"
   },
   {
    "id": "0002:m03005",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……あの、杉崎先輩の推測が当たっているかは[n]別として、確かにシステムまでいじれるのは[n]運営さんだけではあるんですよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Um, whether Sugisaki-senpai's guess is right or not, the operators are the only ones who can mess with the system.",
+   "status": "done"
   },
   {
    "id": "0002:m03006",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "じゃ、決まりってことか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So that settles it?",
+   "status": "done"
   },
   {
    "id": "0002:m03007",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、もし犯人が運営さんだったとしても、[n]それが全体の方針だとしたら打つ手がないです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But even if the operators are behind it, if that's company policy, there's nothing we can do.",
+   "status": "done"
   },
   {
    "id": "0002:m03008",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "つまり、俺達は[n]現状を受け入れるしかないってわけか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So we've got no choice but to accept things as they are, huh...",
+   "status": "done"
   },
   {
    "id": "0002:m03009",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんで俺を撮るんですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why are you taking pictures of me!?",
+   "status": "done"
   },
   {
    "id": "0002:m03010",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そういう需要に応えるためです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "To meet that kind of demand!",
+   "status": "done"
   },
   {
    "id": "0002:m03011",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんで真冬ちゃんが返事をするのかなぁ！？[n]その需要って超限定されてるよね？[n]真冬ちゃんだけが見たいだけだよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why are YOU the one answering, Mafuyu-chan!? That demand is super niche! It's just you who wants to see it, right?",
+   "status": "done"
   },
   {
    "id": "0002:m03012",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そんなことはありません！[n]中目黒先輩だって需要があるんです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not true! Nakameguro-senpai is in demand too!",
+   "status": "done"
   },
   {
    "id": "0002:m03013",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "中目黒は関係ないよ！[n]運営に中目黒はいないんだからさ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nakameguro has nothing to do with this! He's not one of the operators!",
+   "status": "done"
   },
   {
    "id": "0002:m03014",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でも、そういう趣味の人間が[n]運営にいる可能性はゼロじゃないわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Still, the odds that someone with those tastes works for the operators aren't zero.",
+   "status": "done"
   },
   {
    "id": "0002:m03015",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "その需要をピンポイントで突けば、[n]優勝できるかもしれないわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If we target that demand with pinpoint precision, we might just win.",
+   "status": "done"
   },
   {
    "id": "0002:m03016",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "限りなくゼロに近い可能性を[n]検討しないでください！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't seriously consider odds that are basically zero!!",
+   "status": "done"
   },
   {
    "id": "0002:m03017",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なに、このシャッター音？[n]会長っ！？　なんでもう撮っているんですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's that shutter sound? President!? Why are you already taking pictures!?",
+   "status": "done"
   },
   {
    "id": "0002:m03018",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ほら、写真は自然体が一番っていうから？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, they say natural photos are the best?",
+   "status": "done"
   },
   {
    "id": "0002:m03019",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "このコンテストに応募できるのは[n]リアルの写真じゃなくて、ゲーム内の[n]スクリーンショットって話なんですけど！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The contest only takes in-game screenshots, not real-life photos!",
+   "status": "done"
   },
   {
    "id": "0002:m03020",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "別に素の杉崎でいいんじゃない？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Isn't the plain old Sugisaki fine?",
+   "status": "done"
   },
   {
    "id": "0002:m03021",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うんうん、よく撮れてる！[n]杉崎、もっとポーズをとるのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, yes, that's a good shot! Sugisaki, strike more poses!",
+   "status": "done"
   },
   {
    "id": "0002:m03022",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……えーと、それじゃ、[n]こんなポーズはどうでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Um, okay then, how about a pose like this?",
+   "status": "done"
   },
   {
    "id": "0002:m03023",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いい感じよ！[n]次はもうちょっとスタイリッシュに！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's nice! Next, be a little more stylish!",
+   "status": "done"
   },
   {
    "id": "0002:m03024",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（あ……でも……[n]　これはこれでなかなか気持ちいいかも……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Ah... but... this actually feels kind of nice...)",
+   "status": "done"
   },
   {
    "id": "0002:m03025",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うんうん！[n]次はちょっと制服とか脱いで見よっか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, yes! Next, try taking off your uniform a little!",
+   "status": "done"
   },
   {
    "id": "0002:m03026",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はいっ！　こんな感じでどうでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, ma'am! How's this?",
+   "status": "done"
   },
   {
    "id": "0002:m03027",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "これ、絶対に優勝できないわ！[n]まったく、これっぽっちも美しくないもん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This could never win! It's not beautiful at all, not even one tiny bit!",
+   "status": "done"
   },
   {
    "id": "0002:m03028",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そりゃ、そうですよ……。[n]うっかり乗っちゃいましたけど、[n]俺、もうお嫁に行けません……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course not... I got carried away, but now no one will ever marry me...",
+   "status": "done"
   },
   {
    "id": "0002:m03029",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ていうか、そもそも現実の写真じゃ[n]応募すら出来ないんだって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And anyway, I'm telling you, real photos can't even be entered.",
+   "status": "done"
   },
   {
    "id": "0002:m03030",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うーん、どうしよう？[n]他に何かいい手がないかな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm, what should we do? Isn't there some other good idea?",
+   "status": "done"
   },
   {
    "id": "0002:m03031",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "男じゃ優勝できませんよ。[n]これはどう見ても、女性キャラの[n]スクリーンショットを望んでるんですって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A guy could never win. Any way you look at it, they want screenshots of female characters!",
+   "status": "done"
   },
   {
    "id": "0002:m03032",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあ確かに、美しい男の写真を募集、[n]とは考えにくいか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, yeah, it's hard to picture a contest looking for photos of beautiful men.",
+   "status": "done"
   },
   {
    "id": "0002:m03033",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬はありえると思うけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu thinks it could happen...",
+   "status": "done"
   },
   {
    "id": "0002:m03034",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そう思うのは真冬ちゃんだけだから！[n]万人に受けるものでないと[n]優勝できないからね！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Only you think that, Mafuyu-chan! It has to appeal to everyone or it can't win!",
+   "status": "done"
   },
   {
    "id": "0002:m03035",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ともかく、応募するってことでいいのかしら？[n]アカちゃんはどう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, are we going to enter, then? What do you think, Aka-chan?",
+   "status": "done"
   },
   {
    "id": "0002:m03036",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "んー、ゲーム内のキャラだったら[n]撮られてもいいかな。[n]賞金は欲しいもんね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, if it's our game characters, I don't mind being photographed. I do want the prize money.",
+   "status": "done"
   },
   {
    "id": "0002:m03037",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はい、じゃあ決まりです！[n]さあさあ、そこに皆並んでください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, then it's decided! Come on, everyone, line up over there.",
+   "status": "done"
   },
   {
    "id": "0002:m03038",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "待って、キー君。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, Key-kun.",
+   "status": "done"
   },
   {
    "id": "0002:m03039",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え？　何かご不満が？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Is something wrong?",
+   "status": "done"
   },
   {
    "id": "0002:m03040",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "本気で優勝を狙うのなら、ロケ地にも[n]気を配るべきじゃないかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If we're seriously aiming to win, shouldn't we pay attention to the location too?",
+   "status": "done"
   },
   {
    "id": "0002:m03041",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "極端な例だけど、同じポーズでも[n]ゴミの山の前と綺麗な景色の前では[n]全く印象が変わってくるでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "An extreme example, but the same pose looks totally different by a garbage heap or by a lovely view, right?",
+   "status": "done"
   },
   {
    "id": "0002:m03042",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうだよね！[n]杉崎、私の美貌が映える場所で撮るのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! Sugisaki, shoot me somewhere that shows off my beauty!",
+   "status": "done"
   },
   {
    "id": "0002:m03043",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でしたら、真冬が景色のいい場所に[n]ご案内しますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In that case, Mafuyu will show you to a place with a nice view.",
+   "status": "done"
   },
   {
    "id": "0002:m03044",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "す……素晴らしいっ！！[n]これも、これも、これも……目映いばかりの[n]美しさを閉じ込めた傑作だ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ma... Magnificent!! This one, and this one, and this one... masterpieces that capture dazzling beauty!!",
+   "status": "done"
   },
   {
    "id": "0002:m03045",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "け、鍵は大げさなんだよ。[n]そんなに大騒ぎするほどの写真じゃないだろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "K-Ken, you're overdoing it. They're not photos worth making that big a fuss over.",
+   "status": "done"
   },
   {
    "id": "0002:m03046",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "何を謙遜してるんだ、深夏！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why are you being so modest, Minatsu!?",
+   "status": "done"
   },
   {
    "id": "0002:m03047",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "おお……このカットは！[n]まさに女神が俺に向かって[n]微笑んでくれているっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohhh... this shot! It's a goddess smiling right at me!!",
+   "status": "done"
   },
   {
    "id": "0002:m03048",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふっふーん、私がモデルなんだから[n]当然の結果よね。[n]あ、杉崎もそれなりに頑張ってくれたかな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmhmm, I'm the model, so it's only natural. Oh, and I guess Sugisaki did a pretty good job too.",
+   "status": "done"
   },
   {
    "id": "0002:m03049",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "しかし、まいったな。[n]どれで応募すればいいのか、これは迷う！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But man, this is a dilemma. Which one should I enter? I can't decide!",
+   "status": "done"
   },
   {
    "id": "0002:m03050",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "全部しちゃえばいいんじゃない？[n]１枚しか応募できないの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why not just enter them all? You can only enter one?",
+   "status": "done"
   },
   {
    "id": "0002:m03051",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "確か１枚限定だったと……[n]ちょっと確認しますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm pretty sure it was one only... Let me check.",
+   "status": "done"
   },
   {
    "id": "0002:m03052",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ、あああああああああっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, aaaaaaaaaah!?",
+   "status": "done"
   },
   {
    "id": "0002:m03053",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "どうしたの、キー君。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's wrong, Key-kun?",
+   "status": "done"
   },
   {
    "id": "0002:m03054",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……すみません。[n]俺、とてつもなく重要なことを[n]見落としてました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Sorry. I missed something incredibly important.",
+   "status": "done"
   },
   {
    "id": "0002:m03055",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "まさか、実は男性限定でしたとか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't tell me it's actually men only!?",
+   "status": "done"
   },
   {
    "id": "0002:m03056",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなんじゃないからね！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's nothing like that, okay!?",
+   "status": "done"
   },
   {
    "id": "0002:m03057",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "で、なんなんだよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So what is it?",
+   "status": "done"
   },
   {
    "id": "0002:m03058",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "このコンテスト、審査の結果発表と[n]賞金の支払いが……半年後になってる。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "For this contest, the results and the prize money... come out six months from now.",
+   "status": "done"
   },
   {
    "id": "0002:m03059",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "半年後！？[n]そんなの、優勝出来たとしても[n]意味がないじゃない！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Six months!? Then even if we win, it's pointless!!",
+   "status": "done"
   },
   {
    "id": "0002:m03060",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうですよね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, exactly...",
+   "status": "done"
   },
   {
    "id": "0002:m03061",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんだぁ、結局、全部[n]無駄になっちまったのかよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What the heck, so it was all a waste in the end?",
+   "status": "done"
   },
   {
    "id": "0002:m03062",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "む、無駄って言い切るほどじゃないよ。[n]一応、応募しておけば、半年後に[n]もしかしたらってことがあるかもしれないから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-It's not a total waste, Big Sis. If we enter anyway, maybe something good will happen in six months.",
+   "status": "done"
   },
   {
    "id": "0002:m03063",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "でも、半年後までずっと貧乏なんて……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But staying poor for six whole months...",
+   "status": "done"
   },
   {
    "id": "0002:m03064",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そう何度も抜かれてたまるかー！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like I'd let them score past me that many times!",
+   "status": "done"
   },
   {
    "id": "0002:m03065",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "崎の字と頑張り屋さんなところが[n]キー君との共通点かしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Having \"saki\" in your names and being a hard worker--is that what you and Key-kun have in common?",
+   "status": "done"
   },
   {
    "id": "0002:m03066",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "第３ＧＫでも代表入りしちゃうあたり、[n]かなりの実力者ってことだしな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "He made the national team even as the third-string goalie, so he's got some serious skills.",
+   "status": "done"
   },
   {
    "id": "0002:m03067",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "近年の活躍を見れば、[n]ワカシマヅを抜いてワカバヤシくんに[n]迫ってるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Looking at his recent games, he's passed Wakashimazu and is closing in on Wakabayashi-kun.",
+   "status": "done"
   },
   {
    "id": "0002:m03068",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬的には、ヒューガくんからの[n]鬼畜攻めを受け止めるモリサキくんに[n]きゅんきゅんします！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Personally, Mafuyu's heart goes doki-doki for Morisaki-kun taking all of Hyuga-kun's brutal, savage shots!",
+   "status": "done"
   },
   {
    "id": "0002:m03069",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……皆、モリサキくん大好きだな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Everyone sure loves Morisaki-kun.",
+   "status": "done"
   },
   {
    "id": "0002:m03070",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はっ！！[n]まさか、皆はヘタレ好きだったのか？[n]どうりで俺になびかない訳だ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wha!! Could it be that you all like wimps? No wonder none of you fall for me!!",
+   "status": "done"
   },
   {
    "id": "0002:m03071",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら？[n]キー君も十分にヘタレだと思うけど？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh? I'd say you're plenty wimpy yourself, Key-kun.",
+   "status": "done"
   },
   {
    "id": "0002:m03072",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "[0D80][0D80]ぐっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "--Urk!!",
+   "status": "done"
   },
   {
    "id": "0002:m03073",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "モリサキくんはちゃんとヘタレを[n]卒業出来たけど……鍵じゃなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Morisaki-kun managed to graduate from being a wimp... but with Ken, well...",
+   "status": "done"
   },
   {
    "id": "0002:m03074",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "お、お、俺だってヘタレは卒業する！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I-I'll graduate from being a wimp too!",
+   "status": "done"
   },
   {
    "id": "0002:m03075",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あらあら、やっぱり今はヘタレだって[n]自分でも気にしていたのね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, so you do admit you're a wimp right now?",
+   "status": "done"
   },
   {
    "id": "0002:m03076",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ぐっ、くそぅっ！[n]こうなったらヘタレを極めて[n]３大ヘタレ主人公の座を奪ってやる！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ngh, dammit! Fine, I'll become the ultimate wimp and steal a spot among the Big Three Wimpy Protagonists!",
+   "status": "done"
   },
   {
    "id": "0002:m03077",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そんな強気なことを言うようじゃ、[n]３大ヘタレ主人公の座なんてまだまだ遠いわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If you're talking that tough, you're still a long way from the Big Three Wimpy Protagonists.",
+   "status": "done"
   },
   {
    "id": "0002:m03078",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うぁーーーーーーーーーーーん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Waaaaaaaaaaaaaaah!",
+   "status": "done"
   },
   {
    "id": "0002:m03079",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ていうか、３大ヘタレ主人公って何？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, who are the Big Three Wimpy Protagonists?",
+   "status": "done"
   },
   {
    "id": "0002:m03080",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "こうなったら……最後の手段ですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If it's come to this... it's time for our last resort.",
+   "status": "done"
   },
   {
    "id": "0002:m03081",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "最後の手段って……[n]真冬ちゃん、奥の手があるのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Our last resort...? Mafuyu-chan, you've got an ace up your sleeve?",
+   "status": "done"
   },
   {
    "id": "0002:m03082",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい、この手段はあまり[n]使いたくなかったのですが、[n]こうなっては仕方ありません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes. Mafuyu didn't really want to use it, but now there's no other choice.",
+   "status": "done"
   },
   {
    "id": "0002:m03083",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いかなる技でも、それが仕様なら使って勝つ。[n]そんな真冬がためらうほどの手段か？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You'll use any move to win as long as it's within the rules. And even you hesitate over this one, Mafuyu?",
+   "status": "done"
   },
   {
    "id": "0002:m03084",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちょ、ちょっと？[n]何か危ない方法じゃないよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-Hey, wait! It's not something dangerous, is it?",
+   "status": "done"
   },
   {
    "id": "0002:m03085",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "危ないかもしれません。[n]これはもう、一か八かの賭けに近いですから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It might be dangerous. It's pretty much an all-or-nothing gamble.",
+   "status": "done"
   },
   {
    "id": "0002:m03086",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そ、それは……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-And that is...?",
+   "status": "done"
   },
   {
    "id": "0002:m03087",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……株です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Stocks.",
+   "status": "done"
   },
   {
    "id": "0002:m03088",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "かぶ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Stock?",
+   "status": "done"
   },
   {
    "id": "0002:m03089",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "会長さん、ここで[n]味噌汁や漬け物にすると美味しいなんて[n]ボケはいりませんからね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "President, please don't do a bit about how stock makes a great soup base, okay?",
+   "status": "done"
   },
   {
    "id": "0002:m03090",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "い、言わないもん、そんなこと！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I wasn't going to say that!!",
+   "status": "done"
   },
   {
    "id": "0002:m03091",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ということは、食べ物じゃなくて[n]株取引の株ってことか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So not the soup kind. You mean stocks, like the stock market.",
+   "status": "done"
   },
   {
    "id": "0002:m03092",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "う、うん。[n]実はつい先日、このゲームに[n]株システムが実装されたんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Y-Yeah. Actually, just the other day, they added a stock system to this game.",
+   "status": "done"
   },
   {
    "id": "0002:m03093",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "折角の剣と魔法の世界だってのに[n]株をやるのか？[n]なんだかなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We're in a world of swords and magic, and we're trading stocks? I dunno about that.",
+   "status": "done"
   },
   {
    "id": "0002:m03094",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、資金を稼ぐひとつの手段としては[n]有効だって意見もあるんだよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But some people say it's a good way to earn money.",
+   "status": "done"
   },
   {
    "id": "0002:m03095",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なるほどね。[n]その株システムで儲けようってわけか。[n]確かに……賭けだな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see. So we make money off this stock system. That really is a gamble...",
+   "status": "done"
   },
   {
    "id": "0002:m03096",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい、株って生き物ですから。[n]市場を上手く見極めないと[n]逆に破産なんてことになりかねません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes. Stocks are like living things. If you don't read the market right, you could end up going bankrupt.",
+   "status": "done"
   },
   {
    "id": "0002:m03097",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "大丈夫よ！[n]だって、私達には知弦がいるじゃない。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We'll be fine! After all, we've got Chizuru!",
+   "status": "done"
   },
   {
    "id": "0002:m03098",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そうだ！　そうだよ！[n]知弦さんに任せておけば、どんな[n]マネーゲームだろうが楽勝だろ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! Yeah! Leave it to Chizuru-san, and any money game will be a cakewalk!",
+   "status": "done"
   },
   {
    "id": "0002:m03099",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、任せて。[n]現状でも、思った以上の儲けが出ているもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, leave it to me. I'm already making more profit than I expected.",
+   "status": "done"
   },
   {
    "id": "0002:m03100",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……え？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh?",
+   "status": "done"
   },
   {
    "id": "0002:m03101",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ねえ、真冬ちゃん。[n]いま言っていた株システムって[n]これのことでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Say, Mafuyu-chan. The stock system you were just talking about is this, isn't it?",
+   "status": "done"
   },
   {
    "id": "0002:m03102",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そ、そうですけど……[n]あれ？　あれれ？[n]紅葉先輩、もう始めていたのですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That's right, but... Huh? Huh huh? Akaba-senpai, you already started!?",
+   "status": "done"
   },
   {
    "id": "0002:m03103",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ。[n]このゲームを始めた時に気が付いて[n]今までやっていたのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes. I noticed it when I started this game, and I've been trading ever since.",
+   "status": "done"
   },
   {
    "id": "0002:m03104",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うおおおおおお！？[n]なんですか、この資産額！？[n]見たこともない桁にいってますよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoooooa!? What is this net worth!? It's got more digits than I've ever seen!?",
+   "status": "done"
   },
   {
    "id": "0002:m03105",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "す、すっげー！[n]ゲームスタートからの短時間でこんなに？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-Amazing! This much in the short time since we started playing?",
+   "status": "done"
   },
   {
    "id": "0002:m03106",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さすがは知弦ね！[n]こんなこともあろうかと[n]お金を準備しててくれたんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's Chizuru for you! She saved up money just in case something like this happened!",
+   "status": "done"
   },
   {
    "id": "0002:m03107",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だったら、ここまで[n]貧乏脱出のためにやってきたことは[n]一体、何だったんですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then what was all that stuff we did to escape poverty for!?",
+   "status": "done"
   },
   {
    "id": "0002:m03108",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん。[n]世の中、そんなに甘くないのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan. The world isn't that kind.",
+   "status": "done"
   },
   {
    "id": "0002:m03109",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ええええ！？[n]なんでよ、こんなに貯め込んで[n]どうする気だったのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat!? Why not? What were you planning to do, hoarding all this?",
+   "status": "done"
   },
   {
    "id": "0002:m03110",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "これは非常時のために貯蓄している資金なの。[n]だから、皆にも秘密にしていたのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This is money I'm saving for an emergency. That's why I kept it a secret from everyone.",
+   "status": "done"
   },
   {
    "id": "0002:m03111",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "今がその非常時だよ！！[n]ここで使わなくてどうするの～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This IS an emergency!! If we don't use it now, when will we~!",
+   "status": "done"
   },
   {
    "id": "0002:m03112",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はあ、仕方ないわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sigh. I suppose it can't be helped.",
+   "status": "done"
   },
   {
    "id": "0002:m03113",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やったぁ！[n]これで貧乏脱出だよ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yaaay! Now we're out of poverty!!",
+   "status": "done"
   },
   {
    "id": "0002:m03114",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……いや、ちょっと待て。[n]もしかして、このインフレって[n]知弦さんが原因だったりするんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...No, hang on. Could this inflation actually be Chizuru-san's fault?",
+   "status": "done"
   },
   {
    "id": "0002:m03115",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私が？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mine?",
+   "status": "done"
   },
   {
    "id": "0002:m03116",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "知弦さんが短期間でここまで稼いだせいで[n]このゲームの経済が崩壊したとか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like, Chizuru-san, you earned so much so fast that you crashed the game's economy.",
+   "status": "done"
   },
   {
    "id": "0002:m03117",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、それはないぞ。[n]知弦さんがいくら稼いで貯め込んでも、[n]ゲーム内で流通してるお金の量は同じはずだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, that can't be it. However much Chizuru-san earns and hoards, the amount of money in the game should stay the same.",
+   "status": "done"
   },
   {
    "id": "0002:m03118",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、そうよ。[n]私はあくまでお金を周りから集めているだけで[n]増やしてるわけじゃないもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, exactly. I'm only collecting money from the people around me, not creating more.",
+   "status": "done"
   },
   {
    "id": "0002:m03119",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……い、いえ、恐らく増やしちゃってます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...N-No, you're probably creating more.",
+   "status": "done"
   },
   {
    "id": "0002:m03120",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "は？　なんでそんなことに？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? How would that happen?",
+   "status": "done"
   },
   {
    "id": "0002:m03121",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの、先ほども言ったように、このシステムは[n]実装されたばかりで、だから[n]参加しているプレイヤーも少ないんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, like Mafuyu said before, this system was only just added, so very few players are using it.",
+   "status": "done"
   },
   {
    "id": "0002:m03122",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それはおかしいわね。[n]私がこれだけのお金を稼げる規模はあるはずよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's strange. The market should be big enough for me to earn this much, shouldn't it?",
+   "status": "done"
   },
   {
    "id": "0002:m03123",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "多分、運営さんが自ら株に参加することで[n]市場が大きく作られているんだと思います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu thinks the operators are trading stocks themselves to make the market bigger.",
+   "status": "done"
   },
   {
    "id": "0002:m03124",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "今、紅葉先輩が相手にしているのは[n]運営さんのＮＰＣで[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right now, the one you're trading against, Akaba-senpai, is the operators' NPC--",
+   "status": "done"
   },
   {
    "id": "0002:m03125",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えぬぴーしー？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "En-pee-see?",
+   "status": "done"
   },
   {
    "id": "0002:m03126",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、えっとですね。[n]プレイヤーが操作しない人物をＮＰＣ[0D80][0D80][n]ノンプレイヤーキャラクターって言うんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, um, well... A character no player controls is called an NPC, a \"non-player character.\"",
+   "status": "done"
   },
   {
    "id": "0002:m03127",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……うーん？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hmmm?",
+   "status": "done"
   },
   {
    "id": "0002:m03128",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "この場合なら、ゲームを作っている偉い人達が[n]操作しているキャラって考えればいいですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In this case, think of it as a character controlled by the important people who make the game.",
+   "status": "done"
   },
   {
    "id": "0002:m03129",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……うん、なんとなく分かった。[n]それで？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Okay, I sort of get it. And?",
+   "status": "done"
   },
   {
    "id": "0002:m03130",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "つまり、紅葉先輩が相手にしているのは[n]運営さんそのものなんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So the one Akaba-senpai is trading against is the operators themselves.",
+   "status": "done"
   },
   {
    "id": "0002:m03131",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "相手が運営さんだから、[n]お金が無制限に引き出せているんだと[n]思うのです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Since it's the operators, Mafuyu thinks the money she's drawing out has no limit.",
+   "status": "done"
   },
   {
    "id": "0002:m03132",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんな、運営だってそこまで間抜けじゃな[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, even the operators can't be that dumb--",
+   "status": "done"
   },
   {
    "id": "0002:m03133",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、そうか……。[n]知弦さんのデイトレードの手腕が[n]運営の想定を遥かに超えてたんだろうな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, I get it... Chizuru-san's day-trading skills were way beyond anything the operators expected.",
+   "status": "done"
   },
   {
    "id": "0002:m03134",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい……。[n]調整を施す前に、あっという間に[n]吸い取られたんじゃないかと。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes... Mafuyu thinks she drained them dry in no time, before they could make any adjustments.",
+   "status": "done"
   },
   {
    "id": "0002:m03135",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ん？[n]でもさ、知弦さんが儲けたお金は[n]全部、使わないで貯めてあるんだろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm? But Chizuru-san's saving all the money she made without spending it, right?",
+   "status": "done"
   },
   {
    "id": "0002:m03136",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だったら、お金は外に出てないから[n]インフレにはならないんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then the money isn't getting out, so there shouldn't be any inflation, right?",
+   "status": "done"
   },
   {
    "id": "0002:m03137",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "いえ、恐らく出回ってるわ。[n]私以外のプレイヤーは、貯め込まないで[n]使っちゃってるでしょうし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, it's probably circulating. The players other than me are surely spending it instead of saving it.",
+   "status": "done"
   },
   {
    "id": "0002:m03138",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……私以外のプレイヤーって？[n]それは、つまりどういうことです？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...The players other than you? What exactly does that mean?",
+   "status": "done"
   },
   {
    "id": "0002:m03139",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "周りのプレイヤーに株についてのアドバイスを[n]お願いされて、色々と教えてあげたの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The players around me asked me for stock tips, so I taught them all sorts of things.",
+   "status": "done"
   },
   {
    "id": "0002:m03140",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "んじゃ、他のプレイヤーも[n]ボロ儲けしてるってことかよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So the other players are raking it in too!?",
+   "status": "done"
   },
   {
    "id": "0002:m03141",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ああ……。[n]だから、こんなインフレが[n]起こっていたんですね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh... So that's why there's been all this inflation...",
+   "status": "done"
   },
   {
    "id": "0002:m03142",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ねえねえ、なんで周りも儲けさせちゃうの？[n]知弦だけ大儲けすればいいのに。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hey, why let everyone else make money too? You could just get rich all by yourself, Chizuru.",
+   "status": "done"
   },
   {
    "id": "0002:m03143",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、アカちゃんが正しいわ。[n]彼らのことも、いずれは[n]カモにするつもりだったのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, you're right, Aka-chan. I was planning to fleece them too, eventually.",
+   "status": "done"
   },
   {
    "id": "0002:m03144",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "どんなものだって、肥やして太らせてから[n]収穫したほうが美味しいでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anything tastes better if you fatten it up before the harvest, don't you think?",
+   "status": "done"
   },
   {
    "id": "0002:m03145",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ、貴女は悪魔か！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-Are you the devil!?",
+   "status": "done"
   },
   {
    "id": "0002:m03146",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "えーっと、結局、知弦さんが[n]ゲーム内の経済を壊しちゃったってことは[n]分かったけどさ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ummm, okay, so in the end, I get that Chizuru-san broke the game's economy.",
+   "status": "done"
   },
   {
    "id": "0002:m03147",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "で、どうするんだ？[n]知弦さんが儲けた金をあたし達が使ったって[n]ますますインフレが進むだけじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So now what? If we spend the money Chizuru-san made, won't that just make the inflation even worse?",
+   "status": "done"
   },
   {
    "id": "0002:m03148",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "さすがにここまで来ちゃうと[n]ゲームにならないし、運営さんが[n]何か手を打ってくると思うよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Once it's gotten this bad, the game doesn't work anymore, so the operators will probably do something...",
+   "status": "done"
   },
   {
    "id": "0002:m03149",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（その後、真冬ちゃんの言ったとおり[n]　運営側から、巻き戻しと呼ばれる処理が[n]　行われることが発表された）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Afterward, just as Mafuyu-chan said, the operators announced they'd be doing something called a rollback.)",
+   "status": "done"
   },
   {
    "id": "0002:m03150",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（巻き戻しは、今のデータに不具合があるので[n]　過去の状態まで戻すことで[0D80][0D80]）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(A rollback is when there's a problem with the current data, so they restore it to an earlier state--)",
+   "status": "done"
   },
   {
    "id": "0002:m03151",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（つまり、知弦さん達が株で儲けたお金は[n]　無かったことになったわけだ）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(In other words, the money Chizuru-san and the others made on stocks never happened.)",
+   "status": "done"
   },
   {
    "id": "0002:m03152",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（もちろん、株システムも停止された。[n]　再開される日が来るかは[n]　怪しいところだな……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Of course, the stock system was shut down too. Whether it'll ever come back is anyone's guess...)",
+   "status": "done"
   },
   {
    "id": "0002:m03153",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なんでなかったことになっちゃうのよ！[n]あんなに儲けてたのに！[n]大金持ちだったのに！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why does it all have to be erased!? We made so much money! We were super rich!",
+   "status": "done"
   },
   {
    "id": "0002:m03154",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "気持ちは分かりますけど[n]巻き戻しはＭＭＯではよくあることですから。[n]諦めが肝心ですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I know how you feel, but rollbacks happen all the time in MMOs. You just have to let it go.",
+   "status": "done"
   },
   {
    "id": "0002:m03155",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……あら、また売れたみたいだわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh my, looks like another one sold.",
+   "status": "done"
   },
   {
    "id": "0002:m03156",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え？　知弦さん、何をしてるんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Chizuru-san, what are you doing?",
+   "status": "done"
   },
   {
    "id": "0002:m03157",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "折角だから、[n]以前、買い溜めていたアイテムを[n]露店売りしていたの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Since I had the chance, I've been selling items I stocked up on earlier at a street stall.",
+   "status": "done"
   },
   {
    "id": "0002:m03158",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "へぇ、こんな値段でも[n]売れるものは売れるんですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, so stuff still sells even at prices like these.",
+   "status": "done"
   },
   {
    "id": "0002:m03159",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "この分だともっと値段を上げても大丈夫そうね。[n]こんな感じかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "At this rate, I could raise the price even more. How about this?",
+   "status": "done"
   },
   {
    "id": "0002:m03160",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うわ！？[n]そんなに値段を上げちゃうんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa!? You're raising it that much?",
+   "status": "done"
   },
   {
    "id": "0002:m03161",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "うふふ……ディスプレイの向こうに、[n]欲しいのに買えずに苦しむ人がいると思うと[n]ゾクゾクするわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ufufu... Imagining someone on the other side of the screen, suffering because they want it but can't buy it, gives me chills.",
+   "status": "done"
   },
   {
    "id": "0002:m03162",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "物の売買にもＳＭはあるんですね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So there's S&M in buying and selling too...",
+   "status": "done"
   },
   {
    "id": "0002:m03163",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "で、知弦さんはどんなものを売ってるんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So what are you selling, Chizuru-san?",
+   "status": "done"
   },
   {
    "id": "0002:m03164",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ロデオマシンよ。[n]以前は人気がなかったのに、ここにきて[n]急に需要が出てきたようね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Rodeo machines. Nobody wanted them before, but suddenly there's demand.",
+   "status": "done"
   },
   {
    "id": "0002:m03165",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんな、自宅にあったら[n]不用品ナンバーワンみたいな物が……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Those things that'd be the number one junk item if you had one at home...?",
+   "status": "done"
   },
   {
    "id": "0002:m03166",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ふむふむ、なるほど。[n]真冬、このロデオマシンが[n]売れる理由が分かりました！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, hmm, I see. Mafuyu has figured out why these rodeo machines are selling!",
+   "status": "done"
   },
   {
    "id": "0002:m03167",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それは是非、聞きたいわね。[n]理由を知れば今後の在庫も検討しやすくなるわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'd love to hear it. Knowing why will make it easier to plan my future stock.",
+   "status": "done"
   },
   {
    "id": "0002:m03168",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ええっと、まず説明しておきますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, let Mafuyu explain something first.",
+   "status": "done"
   },
   {
    "id": "0002:m03169",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "このゲームには、ストーリーミッションと[n]呼ばれるものがありまして[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "This game has things called Story Missions--",
+   "status": "done"
   },
   {
    "id": "0002:m03170",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ストーリーミッションを受けてクリアすると[n]シナリオが進んでいくようになっているんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "When you accept and clear a Story Mission, the story moves forward.",
+   "status": "done"
   },
   {
    "id": "0002:m03171",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ちなみに、クエストと呼ばれるものは[n]ストーリー進行には関係ないので[n]何回やっても問題ないんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "By the way, the things called quests have nothing to do with the story, so you can do them as many times as you like.",
+   "status": "done"
   },
   {
    "id": "0002:m03172",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、俗に言うお使いクエストってやつか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, the so-called errand quests.",
+   "status": "done"
   },
   {
    "id": "0002:m03173",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい、そうです。[n]それでですね[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, exactly. And so--",
+   "status": "done"
   },
   {
    "id": "0002:m03174",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そのストーリーミッションの中に、[n]ロデオマシンがないと[n]クリア出来なくなるものがあるらしいのです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Apparently one of those Story Missions can't be cleared without a rodeo machine!",
+   "status": "done"
   },
   {
    "id": "0002:m03175",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ストーリーミッションの中に[n]ロデオマシンがないと[n]クリア出来なくなるものがあるらしいのです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Apparently one of the Story Missions can't be cleared without a rodeo machine!",
+   "status": "done"
   },
   {
    "id": "0002:m03176",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ロデオマシン必須って[n]どんなストーリーミッションなの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of Story Mission requires a rodeo machine!?",
+   "status": "done"
   },
   {
    "id": "0002:m03177",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、この状況で売れるとしたら[n]理由はそのくらいしかありません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But if they're selling in this situation, that's the only reason Mafuyu can think of.",
+   "status": "done"
   },
   {
    "id": "0002:m03178",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "だから、こんな値段なのに買っていくのね。[n]まだまだたくさんあるのだけど、[n]これ全部いけそうだわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So that's why they're buying even at this price. I still have plenty left, and it looks like they'll all sell.",
+   "status": "done"
   },
   {
    "id": "0002:m03179",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うわっ！？[n]なんでこんなに大量にロデオマシンを[n]持っているんですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa!? Why do you have so many rodeo machines!?",
+   "status": "done"
   },
   {
    "id": "0002:m03180",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ほら、以前は人気がなかったじゃない？[n]その時が底値だと思ったから、[n]買えるだけ買っておいたのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, nobody wanted them before, remember? I thought the price had bottomed out, so I bought as many as I could.",
+   "status": "done"
   },
   {
    "id": "0002:m03181",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "こういうものは株と同じよ、キー君。[n]資産運用の基本ね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Things like this are just like stocks, Key-kun. The basics of managing assets.",
+   "status": "done"
   },
   {
    "id": "0002:m03182",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "確かに、どの露店を見ても[n]ロデオマシンを売っているのは[n]知弦さんだけだな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's true, out of all the stalls, Chizuru-san's the only one selling rodeo machines.",
+   "status": "done"
   },
   {
    "id": "0002:m03183",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……これ、本当に買い占めているんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hasn't she actually cornered the market on these?",
+   "status": "done"
   },
   {
    "id": "0002:m03184",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "買い占めしてるとどうなるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What happens when you corner the market?",
+   "status": "done"
   },
   {
    "id": "0002:m03185",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "他から買えないので、値段を[n]いくらでも吊り上げることができます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nobody can buy them anywhere else, so you can jack up the price as high as you want.",
+   "status": "done"
   },
   {
    "id": "0002:m03186",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……知弦、倍で出品してみて。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Chizuru, try listing them at double.",
+   "status": "done"
   },
   {
    "id": "0002:m03187",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、いいわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, all right.",
+   "status": "done"
   },
   {
    "id": "0002:m03188",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "って、知弦さん！？[n]値段、１０倍になってますよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, Chizuru-san!? The price is ten times higher!",
+   "status": "done"
   },
   {
    "id": "0002:m03189",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……あら、間違えてしまったみたい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh my, it seems I made a mistake.",
+   "status": "done"
   },
   {
    "id": "0002:m03190",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あるある、桁数が多くなるとどうしてもなぁ。[n]まあ、安くしたわけじゃないから問題ないだろ？[n]それにしてもこの値段じゃ[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Happens all the time with lots of digits. Well, you didn't make it cheaper, so no harm done. Still, at this price--",
+   "status": "done"
   },
   {
    "id": "0002:m03191",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……売れた。[n]ねぇ、１０倍でも売れちゃったよっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...It sold. Hey, it sold even at ten times the price!",
+   "status": "done"
   },
   {
    "id": "0002:m03192",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はあああああ！？[n]ま、マジですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaaaaat!? S-Seriously!?",
+   "status": "done"
   },
   {
    "id": "0002:m03193",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "レア装備よりも高いのに……あっさりと……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's pricier than rare gear... and it just sold, like nothing...",
+   "status": "done"
   },
   {
    "id": "0002:m03194",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "これが買い占め効果か。[n]そりゃ、皆必死になるわけだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So this is the power of cornering the market. No wonder everyone's so desperate.",
+   "status": "done"
   },
   {
    "id": "0002:m03195",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "知弦、すぐに全部のロデオマシンを[n]１０倍の値段で出品するのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru, list every single rodeo machine at ten times the price, right now!",
+   "status": "done"
   },
   {
    "id": "0002:m03196",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "こんなことをしたら、また誰かから[n]恨まれてしまうかしら？[n]ふふふ♪[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If I do this, I wonder if someone will hold a grudge against me again? Ufufu~",
+   "status": "done"
   },
   {
    "id": "0002:m03197",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "と、言いながら笑顔で出品しないでください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't say that while you list them with a smile!",
+   "status": "done"
   },
   {
    "id": "0002:m03198",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "キー君も出品を手伝ってくれない？[n]複数人で販売して、相場を作りましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Key-kun, won't you help me list them too? Let's have several of us selling and set the market price.",
+   "status": "done"
   },
   {
    "id": "0002:m03199",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "よーし、皆で[n]ロデオマシンを売りまくるのよ～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "All riiight, everyone, let's sell rodeo machines like crazy~!",
+   "status": "done"
   },
   {
    "id": "0002:m03200",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……本当に全部売れちゃいましたね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...They really did all sell.",
+   "status": "done"
   },
   {
    "id": "0002:m03201",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "物がポンポン売れていくって[n]気持ちいいもんなんだなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Seeing stuff sell one after another sure feels good.",
+   "status": "done"
   },
   {
    "id": "0002:m03202",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あわわ……。[n]真冬、こんなにお金がある状態は初めてです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Awawa... It's Mafuyu's first time ever having this much money!",
+   "status": "done"
   },
   {
    "id": "0002:m03203",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さすが知弦ね！[n]これで貧乏脱出よ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's Chizuru for you! Now we're out of poverty!",
+   "status": "done"
   },
   {
    "id": "0002:m03204",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "現実でも、これぐらい[n]簡単にお金が儲かればいいのだけどね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If only making money were this easy in real life too.",
+   "status": "done"
   },
   {
    "id": "0002:m03205",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ともかく、これでしばらくの間は、[n]資金不足に悩むこともなくなりましたね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, now we won't have to worry about running short of money for a while.",
+   "status": "done"
   },
   {
    "id": "0002:m03206",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それにしても、ロデオマシン必須の[n]ストーリーミッションって[n]どんな話なのかしら……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Still, I wonder what kind of story a Story Mission that needs a rodeo machine has...",
+   "status": "done"
   },
   {
    "id": "0002:m03207",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ですよね、気になりますよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right? It makes you curious, doesn't it?",
+   "status": "done"
   },
   {
    "id": "0002:m03208",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そんなに気になるのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're that curious?",
+   "status": "done"
   },
   {
    "id": "0002:m03209",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "普通なら気になるだろ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anybody normal would be curious!",
+   "status": "done"
   },
   {
    "id": "0002:m03210",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "今は分からなくても、いずれ、私達も[n]そのストーリーミッションを[n]やることになるんでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even if we don't know now, we'll have to do that Story Mission ourselves eventually, won't we?",
+   "status": "done"
   },
   {
    "id": "0002:m03211",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい、だからロデオマシンは[n]大事にとっておいてくださいね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, so please take good care of a rodeo machine.",
+   "status": "done"
   },
   {
    "id": "0002:m03212",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、それはもちろん……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, of course...",
+   "status": "done"
   },
   {
    "id": "0002:m03213",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……あら？[n]まさか……どうして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh? It can't be... Why...?",
+   "status": "done"
   },
   {
    "id": "0002:m03214",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "知弦？　どうしたの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru? What's wrong?",
+   "status": "done"
   },
   {
    "id": "0002:m03215",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……ロデオマシンがないわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...The rodeo machine is gone.",
+   "status": "done"
   },
   {
    "id": "0002:m03216",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そ、そうだ！[n]あたし達、ロデオマシンは[n]全部売っちゃったじゃん！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That's right! We sold every last rodeo machine!!",
+   "status": "done"
   },
   {
    "id": "0002:m03217",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah...",
+   "status": "done"
   },
   {
    "id": "0002:m03218",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "い、いえ、そうならないように[n]ひとつ残していたはずなのに、[n]なくなっているの。どうして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-No, I'm sure I kept one so that wouldn't happen, but it's gone. Why...?",
+   "status": "done"
   },
   {
    "id": "0002:m03219",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……え？　あれ？[n]もしかして、あれって売っちゃ駄目だった？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh? What? Wait, was I not supposed to sell that one?",
+   "status": "done"
   },
   {
    "id": "0002:m03220",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やっぱり会長かぁぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I knew it was you, President!",
+   "status": "done"
   },
   {
    "id": "0002:m03221",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だ、だって！　ひとつだけ残ってたら、[n]出し忘れたのかなって思うじゃない！[n]ちゃんと売っちゃ駄目って書いておくべきよ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But! If there's just one left, you'd think somebody forgot to list it! You should've written \"Do not sell\" on it!!",
+   "status": "done"
   },
   {
    "id": "0002:m03222",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "人のせいにしてます……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "She's blaming someone else...",
+   "status": "done"
   },
   {
    "id": "0002:m03223",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ま、まあ、落ち着こうぜ。[n]ひとつぐらいなら買戻しできるだろ[0D80][0D80]って。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, let's all calm down. We can surely buy back just one-- Whoa.",
+   "status": "done"
   },
   {
    "id": "0002:m03224",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なんでロデオマシンが[n]１００倍の値段になっているのよ～！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why are rodeo machines a hundred times the price now~!?",
+   "status": "done"
   },
   {
    "id": "0002:m03225",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……ちょっと過激に煽りすぎたかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Did I hype them up a little too much?",
+   "status": "done"
   },
   {
    "id": "0002:m03226",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おい、鍵、どうするんだよ！？[n]このままじゃ、ストーリーを[n]進めることが出来なくなっちまうぞ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, Ken, what do we do!? At this rate, we won't be able to move the story forward!?",
+   "status": "done"
   },
   {
    "id": "0002:m03227",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうよ！[n]ロデオマシンをどう使うお話なのよ～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! What's a rodeo machine even for in this story~!",
+   "status": "done"
   },
   {
    "id": "0002:m03228",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺に言われてもですね！？[n]むしろこっちだって[n]聞きたいくらいなんですけど！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't ask me! If anything, I'd like to ask that myself!!",
+   "status": "done"
   },
   {
    "id": "0002:m03229",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "お、落ち着きましょう。[n]今ならまだ買い戻せるはず[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "L-Let's calm down. We should still be able to buy one back now--",
+   "status": "done"
   },
   {
    "id": "0002:m03230",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、これを買ってしまったら[n]貧乏に逆戻りですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But if we buy one, we'll be right back to being poor, you know?",
+   "status": "done"
   },
   {
    "id": "0002:m03231",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、言ってるそばから[n]また値段が上がっていく～！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, the price is going up again even as we speak~!?",
+   "status": "done"
   },
   {
    "id": "0002:m03232",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もう、買い占めなんて駄目なのよーーーーーっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Cornering the market is baaaaaaaad!",
+   "status": "done"
   },
   {
    "id": "0002:m03233",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（その後、俺達はロデオマシンを買い戻すことが[n]　出来ず、ふてくされた会長はゲームを[n]　やめてしまった）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(After that, we couldn't buy back a rodeo machine, and the President sulked and quit the game.)",
+   "status": "done"
   },
   {
    "id": "0002:m03234",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（それにしても、ロデオマシンは[n]　どうストーリーに関わるんだろうか？[n]　真相を知る機会は、もう無いだろうな……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Still, how does a rodeo machine tie into the story? I'll probably never get the chance to find out...)",
+   "status": "done"
   },
   {
    "id": "0002:m03235",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "人生とは冒険よ！[n]常に、私より強いやつに会いに行くのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Life is an adventure! You must always go out and find someone stronger than you!",
+   "status": "done"
   },
   {
    "id": "0002:m03236",
    "kind": "msg",
    "speaker": "(none)",
    "jp": "会長がいつものように小さな胸を張って[n]なにかの本の受け売りを偉そうに語っていた。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "As always, the President puffed out her little chest and grandly recited something she'd read in a book.",
+   "status": "done"
   },
   {
    "id": "0002:m03237",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だから、いま全滅したって泣かないんだからぁ！[n]うううううう～！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So I'm not going to cry just because we got wiped out! Uuuuuuu~!!",
+   "status": "done"
   },
   {
    "id": "0002:m03238",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやいや、思いっきり悔し涙を[n]流しちゃってるじゃないですか。[n]名言でも誤魔化せてませんよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, no, you're crying tears of frustration right now. A famous quote won't cover that up.",
+   "status": "done"
   },
   {
    "id": "0002:m03239",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さ、最後に勝てばいいんだもん！[n]何回全滅しても、最後に立っている者が[n]勝ちなんだからぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-We just have to win in the end! However many times we get wiped out, whoever's standing at the end wins!",
+   "status": "done"
   },
   {
    "id": "0002:m03240",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "うーん、さすがに[n]レベルが低いのに無理しすぎましたね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, we really pushed it too hard with our levels this low.",
+   "status": "done"
   },
   {
    "id": "0002:m03241",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺がもうちょっと強ければ、[n]皆を守り通せたのに……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If only I'd been a little stronger, I could have protected everyone...",
+   "status": "done"
   },
   {
    "id": "0002:m03242",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……杉崎先輩、一言だけ言わせてください。[n]カッコつけるのはいいですが、[n]いつも真っ先に死んでいたら意味がありません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Sugisaki-senpai, let Mafuyu say just one thing. Acting cool is fine, but it's pointless if you always die first.",
+   "status": "done"
   },
   {
    "id": "0002:m03243",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "う、ううっ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-Ugh...",
+   "status": "done"
   },
   {
    "id": "0002:m03244",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やーい！　杉崎、怒られてるー！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nyah nyah! Sugisaki's getting scolded!",
+   "status": "done"
   },
   {
    "id": "0002:m03245",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "会長さんもです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You too, President!",
+   "status": "done"
   },
   {
    "id": "0002:m03246",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　私？[n]何もしてないよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Me? I didn't do anything, though?",
+   "status": "done"
   },
   {
    "id": "0002:m03247",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "何もしてないのがいけないのです！[n]もうちょっと前に出てください、[n]後ろに下がりすぎです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Not doing anything is the problem! Please move up a little more. You hang back way too far.",
+   "status": "done"
   },
   {
    "id": "0002:m03248",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だ、だって、あいつらって[n]急におっきな口を開けてワーって来るのよ！？[n]食べられちゃうよぉ……ぐすん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But those things suddenly open their huge mouths and come rushing at you! They'll eat me... sniff!",
+   "status": "done"
   },
   {
    "id": "0002:m03249",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "よしよし、アカちゃん。[n]次は頑張りましょうね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There, there, Aka-chan. Let's do our best next time.",
+   "status": "done"
   },
   {
    "id": "0002:m03250",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "とはいえ、また無策で突っ込んでいったら[n]全滅しちゃうわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That said, if we charge in again without a plan, we'll just get wiped out again.",
+   "status": "done"
   },
   {
    "id": "0002:m03251",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……特訓だ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Training.",
+   "status": "done"
   },
   {
    "id": "0002:m03252",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "は？　え？　なんだって？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? What? What'd you say?",
+   "status": "done"
   },
   {
    "id": "0002:m03253",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "特訓だっ！！　特訓するぞっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Training!! We're gonna train!!",
+   "status": "done"
   },
   {
    "id": "0002:m03254",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……珍しく大人しいと思ったら[n]なんだよ、特訓って？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...You were unusually quiet, and now this? What do you mean, training?",
+   "status": "done"
   },
   {
    "id": "0002:m03255",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんだじゃねーよ。[n]こうも簡単に死んでいるようじゃダメダメだろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't \"what\" me. Dying this easily is no good at all, right?",
+   "status": "done"
   },
   {
    "id": "0002:m03256",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……でも特訓とか面倒そう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...But training sounds like a pain.",
+   "status": "done"
   },
   {
    "id": "0002:m03257",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そんなことないって、パパッとやって、[n]皆で簡単にパワーアップしようぜ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, it's nothing like that! We'll knock it out real quick and all power up the easy way!",
+   "status": "done"
   },
   {
    "id": "0002:m03258",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え、簡単にパワーアップ？　できるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, power up the easy way? We can do that?",
+   "status": "done"
   },
   {
    "id": "0002:m03259",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うわっ、会長が乗り気に……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, the President's into it...",
+   "status": "done"
   },
   {
    "id": "0002:m03260",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵もだよ。特訓はいいもんだぜ？[n]飛び散る汗、流した涙が血となり肉となるんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You too, Ken. Training's great, y'know? The sweat you shed and the tears you cry become your flesh and blood.",
+   "status": "done"
   },
   {
    "id": "0002:m03261",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でも、特訓と言われても、[n]このゲームでは[n]やりようがないんじゃないかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But even if you say training, there's no real way to do it in this game, is there?",
+   "status": "done"
   },
   {
    "id": "0002:m03262",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうですよね。[n]これ、スポーツとかじゃないんですし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right. This isn't a sport or anything.",
+   "status": "done"
   },
   {
    "id": "0002:m03263",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "要はやる気の問題だ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The point is your fighting spirit!",
+   "status": "done"
   },
   {
    "id": "0002:m03264",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やる気があっても、実際に強くなるには[n]狩りを続けてレベルアップするか、[n]装備を整えるしかないと思うぞ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even with fighting spirit, the only way to actually get stronger is to keep hunting and level up, or improve your gear.",
+   "status": "done"
   },
   {
    "id": "0002:m03265",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そんなことはありません。[n]どんなにレベルや装備がよくても、[n]プレイヤーの動きが悪ければ台無しです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not true. However good your level or gear is, it's all wasted if the player moves badly.",
+   "status": "done"
   },
   {
    "id": "0002:m03266",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね。[n]動き方のワンクリックが死を分ける時もあるわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True. Sometimes a single click decides whether you live or die.",
+   "status": "done"
   },
   {
    "id": "0002:m03267",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ええっと、つまり、[n]戦闘中の動きを勉強し直すってことですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh, so you mean we should re-study how we move in battle?",
+   "status": "done"
   },
   {
    "id": "0002:m03268",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それも大事だけどさ、[n]もっと精神的なところが、皆甘いんだって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That matters too, but everyone's way too soft on the mental side!",
+   "status": "done"
   },
   {
    "id": "0002:m03269",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "精神修行ね……。[n]皆で座禅でもするつもりかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mental training, then... Are you planning to have us all do Zen meditation?",
+   "status": "done"
   },
   {
    "id": "0002:m03270",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いや、やっぱりここは山ごもりだろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, it's gotta be holing up in the mountains, right?",
+   "status": "done"
   },
   {
    "id": "0002:m03271",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "山っ！？　なんでそんなところへ行くのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The mountains!? Why go somewhere like that!",
+   "status": "done"
   },
   {
    "id": "0002:m03272",
@@ -26532,160 +26532,160 @@
    "speaker": "椎名深夏",
    "jp": "特訓と言えば山が定番。[n]山だっ！　山へ行くぞっ！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Training means mountains. It's a classic. Mountains! We're going to the mountains!",
+   "status": "done"
   },
   {
    "id": "0002:m03273",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "仕方ない、行くか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Can't be helped. Let's go!",
+   "status": "done"
   },
   {
    "id": "0002:m03274",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ほ、本気なんですか？[n]そんな、ピクニックへ行くような[n]気軽さで大丈夫なんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-Are you serious? Is it really okay to be this casual, like we're going on a picnic?",
+   "status": "done"
   },
   {
    "id": "0002:m03275",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ああ、そっか！[n]山ならピクニックだよね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, I get it! Mountains mean a picnic!",
+   "status": "done"
   },
   {
    "id": "0002:m03276",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、会長。[n]遊びに行くんじゃないんですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, President. We're not going there to play, okay?",
+   "status": "done"
   },
   {
    "id": "0002:m03277",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ピクニックだって遊びじゃないわよ！[n]お菓子は３００円まで、という[n]規則との戦いだもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A picnic isn't playing either! It's a battle against the rule of only 300 yen for snacks.",
+   "status": "done"
   },
   {
    "id": "0002:m03278",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ちなみに、バナナはおやつに含まれないわ。[n]あれは武器だから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "By the way, bananas don't count as snacks. They're weapons.",
+   "status": "done"
   },
   {
    "id": "0002:m03279",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "武器！？[n]バナナだって食べ物だから[n]粗末にしないでくださいよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Weapons!? Bananas are food too, so don't waste them!",
+   "status": "done"
   },
   {
    "id": "0002:m03280",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "でも、バナナの皮を投げつけて、[n]敵のカートをスピンさせてたゲームを見たよ？[n]あれは武器じゃないの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But I saw a game where they throw banana peels to make the other karts spin out? Aren't those weapons?",
+   "status": "done"
   },
   {
    "id": "0002:m03281",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "今度見かけたら、ゴミ箱へちゃんと捨ててって[n]注意してやってください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Next time you see that, tell them to throw it in the trash properly.",
+   "status": "done"
   },
   {
    "id": "0002:m03282",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、でも、マイナス４０度の世界では[n]バナナで釘が打てるらしいですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, but apparently at forty below, you can hammer nails with a banana?",
+   "status": "done"
   },
   {
    "id": "0002:m03283",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どんだけ厳しい雪山へ行くつもりなの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Just how brutal a snowy mountain are we going to!?",
+   "status": "done"
   },
   {
    "id": "0002:m03284",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そこまで固まれば、[n]投げたらきっと戻ってくるな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If it freezes that hard, I bet it'd come back when you throw it.",
+   "status": "done"
   },
   {
    "id": "0002:m03285",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それはブーメランだから！[n]形は似てるけど、バナナは投げても[n]戻ってこないから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a boomerang! They're the same shape, but a banana doesn't come back when you throw it!",
+   "status": "done"
   },
   {
    "id": "0002:m03286",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もう、面倒だからバナナは禁止ね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Geez, it's too much trouble, so bananas are banned.",
+   "status": "done"
   },
   {
    "id": "0002:m03287",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だからピクニックじゃないんですって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like I said, it's not a picnic!",
+   "status": "done"
   },
   {
    "id": "0002:m03288",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあ、現場に着くまではピクニックでも[n]いいんじゃないか？[n]ふっふっふ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, can't it be a picnic until we get there? Heh heh heh...",
+   "status": "done"
   },
   {
    "id": "0002:m03289",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（うわ、イヤな予感がする……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Uh-oh, I've got a bad feeling about this...)",
+   "status": "done"
   },
   {
    "id": "0002:m03290",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "山というと、この辺でいいでしょうか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Speaking of mountains, will around here do?",
+   "status": "done"
   },
   {
    "id": "0002:m03291",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ、バッチリだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, it's perfect!",
+   "status": "done"
   },
   {
    "id": "0002:m03292",
