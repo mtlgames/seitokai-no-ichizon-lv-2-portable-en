@@ -18125,80 +18125,80 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "コスプレじゃないよっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's not cosplay!",
+   "status": "done"
   },
   {
    "id": "0002:m02233",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "で、指南書とやらには何て書いてあるんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So, what's this manual thing say?",
+   "status": "done"
   },
   {
    "id": "0002:m02234",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え～と……[n]「ビーストテイマーにとって、動物を[n]　使役することは結果であって目的ではない」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um... \"For a Beast Tamer, commanding animals is the result, not the goal.\"",
+   "status": "done"
   },
   {
    "id": "0002:m02235",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "「まずは、食べ物を与え一緒に生活するなど、[n]　愛情を注ぎ心を通わせることが重要である」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"First, it is important to pour your love into them and connect heart to heart, by feeding them and living with them.\"",
+   "status": "done"
   },
   {
    "id": "0002:m02236",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "「制限時間内に、そこにいる動物と信頼関係を[n]　築くことができれば、晴れて[n]　真のビーストテイマーとなれる」……だって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you can build trust with the animals there within the time limit, you will at last become a true Beast Tamer\"... it says.",
+   "status": "done"
   },
   {
    "id": "0002:m02237",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そこにいる動物って……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The animals there...",
+   "status": "done"
   },
   {
    "id": "0002:m02238",
    "kind": "msg",
    "speaker": "みんな",
    "jp": "えーーーーーーっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaaaaaaat?!",
+   "status": "done"
   },
   {
    "id": "0002:m02239",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "い、いつの間にか……俺達が[n]動物になってる！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-Since when... did we turn into animals?!",
+   "status": "done"
   },
   {
    "id": "0002:m02240",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "何なんだよ、これ……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What the heck is this...!",
+   "status": "done"
   },
   {
    "id": "0002:m02241",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "どうやら……同じパーティのメンバーも、[n]クエストに強制参加させられるようですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It looks like... members of the same party get dragged into the quest too.",
+   "status": "done"
   },
   {
    "id": "0002:m02242",
@@ -18206,120 +18206,120 @@
    "speaker": "桜野くりむ",
    "jp": "分かった！[n]つまり、皆を飼い慣らせってことなのね！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "I get it! So I'm supposed to tame everybody!",
+   "status": "done"
   },
   {
    "id": "0002:m02243",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そういうことです！[n]お願いします、俺を調教してください！[n]犬と呼んでください！　さあ早く！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! Please, train me! Call me your dog! Come on, quickly!",
+   "status": "done"
   },
   {
    "id": "0002:m02244",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いや、さすがにそれはドン引きだから。[n]それにしても……皆、結構似合うわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, that's just way too creepy. Still... it suits all of you pretty well.",
+   "status": "done"
   },
   {
    "id": "0002:m02245",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そ、そうかな？[n]まあ、凝ったカチューシャみたいだし、[n]案外可愛いかもな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "R-Really? Well, it's like a fancy headband, so maybe it's kinda cute.",
+   "status": "done"
   },
   {
    "id": "0002:m02246",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "だよねぇ。[n]ふわふわして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right? All fluffy...",
+   "status": "done"
   },
   {
    "id": "0002:m02247",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "本当だ。[n]真冬ちゃん、なでなで～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's true. Mafuyu-chan, pat pat~!",
+   "status": "done"
   },
   {
    "id": "0002:m02248",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ……あの、早くクエストを[n]終わらせましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah... U-Um, let's finish the quest quickly.",
+   "status": "done"
   },
   {
    "id": "0002:m02249",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね、でも……信頼関係を築けと言われても[n]一体どうやって[n]それを示せばいいのかしらね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, but... even if they tell us to build trust, how exactly are we supposed to show it?",
+   "status": "done"
   },
   {
    "id": "0002:m02250",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そもそも信頼関係なら、[n]もうあるんじゃないのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't we already trust each other, though?",
+   "status": "done"
   },
   {
    "id": "0002:m02251",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ええ、そうね。杉崎は別にして。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, we do. Except for Sugisaki.",
+   "status": "done"
   },
   {
    "id": "0002:m02252",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "分かってますよ。[n]俺と会長の新しい関係はこれからです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I know. My new relationship with the President starts now.",
+   "status": "done"
   },
   {
    "id": "0002:m02253",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、その格好で言われると、[n]いつも以上に禍々しいものを感じるわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-Hearing that from you dressed like that feels even more sinister than usual.",
+   "status": "done"
   },
   {
    "id": "0002:m02254",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "まさか。俺はただの従順な犬ですよ？[n]さあ早く犬って呼んでください。[n]犬なら犬らしく裸になれって命令してください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Not at all. I'm just an obedient dog. Come on, call me a dog. Order me to strip like a dog should!",
+   "status": "done"
   },
   {
    "id": "0002:m02255",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "裸になってもいいけど、[n]その前に今すぐ私の視界から消えて。[n]できれば二度と戻ってこないといいなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You can strip, but first, get out of my sight right now. Ideally, never come back.",
+   "status": "done"
   },
   {
    "id": "0002:m02256",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "残念ながらそれは無理ですね。[n]犬として、そもそも主従関係がなくなって[n]しまうような命令は聞けません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sadly, I can't do that. As a dog, I can't obey an order that would end our master-servant relationship.",
+   "status": "done"
   },
   {
    "id": "0002:m02257",
@@ -18327,88 +18327,88 @@
    "speaker": "桜野くりむ",
    "jp": "いいわ……ならば私は、どんな命令にも[n]従わせる究極のビーストテイマーに……そう！[n]百獣の王に、私はなる！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Fine... Then I'll become the ultimate Beast Tamer, who makes anyone obey any order... Yes! I'm gonna be King of the Beasts!",
+   "status": "done"
   },
   {
    "id": "0002:m02258",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "イエス、ユア・マジェスティ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, Your Majesty!",
+   "status": "done"
   },
   {
    "id": "0002:m02259",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "感謝するわ、杉崎。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I thank you, Sugisaki.",
+   "status": "done"
   },
   {
    "id": "0002:m02260",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "行くのか、会長さん。[n]修羅の道を……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So you're going, Prez. Down the path of carnage...!",
+   "status": "done"
   },
   {
    "id": "0002:m02261",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それが、わが運命ならば……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If that is my destiny...!",
+   "status": "done"
   },
   {
    "id": "0002:m02262",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "桜野くりむが命じる[0D80][0D80]私に平伏すのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Kurimu Sakurano commands you--bow down before me!",
+   "status": "done"
   },
   {
    "id": "0002:m02263",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はい、アカちゃん。そこまで。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, Aka-chan. That's enough.",
+   "status": "done"
   },
   {
    "id": "0002:m02264",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "何ぃっ！？[n]いいところだったのに！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat?! It was just getting good!",
+   "status": "done"
   },
   {
    "id": "0002:m02265",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "百獣の王になるのは止めませんけど、[n]その前にクエストを終わらせないと[n]見習いから無職に逆戻りですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu won't stop you from becoming King of the Beasts, but if you don't finish the quest first, you'll go from apprentice back to Jobless.",
+   "status": "done"
   },
   {
    "id": "0002:m02266",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "う……それはイヤだなぁ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh... I don't want that...",
+   "status": "done"
   },
   {
    "id": "0002:m02267",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "でも、具体的に何をすればいいの？[n]できるだけ簡単にクリアしたいんだけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But what exactly do I have to do? I want to clear it as easily as possible.",
+   "status": "done"
   },
   {
    "id": "0002:m02268",
@@ -18416,608 +18416,608 @@
    "speaker": "杉崎鍵",
    "jp": "（簡単にクリアする方法か……）[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "(An easy way to clear it, huh...)",
+   "status": "done"
   },
   {
    "id": "0002:m02269",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "フラグを立てればいいんですよ！[n]それが最も簡単です！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You just have to raise the flags! That's the easiest way!",
+   "status": "done"
   },
   {
    "id": "0002:m02270",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふらぐ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Flags?",
+   "status": "done"
   },
   {
    "id": "0002:m02271",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ゲームにおける、条件成立のことですよ。[n]エロゲ的に言うと、フラグを立てさえすれば[n]俺と会長の明るい未来は約束されたも同然！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In games, it means meeting the conditions. In eroge terms, once the flag's raised, a bright future for me and the President is a sure thing!",
+   "status": "done"
   },
   {
    "id": "0002:m02272",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "エロゲ的に言うと、フラグを立てさえすれば[n]俺と会長の明るい未来は約束されたも同然！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In eroge terms, once you raise the flag, a bright future for me and the President is as good as promised!",
+   "status": "done"
   },
   {
    "id": "0002:m02273",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そんなフラグ、バッキバキに折ってやるから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll snap that flag clean in half!",
+   "status": "done"
   },
   {
    "id": "0002:m02274",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "またまた……照れなくてもいいですよ。[n]早速俺と一緒に家族計画を立てましょう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on now... no need to be shy. Let's start planning our family right away!",
+   "status": "done"
   },
   {
    "id": "0002:m02275",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "立てないってば！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I said we're not!",
+   "status": "done"
   },
   {
    "id": "0002:m02276",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "フラグっていうと、[n]俺、この戦争が終わったら[n]結婚するんだ……とか言うんでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Speaking of flags, it's like saying \"When this war is over, I'm getting married,\" right?",
+   "status": "done"
   },
   {
    "id": "0002:m02277",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、それは死亡フラグです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san, that's a death flag.",
+   "status": "done"
   },
   {
    "id": "0002:m02278",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "生死が懸かった格闘シーンで、[n]マッチョな大男が相手を舐めてかかる！[n]そんな細い腕で俺を倒すつもりかぁ～とか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In a life-or-death fight, a big macho guy underestimates his opponent! Like, \"You think you can beat me with those skinny arms?\"",
+   "status": "done"
   },
   {
    "id": "0002:m02279",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それも死亡フラグだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a death flag too!",
+   "status": "done"
   },
   {
    "id": "0002:m02280",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "殺人事件が起きた孤島で、[n]どう見てもモブキャラな人が[n]取り乱して勝手に単独行動をして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "On an island where a murder happened, someone who is obviously a background character panics and goes off alone...",
+   "status": "done"
   },
   {
    "id": "0002:m02281",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "死亡フラグの話はもういいって！[n]ていうか、今回は信頼関係を築くんでしょう！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Enough with the death flags! Besides, we're supposed to be building trust this time, right?!",
+   "status": "done"
   },
   {
    "id": "0002:m02282",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……そうなんだけど、[n]そもそもフラグってどうやって立てるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...That's true, but how do you raise a flag in the first place?",
+   "status": "done"
   },
   {
    "id": "0002:m02283",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうですねえ……じゃあ、[n]可愛いポーズをとってみてください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's see... then, try striking a cute pose.",
+   "status": "done"
   },
   {
    "id": "0002:m02284",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "0002:m02285",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そういう時は、感情表現コマンドですね。[n]【喜ぶ】って入力してみてください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "For that, you use an emote command. Try typing [Happy].",
+   "status": "done"
   },
   {
    "id": "0002:m02286",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "【喜ぶ】ね。こう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "[Happy], huh. Like this?",
+   "status": "done"
   },
   {
    "id": "0002:m02287",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "萌えーーーーーーーっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Moeeeeeeeee!!",
+   "status": "done"
   },
   {
    "id": "0002:m02288",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "危ない危ない。[n]フラグは内部で立てるものなのに、[n]うっかり声に出すところだった……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Close call. Flags get raised internally, and I almost said it out loud...",
+   "status": "done"
   },
   {
    "id": "0002:m02289",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いや、フツーに叫んでたぞ、今。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, you totally just screamed it.",
+   "status": "done"
   },
   {
    "id": "0002:m02290",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あ……この音って、フラグが立った音？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh... Is that sound the flag being raised?",
+   "status": "done"
   },
   {
    "id": "0002:m02291",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "信じられないですけど、[n]本当に立ったみたいですね……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's hard to believe, but it really looks like it was raised...!",
+   "status": "done"
   },
   {
    "id": "0002:m02292",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあこの調子で、知弦にも。[n]【喜ぶ】……どう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then let's keep it up with Chizuru too. [Happy]... How's that?",
+   "status": "done"
   },
   {
    "id": "0002:m02293",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "フラグが立ったわ！[n]アカちゃん、お返しにこうしてあげる。[n]【スリスリ】！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A flag's been raised! Aka-chan, here's something in return. [Snuggle]!",
+   "status": "done"
   },
   {
    "id": "0002:m02294",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えーっ！　何それ！？[n]そんなコマンドもあるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat! What's that?! There's a command like that?",
+   "status": "done"
   },
   {
    "id": "0002:m02295",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ほらほら～！[n]【スリスリ】【スリスリ】【スリスリ】！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Here, here~! [Snuggle] [Snuggle] [Snuggle]!",
+   "status": "done"
   },
   {
    "id": "0002:m02296",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "知弦、分かったから離れて！[n]そんなにくっつかれると、何もできないよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru, I get it, so let go! I can't do anything with you clinging to me like that!",
+   "status": "done"
   },
   {
    "id": "0002:m02297",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うおおおおおおおおおおっ！[n]知弦さん×会長！[n]俺、別のフラグが立ちそうです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uoooooooooooh! Chizuru-san x the President! I think I'm about to raise a whole different flag!",
+   "status": "done"
   },
   {
    "id": "0002:m02298",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やーめーてーっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Stooop iiit!",
+   "status": "done"
   },
   {
    "id": "0002:m02299",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "会長さん、そろそろ真面目にやった方が[n]いいんじゃねーか？[n]下手すると時間切れになっちまうぞ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Prez, shouldn't you start taking this seriously? If you're not careful, time's gonna run out, y'know?",
+   "status": "done"
   },
   {
    "id": "0002:m02300",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "その通りです！[n]早くクエストを進めないと……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! We have to move the quest along quickly...",
+   "status": "done"
   },
   {
    "id": "0002:m02301",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、そんなこと言ったって、[n]知弦が……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But even if you say that, Chizuru is...!",
+   "status": "done"
   },
   {
    "id": "0002:m02302",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あ……！　あれれ？[n]衣装が元に戻っちゃった！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah...! Huh? My outfit changed back?!",
+   "status": "done"
   },
   {
    "id": "0002:m02303",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……本当だ。[n]俺達も動物じゃなくて普通の姿に[n]戻ってますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...You're right. We're back to normal too, not animals anymore.",
+   "status": "done"
   },
   {
    "id": "0002:m02304",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ああ……クエストが失敗してしまった[n]じゃないですかぁ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh... the quest failed, didn't it...",
+   "status": "done"
   },
   {
    "id": "0002:m02305",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えっ？　失敗！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Failed?!",
+   "status": "done"
   },
   {
    "id": "0002:m02306",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "てことは、会長。[n]また無職に逆戻りですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Which means, President, you're back to Jobless again.",
+   "status": "done"
   },
   {
    "id": "0002:m02307",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もうっ！　知弦のせいなんだからね！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Geez! This is all Chizuru's fault!!",
+   "status": "done"
   },
   {
    "id": "0002:m02308",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら、最初に楽してクリアしたいなんて[n]甘えたことを言っていたのはアカちゃんよ？[n]私は、社会の厳しさを教えてあげたの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, you're the one who started out whining that you wanted an easy clear, Aka-chan. I was teaching you how harsh society is.",
+   "status": "done"
   },
   {
    "id": "0002:m02309",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、そんなぁ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-No waaay...",
+   "status": "done"
   },
   {
    "id": "0002:m02310",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ち、知弦さん……さっきのは[n]わざとだったのか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ch-Chizuru-san... So that was on purpose just now...",
+   "status": "done"
   },
   {
    "id": "0002:m02311",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ん？　なんかメッセージが表示されてるな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm? There's some kind of message up.",
+   "status": "done"
   },
   {
    "id": "0002:m02312",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なになに？　ビーストテイマーたる者、[n]動物に遊ばれるとは問題外。[n]ただし、努力だけは認めよう……だってさ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's it say? \"A Beast Tamer who gets toyed with by animals is out of the question. However, we recognize your effort\"... it says.",
+   "status": "done"
   },
   {
    "id": "0002:m02313",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "おわっ！？　宝箱が出現した？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa?! A treasure chest appeared?",
+   "status": "done"
   },
   {
    "id": "0002:m02314",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "中身は何かしら。[n]開けてみるわね……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder what's inside. I'll open it, shall I...?",
+   "status": "done"
   },
   {
    "id": "0002:m02315",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "何これ……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's this...?",
+   "status": "done"
   },
   {
    "id": "0002:m02316",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "これは、「反転のキューブ」ですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This is the \"Reversal Cube.\"",
+   "status": "done"
   },
   {
    "id": "0002:m02317",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "就活クエストには失敗してしまいましたけど、[n]一応努力が認められて、[n]おまけでアイテムが貰えたみたいです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You failed the job-hunting quest, but it looks like your effort was recognized, and you got a bonus item.",
+   "status": "done"
   },
   {
    "id": "0002:m02318",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "簡単にいくわけないですよ。[n]いいですか、動物との信頼関係を築くのは[n]大変なんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's not going to be that easy. Listen, building trust with animals is hard work.",
+   "status": "done"
   },
   {
    "id": "0002:m02319",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあ、どうすればいいのよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then what am I supposed to do...?",
+   "status": "done"
   },
   {
    "id": "0002:m02320",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "たとえば、こんな話があります。[n]優秀な調教師は、動物と寝食を共にしながら[n]長い時間をかけて信頼関係を築いていくんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "For example, here's a story. Great animal trainers eat and sleep alongside their animals, building trust over a long time.",
+   "status": "done"
   },
   {
    "id": "0002:m02321",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "確かに、そういう話はよく耳にするわね。[n]しかも感動的な話として紹介されることが[n]多いような気がするわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's true, you hear stories like that a lot. And they always seem to be presented as heartwarming.",
+   "status": "done"
   },
   {
    "id": "0002:m02322",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そう言えば、[n]真冬もテレビで見たことがあります。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now that you mention it, Mafuyu has seen that on TV too.",
+   "status": "done"
   },
   {
    "id": "0002:m02323",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "でしょう？　だから会長も、[n]俺と寝食を共にすればいいんですよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right? So, President, you just have to eat and sleep alongside me!",
+   "status": "done"
   },
   {
    "id": "0002:m02324",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　えーっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Whaaat?!",
+   "status": "done"
   },
   {
    "id": "0002:m02325",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "何日間か俺と一緒に暮らせば、[n]それで信頼関係を築くことが出来たって[n]認められますよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If you live with me for a few days, they'll accept that you've built trust!",
+   "status": "done"
   },
   {
    "id": "0002:m02326",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ、そうだ……俺だけじゃなくて、[n]全員と信頼関係を築く必要がありますから、[n]ひとつ屋根の下、皆で一緒に暮らしましょう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, right... You need to build trust with everyone, not just me, so let's all live together under one roof!",
+   "status": "done"
   },
   {
    "id": "0002:m02327",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやあ、ゲームの中とはいえ、[n]念願のハーレムが完成するなんて感無量だなあ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Man, even if it's just in a game, my long-awaited harem is finally complete! I'm so moved!",
+   "status": "done"
   },
   {
    "id": "0002:m02328",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おいおい。[n]ハーレムとか、いつの間にお前が[n]話の中心になってんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa whoa. Harem? Since when did you become the center of this?",
+   "status": "done"
   },
   {
    "id": "0002:m02329",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "皆でご飯を食べて、一緒に風呂に入り、[n]そして同じ布団で寝る……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eating together, bathing together, and then sleeping in the same futon...",
+   "status": "done"
   },
   {
    "id": "0002:m02330",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "想像しただけで……興奮で心拍数が[n]軽く１０倍になりそうだぜ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Just imagining it... my heart rate's gonna shoot up tenfold from the excitement!",
+   "status": "done"
   },
   {
    "id": "0002:m02331",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そのまま帰らぬ人になってもいいわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Feel free to never come back from it.",
+   "status": "done"
   },
   {
    "id": "0002:m02332",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやいや何をおっしゃいますか。[n]この杉崎鍵、ハーレム目前で死んでしまったら[n]末代までの恥ですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No no, what are you saying? If I, Ken Sugisaki, died right before my harem, it'd shame my family for generations.",
+   "status": "done"
   },
   {
    "id": "0002:m02333",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お前の存在自体が、[n]もう既に一族の恥なんじゃねーのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Isn't your very existence already a shame on your family?",
+   "status": "done"
   },
   {
    "id": "0002:m02334",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "とにかく！[n]ハーレムなんてあり得ないから！[n]絶対にイヤだからね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway! A harem is out of the question! I absolutely refuse!",
+   "status": "done"
   },
   {
    "id": "0002:m02335",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ゲームの中だからいいじゃないですか。[n]予行演習だと思えばいいんですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's in a game, so what's the harm? Just think of it as a rehearsal.",
+   "status": "done"
   },
   {
    "id": "0002:m02336",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "何の予行演習なのよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A rehearsal for what?!",
+   "status": "done"
   },
   {
    "id": "0002:m02337",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "来るべき現実に備えるための予行演習ですよ。[n]ほら……ゲームの中で慣れておけば、[n]いざという時、照れ屋の会長も安心でしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A rehearsal for the reality that's coming. See... if you get used to it in the game, my shy President won't panic when the time comes, right?",
+   "status": "done"
   },
   {
    "id": "0002:m02338",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だから、照れなきゃならない出来事なんて[n]起きっこなーいっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm telling you, nothing that would make me shy is ever gonna happeeen!!",
+   "status": "done"
   },
   {
    "id": "0002:m02339",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの、そもそもクエストの話ですよね？[n]信頼関係を築くのに、長い時間をかけている[n]余裕はありませんよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, we're talking about the quest, right? We don't have time to spend ages building trust.",
+   "status": "done"
   },
   {
    "id": "0002:m02340",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "この就活クエストには、[n]制限時間がありますし……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This job-hunting quest has a time limit, after all...",
+   "status": "done"
   },
   {
    "id": "0002:m02341",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え？　真冬ちゃん、[n]俺と一緒に暮らしたくないの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Mafuyu-chan, you don't want to live with me?",
+   "status": "done"
   },
   {
    "id": "0002:m02342",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あのう……思いっきり意外そうに言われるのが、[n]もの凄く腑に落ちないんですけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um... Mafuyu really doesn't get why you sound so completely surprised...",
+   "status": "done"
   },
   {
    "id": "0002:m02343",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "このまま言い合っていても、[n]いたずらに時間を浪費するだけね。[n]そろそろ、本当にどうするかを決めないと。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If we keep arguing like this, we'll just waste time. We really need to decide what to do.",
+   "status": "done"
   },
   {
    "id": "0002:m02344",
