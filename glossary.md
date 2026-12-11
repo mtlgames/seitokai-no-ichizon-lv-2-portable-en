@@ -118,3 +118,8 @@ spellings when a term from that game comes up here.
   "Cream"); プチプチアイドル・マイスター = "Petit-Petit Idol Meister", 狐面の暗音 = "Fox-Mask Anne".
 - Micro-nation (b039): バカチン市国 = "Dumbatican City"; 八十禁 = "Rated 80+" (vs 18+); 王妃 = "queen", 第二王妃 =
   "second queen"; Mafuyu's いいとも gag = Ken asks "Can I get a 'You bet!'?".
+- Hekiyou Kingdom arc (b040-b044): 碧陽国 = "Hekiyou Kingdom"; 牢名主 = "cell boss"; 自宅警備員 = "home security guard";
+  中二将軍 = "chuuni general", 劫火の超銀河神将軍 = "Hellfire Super-Galactic Divine General"; エンシェント・ケン・スギサキ =
+  "Ancient Ken Sugisaki"; 聖王の鎧 = "Holy King's Armor"; くりむ神様 = "Kurimu the God"; 奴隷崎 = "Slavezaki"; Chizuru's
+  dog name キー公 = "Keychiko" (Hachiko); ☆ = "*twinkle*" (as b031). Parties: 美少女党 "Pretty Girl Party", 自由恋愛党
+  "Free Love Party", 少年バトル党 "Shonen Battle Party", 甘党 "Sweet Tooth Party", ＦＸ党 "Forex Party".
