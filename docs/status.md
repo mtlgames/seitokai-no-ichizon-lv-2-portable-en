@@ -2,9 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b193 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001-sc/0005; 23,431/24,584 lines; next b194 = sc/0006 finale from m00000).
+- **Phase:** 6. Translate: all batches merged (b001-b220, every line; `stats` shows 24,583/24,584 because
+  eboot:save.10 is a blank label, full-width spaces, left empty on purpose). Story pass set up, not yet run.
 - **Done:**
+  - Phase 6, session 23 (2026-12-12): b194-b220 merged. sc/0006 finale (the TCG decks; Magiru's reveal:
+    《企業》 = "the Corporation", 世界の中心 = "the Center of the World", 情報発信基地 = "the Information Broadcast
+    Base", 情報操作 = "spin"; the hope that turned the meteorite; Ken "just the errand boy"; the "pink" fantasy
+    decks named by their card titles from system.json; series closing line "The Private Hekiyou Academy Student
+    Council. / There, every day, boring--but supremely happy--people carry on the most fun conversations.").
+    sc/0007-0031 card events (each opens "(Th-This is... this combination is...)"; 手ぶら/手ブラ = "nothing in
+    your hands -- and nothing on, either?!"; ホモが嫌いな女子なんていません = "There's no such thing as a girl who
+    doesn't like boys' love!"; 夢魔 = "incubus"). All one page.
+    `tools/story.py` writes the story-pass files (64: sc/0000, 0001-0005 in ~400-entry parts, 0006, events-p01..03)
+    and `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"` ran (64 sheets, none
+    reviewed).
   - Phase 6, session 22 (2026-12-12): b186-b193 merged; sc/0005 finished (m01324-m02197, choices c013-c016:
     Kurimu's "treasure = time with everyone" answer and treasure hunt part two, the rules and Chizuru's insurance
     waiver, the broadcast "The Hekiyou Academy Legendary Treasure! Sorry, No Wardrobe Malfunctions Special!",
@@ -134,8 +145,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
       kept short). Test added. English CG titles need ~1,560 of the 1,562 pooled bytes: keep any title edit short.
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
-  in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b194 (sc/0006 m00000-, the finale / epilogue; then b195-b220 = sc/0007-0031 card-combination events). Guard hook blocks `check ... | tail && commit`: run check
+  in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. All batches
+  are merged (b220 was the last). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
@@ -231,8 +242,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 6):** translate in batches per `references/translation.md` (glossary from the DS game
-  `../seitokai-no-ichizon-ds-suru-seitokai-en`). Box budgets in `docs/boxes.tsv`: msg 44 letters x 3 lines a page
+- **Next (phase 6, story pass):** per `references/translation.md` §Review, no subagents in this harness: copy
+  `$SKILL/assets/story-reviewer-brief.md` to `docs/story-reviewer-brief.md` (fill in synopsis/style pointers), then
+  for each chapter from `qa_gate.py todo work/qa/story/manifest.tsv work/qa/story/verdicts --size 1` run
+  `python -X utf8 $SKILL/scripts/review_agent.py claude --out work/qa/story/reports/<ch>.md < prompt` in the
+  background (prompt = brief + docs/synopsis.md + docs/style-reference.md + the chapter file; ~80 KB each, up to 4
+  at a time). Write `work/qa/story/verdicts/<ch>.tsv` (`chapter<TAB>ok|issue<TAB>note`), Minors to
+  `docs/polish.md`, fix Critical/Important in script/ (file-edit tool), rerun `tools/story.py` + `init`, re-review
+  changed chapters (`fixed`). Phase 6 is done when `qa_gate.py check work/qa/story/manifest.tsv
+  work/qa/story/verdicts` exits 0. Then phase 7.
+- **Translation notes (phase 6, done):** glossary from the DS game
+  `../seitokai-no-ichizon-ds-suru-seitokai-en`. Box budgets in `docs/boxes.tsv`: msg 44 letters x 3 lines a page
   (insert.py wraps and pages; keep messages to one page where the meaning allows, see the backlog bug), choice 44,
   card (CG titles) 44 within the pool (0x4FA bytes for 81 titles), save 22 (never shown), utf8/sfo byte max. Font
   polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).

@@ -258,3 +258,9 @@ spellings when a term from that game comes up here.
 - sc/0005, route 5 (b175-): 恐怖の大王 = "King of Terror" (as sc/0001); ハーレムキング = "Harem King"; 空気を読め = "read
   the room" (Magiru: "A room has no words"); アンパン = "bean-paste bun"; 心頭滅却すれば火もまた涼し = "Clear your mind,
   and even fire feels cool"; 隕石 = "meteorite".
+- sc/0006 finale + card events (b194-b220): 《企業》 = "the Corporation"; 世界の中心 = "the Center of the World";
+  情報発信基地 = "the Information Broadcast Base"; 情報操作 = "spin"; 雑用 = "errand boy"; 椎名（妹）/（姉） = "Shiina
+  (younger)/(older)"; closing line 私立碧陽学園生徒会。 = "The Private Hekiyou Academy Student Council."; card events
+  open "(Th-This is... this combination is...)"; fantasy decks use the system.json card titles ("A Healing Space",
+  "A Dizzying Night", "Body Warmth", "Merry Christmas"); 夢魔 = "incubus"; 攻め/受け = "seme"/"uke"; ご主人様 =
+  "Master"; お嬢様 = "milady".
