@@ -72,31 +72,51 @@ def patch_debug(elf):
 
 def patch_strings(elf, glyph=None, utf8=None):
     """Write English EBOOT strings (docs/re/text.md). glyph: {(table, index): [words]} (no FFFF); each table's
-    strings are repacked back to back inside the table's original string area (pooled room: the save labels have
-    0x120 bytes, the card titles 0x4FA) and its pointers rewritten; entries not given keep their original words.
+    strings are repacked back to back inside the table's original string area (the save labels have 0x120 bytes,
+    the card titles 0x4FA; a string that doesn't fit spills into another table's leftover room) and its pointers
+    rewritten; entries not given keep their original words.
     utf8: {file offset: bytes} written in place, NUL-filled to the original room (extract's `max` + 1)."""
     import sctext
     elf = bytearray(elf)
     glyph = glyph or {}
     items = sctext.eboot_glyph_strings(bytes(elf))
+    tables, areas = [], {}
     for name, *_ in sctext.GLYPH_TABLES:
         tab = sorted((o, i, p, n) for nm, i, p, o, n in items if nm == name)
-        start, end = tab[0][0], max(o + 2 * n + 2 for o, _, _, n in tab)
-        if not any((name, i) in glyph for _, i, _, _ in tab):
-            continue
-        blob = bytearray()
+        areas[name] = [tab[0][0], tab[0][0], max(o + 2 * n + 2 for o, _, _, n in tab)]   # start, fill, end
+        tables.append((name, tab))
+    if not glyph:
+        return _patch_utf8(elf, utf8)
+    # Repack every table (a spill may land in another table's area). A string goes into its own table's area, else
+    # (pooled room) into the space left in an earlier table's area: card titles that outgrow their 0x4FA bytes
+    # spill into the save labels' area (save labels are never drawn: docs/re/font.md §Save labels).
+    order = list(areas)
+    old_bytes = bytes(elf)
+    for name, tab in tables:
         for o, i, p, n in tab:
             words = glyph.get((name, i))
-            raw = bytes(elf[o:o + 2 * n]) if words is None else struct.pack(f"<{len(words)}H", *words)
-            new = start + len(blob)
-            blob += raw + b"\xff\xff"
-            old = struct.unpack_from("<I", elf, p)[0]
+            raw = old_bytes[o:o + 2 * n] if words is None else struct.pack(f"<{len(words)}H", *words)
+            raw += b"\xff\xff"
+            for a in [name] + [x for x in order if x != name]:
+                st = areas[a]
+                if st[1] + len(raw) <= st[2]:
+                    break
+            else:
+                room = sum(a[2] - a[0] for a in areas.values())
+                raise ValueError(f"EBOOT {name}.{i:02d}: strings past the pooled room of {room} bytes")
+            old = struct.unpack_from("<I", old_bytes, p)[0]
             if old != o - SEG0:
                 raise ValueError(f"EBOOT {name}.{i:02d}: pointer {old:#x}, expected {o - SEG0:#x}")
-            struct.pack_into("<I", elf, p, new - SEG0)
-        if start + len(blob) > end:
-            raise ValueError(f"EBOOT {name} strings: {len(blob)} bytes, room {end - start}")
-        elf[start:end] = blob + b"\0" * (end - start - len(blob))
+            struct.pack_into("<I", elf, p, st[1] - SEG0)
+            st.append(raw)
+            st[1] += len(raw)
+    for start, fill, end, *blobs in areas.values():
+        elf[start:end] = b"".join(blobs) + b"\0" * (end - fill)
+    return _patch_utf8(elf, utf8)
+
+
+def _patch_utf8(elf, utf8):
+    import sctext
     rooms = {off: r for off, _, r in sctext.eboot_utf8_strings(bytes(elf))}
     for o, data in (utf8 or {}).items():
         room = rooms[o]

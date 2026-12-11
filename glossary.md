@@ -1,29 +1,95 @@
-# Glossary - <Game title>
+# Glossary - Seitokai no Ichizon Lv. 2 Portable
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+`tools/batches.py check` enforces the tables: when a JP term is in a line, one of its EN forms (separated by `/`) must
+be in the English (case ignored); spellings in the Avoid column fail. Terms match whole kanji/kana runs only.
+Seeded from the DS prequel's glossary (`../seitokai-no-ichizon-ds-suru-seitokai-en/glossary.md`, D9): keep its
+spellings when a term from that game comes up here.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+- Honorifics: kept, hyphenated (Kurimu-senpai, Magiru-sensei, Chizuru-san). Name order: Western (Ken Sugisaki) (D1).
+- Romanisation source: official English names (the game's art, the Sentai anime "The Student Council's
+  Discretion"), else the DS prequel patch, else Hepburn without macrons (D2).
+- Credits: English (D3).
+- Register / flavour: light JP flavour (senpai, sensei, -san, -kun, -chan stay; bento stays). Casual, quick, modern
+  English comedy; meta jokes about games, anime, light novels and the fourth wall stay meta.
+- Sound effects and laughs: romanised-English interjections ("Hehe", "Ufufu" for Chizuru's フフッ, "Ugh", "Whoa").
+- Abbreviations: full names and terms everywhere; long lines go to a second page, never abbreviated (D4, D10).
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> "...", ……/・・・ -> `...`, ――(the doubled dash) -> `--`, ！？ -> `!?`,
+  ～ (stretched vowel) -> repeat the letter or `~`. ASCII only (the pair font also has … — ’ “ ” ‘, but write ASCII).
+- Thoughts: the JP marks Ken's inner voice with （ ）. English: keep the parentheses `( ... )`.
+- Layout: write one paragraph per message; `tools/insert.py` wraps at 44 letters x 3 lines a page. Keep a message to
+  one page (132 letters) wherever the meaning allows (`tools/batches.py fit "text"`); a second page is allowed (D4)
+  but the backlog shows page 1 twice for now. `[n]` only where a break must fall (lists, poems).
+- Voices: see `docs/style-reference.md`.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 杉崎鍵 | Ken Sugisaki / Ken / Sugisaki | | the player character, vice president (2nd year); self-declared harem king | Kei |
+| 杉崎 | Sugisaki | | what Kurimu, Magiru, Lilicia call him; Mafuyu: "Sugisaki-senpai" / "Senpai" | |
+| キー君 | Key-kun | | Chizuru's pet name for Ken (鍵 = key) | |
+| 桜野くりむ | Kurimu Sakurano / Kurimu / Sakurano | | student council president (3rd year), tiny and childish, quotes "something she read in a book" | Sakuragi |
+| くりむ | Kurimu | | | |
+| アカちゃん | Aka-chan | | Chizuru's pet name for Kurimu | |
+| 紅葉知弦 | Chizuru Akaba / Chizuru / Akaba | | secretary (3rd year), cool, sadistic, teases | Momiji |
+| 知弦 | Chizuru | | Ken calls her 知弦さん "Chizuru-san" | |
+| 椎名深夏 | Minatsu Shiina / Minatsu | | vice president (2nd year, Ken's class), tomboy, shonen-manga talk | |
+| 深夏 | Minatsu | | | |
+| 椎名真冬 | Mafuyu Shiina / Mafuyu | | treasurer (1st year), Minatsu's little sister, gamer, BL fan, says "Mafuyu" for "I"; お姉ちゃん = "Big Sis" | Onee-chan |
+| 真冬 | Mafuyu | | | |
+| 椎名 | Shiina | | | |
+| 真儀瑠紗鳥 | Satori Magiru / Magiru | | the council's adviser, a teacher; blunt, lazy, bossy | |
+| 真儀瑠 | Magiru | | | |
+| 藤堂リリシア | Lilicia Todo / Lilicia | | head of the newspaper club, haughty ojou-sama | Lilycia / Lilisia |
+| リリシア | Lilicia | | | Lilycia / Lilisia |
+| エリス | Elise | | Lilicia's little sister | Eris |
+| 中目黒善樹 | Zenki Nakameguro / Zenki / Nakameguro | | Ken's classmate, a pretty boy | |
+| 中目黒 | Nakameguro | | | |
+| 善樹 | Zenki | | | |
+| 宇宙巡 | Meguru Uchu / Meguru | | idol, Ken's classmate | Uchuu |
+| 宇宙守 | Mamoru Uchu / Mamoru | | Meguru's twin | Uchuu |
+| 林檎 | Ringo | | Ken's little sister | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 碧陽学園 | Hekiyou Academy | | the school | Hekiyo |
+| 生徒会室 | student council room / council room | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 生徒会の一存 | The Student Council's Discretion / Seitokai no Ichizon | | the series title (meta jokes); "Seitokai no Ichizon" only in the PSP system dialogs' 35-byte title slots | |
+| 生徒会 | council | | "student council" / "the council" | |
+| 生徒会長 | president | | | |
+| 会長 | President / Prez | | how Ken and the others address Kurimu; Minatsu's 会長さん = "Prez" | |
+| 副会長 | vice president | | | |
+| 書記 | secretary | | | |
+| 会計 | treasurer | | | |
+| 顧問 | adviser | | | |
+| 議事録 | minutes | | the council's meeting minutes | |
+| 議題 | topic / agenda | | | |
+| ハーレム | harem | | | |
+| ハーレム王 | Harem King | | | |
+| 新聞部 | newspaper club | | | |
+| ストーリーミッション | Story Mission | | the RPG route's online game | |
+| バーストタイム | Burst Time | | | |
+| ビーストテイマー | Beast Tamer | | | |
+| ジョブレス | Jobless | | Chizuru's "class" pun on 無職 | |
+| 蕩れ | tore | | Ken's buzzword, "beyond moe" | |
+| 萌え | moe | | | |
+| ツンデレ | tsundere | | | |
+| エロゲ | eroge | | | |
+| ネトゲ | online game / MMO | | | |
+| ラノベ | light novel | | | |
+| 腐女子 | fujoshi | | | |
+| 中二病 | chuunibyou | | | |
+| ギャルゲ | dating sim / galge | | | |
+| 最終兵器 | Ultimate Weapon | | Minatsu's nickname | |
+| 鍵盤連合 | Keyboard Alliance | | Ken's old gang | |
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+- (added as batches merge)

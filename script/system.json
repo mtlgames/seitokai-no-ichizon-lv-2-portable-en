@@ -5,71 +5,71 @@
    "id": "eboot:save.00",
    "kind": "eboot",
    "jp": "【プロローグ】　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Prologue",
+   "status": "done"
   },
   {
    "id": "eboot:save.01",
    "kind": "eboot",
    "jp": "【自己紹介する生徒会】",
-   "en": "",
-   "status": "todo"
+   "en": "Council Intros",
+   "status": "done"
   },
   {
    "id": "eboot:save.02",
    "kind": "eboot",
    "jp": "【ＲＰＧする生徒会】　",
-   "en": "",
-   "status": "todo"
+   "en": "Council RPG",
+   "status": "done"
   },
   {
    "id": "eboot:save.03",
    "kind": "eboot",
    "jp": "【上を目指す生徒会】　",
-   "en": "",
-   "status": "todo"
+   "en": "Council Aims High",
+   "status": "done"
   },
   {
    "id": "eboot:save.04",
    "kind": "eboot",
    "jp": "【張り込みする生徒会】",
-   "en": "",
-   "status": "todo"
+   "en": "Council Stakeout",
+   "status": "done"
   },
   {
    "id": "eboot:save.05",
    "kind": "eboot",
    "jp": "【生徒会最後の一日】　",
-   "en": "",
-   "status": "todo"
+   "en": "Council's Last Day",
+   "status": "done"
   },
   {
    "id": "eboot:save.06",
    "kind": "eboot",
    "jp": "【エピローグ】　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Epilogue",
+   "status": "done"
   },
   {
    "id": "eboot:save.07",
    "kind": "eboot",
    "jp": "デッキ作成中　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Deck Building",
+   "status": "done"
   },
   {
    "id": "eboot:save.08",
    "kind": "eboot",
    "jp": "クリアデータ　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Clear Data",
+   "status": "done"
   },
   {
    "id": "eboot:save.09",
    "kind": "eboot",
    "jp": "妄想中　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Daydreaming",
+   "status": "done"
   },
   {
    "id": "eboot:save.10",
@@ -82,498 +82,498 @@
    "id": "eboot:save.11",
    "kind": "eboot",
    "jp": "プレイ時間",
-   "en": "",
-   "status": "todo"
+   "en": "Play Time",
+   "status": "done"
   },
   {
    "id": "eboot:save.12",
    "kind": "eboot",
    "jp": "クリア情報",
-   "en": "",
-   "status": "todo"
+   "en": "Clear Record",
+   "status": "done"
   },
   {
    "id": "eboot:card.00",
    "kind": "eboot",
    "jp": "偉そうに小さな胸を張って",
-   "en": "",
-   "status": "todo"
+   "en": "Chest Puffed Proudly",
+   "status": "done"
   },
   {
    "id": "eboot:card.01",
    "kind": "eboot",
    "jp": "８０’ｓＪＲＰＧ",
-   "en": "",
-   "status": "todo"
+   "en": "'80s JRPG",
+   "status": "done"
   },
   {
    "id": "eboot:card.02",
    "kind": "eboot",
    "jp": "セクシースタイル",
-   "en": "",
-   "status": "todo"
+   "en": "Sexy Style",
+   "status": "done"
   },
   {
    "id": "eboot:card.03",
    "kind": "eboot",
    "jp": "生徒会の猛獣使い",
-   "en": "",
-   "status": "todo"
+   "en": "Council Beast Tamer",
+   "status": "done"
   },
   {
    "id": "eboot:card.04",
    "kind": "eboot",
    "jp": "もう駄目かもしれない",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe It's Hopeless",
+   "status": "done"
   },
   {
    "id": "eboot:card.05",
    "kind": "eboot",
    "jp": "ロールプレイですから",
-   "en": "",
-   "status": "todo"
+   "en": "It's Just Role-Play",
+   "status": "done"
   },
   {
    "id": "eboot:card.06",
    "kind": "eboot",
    "jp": "おねむの時間",
-   "en": "",
-   "status": "todo"
+   "en": "Sleepy Time",
+   "status": "done"
   },
   {
    "id": "eboot:card.07",
    "kind": "eboot",
    "jp": "あなたはだんだん……",
-   "en": "",
-   "status": "todo"
+   "en": "You Are Getting...",
+   "status": "done"
   },
   {
    "id": "eboot:card.08",
    "kind": "eboot",
    "jp": "生徒会長の一言",
-   "en": "",
-   "status": "todo"
+   "en": "A Word from the President",
+   "status": "done"
   },
   {
    "id": "eboot:card.09",
    "kind": "eboot",
    "jp": "上手く伝えられないけれど",
-   "en": "",
-   "status": "todo"
+   "en": "I Can't Quite Say It",
+   "status": "done"
   },
   {
    "id": "eboot:card.10",
    "kind": "eboot",
    "jp": "メリークリスマス",
-   "en": "",
-   "status": "todo"
+   "en": "Merry Christmas",
+   "status": "done"
   },
   {
    "id": "eboot:card.11",
    "kind": "eboot",
    "jp": "最後のひと押し",
-   "en": "",
-   "status": "todo"
+   "en": "One Last Push",
+   "status": "done"
   },
   {
    "id": "eboot:card.12",
    "kind": "eboot",
    "jp": "熱に浮かされて",
-   "en": "",
-   "status": "todo"
+   "en": "Feverish",
+   "status": "done"
   },
   {
    "id": "eboot:card.13",
    "kind": "eboot",
    "jp": "あるオフィスラブ",
-   "en": "",
-   "status": "todo"
+   "en": "An Office Romance",
+   "status": "done"
   },
   {
    "id": "eboot:card.14",
    "kind": "eboot",
    "jp": "真・生徒会長降臨",
-   "en": "",
-   "status": "todo"
+   "en": "True President Descends",
+   "status": "done"
   },
   {
    "id": "eboot:card.15",
    "kind": "eboot",
    "jp": "抱きしめたいくらいに",
-   "en": "",
-   "status": "todo"
+   "en": "Huggable",
+   "status": "done"
   },
   {
    "id": "eboot:card.16",
    "kind": "eboot",
    "jp": "王様とメイド様",
-   "en": "",
-   "status": "todo"
+   "en": "The King and the Maid",
+   "status": "done"
   },
   {
    "id": "eboot:card.17",
    "kind": "eboot",
    "jp": "生徒会室でにゃんにゃん",
-   "en": "",
-   "status": "todo"
+   "en": "Nyan-Nyan in the Council Room",
+   "status": "done"
   },
   {
    "id": "eboot:card.18",
    "kind": "eboot",
    "jp": "ナデナデして？",
-   "en": "",
-   "status": "todo"
+   "en": "Pat My Head?",
+   "status": "done"
   },
   {
    "id": "eboot:card.19",
    "kind": "eboot",
    "jp": "２年Ｂ組知弦先生",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-sensei of Class 2-B",
+   "status": "done"
   },
   {
    "id": "eboot:card.20",
    "kind": "eboot",
    "jp": "流派・砲塔不敗",
-   "en": "",
-   "status": "todo"
+   "en": "Undefeated Turret Style",
+   "status": "done"
   },
   {
    "id": "eboot:card.21",
    "kind": "eboot",
    "jp": "チヅえもん式ひみつ道具",
-   "en": "",
-   "status": "todo"
+   "en": "Chizu-emon's Gadget",
+   "status": "done"
   },
   {
    "id": "eboot:card.22",
    "kind": "eboot",
    "jp": "寝惚けてますか？",
-   "en": "",
-   "status": "todo"
+   "en": "Still Half Asleep?",
+   "status": "done"
   },
   {
    "id": "eboot:card.23",
    "kind": "eboot",
    "jp": "先手必勝",
-   "en": "",
-   "status": "todo"
+   "en": "Strike First",
+   "status": "done"
   },
   {
    "id": "eboot:card.24",
    "kind": "eboot",
    "jp": "世界の終わりに",
-   "en": "",
-   "status": "todo"
+   "en": "World's End",
+   "status": "done"
   },
   {
    "id": "eboot:card.25",
    "kind": "eboot",
    "jp": "癒しの空間",
-   "en": "",
-   "status": "todo"
+   "en": "A Healing Space",
+   "status": "done"
   },
   {
    "id": "eboot:card.26",
    "kind": "eboot",
    "jp": "ビッグ・サクセス",
-   "en": "",
-   "status": "todo"
+   "en": "Big Success",
+   "status": "done"
   },
   {
    "id": "eboot:card.27",
    "kind": "eboot",
    "jp": "ご主人様としもべ",
-   "en": "",
-   "status": "todo"
+   "en": "Master and Servant",
+   "status": "done"
   },
   {
    "id": "eboot:card.28",
    "kind": "eboot",
    "jp": "夜の社交場",
-   "en": "",
-   "status": "todo"
+   "en": "Evening Soiree",
+   "status": "done"
   },
   {
    "id": "eboot:card.29",
    "kind": "eboot",
    "jp": "ご奉仕します",
-   "en": "",
-   "status": "todo"
+   "en": "At Your Service",
+   "status": "done"
   },
   {
    "id": "eboot:card.30",
    "kind": "eboot",
    "jp": "月すら撃ちぬく",
-   "en": "",
-   "status": "todo"
+   "en": "Could Shoot the Moon",
+   "status": "done"
   },
   {
    "id": "eboot:card.31",
    "kind": "eboot",
    "jp": "地を割り水を裂き空を断つ",
-   "en": "",
-   "status": "todo"
+   "en": "Splits Earth, Sea and Sky",
+   "status": "done"
   },
   {
    "id": "eboot:card.32",
    "kind": "eboot",
    "jp": "ハッピーウェディング深夏",
-   "en": "",
-   "status": "todo"
+   "en": "Happy Wedding: Minatsu",
+   "status": "done"
   },
   {
    "id": "eboot:card.33",
    "kind": "eboot",
    "jp": "ラッキーアイテムはトースト",
-   "en": "",
-   "status": "todo"
+   "en": "Lucky Item: Toast",
+   "status": "done"
   },
   {
    "id": "eboot:card.34",
    "kind": "eboot",
    "jp": "強いられてしまったんだ",
-   "en": "",
-   "status": "todo"
+   "en": "I Was Forced To",
+   "status": "done"
   },
   {
    "id": "eboot:card.35",
    "kind": "eboot",
    "jp": "予約済みの心の空席",
-   "en": "",
-   "status": "todo"
+   "en": "Heart's Reserved Seat",
+   "status": "done"
   },
   {
    "id": "eboot:card.36",
    "kind": "eboot",
    "jp": "人肌のぬくもり",
-   "en": "",
-   "status": "todo"
+   "en": "Body Warmth",
+   "status": "done"
   },
   {
    "id": "eboot:card.37",
    "kind": "eboot",
    "jp": "燃える闘志",
-   "en": "",
-   "status": "todo"
+   "en": "Burning Spirit",
+   "status": "done"
   },
   {
    "id": "eboot:card.38",
    "kind": "eboot",
    "jp": "メイドのお仕事",
-   "en": "",
-   "status": "todo"
+   "en": "Maid Duty",
+   "status": "done"
   },
   {
    "id": "eboot:card.39",
    "kind": "eboot",
    "jp": "悪・即・蹴",
-   "en": "",
-   "status": "todo"
+   "en": "Evil. Swift. Kick.",
+   "status": "done"
   },
   {
    "id": "eboot:card.40",
    "kind": "eboot",
    "jp": "グラビアクイーン",
-   "en": "",
-   "status": "todo"
+   "en": "Gravure Queen",
+   "status": "done"
   },
   {
    "id": "eboot:card.41",
    "kind": "eboot",
    "jp": "ハッピーウェディング真冬",
-   "en": "",
-   "status": "todo"
+   "en": "Happy Wedding: Mafuyu",
+   "status": "done"
   },
   {
    "id": "eboot:card.42",
    "kind": "eboot",
    "jp": "両手いっぱいの愛",
-   "en": "",
-   "status": "todo"
+   "en": "Arms Full of Love",
+   "status": "done"
   },
   {
    "id": "eboot:card.43",
    "kind": "eboot",
    "jp": "我慢の限界",
-   "en": "",
-   "status": "todo"
+   "en": "At the Limit",
+   "status": "done"
   },
   {
    "id": "eboot:card.44",
    "kind": "eboot",
    "jp": "生徒会の野望",
-   "en": "",
-   "status": "todo"
+   "en": "The Council's Ambition",
+   "status": "done"
   },
   {
    "id": "eboot:card.45",
    "kind": "eboot",
    "jp": "水を得た魚のような",
-   "en": "",
-   "status": "todo"
+   "en": "A Fish in Water",
+   "status": "done"
   },
   {
    "id": "eboot:card.46",
    "kind": "eboot",
    "jp": "ドリームでピュア",
-   "en": "",
-   "status": "todo"
+   "en": "Dreamy and Pure",
+   "status": "done"
   },
   {
    "id": "eboot:card.47",
    "kind": "eboot",
    "jp": "ゲームでコミュニケーション",
-   "en": "",
-   "status": "todo"
+   "en": "Gaming to Connect",
+   "status": "done"
   },
   {
    "id": "eboot:card.48",
    "kind": "eboot",
    "jp": "この気持を伝えたくて",
-   "en": "",
-   "status": "todo"
+   "en": "Wanting to Tell You",
+   "status": "done"
   },
   {
    "id": "eboot:card.49",
    "kind": "eboot",
    "jp": "最強装備",
-   "en": "",
-   "status": "todo"
+   "en": "Ultimate Gear",
+   "status": "done"
   },
   {
    "id": "eboot:card.50",
    "kind": "eboot",
    "jp": "通称・彼シャツ",
-   "en": "",
-   "status": "todo"
+   "en": "AKA: Boyfriend Shirt",
+   "status": "done"
   },
   {
    "id": "eboot:card.51",
    "kind": "eboot",
    "jp": "めくるめく一夜",
-   "en": "",
-   "status": "todo"
+   "en": "A Dizzying Night",
+   "status": "done"
   },
   {
    "id": "eboot:card.52",
    "kind": "eboot",
    "jp": "エクソシスト",
-   "en": "",
-   "status": "todo"
+   "en": "Exorcist",
+   "status": "done"
   },
   {
    "id": "eboot:card.53",
    "kind": "eboot",
    "jp": "深淵を覗くとき",
-   "en": "",
-   "status": "todo"
+   "en": "Into the Abyss",
+   "status": "done"
   },
   {
    "id": "eboot:card.54",
    "kind": "eboot",
    "jp": "謎の美少女出現",
-   "en": "",
-   "status": "todo"
+   "en": "Mystery Beauty Appears",
+   "status": "done"
   },
   {
    "id": "eboot:card.55",
    "kind": "eboot",
    "jp": "不幸な事故でしたね",
-   "en": "",
-   "status": "todo"
+   "en": "A Tragic Accident",
+   "status": "done"
   },
   {
    "id": "eboot:card.56",
    "kind": "eboot",
    "jp": "隠れていた侵入者",
-   "en": "",
-   "status": "todo"
+   "en": "Hidden Intruder",
+   "status": "done"
   },
   {
    "id": "eboot:card.57",
    "kind": "eboot",
    "jp": "これはアートですよ",
-   "en": "",
-   "status": "todo"
+   "en": "This Is Art",
+   "status": "done"
   },
   {
    "id": "eboot:card.58",
    "kind": "eboot",
    "jp": "碧陽学園生徒会室殺人事件",
-   "en": "",
-   "status": "todo"
+   "en": "Hekiyou Academy Council Room Murder",
+   "status": "done"
   },
   {
    "id": "eboot:card.59",
    "kind": "eboot",
    "jp": "生徒会の耳はケモノ耳",
-   "en": "",
-   "status": "todo"
+   "en": "Council Animal Ears",
+   "status": "done"
   },
   {
    "id": "eboot:card.60",
    "kind": "eboot",
    "jp": "審議中",
-   "en": "",
-   "status": "todo"
+   "en": "Under Deliberation",
+   "status": "done"
   },
   {
    "id": "eboot:card.61",
    "kind": "eboot",
    "jp": "いっせーのーで",
-   "en": "",
-   "status": "todo"
+   "en": "Ready, Set...",
+   "status": "done"
   },
   {
    "id": "eboot:card.62",
    "kind": "eboot",
    "jp": "夢にまで見た光景",
-   "en": "",
-   "status": "todo"
+   "en": "A Dream Come True",
+   "status": "done"
   },
   {
    "id": "eboot:card.63",
    "kind": "eboot",
    "jp": "無人島にて",
-   "en": "",
-   "status": "todo"
+   "en": "On a Desert Island",
+   "status": "done"
   },
   {
    "id": "eboot:card.64",
    "kind": "eboot",
    "jp": "戦うヒロイン",
-   "en": "",
-   "status": "todo"
+   "en": "Fighting Heroine",
+   "status": "done"
   },
   {
    "id": "eboot:card.65",
    "kind": "eboot",
    "jp": "違和感失[0DF5]",
-   "en": "",
-   "status": "todo"
+   "en": "Nothing Odd Here",
+   "status": "done"
   },
   {
    "id": "eboot:card.66",
    "kind": "eboot",
    "jp": "お口を開けて",
-   "en": "",
-   "status": "todo"
+   "en": "Say \"Ahh\"",
+   "status": "done"
   },
   {
    "id": "eboot:card.67",
    "kind": "eboot",
    "jp": "メタモルフォーゼ",
-   "en": "",
-   "status": "todo"
+   "en": "Metamorphosis",
+   "status": "done"
   },
   {
    "id": "eboot:card.68",
    "kind": "eboot",
    "jp": "そして日常は続く",
-   "en": "",
-   "status": "todo"
+   "en": "And Life Goes On",
+   "status": "done"
   },
   {
    "id": "eboot:card.69",
@@ -656,184 +656,184 @@
    "id": "eboot:card.80",
    "kind": "eboot",
    "jp": "？？？？？？",
-   "en": "",
-   "status": "todo"
+   "en": "??????",
+   "status": "done"
   },
   {
    "id": "eboot:u128858",
    "kind": "utf8",
    "max": 35,
    "jp": "生徒会の一存 Lv.2 PORTABLE",
-   "en": "",
-   "status": "todo"
+   "en": "Seitokai no Ichizon Lv.2 PORTABLE",
+   "status": "done"
   },
   {
    "id": "eboot:u128DC8",
    "kind": "utf8",
    "max": 35,
    "jp": "生徒会の一存 Lv.2 PORTABLE",
-   "en": "",
-   "status": "todo"
+   "en": "Seitokai no Ichizon Lv.2 PORTABLE",
+   "status": "done"
   },
   {
    "id": "eboot:u128DF0",
    "kind": "utf8",
    "max": 19,
    "jp": "ゲームデータ",
-   "en": "",
-   "status": "todo"
+   "en": "Game Data",
+   "status": "done"
   },
   {
    "id": "eboot:u128E08",
    "kind": "utf8",
    "max": 43,
    "jp": "ゲームデータが入っています。",
-   "en": "",
-   "status": "todo"
+   "en": "Contains game data.",
+   "status": "done"
   },
   {
    "id": "eboot:u128E48",
    "kind": "utf8",
    "max": 207,
    "jp": "データの値が不正のため、記録メディアからの読み込みに失敗しました。 \nゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
-   "en": "",
-   "status": "todo"
+   "en": "The data is invalid, so it could not be read from the storage media. \nThe game data could not be loaded, \nso the game will read from the UMD® instead.",
+   "status": "done"
   },
   {
    "id": "eboot:u128F18",
    "kind": "utf8",
    "max": 103,
    "jp": "ゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
-   "en": "",
-   "status": "todo"
+   "en": "The game data could not be loaded, \nso the game will read from the UMD® instead.",
+   "status": "done"
   },
   {
    "id": "eboot:u128F80",
    "kind": "utf8",
    "max": 183,
    "jp": "記録メディアにゲームデータが \n入っていませんでした。 \nゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
-   "en": "",
-   "status": "todo"
+   "en": "No game data was found \non the storage media. \nThe game data could not be loaded, \nso the game will read from the UMD® instead.",
+   "status": "done"
   },
   {
    "id": "eboot:u1290B0",
    "kind": "utf8",
    "max": 35,
    "jp": "生徒会の一存 Lv.2 PORTABLE",
-   "en": "",
-   "status": "todo"
+   "en": "Seitokai no Ichizon Lv.2 PORTABLE",
+   "status": "done"
   },
   {
    "id": "eboot:u1290D8",
    "kind": "utf8",
    "max": 19,
    "jp": "セーブデータ",
-   "en": "",
-   "status": "todo"
+   "en": "Save Data",
+   "status": "done"
   },
   {
    "id": "eboot:u1290F0",
    "kind": "utf8",
    "max": 119,
    "jp": "生徒会の一存 Lv.2 PORTABLEの \nセーブデータです。 \n進行やクリア情報も含まれています。",
-   "en": "",
-   "status": "todo"
+   "en": "Save data for Seitokai no Ichizon Lv.2 PORTABLE. \nIncludes progress and clear records.",
+   "status": "done"
   },
   {
    "id": "eboot:u1291B4",
    "kind": "utf8",
    "max": 211,
    "jp": "空き容量が不足しています。 \nデータのセーブには記録メディアにあと\n%dKB以上の空き容量が必要です。 \nセーブデータ削除ユーティリティを起動しますか？",
-   "en": "",
-   "status": "todo"
+   "en": "Not enough free space. \nTo save, the storage media needs at least \n%dKB more free space. \nStart the Save Data Utility to delete data?",
+   "status": "done"
   },
   {
    "id": "eboot:u129288",
    "kind": "utf8",
    "max": 207,
    "jp": "空き容量が不足しています。 \nデータのセーブには記録メディアに\n%dKB以上の空き容量が必要です。 \nセーブデータ削除ユーティリティを起動しますか？",
-   "en": "",
-   "status": "todo"
+   "en": "Not enough free space. \nTo save, the storage media needs \n%dKB or more of free space. \nStart the Save Data Utility to delete data?",
+   "status": "done"
   },
   {
    "id": "eboot:u129358",
    "kind": "utf8",
    "max": 91,
    "jp": "データのファイルサイズが違うため、 \nロードできませんでした。",
-   "en": "",
-   "status": "todo"
+   "en": "The file size of the data is wrong, \nso it could not be loaded.",
+   "status": "done"
   },
   {
    "id": "eboot:u1293B4",
    "kind": "utf8",
    "max": 51,
    "jp": "ファイルのチェックに失敗しました。",
-   "en": "",
-   "status": "todo"
+   "en": "Failed to check the file.",
+   "status": "done"
   },
   {
    "id": "eboot:u1293E8",
    "kind": "utf8",
    "max": 51,
    "jp": "ファイルのセーブに失敗しました。",
-   "en": "",
-   "status": "todo"
+   "en": "Failed to save the file.",
+   "status": "done"
   },
   {
    "id": "eboot:u12941C",
    "kind": "utf8",
    "max": 51,
    "jp": "ファイルのロードに失敗しました。",
-   "en": "",
-   "status": "todo"
+   "en": "Failed to load the file.",
+   "status": "done"
   },
   {
    "id": "eboot:u129450",
    "kind": "utf8",
    "max": 47,
    "jp": "ファイルの削除に失敗しました。",
-   "en": "",
-   "status": "todo"
+   "en": "Failed to delete the file.",
+   "status": "done"
   },
   {
    "id": "eboot:u129480",
    "kind": "utf8",
    "max": 95,
    "jp": "インストールに失敗しました。 \nインストール作業を終了しますか？",
-   "en": "",
-   "status": "todo"
+   "en": "Installation failed. \nQuit installing?",
+   "status": "done"
   },
   {
    "id": "eboot:u1294E0",
    "kind": "utf8",
    "max": 95,
    "jp": "インストールが中断されました。 \nインストール作業を終了しますか？",
-   "en": "",
-   "status": "todo"
+   "en": "Installation was interrupted. \nQuit installing?",
+   "status": "done"
   },
   {
    "id": "eboot:u129540",
    "kind": "utf8",
    "max": 71,
    "jp": "セーブデータ削除ユーティリティを起動しますか？",
-   "en": "",
-   "status": "todo"
+   "en": "Start the Save Data Utility to delete data?",
+   "status": "done"
   },
   {
    "id": "eboot:u129588",
    "kind": "utf8",
    "max": 51,
    "jp": "操作により、処理が中断されました。",
-   "en": "",
-   "status": "todo"
+   "en": "The process was canceled by user action.",
+   "status": "done"
   },
   {
    "id": "sfo:TITLE",
    "kind": "sfo",
    "max": 127,
    "jp": "生徒会の一存 Lv.2 PORTABLE",
-   "en": "",
-   "status": "todo"
+   "en": "The Student Council's Discretion Lv.2 PORTABLE",
+   "status": "done"
   }
  ]
 }

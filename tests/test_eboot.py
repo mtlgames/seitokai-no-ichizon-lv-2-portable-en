@@ -53,4 +53,10 @@ def test_strings_identity_and_repack(elf):
     assert all(got[k] == v for k, v in same.items() if k not in (("save", 0), ("card", 5)))
     assert new[0x128DF0:0x128DF0 + 10] == b"Game data\0"
     with pytest.raises(ValueError):
-        eboot.patch_strings(elf, {("save", 1): [0x200] * 200})
+        eboot.patch_strings(elf, {("save", 1): [0x200] * 2000})
+    # card titles past their own 0x4FA bytes spill into the room the (never drawn) save labels leave
+    short = {("save", i): [0x200] for i in range(13)}
+    long = {("card", i): [0x201] * 8 for i in range(81)}            # 81 x 18 bytes > 0x4FA
+    new = eboot.patch_strings(elf, {**short, **long}, {})
+    got = {(nm, i): list(sctext.words(new, o, n)) for nm, i, p, o, n in sctext.eboot_glyph_strings(new)}
+    assert all(got[k] == v for k, v in {**short, **long}.items())
