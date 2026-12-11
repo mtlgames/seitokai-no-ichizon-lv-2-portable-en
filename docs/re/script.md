@@ -73,8 +73,12 @@ After FFFB the bytecode continues (`fffa 0 0 fff8 8 fff4 f ff34 ...`, `ff34 ff33
 each, 3,628 cells (glyphs 0x0000-0x0DFF used, the tail blank). Strokes use high values, a lower-right shadow low
 values. Order = JIS X 0208 with no gaps (cp932 order: space, row 1 symbols, row 2, digits, Latin, kana, Greek,
 Cyrillic, level-1 kanji, then a subset of level-2 kanji). `tools/fontmap.py` aligns glyphs to cp932 order by DP
-over image similarity -> `work/re/fontmap.tsv` (index, char, score, flag; 398 low-score rows flagged '?' to review,
-mostly level-2 kanji). Spot check: sc/0001 decodes to fluent Japanese ("青春はギャンブルだ、ということですかね！？").
+over image similarity -> `work/re/fontmap.tsv`. Reviewed: the 398 low-score flags below 0x0D80 are false
+positives (common kana in a heavy font style; every used one reads right in context), because 0x0000-0x0D7F is
+exactly JIS rows 1-8 + level-1 kanji (last = 腕 0x0D7F). **0x0D80-0x0DF5 is a custom tail** (― ┌ ┐ ㎝ ㎜ ㎏ and
+level-2 kanji such as 囮 痺 拗 傲 墟 in no standard order): DP got all of it wrong; assigned by hand from shape
+and context in `tbl/font_tail.tsv`. `tbl/jp.tbl` = both (`tools/make_tbl.py`). Random messages from 4 files
+decode fluently with it.
 `tools/font.py grid OUT.png FIRST COUNT` draws a labelled grid.
 
 English plan (to decide in phase 5): the glyph cells are 18 px, fixed advance unless the renderer has widths.

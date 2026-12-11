@@ -1,0 +1,63 @@
+# Graphics and graphics-text survey (phase 1)
+
+Static sweep of every image on the disc (2026-12-12). Every file was decoded and contact-sheeted
+(`tools/unionimg.py`, `tools/primg.py`, `tools/thumbs.py`, `tools/atlas_pages.py`; sheets in `work/gfx/`).
+The marker-build tour (phase 5) adds whatever is drawn at runtime; nothing below is drawn with lt.bin.
+
+## Formats
+
+**union.cpk** (1,232 files by ID; `tools/unionimg.py`), all little-endian, every file ends with the checksum
+trailer (`tools/datasum.py`, docs/re/script.md):
+- 0x000: 256 x RGBA palette (8bpp indices). 0x400: `MAP\0` sprite header or zeros. 0x1800: `{u32 n, u32 hdr,
+  ...}` then n gzip chunks (16-aligned). Pixels are PSP-swizzled (16 bytes x 8 rows), 512 px wide.
+- Plain images (no MAP): 512 x 272 (backgrounds, CGs, cards). Verified by decode.
+- MAP sprites: `MAP\0 u16 a, ntiles, tw=32, th=16, tile_rows, tiles_per_row(16), u32 texbytes, tilebytes(512)`;
+  ntiles x (u16 x, u16 y) screen positions at 0x430; atlas = one 512-wide swizzled texture, tiles row-major.
+  Verified for single-layer sprites (0495, 0597...). Sprites with extra layers (fields at 0x418 non-zero, e.g.
+  0524, 0530, 0576: face/expression parts) don't compose yet; they are character art only, no text.
+- 0000-0228 HCA audio (no trailer); 1220/1226/1228 are 2 KB empty files; 8 KB files are black placeholders.
+
+**pr.bin** (199 resources at the offsets in the EBOOT table 0x12AAD0; `tools/primg.py list`): gzip images like
+union's 0x1800 block (no palette in the resource), raw blocks, and palettes (0x100 / 0x400 bytes, resources
+97-199). Indices here are `tools/primg.py list` indices. Which palette goes with which image is not known yet (renders are grey); find it before redrawing.
+
+**Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
+
+## Japanese graphics text (to redraw; D5: all of it)
+
+| Where | Content | Notes |
+|---|---|---|
+| union 0319-0323 | route title cards: 1st-5th route 自己紹介する生徒会 / RPGする生徒会 / 上を目指す生徒会 / 張り込みする生徒会 / 生徒会最後の一日 | over art |
+| union 0250, 0251 | CG text: 日本掌握, 通貨統一 (banners in event CGs) | art lettering |
+| union 0307 | CG with a red stamp-like caption | check in game |
+| union 0492, 0493 | boot notices (fiction disclaimer; rental / online notice) | plain text on white |
+| union 0490 | 角川書店 company logo | logo: keep (D5 exception) |
+| union 1187 | ドラゴン美少女 (pixel RPG screen caption) | |
+| union 1192-1196 | variety-show style captions: 分かりました。/ じゃあ…リンゴで、次は会長の番です / (笑) / リンゴ？う〜ん、何にしようかな？えっと… / 勝負の行方はどうなってしまうのか!? | over CG |
+| union 1197, 1198 | 続きはWEBで! (+ search box しりとりする生徒会 / 検索), しりとりする生徒会 | |
+| union 1205-1208 | RPG message bars: 杉崎は寒いギャグを飛ばした / ドラゴンはあまりの寒さに凍りついた / しかしすぐに回復した / 小骨が喉につまっていた | |
+| union 1209 | 笑っちゃいけない生徒会 logo | |
+| union 1219 | title atlas: logo 生徒会の一存 Lv.2 PORTABLE, はじめから / つづきから / オプション / エクストラ / インストール, CGアルバム / サウンドモード / カードデッキ, copyright line, Press START button | logo: decide in phase 8 (no official English logo) |
+| union 1221-1224 | option / save / load / extra menu atlases: オン / オフ, 既読のみ / 既読 / 強制, BGM・SE・VOICEボリューム, メッセージスピード, オートスピード, システム SE, 個別設定, character names for per-voice volume, インストールデータ, LOAD / SAVE labels (English), NO DATA | many small labels |
+| union 1225 | CG album thumbnails atlas | check for labels |
+| union 1227 | menu background with 公認 seal art | art |
+| union 1229 | 乗る / 乗らない choice art (big and on a ring), numerals | choice graphics |
+| union 1230 | 理性 / 本能 labels, 杉崎EYE 発動, CLOSE UP / LOW ANGLE (English) | minigame UI |
+| union 1231 | 24 word-game phrases with katakana readings (最後のひと押し, ご主人様としもべ, メイドのお仕事 ... 無人島にて), CHECK OK!! (English) | card-combo names |
+| pr 0 | system dialog text atlas: セーブ / ロード / オプション / スクリーンショット / タイトル / おまけ, はい / いいえ, save/load/install messages (データが存在します, 上書きしますか?, 空き容量が不足しています, ...), PSP™ / メモリースティック™ / UMD™ | text pieces composed at runtime: list each phrase in phase 8 |
+| pr 1 | 決定 / 終了 button hints; USER / AUTO / Q.SAVE / DATA / NO DATA, QUICKSAVE / LOAD (English) | |
+| pr 13 | **speaker nameplates**: 桜野くりむ, 紅葉知弦, 椎名深夏, 椎名真冬, 杉崎鍵, 真儀瑠紗鳥, 藤堂リリシア, 中目黒善樹, 杉崎達, くりむ達, みんな, アナウンサー, 魔物, ???, 校内放送, pairs (リリシア・紗鳥 ...), 知弦達, ナレーション, 杉崎鍵(偽) | shown on every line: high priority |
+| pr 3, 14 | small vertical strips (labels?) | check with the right palette |
+| pr 4 | backlog / text-box UI parts (BACKLOG in English, small JP hints) | check |
+| pr 6 | route titles (自己紹介する生徒会 ... 生徒会最後の一日), CARD DETAILS, rank labels | |
+| pr 12 | system menu: SAVE / LOAD / CARD / OPTION / S.SHOT / TITLE / EXIT (English) + Japanese help lines (データをセーブします ...), copyright | |
+| pr 15 | card names list (24 names, two styles) | |
+| pr 16-19 | card thumbnail atlases | check for text |
+| pr 20-96 | **77 collectible cards** (256 x 256 8bpp): each has a name and a 3-line description in Japanese | biggest graphics job |
+| pr 7 | 私立碧陽学園生徒会 公認 seal | art; Latin text already on it |
+| ed.pmf | staff credits (原作 葵せきな, キャラクター原案 狗神煌, ... 富士見書房, copyright) | D3: English credits; needs re-encoding or a subtitle overlay |
+| op.pmf | handwritten whiteboard quote 己を知りなさい… (first frames), game logo at the end, phone screen text | names already English |
+| PARAM.SFO / ICON0 / PIC1 | XMB title 生徒会の一存 Lv.2 PORTABLE and logo images (two copies: PSP_GAME and USRDIR/DATA) | |
+
+Not text: backgrounds 0336-0486, event CGs 0229-0318 (except rows above), character sprites 0494-1183,
+pr effects (2, 5, 8, 9: comic marks, speed lines, clouds), pr 10 / 11 (star, circle), union 0489 / 0491 (KADOKAWA GAMES, CRIWARE: English logos).

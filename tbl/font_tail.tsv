@@ -1,0 +1,121 @@
+# lt.bin glyphs 0x0D80-0x0DF5: symbols and a custom level-2 kanji set (not in JIS order, so fontmap.py's DP
+# alignment is wrong here). Assigned by hand from the glyph shape and every script context (2026-12-12).
+# glyph	char	evidence
+0D80	―	趣味と実益――いえ (964 uses, doubled dash)
+0D81	┌	┌(┌　＾○＾)┐ホモォ
+0D82	┐	same
+0D83	㎝	身長１８３㎝
+0D84	㎜	２㎜ぐらい
+0D85	㎏	体重は３５㎏
+0D86	傀	傀儡政権
+0D87	傲	傲慢
+0D88	僭	僭越ながら
+0D89	儡	傀儡政権
+0D8A	冑	甲冑
+0D8B	冤	冤罪
+0D8C	凛	凛々しい声
+0D8D	刹	羅刹貫殺拳 / 羅刹型
+0D8E	厶	gyaru-moji (…レ厶ッτ)
+0D8F	呵	啖呵を切った
+0D90	呟	考えをちょっと呟いただけで
+0D91	咆	地獄魔咆
+0D92	啖	啖呵
+0D93	唸	光って唸る
+0D94	喩	比喩 / 喩え
+0D95	嗅	嗅いだり / 嗅覚
+0D96	嗜	嗜好
+0D97	囁	囁いたり / 囁き合う
+0D98	囮	杉崎は囮で使って / 杉崎を囮にして
+0D99	埃	埃だらけ
+0D9A	埒	不埒な人間
+0D9B	毀	名誉毀損
+0D9C	墟	廃墟
+0D9D	壺	壺をたたき割
+0D9E	奢	学食で奢った
+0D9F	媚	私に媚びろ
+0DA0	屓	贔屓目
+0DA1	嵌	相手を嵌める
+0DA2	徊	徘徊
+0DA3	徘	徘徊
+0DA4	憑	取り憑かれて / 信憑性
+0DA5	憫	不憫
+0DA6	?	unused; shape 忄+弗
+0DA7	憺	惨憺たる
+0DA8	懺	懺悔室
+0DA9	戮	殺戮
+0DAA	拗	拗ねないで
+0DAB	捏	捏造
+0DAC	揉	揉めごと / 揉ませ
+0DAD	摯	真摯
+0DAE	攫	攫われる
+0DAF	曖	曖昧
+0DB0	曰	ソクラテス曰く
+0DB1	朦	朦朧
+0DB2	朧	朦朧
+0DB3	梳	髪を梳かれる
+0DB4	棘	棘のある言い方
+0DB5	檻	猛獣の檻 / 折檻
+0DB6	毯	絨毯
+0DB7	洒	洒落
+0DB8	涎	垂涎 / 涎が垂れて
+0DB9	淹	お茶淹れます
+0DBA	渾	渾身
+0DBB	滾	血の滾る
+0DBC	滲	喜びが滲んでる
+0DBD	炸	炸裂
+0DBE	焙	焙じ茶
+0DBF	煌	煌めく / 狗神煌
+0DC0	燻	燻製
+0DC1	爛	絢爛
+0DC2	狡	狡猾
+0DC3	猥	淫猥 / 猥褻
+0DC4	猾	狡猾
+0DC5	獰	獰猛
+0DC6	瑣	瑣末
+0DC7	璧	完璧
+0DC8	疼	疼く右手
+0DC9	痒	痒い
+0DCA	痺	麻痺
+0DCB	眩	眩しい / 目が眩む
+0DCC	睨	蛇に睨まれた
+0DCD	瞑	目を瞑って
+0DCE	稟	稟議書
+0DCF	穢	穢れのない
+0DD0	籠	冬籠り
+0DD1	簀	生け簀
+0DD2	絆	絆
+0DD3	絨	絨毯
+0DD4	綺	綺麗
+0DD5	罠	罠
+0DD6	羞	羞恥
+0DD7	腑	腑に落ちない / 腑抜け
+0DD8	舐	靴を舐めて
+0DD9	苺	苺のジャム
+0DDA	藪	藪をつついて
+0DDB	藹	和気藹々
+0DDC	蛛	蜘蛛
+0DDD	蠢	蠢いてる
+0DDE	褻	猥褻
+0DDF	詈	罵詈雑言
+0DE0	詭	詭弁
+0DE1	謳	謳歌
+0DE2	貶	貶める
+0DE3	賽	賽の河原
+0DE4	贄	生贄
+0DE5	贅	贅沢
+0DE6	贔	贔屓目
+0DE7	跪	跪くのです
+0DE8	躇	躊躇
+0DE9	躊	躊躇
+0DEA	躾	躾けること
+0DEB	軋	軋轢
+0DEC	轢	軋轢
+0DED	辣	辛辣
+0DEE	鎧	聖王の鎧
+0DEF	闊	迂闊
+0DF0	隕	隕石
+0DF1	頷	頷けば / 頷ける
+0DF2	騙	騙されやすい
+0DF3	凜	凜々しく美しい
+0DF4	鬱	鬱憤
+0DF5	?	unused

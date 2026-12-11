@@ -2,30 +2,32 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon in progress (Step 0 done 2026-12-12). No build yet.
+- **Phase:** 2. Debug tool next (phase 1 recon done 2026-12-12). No build yet.
 - **Done:**
-  - Step 0: tools copied (`tools/skill.py`, `tbl.py`, `bps.py`, `romdiff.py`), pre-commit hook (`core.hooksPath
-    tools/hooks`, runs `tools/check.py`; a failing test blocks the commit: checked), guard hook comes from the plugin
-    (canary `sed -i` blocked: checked), `rom.sha1` pinned, AGENTS.md filled, decisions D1-D9 recorded.
-    Emulator: PPSSPPHeadless qa-3 (shared install) boots the ISO; scripted input works (`tools/routes/boot.txt`:
-    START skips the attract loop, START again opens the title menu, circle = OK). Windowed PPSSPP v2.0 in
-    `tools/ppsspp/` (portable memstick there) was used for the EBOOT dump.
-  - Skill fixes this session (marketplace copy, see `docs/skill-gotchas.md`): `psp.py` no longer passes `--ppge`
-    (qa-3 rejects it); `cpk.py` reads masked @UTF tables and ITOC-only CPKs.
-  - Recon (`docs/re/README.md`, `docs/re/script.md`): sc.cpk = 32 script files, 24,056 messages; message table at
-    0x90 (offsets rel. 0x8000) verified; text = u16 glyph indices into lt.bin (18x18 4bpp font, JIS X 0208 order);
-    control codes FFF0 (msg header), FFFF (text start), FFFE (line end), FFFB (end); `tools/fontmap.py` maps glyphs
-    to characters (`work/re/fontmap.tsv`, 398 flagged rows). EBOOT decrypted (`work/re/eboot/EBOOT.ELF`); the
-    message-text walker is at 0x4EB80.
-- **Next (phase 1, to meet its done-when):**
-  1. Find the main script VM in the EBOOT and record every opcode's operand count and which operands are offsets
-     (jumps/choices/calls), plus what the 0x8000 table and the 32-byte records at 0x80+recRel are. Write it in
-     `docs/re/script.md`. Check by walking every sc file opcode-by-opcode from 0x8000 to its end with no unknown op.
-  2. Free space: files are padded per CPK entry (0x800) and the CPK can be rebuilt larger (cpk.py rebuild; needs
-     ITOC support in `rebuild`, not written yet); the ISO can grow (iso9660 appends). Record it.
-  3. Graphics-text survey (`references/graphics.md` §Survey): union.cpk (1,232 files; find the image format: no
-     GIM magic at offset 0, maybe wrapped/compressed), pr.bin, the title menu, boot notices, op/ed movies,
-     PARAM.SFO/ICON0/PIC1. List every tile-drawn Japanese element.
-  4. Review the 398 flagged font rows (render them beside their guess) before building `tbl/`.
+  - Step 0: tools, pre-commit hook (`core.hooksPath tools/hooks`, runs `tools/check.py`), guard hook from the
+    plugin, `rom.sha1`, AGENTS.md, decisions D1-D9. Emulator: PPSSPPHeadless qa-3 (shared install); routes
+    `tools/routes/boot.txt` (to title menu), `tools/routes/newgame.txt` (title -> New Game -> first lines).
+  - Phase 1 recon (`docs/re/README.md` index):
+    - Script VM fully walked (`tools/scvm.py`; every sc file walks to its end, all 24,056 messages, labels and
+      choice records land on instructions; `tests/test_recon.py`). Jumps are label indices, never offsets.
+      Messages `FFF0 id spk FFFF text (FFFE text)* FFFB|FFFD`; choices are `text FFFF 0000 label` blocks.
+    - Every sc/union file ends in a 16-byte checksum the game checks (`tools/datasum.py`; verified by a
+      corrupt-and-boot test). Reseal every edited file.
+    - Script buffer is a fixed 0x120000 alloc (EBOOT 0x1B3B8); sc/0001 has 12 KB headroom. Must raise it (or
+      split files) before English goes in: decide in phase 5. Free space notes in `docs/re/README.md`.
+    - Text table `tbl/jp.tbl` (`tools/make_tbl.py`): JIS order to 0x0D7F, hand-mapped tail 0x0D80-0x0DF5
+      (`tbl/font_tail.tsv`).
+    - Graphics survey `docs/re/graphics.md`: union.cpk images decoded (`tools/unionimg.py`), pr.bin resources
+      (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
+      system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
+  - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
+- **Next (phase 2, debug tool):** a way to reach any scene from a cold boot without playing: likely poke the VM
+  (context at EBOOT 0x188C18: +4 = pc; script buffer pointer, label table at +0x14A0) to jump to a chosen
+  file/label, or set story flags; plus a save editor if the save format is simple. Write the scene list (each
+  route 1-5 start, chapter cards, choices, card screens, minigames, ending/credits) in `tools/debug/`, one shot
+  each from a cold boot. Then phase 3 (identity build) needs ITOC support in `cpk.py rebuild`.
+- **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
+  with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
+  version: decide in phase 8 under D5.
 - **Open bugs:** none (no build).
 - **Waiting on the user:** nothing.
