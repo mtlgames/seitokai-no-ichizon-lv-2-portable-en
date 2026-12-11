@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 Sequel to the DS game: `../seitokai-no-ichizon-ds-suru-seitokai-en` (glossary, names, style) is the reference.
 
 ## Commands (run from repo root)
+- Extract:  `python -X utf8 tools/extract.py [--check]` -> script/sc/NNNN.json + script/system.json (merges, never clobbers `en`; needs `tools/unpack.py` output and the EBOOT dump)
 - Build:    `python -X utf8 tools/build.py` -> build/seitokai2_en.iso (checks the dump against `rom.sha1` first) (phase 3+)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds ISO hashing and rebuilds)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/seitokai2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`

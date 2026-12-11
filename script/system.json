@@ -1,0 +1,839 @@
+{
+ "file": "EBOOT.BIN + PARAM.SFO",
+ "entries": [
+  {
+   "id": "eboot:save.00",
+   "kind": "eboot",
+   "jp": "【プロローグ】　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.01",
+   "kind": "eboot",
+   "jp": "【自己紹介する生徒会】",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.02",
+   "kind": "eboot",
+   "jp": "【ＲＰＧする生徒会】　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.03",
+   "kind": "eboot",
+   "jp": "【上を目指す生徒会】　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.04",
+   "kind": "eboot",
+   "jp": "【張り込みする生徒会】",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.05",
+   "kind": "eboot",
+   "jp": "【生徒会最後の一日】　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.06",
+   "kind": "eboot",
+   "jp": "【エピローグ】　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.07",
+   "kind": "eboot",
+   "jp": "デッキ作成中　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.08",
+   "kind": "eboot",
+   "jp": "クリアデータ　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.09",
+   "kind": "eboot",
+   "jp": "妄想中　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.10",
+   "kind": "eboot",
+   "jp": "　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.11",
+   "kind": "eboot",
+   "jp": "プレイ時間",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:save.12",
+   "kind": "eboot",
+   "jp": "クリア情報",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.00",
+   "kind": "eboot",
+   "jp": "偉そうに小さな胸を張って",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.01",
+   "kind": "eboot",
+   "jp": "８０’ｓＪＲＰＧ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.02",
+   "kind": "eboot",
+   "jp": "セクシースタイル",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.03",
+   "kind": "eboot",
+   "jp": "生徒会の猛獣使い",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.04",
+   "kind": "eboot",
+   "jp": "もう駄目かもしれない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.05",
+   "kind": "eboot",
+   "jp": "ロールプレイですから",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.06",
+   "kind": "eboot",
+   "jp": "おねむの時間",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.07",
+   "kind": "eboot",
+   "jp": "あなたはだんだん……",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.08",
+   "kind": "eboot",
+   "jp": "生徒会長の一言",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.09",
+   "kind": "eboot",
+   "jp": "上手く伝えられないけれど",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.10",
+   "kind": "eboot",
+   "jp": "メリークリスマス",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.11",
+   "kind": "eboot",
+   "jp": "最後のひと押し",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.12",
+   "kind": "eboot",
+   "jp": "熱に浮かされて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.13",
+   "kind": "eboot",
+   "jp": "あるオフィスラブ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.14",
+   "kind": "eboot",
+   "jp": "真・生徒会長降臨",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.15",
+   "kind": "eboot",
+   "jp": "抱きしめたいくらいに",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.16",
+   "kind": "eboot",
+   "jp": "王様とメイド様",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.17",
+   "kind": "eboot",
+   "jp": "生徒会室でにゃんにゃん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.18",
+   "kind": "eboot",
+   "jp": "ナデナデして？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.19",
+   "kind": "eboot",
+   "jp": "２年Ｂ組知弦先生",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.20",
+   "kind": "eboot",
+   "jp": "流派・砲塔不敗",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.21",
+   "kind": "eboot",
+   "jp": "チヅえもん式ひみつ道具",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.22",
+   "kind": "eboot",
+   "jp": "寝惚けてますか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.23",
+   "kind": "eboot",
+   "jp": "先手必勝",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.24",
+   "kind": "eboot",
+   "jp": "世界の終わりに",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.25",
+   "kind": "eboot",
+   "jp": "癒しの空間",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.26",
+   "kind": "eboot",
+   "jp": "ビッグ・サクセス",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.27",
+   "kind": "eboot",
+   "jp": "ご主人様としもべ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.28",
+   "kind": "eboot",
+   "jp": "夜の社交場",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.29",
+   "kind": "eboot",
+   "jp": "ご奉仕します",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.30",
+   "kind": "eboot",
+   "jp": "月すら撃ちぬく",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.31",
+   "kind": "eboot",
+   "jp": "地を割り水を裂き空を断つ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.32",
+   "kind": "eboot",
+   "jp": "ハッピーウェディング深夏",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.33",
+   "kind": "eboot",
+   "jp": "ラッキーアイテムはトースト",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.34",
+   "kind": "eboot",
+   "jp": "強いられてしまったんだ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.35",
+   "kind": "eboot",
+   "jp": "予約済みの心の空席",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.36",
+   "kind": "eboot",
+   "jp": "人肌のぬくもり",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.37",
+   "kind": "eboot",
+   "jp": "燃える闘志",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.38",
+   "kind": "eboot",
+   "jp": "メイドのお仕事",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.39",
+   "kind": "eboot",
+   "jp": "悪・即・蹴",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.40",
+   "kind": "eboot",
+   "jp": "グラビアクイーン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.41",
+   "kind": "eboot",
+   "jp": "ハッピーウェディング真冬",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.42",
+   "kind": "eboot",
+   "jp": "両手いっぱいの愛",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.43",
+   "kind": "eboot",
+   "jp": "我慢の限界",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.44",
+   "kind": "eboot",
+   "jp": "生徒会の野望",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.45",
+   "kind": "eboot",
+   "jp": "水を得た魚のような",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.46",
+   "kind": "eboot",
+   "jp": "ドリームでピュア",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.47",
+   "kind": "eboot",
+   "jp": "ゲームでコミュニケーション",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.48",
+   "kind": "eboot",
+   "jp": "この気持を伝えたくて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.49",
+   "kind": "eboot",
+   "jp": "最強装備",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.50",
+   "kind": "eboot",
+   "jp": "通称・彼シャツ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.51",
+   "kind": "eboot",
+   "jp": "めくるめく一夜",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.52",
+   "kind": "eboot",
+   "jp": "エクソシスト",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.53",
+   "kind": "eboot",
+   "jp": "深淵を覗くとき",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.54",
+   "kind": "eboot",
+   "jp": "謎の美少女出現",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.55",
+   "kind": "eboot",
+   "jp": "不幸な事故でしたね",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.56",
+   "kind": "eboot",
+   "jp": "隠れていた侵入者",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.57",
+   "kind": "eboot",
+   "jp": "これはアートですよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.58",
+   "kind": "eboot",
+   "jp": "碧陽学園生徒会室殺人事件",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.59",
+   "kind": "eboot",
+   "jp": "生徒会の耳はケモノ耳",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.60",
+   "kind": "eboot",
+   "jp": "審議中",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.61",
+   "kind": "eboot",
+   "jp": "いっせーのーで",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.62",
+   "kind": "eboot",
+   "jp": "夢にまで見た光景",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.63",
+   "kind": "eboot",
+   "jp": "無人島にて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.64",
+   "kind": "eboot",
+   "jp": "戦うヒロイン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.65",
+   "kind": "eboot",
+   "jp": "違和感失[0DF5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.66",
+   "kind": "eboot",
+   "jp": "お口を開けて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.67",
+   "kind": "eboot",
+   "jp": "メタモルフォーゼ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.68",
+   "kind": "eboot",
+   "jp": "そして日常は続く",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.69",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.70",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.71",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.72",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.73",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.74",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.75",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.76",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.77",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.78",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.79",
+   "kind": "eboot",
+   "jp": "",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:card.80",
+   "kind": "eboot",
+   "jp": "？？？？？？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u128858",
+   "kind": "utf8",
+   "max": 35,
+   "jp": "生徒会の一存 Lv.2 PORTABLE",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u128DC8",
+   "kind": "utf8",
+   "max": 35,
+   "jp": "生徒会の一存 Lv.2 PORTABLE",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u128DF0",
+   "kind": "utf8",
+   "max": 19,
+   "jp": "ゲームデータ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u128E08",
+   "kind": "utf8",
+   "max": 43,
+   "jp": "ゲームデータが入っています。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u128E48",
+   "kind": "utf8",
+   "max": 207,
+   "jp": "データの値が不正のため、記録メディアからの読み込みに失敗しました。 \nゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u128F18",
+   "kind": "utf8",
+   "max": 103,
+   "jp": "ゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u128F80",
+   "kind": "utf8",
+   "max": 183,
+   "jp": "記録メディアにゲームデータが \n入っていませんでした。 \nゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u1290B0",
+   "kind": "utf8",
+   "max": 35,
+   "jp": "生徒会の一存 Lv.2 PORTABLE",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u1290D8",
+   "kind": "utf8",
+   "max": 19,
+   "jp": "セーブデータ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u1290F0",
+   "kind": "utf8",
+   "max": 119,
+   "jp": "生徒会の一存 Lv.2 PORTABLEの \nセーブデータです。 \n進行やクリア情報も含まれています。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u1291B4",
+   "kind": "utf8",
+   "max": 211,
+   "jp": "空き容量が不足しています。 \nデータのセーブには記録メディアにあと\n%dKB以上の空き容量が必要です。 \nセーブデータ削除ユーティリティを起動しますか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u129288",
+   "kind": "utf8",
+   "max": 207,
+   "jp": "空き容量が不足しています。 \nデータのセーブには記録メディアに\n%dKB以上の空き容量が必要です。 \nセーブデータ削除ユーティリティを起動しますか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u129358",
+   "kind": "utf8",
+   "max": 91,
+   "jp": "データのファイルサイズが違うため、 \nロードできませんでした。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u1293B4",
+   "kind": "utf8",
+   "max": 51,
+   "jp": "ファイルのチェックに失敗しました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u1293E8",
+   "kind": "utf8",
+   "max": 51,
+   "jp": "ファイルのセーブに失敗しました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u12941C",
+   "kind": "utf8",
+   "max": 51,
+   "jp": "ファイルのロードに失敗しました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u129450",
+   "kind": "utf8",
+   "max": 47,
+   "jp": "ファイルの削除に失敗しました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u129480",
+   "kind": "utf8",
+   "max": 95,
+   "jp": "インストールに失敗しました。 \nインストール作業を終了しますか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u1294E0",
+   "kind": "utf8",
+   "max": 95,
+   "jp": "インストールが中断されました。 \nインストール作業を終了しますか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u129540",
+   "kind": "utf8",
+   "max": 71,
+   "jp": "セーブデータ削除ユーティリティを起動しますか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "eboot:u129588",
+   "kind": "utf8",
+   "max": 51,
+   "jp": "操作により、処理が中断されました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sfo:TITLE",
+   "kind": "sfo",
+   "max": 127,
+   "jp": "生徒会の一存 Lv.2 PORTABLE",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

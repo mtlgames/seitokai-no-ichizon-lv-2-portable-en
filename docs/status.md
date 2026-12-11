@@ -2,8 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract next (phase 3 identity build done 2026-12-12).
+- **Phase:** 5. Engine spike and marker build next (phase 4 extract done 2026-12-12).
 - **Done:**
+  - Phase 4 (2026-12-12): `tools/extract.py` (+ codec and string finders `tools/sctext.py`, speakers
+    `tbl/speakers.tsv`) -> `script/sc/NNNN.json` x32 + `script/system.json`: 24,595 entries = 24,056 messages,
+    300 choice options (150 blocks, placed in story order at their FF5F, `after` = preceding message), 13 EBOOT
+    save labels + 81 card titles (two FFFF-string pointer tables, newly found: phase 1 missed them), 21 EBOOT UTF-8
+    dialog strings (`max` = in-place room), PARAM.SFO TITLE. Merge never clobbers `en` (`jp-changed` status;
+    vanished translated ids need `--force`). Tests `tests/test_extract.py`: codec roundtrip over all 65,536 words,
+    per sc file the JSON's jp re-encoded over every run gives the identical file, coverage (no glyph word outside
+    a run), EBOOT roundtrip and table contiguity, merge. Notes: `docs/re/text.md`. Gap the tests can't see:
+    kanji-only or code-built strings elsewhere in the EBOOT (the marker build shows them).
   - Phase 3 (2026-12-12): `tools/build.py` (checks `rom.sha1`, rebuilds changed CPKs, swaps files into a copy of
     the ISO -> build/seitokai2_en.iso; `collect_edits()` is the hook for insertion). `--identity` rebuilds sc.cpk
     and union.cpk with no edits and puts them back: byte-identical to the dump (sha1 9ad4fbe5...), smoke ok.
@@ -43,10 +52,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 4, extract):** scvm walk -> `script/` TSVs (one per sc file: id, speaker, JP text, control
-  codes kept as tags, choices as their own rows), roundtrip test (re-encoding every string through `tbl/jp.tbl`
-  gives the original bytes; every message/choice byte range covered). Then plan insertion: rebuilt message
-  table/label table/choice records + checksum reseal (`tools/datasum.py`) feeding `build.collect_edits()`.
+- **Next (phase 5, engine spike + marker build):** (1) insertion: re-lay out each sc file from the JSON (rebuild
+  message table, label table, choice records; every jump is a label index, so only those three tables move),
+  reseal (`tools/datasum.py`), feed `build.collect_edits()`; EBOOT strings via their pointer tables (needs a
+  re-signed EBOOT). (2) Raise the 0x120000 script buffer (EBOOT 0x1B3B8) or split files. (3) Font: English glyphs
+  in lt.bin + VWF or digraphs (`docs/re/script.md` §Font). (4) Marker build: every line `[id] marker`, boot it,
+  measure every box (message, choice, save label, card title, system dialog) for `docs/boxes.tsv`, `boxes.py`.
 - **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story

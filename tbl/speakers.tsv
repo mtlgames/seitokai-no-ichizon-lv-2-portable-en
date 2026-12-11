@@ -1,0 +1,17 @@
+id	jp	state	note
+0	桜野くりむ	verified	lines read as Kurimu (sc/0001 msg 0 "己を知りなさい！")
+1	紅葉知弦	verified	calls Kurimu アカちゃん
+2	椎名深夏	verified	あたし, rough speech
+3	椎名真冬	verified	杉崎先輩, polite
+4	杉崎鍵	verified	most lines (protagonist)
+5	真儀瑠紗鳥	verified	teacher (お前ら)
+6	藤堂リリシア	verified	ですの
+7	中目黒善樹	verified	ボク, 杉崎君
+8	杉崎達	guess	id = index in the pr 13 nameplate list (0-7 match it)
+9	くりむ達	guess	pr 13 order
+10	みんな	guess	pr 13 order; "異議なし！", "逃げろ～"
+11	アナウンサー	guess	pr 13 order
+12	魔物	guess	pr 13 order
+13	？？？	guess	pr 13 order; an unseen voice ("腹減ったぁ……")
+14	校内放送	guess	pr 13 order
+26	(none)	guess	narration and system prompts, no nameplate ("プロローグをスキップしますか？")

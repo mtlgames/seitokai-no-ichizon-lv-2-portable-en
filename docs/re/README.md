@@ -13,6 +13,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | `script.md` | sc.cpk layout, message table, choice records, label table, VM opcode lengths, checksum trailer, script buffer, text encoding, font lt.bin, EBOOT dump | verified (`tools/scvm.py`, `tests/test_recon.py`) |
+| `text.md` | every text source (sc messages, choices, EBOOT glyph and UTF-8 strings, SFO), codec, coverage, speakers | verified (`tests/test_extract.py`) |
 | `graphics.md` | union.cpk / pr.bin / movie formats and the graphics-text survey | formats verified by decode; pr.bin palettes unknown |
 | this file, below | every file on the ISO and in the CPKs: what it holds; free space | verified unless marked |
 

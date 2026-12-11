@@ -127,5 +127,5 @@ offset fixed (message table, record table, 0x8000 table, jump operands).
 
 Decrypted with PPSSPP (`DumpFileTypes = 7`), saved as `work/re/eboot/EBOOT.ELF` (1,671,968 bytes, relocatable,
 segment 0 at file 0xC0 = vaddr 0; `work/re/eboot/text.bin` is segment 0 raw for `disasm.py --base 0`).
-Japanese in it: ~20 UTF-8 strings at 0x128858-0x129588 (save/load/install system messages, `%dKB`). Nothing in
-the game's 16-bit encoding found there yet.
+Japanese in it: 21 UTF-8 strings at 0x128858-0x129588 (save/load/install system messages, `%dKB`) and two
+pointer tables of glyph strings (save labels, card titles): `text.md`.
