@@ -11060,16 +11060,16 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ど、どうするって言われてもですね？[n]可能性の話であって、ていうか俺は……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "E-Even if you ask me what I'm going to do... it's just talk about chances, and anyway, I...",
+   "status": "done"
   },
   {
    "id": "0001:m01354",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いいから答えなさい！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Just answer the question!!",
+   "status": "done"
   },
   {
    "id": "0001:m01355",
@@ -11077,416 +11077,416 @@
    "speaker": "杉崎鍵",
    "jp": "（どうする？　会長の質問に、[n]　乗るか乗らないか[0D80][0D80]）[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "(What should I do? The President's question... go along with it or not--)",
+   "status": "done"
   },
   {
    "id": "0001:m01356",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、構わないぞ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, I don't mind.",
+   "status": "done"
   },
   {
    "id": "0001:m01357",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いや、そこは構えよ！！　いいのかよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, you should mind!! You're okay with that?!",
+   "status": "done"
   },
   {
    "id": "0001:m01358",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあ決まり～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then it's decided~!",
+   "status": "done"
   },
   {
    "id": "0001:m01359",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんで！？[n]あたしはイヤだぞ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why?! I don't want to, y'know?!",
+   "status": "done"
   },
   {
    "id": "0001:m01360",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "まあまあ、深夏。[n]キー君を助けると思って協力してあげて。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, now, Minatsu. Help him out, think of it as doing Key-kun a favor.",
+   "status": "done"
   },
   {
    "id": "0001:m01361",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうだ、俺を助けると思って！[n]どうか俺にデレを！　デレをください！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, think of it as doing me a favor! Please, give me some dere! Give me dere!!",
+   "status": "done"
   },
   {
    "id": "0001:m01362",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ぐうう……。[n]わ、分かったよ……今回だけだからな……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Grrr... F-Fine... Just this once, got it...?",
+   "status": "done"
   },
   {
    "id": "0001:m01363",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はい、じゃあ改めて。[n]深夏は、結婚するのなら[n]どんな相手がいいのかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, let's start over. Minatsu, if you were to get married, what kind of partner would you want?",
+   "status": "done"
   },
   {
    "id": "0001:m01364",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "はあ！？[n]そ、そんなことまで聞くのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh?! Y-You're even gonna ask that?",
+   "status": "done"
   },
   {
    "id": "0001:m01365",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "もちろんよ。[n]こういう情報が無いとリハーサルも[n]できないでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course. Without that kind of information, we can't hold a rehearsal, can we?",
+   "status": "done"
   },
   {
    "id": "0001:m01366",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "う……そ、そうだな。[n]あたしは……歳を取っても[n]仲睦まじい夫婦でいるのが理想、かな……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh... Y-Yeah, I guess. For me... my ideal's being a couple that's still close even when we're old, I guess...",
+   "status": "done"
   },
   {
    "id": "0001:m01367",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "へえ、意外とまともだな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, that's surprisingly normal.",
+   "status": "done"
   },
   {
    "id": "0001:m01368",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "意外ってなんだよ！[n]あたしだって、普通の願望くらいあるって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What do you mean \"surprisingly\"? Even I've got normal dreams, y'know.",
+   "status": "done"
   },
   {
    "id": "0001:m01369",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩。[n]何でもかんでも決めつけるのは[n]失礼だと真冬は思いますよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki-senpai. Mafuyu thinks it's rude to make assumptions about everything.",
+   "status": "done"
   },
   {
    "id": "0001:m01370",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ねえねえ、仲睦まじい夫婦って？[n]どんな感じの夫婦なの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hey, what's a couple that's still close? What kind of couple is that?",
+   "status": "done"
   },
   {
    "id": "0001:m01371",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "えーっと……[n]昔話に出てくるような、穏やかな感じかな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uhh... something peaceful, like in an old folk tale.",
+   "status": "done"
   },
   {
    "id": "0001:m01372",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "昔々、あるところに……ってやつか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Once upon a time, in a land far away...\" That kind of thing?",
+   "status": "done"
   },
   {
    "id": "0001:m01373",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "お爺さんが山に芝刈りに、[n]お婆さんが川に洗濯に行くような？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like, the old man goes to the mountain to cut grass, and the old woman goes to the river to do the washing?",
+   "status": "done"
   },
   {
    "id": "0001:m01374",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まぁ、現代だし川に洗濯はないと思う。[n]今の時代で言うのなら[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, these days I don't think anyone does the washing in the river. If you put it in modern terms--",
+   "status": "done"
   },
   {
    "id": "0001:m01375",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お爺さんは山に熊狩りに、[n]お婆さんも川へ熊狩りに行きました、[n]って感じだろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The old man went to the mountain to hunt bears, and the old woman went to the river to hunt bears too. Something like that.",
+   "status": "done"
   },
   {
    "id": "0001:m01376",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやいやいや！　ちょっと待て！[n]そんなハンター老夫婦ありえないだろ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, no, no! Hold on! There's no way an old hunter couple like that exists!",
+   "status": "done"
   },
   {
    "id": "0001:m01377",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "秋は鮭を狙った熊が出没するから[n]狩りをするにはいいシーズンなんだぞ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In autumn, bears come out after the salmon, so it's a good season for hunting, y'know?",
+   "status": "done"
   },
   {
    "id": "0001:m01378",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなの聞いてねぇよ！[n]きのこ狩りみたいなノリで熊狩るなよ！[n]というか鮭のシーズンなら普通に鮭獲れよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nobody asked! Don't go bear hunting like you're picking mushrooms! And if it's salmon season, just catch salmon!",
+   "status": "done"
   },
   {
    "id": "0001:m01379",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鮭はすばしっこいから大変なんだよ。[n]その点、熊はどんくさいからな。[n]向こうから来てくれることもあるし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Salmon are quick, so it's tough. Bears, on the other hand, are slow. Sometimes they even come to you.",
+   "status": "done"
   },
   {
    "id": "0001:m01380",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どんくさくても熊狩る方が大変だよねぇ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Slow or not, hunting bears is way harder, isn't it?!",
+   "status": "done"
   },
   {
    "id": "0001:m01381",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ、そうそう。[n]熊に遭った時、死んだフリするのは間違いだぞ。[n]殴り倒すのが正解だ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, right, right. Playing dead when you run into a bear is wrong, y'know. The right answer is punching it out.",
+   "status": "done"
   },
   {
    "id": "0001:m01382",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "正解じゃねぇよ！[n]殴り倒せる人間が地球上に[n]一体何人存在してると！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not the right answer! How many people on this planet can punch out a bear?!",
+   "status": "done"
   },
   {
    "id": "0001:m01383",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "はあ……。[n]鍵、今の時代、熊ぐらい倒せないと[n]結婚できないぞ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Haah... Ken, these days, if you can't take down at least a bear, you won't get married, y'know?",
+   "status": "done"
   },
   {
    "id": "0001:m01384",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "その基準で考えたら、[n]巷には未婚者があふれ返ってるよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "By that standard, the streets would be overflowing with single people!",
+   "status": "done"
   },
   {
    "id": "0001:m01385",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あー……だからか。[n]晩婚化が進んでるって言われてるもんなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah... so that's why. They do say people are getting married later and later.",
+   "status": "done"
   },
   {
    "id": "0001:m01386",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "晩婚化は確かに進んでるけど、[n]熊とは何の関係もないよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "People are getting married later, sure, but that's got nothing to do with bears!",
+   "status": "done"
   },
   {
    "id": "0001:m01387",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "っていうか、深夏。[n]お前、思い切り話逸らそうとしてないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, wait, Minatsu. Aren't you trying your hardest to change the subject?",
+   "status": "done"
   },
   {
    "id": "0001:m01388",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……ちぃ、ばれたか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Tch, busted.",
+   "status": "done"
   },
   {
    "id": "0001:m01389",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ねーねー、リハーサルするなら早くしようよぉ。[n]この展開、そろそろ飽きてきたし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hey, if we're doing the rehearsal, let's hurry up. I'm getting bored of this.",
+   "status": "done"
   },
   {
    "id": "0001:m01390",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "それでは、神父役は……[n]誰がやればいいんでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So then, who should play the priest?",
+   "status": "done"
   },
   {
    "id": "0001:m01391",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私がやるわ。[n]じゃ、早速始めましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I will. Well then, let's get started.",
+   "status": "done"
   },
   {
    "id": "0001:m01392",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "くそ……。[n]何でこんなことになっちまったんだ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dammit... How'd it come to this...?",
+   "status": "done"
   },
   {
    "id": "0001:m01393",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それでは、これより新郎、杉崎キー君と[n]新婦、椎名深夏の結婚式を執り行います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We are gathered here today for the wedding of the groom, Key-kun Sugisaki, and the bride, Minatsu Shiina.",
+   "status": "done"
   },
   {
    "id": "0001:m01394",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あのぅ、どうして杉崎キー君なんでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, why \"Key-kun Sugisaki\"?",
+   "status": "done"
   },
   {
    "id": "0001:m01395",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さぁ？　深い意味はないんじゃない？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Who knows? I don't think it means anything deep.",
+   "status": "done"
   },
   {
    "id": "0001:m01396",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "では、本日祝福を受けるお二人の為に、[n]神託により賜ったお言葉を贈ります。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, for the two receiving blessings today, I offer these words granted by divine revelation.",
+   "status": "done"
   },
   {
    "id": "0001:m01397",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "神は、こうおっしゃっておられました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Thus spoke God.",
+   "status": "done"
   },
   {
    "id": "0001:m01398",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "貴方達は今、水没しかけている孤島に[n]二人、取り残されています。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You two are now stranded together on a lone island that is about to sink beneath the sea.",
+   "status": "done"
   },
   {
    "id": "0001:m01399",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いきなり脈絡もない話だ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That came out of nowhere?!",
+   "status": "done"
   },
   {
    "id": "0001:m01400",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "もう間もなく満潮の時刻を迎え、[n]島は水没してしまいます。[n]しかし、ここに一隻の小舟があります。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "High tide will soon arrive, and the island will be swallowed by the sea. However, there is one small boat here.",
+   "status": "done"
   },
   {
    "id": "0001:m01401",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "小舟には一人しか乗ることができません。[n]つまり、一人は助かりますが、もう一人は[n]水没する島に残らなくてはいけません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Only one person can ride in the boat. In other words, one will be saved, but the other must stay on the sinking island.",
+   "status": "done"
   },
   {
    "id": "0001:m01402",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "新郎ならびに新婦。[n]貴方達は、この状況でどのような判断を[n]下すのか、神の御前にてお答えなさい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Groom and bride. Answer before God: what decision will you make in this situation?",
+   "status": "done"
   },
   {
    "id": "0001:m01403",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんちゅう神様ですか！[n]幸せの門出を祝う場で、なんてヘビーな問題[n]突きつけてきやがりますか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of god is that?! What a heavy problem to shove at people celebrating the start of their happy new life!",
+   "status": "done"
   },
   {
    "id": "0001:m01404",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "夫婦になるというのは、[n]それほどの覚悟が必要という[n]神様からのお言葉よ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Those are God's words telling you that becoming husband and wife takes that much resolve.",
+   "status": "done"
   },
   {
    "id": "0001:m01405",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そこまで特殊な状況、[n]普通に生きてたら来ませんから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nobody living a normal life ends up in a situation that specific!",
+   "status": "done"
   },
   {
    "id": "0001:m01406",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "言い訳は無用です。[n]新郎はどうなのですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No excuses. What says the groom?",
+   "status": "done"
   },
   {
    "id": "0001:m01407",
@@ -11494,472 +11494,472 @@
    "speaker": "杉崎鍵",
    "jp": "お、お、俺は……！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "I-I-I...!",
+   "status": "done"
   },
   {
    "id": "0001:c010.0",
    "kind": "choice",
    "jp": "俺のことはいい！",
    "after": "0001:m01407",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind about me!",
+   "status": "done"
   },
   {
    "id": "0001:c010.1",
    "kind": "choice",
    "jp": "何とかして二人で乗ってみよう！",
    "after": "0001:m01407",
-   "en": "",
-   "status": "todo"
+   "en": "Let's find a way for both of us to ride!",
+   "status": "done"
   },
   {
    "id": "0001:c010.2",
    "kind": "choice",
    "jp": "潔く二人で島に残ろう。",
    "after": "0001:m01407",
-   "en": "",
-   "status": "todo"
+   "en": "Let's bravely stay on the island together.",
+   "status": "done"
   },
   {
    "id": "0001:m01408",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺のことはいい！[n]深夏、お前が乗るんだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind about me! Minatsu, you take the boat!",
+   "status": "done"
   },
   {
    "id": "0001:m01409",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "よし来た！[n]サンキューな、鍵！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "All right! Thanks, Ken!",
+   "status": "done"
   },
   {
    "id": "0001:m01410",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え、あれ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eh, huh?",
+   "status": "done"
   },
   {
    "id": "0001:m01411",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ん、どうした？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm, what's up?",
+   "status": "done"
   },
   {
    "id": "0001:m01412",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、この会話の流れだと、[n]「お前を残して行けない！」[n]って返事が来るものだと。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, I mean, going by the flow of the conversation, I figured you'd answer, \"I can't leave you behind!\"",
+   "status": "done"
   },
   {
    "id": "0001:m01413",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "何言ってるんだよ。[n]鍵の覚悟を無にしないためにも、[n]泣く泣く乗るんじゃねーか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you talking about? I'm getting on with tears in my eyes so your resolve doesn't go to waste.",
+   "status": "done"
   },
   {
    "id": "0001:m01414",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、そこに至る前に[n]やらなくちゃいけないやり取りがあるだろ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, there's an exchange we're supposed to have before we get to that point!",
+   "status": "done"
   },
   {
    "id": "0001:m01415",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あー、端折った。[n]めんどいから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, I skipped it. Too much of a pain.",
+   "status": "done"
   },
   {
    "id": "0001:m01416",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "めんどいで片付けられた！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You brushed it off as \"too much of a pain\"?!",
+   "status": "done"
   },
   {
    "id": "0001:m01417",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まぁ、そんな感じで[n]あたしが船に乗るってことで。[n]悪いな、鍵。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, so yeah, I'm the one getting on the boat. Sorry, Ken.",
+   "status": "done"
   },
   {
    "id": "0001:m01418",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "何とかして二人で乗ってみよう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's find a way for both of us to ride!",
+   "status": "done"
   },
   {
    "id": "0001:m01419",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "悪いな鍵、この舟は一人用なんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, Ken, this boat's for one person only.",
+   "status": "done"
   },
   {
    "id": "0001:m01420",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どこかのひん曲がった[n]小学生みたいなこと言うなよ！！[n]大丈夫だって、その気になれば何とかなるって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't talk like some bratty grade schooler!! It'll be fine, if we put our minds to it, we'll make it work!",
+   "status": "done"
   },
   {
    "id": "0001:m01421",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "その気にって、無理なものは無理だろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Put our minds to it? Impossible's impossible, right?",
+   "status": "done"
   },
   {
    "id": "0001:m01422",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "えーっと……お姫様抱っこしながらとか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uhh... like, if I carry you princess-style?",
+   "status": "done"
   },
   {
    "id": "0001:m01423",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "却下。[n]鍵にお姫様抱っこされるくらいなら、[n]鍵を島に残す方を選ぶ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Rejected. If it's between getting carried princess-style by Ken or leaving Ken on the island, I'll leave Ken on the island.",
+   "status": "done"
   },
   {
    "id": "0001:m01424",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "「自分が島に残る方を選ぶ」じゃないのかよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Shouldn't it be \"I'll choose to stay on the island myself\"?!",
+   "status": "done"
   },
   {
    "id": "0001:m01425",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあ、あたし泳ぎは苦手じゃないけど、[n]やっぱ舟に乗った方が楽だしな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I'm not a bad swimmer, but riding in a boat's easier, after all.",
+   "status": "done"
   },
   {
    "id": "0001:m01426",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "潔く二人で島に残ろう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's bravely stay on the island together.",
+   "status": "done"
   },
   {
    "id": "0001:m01427",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "じゃ、あたしだけ乗って帰るわ。[n]悪いな、鍵。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then I'll take the boat home by myself. Sorry, Ken.",
+   "status": "done"
   },
   {
    "id": "0001:m01428",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょ、なんでだよ！？[n]二人で残ったっていいだろ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wha, why?! We could stay together, couldn't we?!",
+   "status": "done"
   },
   {
    "id": "0001:m01429",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "大丈夫、鍵のことは忘れない。[n]あたしが後世まで語り継いでやるから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't worry, I won't forget you, Ken. I'll pass your story down to future generations.",
+   "status": "done"
   },
   {
    "id": "0001:m01430",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ、それはそれでいいかもな。[n]深夏を守った、勇気ある男の物語か。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, that might not be so bad. The tale of a brave man who protected Minatsu, huh?",
+   "status": "done"
   },
   {
    "id": "0001:m01431",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いや、美少女ゲームが大好きだった、[n]一人の男の物語を。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, the tale of a man who loved dating sims.",
+   "status": "done"
   },
   {
    "id": "0001:m01432",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなことは語り継がなくていいよ！[n]ってか、せめてちょっとは躊躇いを見せろよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nobody needs to pass that down! Or rather, at least show a little hesitation!",
+   "status": "done"
   },
   {
    "id": "0001:m01433",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "結論は出たようですね。[n]神は二人の醜い争いに大変満足しておられます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It seems a conclusion has been reached. God is most satisfied with your ugly squabble.",
+   "status": "done"
   },
   {
    "id": "0001:m01434",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんつう神様ですか！[n]絶対、死神とか貧乏神の類ですよね！？[n]どう考えても真っ当なやつじゃないですよね！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of god is that?! That has to be a god of death or poverty or something?! There's no way that's a legit one, right?!",
+   "status": "done"
   },
   {
    "id": "0001:m01435",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ご列席の皆様。[n]神の御前にて、二人の愛が結ばれたことを[n]ここに宣言いたします。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ladies and gentlemen in attendance. Before God, I hereby declare that these two have been joined in love.",
+   "status": "done"
   },
   {
    "id": "0001:m01436",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "今の会話のどこから二人が結ばれたと[n]解釈できるんですか！[n]というか、ぶち壊しじゃないですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What part of that conversation could you possibly read as them being joined?! And besides, didn't you just ruin it?!",
+   "status": "done"
   },
   {
    "id": "0001:m01437",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "酸いも甘いも今のうちに知っておきなさい、[n]という神様の粋な計らいよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's God's thoughtful way of telling you to learn the bitter with the sweet while you can.",
+   "status": "done"
   },
   {
    "id": "0001:m01438",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それ、ただの余計なお世話ですよね！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's just being a busybody, isn't it?!",
+   "status": "done"
   },
   {
    "id": "0001:m01439",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "神は言っている[0D80][0D80][n]お？　やんのかコラ？　[0D80][0D80]と。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "God says-- \"Oh? You wanna go, punk?\"",
+   "status": "done"
   },
   {
    "id": "0001:m01440",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どんな神様ですか！　器小さすぎますよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of god is that?! That's way too petty!",
+   "status": "done"
   },
   {
    "id": "0001:m01441",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "神は言っている[0D80][0D80][n]明日、避けようのない不幸が訪れるから[n]覚悟しておきなさい[0D80][0D80]と。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "God says-- \"Tomorrow, an unavoidable misfortune will befall you, so be prepared.\"",
+   "status": "done"
   },
   {
    "id": "0001:m01442",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "職権乱用して人の運命操作してる！？[n]ろくでもない神様だ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "He's abusing his authority to mess with people's fates?! What a rotten god!!",
+   "status": "done"
   },
   {
    "id": "0001:m01443",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "神は言っている[0D80][0D80][n]もう謝っても遅いもんねーだ[0D80][0D80]と。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "God says-- \"It's too late to say sorry now, nyeh.\"",
+   "status": "done"
   },
   {
    "id": "0001:m01444",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "もはや幼稚園児レベル！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "He's down to kindergarten level now?!",
+   "status": "done"
   },
   {
    "id": "0001:m01445",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあ、いいんじゃね？[n]こんな結婚式がひとつくらいあっても。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, isn't it fine? It's okay for there to be one wedding like this.",
+   "status": "done"
   },
   {
    "id": "0001:m01446",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "よくねぇよ！[n]なんかもう台無しだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's not fine! It's totally ruined!",
+   "status": "done"
   },
   {
    "id": "0001:m01447",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "で、でもまあ、あたしと鍵が[n]ホントに結婚式するなら、こういう内容の方が[n]あたし達らしいだろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But, well, if me and Ken really had a wedding, something like this would be more our style, right?",
+   "status": "done"
   },
   {
    "id": "0001:m01448",
    "kind": "msg",
    "speaker": "みんな",
    "jp": "えっ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eh?",
+   "status": "done"
   },
   {
    "id": "0001:m01449",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ん……ん？[n]んんんんんんんんんんんん！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm... hm? Hmmmmmmmmmmmm?!",
+   "status": "done"
   },
   {
    "id": "0001:m01450",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ま、待て！　違う！　今のは違う！[n]別にそういう意味で言ったわけじゃないって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Wait! No! That's not it! That's not what I meant!",
+   "status": "done"
   },
   {
    "id": "0001:m01451",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "深夏……すっごい顔、真っ赤だけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Minatsu... your face is super red...",
+   "status": "done"
   },
   {
    "id": "0001:m01452",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "どう考えても気のせいだって！[n]べ、べ、別に、鍵と結婚したいって[n]言ったわけじゃないし！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's totally your imagination! I-I-I didn't say I wanted to marry Ken or anything!",
+   "status": "done"
   },
   {
    "id": "0001:m01453",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、言った、間違いなく言った！[n]結婚式すっ飛ばして[n]初夜を済ませよう的なこともちゃんと言った！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, you said it, you definitely said it! You even said, like, let's skip the wedding and go straight to the wedding night!",
+   "status": "done"
   },
   {
    "id": "0001:m01454",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "よーし、その言葉挑戦と取った！[n]言っとくけど、あたしの拳は重いぞ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Alriiight, I'll take that as a challenge! Just so you know, my fists hit hard, y'know?!",
+   "status": "done"
   },
   {
    "id": "0001:m01455",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "おお、美しくも醜き争い。[n]神はとても満足しておられます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, a beautiful yet ugly squabble. God is most satisfied.",
+   "status": "done"
   },
   {
    "id": "0001:m01456",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、そのキャラもういいですから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san, you can drop that character now!",
+   "status": "done"
   },
   {
    "id": "0001:m01457",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ていうか、別にあたし以外にも可能性あるだろ！[n]鍵とその……マジでこういう関係になる[n]可能性とかさ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like, it's not just me who has a chance! A chance of, y'know... really ending up like that with Ken!",
+   "status": "done"
   },
   {
    "id": "0001:m01458",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、それは、可能性の話をすれば[n]そうだけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, if we're talking about chances, that's true, but...",
+   "status": "done"
   },
   {
    "id": "0001:m01459",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、中目黒先輩ルートが[n]杉崎先輩にはちゃんと用意されてますから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But Sugisaki-senpai has a Nakameguro-senpai route all ready for him.",
+   "status": "done"
   },
   {
    "id": "0001:m01460",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ごめん、さすがに男は除外してほしい（迫真）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, I really need guys excluded. (dead serious)",
+   "status": "done"
   },
   {
    "id": "0001:m01461",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "語尾に迫真の文字が見える迫真っぷりね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So serious I can practically see \"(dead serious)\" written at the end.",
+   "status": "done"
   },
   {
    "id": "0001:m01462",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ダーメー！[n]中目黒君を除外しちゃったら[n]私達の誰かになる可能性が高くなるじゃない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nooo! If we exclude Nakameguro-kun, then the chances it's one of us go up!",
+   "status": "done"
   },
   {
    "id": "0001:m01463",
@@ -11967,32 +11967,32 @@
    "speaker": "桜野くりむ",
    "jp": "そうなったら、私達の人生は[n]どうなっちゃうのよ！？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "If that happens, what'll become of our lives?!",
+   "status": "done"
   },
   {
    "id": "0001:m01464",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "キミがいいに決まってるじゃないか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Obviously I'd pick you!",
+   "status": "done"
   },
   {
    "id": "0001:m01465",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はあ……。[n]真冬ちゃん、仕方ないから、[n]ちょっと付き合ってあげてくれないかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Haah... Mafuyu-chan, it can't be helped, so would you mind playing along with him for a bit?",
+   "status": "done"
   },
   {
    "id": "0001:m01466",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "は、はい。[n]それで杉崎先輩の気が済むのなら。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Y-Yes. If that'll make Sugisaki-senpai happy.",
+   "status": "done"
   },
   {
    "id": "0001:m01467",
