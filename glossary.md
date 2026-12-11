@@ -218,3 +218,14 @@ spellings when a term from that game comes up here.
   Secretly Help, Invisibly, Minatsu, Absolutely"); メタルヒーロー = "Metal Hero"; 可愛がり (sumo) = "tough love";
   コレジャナイ感 = "a total 'No, not like that' feeling"; スク水じゃないから恥ずかしくないもん = "It's not a swimsuit, so
   it's not embarrassing!".
+- sc/0003, end (b139-b144): マイナーメジャー = "underground but mainstream"; 放課後のお茶会バンド = "After-School Tea Party
+  Band"; 桃黒Ｚ = "Momokuro Z"; パルスのファルシのルシがパージでコクーン = "the Pulse fal'Cie's l'Cie gets Purged to
+  Cocoon"; 孤独のハーレム = "the Solitary Harem"; 眼鏡っ娘 = "glasses girl"; 褐色 = "dark tan(ned skin)"; 男の娘 =
+  "otokonoko" (Ken glosses it: "cross-dressing pretty boy"); ネ申 = "god"; 強いられているんだ = "We are being forced!";
+  小学生は最高だぜ = "Man, elementary schoolers are the best!"; リトルでトラブルでバスター = "Little Trouble Busters"; 復活の
+  呪文 = "spell of resurrection"; 寸止め = "stopping just short".
+- sc/0004 "the snack thief / night stakeout" (b145-b147): ワト崎君 = "my dear Watsonzaki"; 密室の生徒会室、消えたお菓子
+  事件 = "The Case of the Locked Council Room and the Vanishing Snacks"; 張り込み = "stakeout"; 斬魔絢爛＜グリント・ブラ
+  スト＞ = Ghost Hunter "Glint Blast"; Mafuyu's story uses "Ken-kun" and "Yoshiki-kun" (a thin disguise for Zenki);
+  こっくりさん = "Kokkuri-san" (ten-yen coin; し・ん・だ = "D-E-A-D"; Ａ子/Ｃ君 = "Girl A"/"C"); のっぺらぼう =
+  "noppera-bo"; Kurimu's cat-stutter い、にゃい = "n-nyo such thing", 噛んでにゃい = "didn't nyot".

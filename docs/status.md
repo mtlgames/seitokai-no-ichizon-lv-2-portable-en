@@ -2,9 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b138 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001 and sc/0002, sc/0003 to m03309; 16,928/24,584 lines; next b139 = sc/0003 from m03310).
+- **Phase:** 6. Translate in progress (b001-b147 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001, sc/0002 and sc/0003, sc/0004 to m00338; 17,940/24,584 lines; next b148 = sc/0004 from m00339).
 - **Done:**
+  - Phase 6, session 17 (2026-12-12): b139-b147 merged. sc/0003 finished (m03310-m03949, choices c033-c039: trend
+    settings (band, idol unit, sentai), superpowers / another world / sex appeal, "underground but mainstream" and
+    glasses / dark-tan / otokonoko traits, the world-is-ending letters (homework, tests, frozen RPG; dreams / money /
+    love, the "stopping just short" maid scene)). sc/0004 started (m00000-m00338, c000-c004: the vanished snacks,
+    night stakeout, ghost stories: Minatsu's ghost hunter, Mafuyu's Ken-kun/Yoshiki-kun story, Chizuru's
+    Kokkuri-san, Kurimu's noppera-bo). Names in glossary.md §Decisions (sc/0003 end, sc/0004). All kept to one page.
+    sc/0003 now needs its story pass (review_agent.py, D8) before release, like sc/0002.
   - Phase 6, session 16 (2026-12-12): b129-b138 merged (sc/0003 m02154-m03309, choices c022-c032: weeding and
     school-dog contests (the robot dog), "are we a council nobody needs?", reworked letters (cell-phone novel,
     lavish, light novel), the newsletter / quarterly booklet and its figure bonus, Mafuyu's BL/yuri doujinshi and
@@ -83,7 +90,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b139 (sc/0003 m03310-, after Minatsu's ringer-problem survey). Guard hook blocks `check ... | tail && commit`: run check
+  b148 (sc/0004 m00339-, Minatsu's "Kurimu-chan's ghost" story in the night stakeout). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
