@@ -207,3 +207,14 @@ spellings when a term from that game comes up here.
   明るい家族計画 = "Happy Family Planning"; 逆刃刀 = "reverse-blade sword"; 燃える/萌える = "burnable trash" / "burn with
   moe"; 宝具 = "Noble Phantasm", インビジブル・エア = "Invisible Air"; 三階級特進 = "a jump of three ranks"; 一存 alone =
   "Discretion"; 修繕ファイト = "Repair Fight-- Readyyyy, GOOOOOOO!".
+- sc/0003, cont. (b129-b138): 草刈りファイト = "Weeding Fight"; お父さん犬 = "the dad dog from the phone commercials";
+  ドカンときてバーンとして、ズギューーーン！ = "KABOOM, then BANG, then ZWOOOOOOONG!" (repeat verbatim); ケータイ小説 =
+  "cell-phone novel" (the text-speak sample in lowercase txt spelling); キマシタワー = "The Kimashi Tower has risen!";
+  時刊 = "hourly"; キャストオフ = "cast-off" ("I am justice"); ロリ巨乳 = "loli with big boobs"; ヘタレ攻め/強気受け = "wimpy
+  seme"/"assertive uke"; チヅえもん = "Chizu-emon", 人体溶解光線銃 = "the Human-Melting Ray Gun"; 投書/当初 pun = "letter
+  down" / "let down"; 有名税 = "fame tax" (Kurimu: pay the clubs money; 5% like sales tax); リア充爆発しろ = "Happy
+  couples, go explode"; くりむは俺の嫁 = "Kurimu is my waifu"; マカンコウサッポウ = "Special Beam Cannon"; 助っ人 =
+  "ringer"; 帝王 = "the Emperor" (Frieza lines); 影武者 = "body double"; ヤシマ作戦 = "Operation YASHIMA" (= "You Always
+  Secretly Help, Invisibly, Minatsu, Absolutely"); メタルヒーロー = "Metal Hero"; 可愛がり (sumo) = "tough love";
+  コレジャナイ感 = "a total 'No, not like that' feeling"; スク水じゃないから恥ずかしくないもん = "It's not a swimsuit, so
+  it's not embarrassing!".
