@@ -6,16 +6,49 @@ this session (see docs/skill-gotchas.md). Files are stored uncompressed (FileSiz
 order from ContentOffset (0x1000), each padded to Align 0x800. **verified**: entry ends match the file size;
 `tools/unpack.py` extracts them to `work/cpk/sc/NNNN.bin`.
 
-## File layout (sc/NNNN.bin) - partly verified
+## File layout (sc/NNNN.bin) - verified (`tools/scvm.py`, `tests/test_recon.py`)
+
+All offsets below "rel" are relative to 0x8000.
 
 | Offset | Content | State |
 |---|---|---|
 | 0x00 | u32 = global message-number base of this file (0001: 0x93, 0002: 0x12B2, ... 0031: 0x3F58; 0000: 0) | guess (monotonic, plausible) |
-| 0x80 | header: u32 tableRel (=0x10), u32 msgCount, u32 recRel, u32 recCount | verified for 0001 |
-| 0x80+tableRel (0x90) | msgCount x u32 **message offsets, relative to 0x8000** | verified: all 300 tested land 6 bytes before an FFFF (0001) |
-| 0x80+recRel | recCount x 32-byte records `{u32 id, u32 off, u32 off2, 0...}` (offsets also relative to 0x8000, point near the end of the code) | guess |
-| 0x8000 | another table of u32 offsets (relative to 0x8000?) then the bytecode | guess |
-| 0x8000+... | bytecode stream: messages inline between opcodes, to the end of the file (files are full; last byte nonzero, size a multiple of 0x1000) | verified |
+| 0x80 | header: u32 tableRel (=0x10), u32 msgCount, u32 recRel, u32 recCount | verified (all 32 files) |
+| 0x80+tableRel (0x90) | msgCount x u32 **message offsets** (rel), each at an FFF0 | verified: all 24,056 land on an FFF0 instruction |
+| 0x80+recRel | recCount x 32-byte **choice records** `{u32 label, u32 off, u32 off2, 0 x5}`: off = labels[label] = first choice text, off2 = second choice text | verified (all records) |
+| 0x8000 | **label table**: u32 offsets (rel); labels[0] is both the table size and the code start | verified |
+| 0x8000+labels[0] | bytecode, then the choice blocks, then zero padding to a 0x1000 multiple | verified |
+| last 16 bytes | **checksum trailer** (`tools/datasum.py`), checked on load | verified (see below) |
+
+**Checksum trailer** (every sc and union file except HCA audio): EBOOT 0x2E620, called from the CriFs load at
+0x54B3C. Two 64-bit lanes seeded with 0x1111111111111111 (EBOOT 0x1280D0) sum the even / odd u64 words of
+everything before the trailer. Verified: recomputed trailer matches all 1,035 such files; flipping the sc
+trailers hangs New Game on a black screen; flipping all trailers blacks out the boot logos. Every edited file
+must be resealed (`datasum.seal`).
+
+**Script buffer**: one fixed `alloc(0x120000)` at boot (EBOOT 0x1B3B8: `lui $a0, 0x12`, pointer stored at
+0x18A554; runtime 0x095D6000 in qa-3). sc/0001 is 0x11D000, so only 0x3000 bytes of headroom: any growth of
+the big story files needs this size raised (and the heap checked for room) or the files split.
+
+## Bytecode VM - verified
+
+Main dispatch: EBOOT 0x1390 (`lhu op,(pc)`; ops 0xFEFF..0xFFFF index the table at 0x113FA8, anything below is a
+glyph and is drawn). VM context at 0x188C18 (+4 = pc). Per-op lengths are in `tools/scvm.py` (`LEN`, `EXPR`),
+read from the handlers (`pc += N`) where they are direct and from the data where a helper hides it; the proof
+is the walk: every file walks from labels[0] exactly to its end, and every label, message offset and record
+off2 lands on an instruction (`python -X utf8 tools/scvm.py work/cpk/sc`). ~70 ops are used.
+
+- **Jumps never hold offsets.** Every jump operand is a label index resolved through the label table (EBOOT
+  0x338/0x360): FF7F = goto label; FF7B-FF7E = `op x label` conditional; FF55, FF0C, FFE1-FFE4, FF4E, FF77/78,
+  FF87, FF8A, FFEA/EB, FF40 jump through 0x360 too. FFDE `slot expr` / FFDD `slot expr` / FFDC `slot` / FFDB
+  `slot` are if / elif / else / endif: a false branch scans forward for the matching slot, no offsets.
+  So text can grow freely once the label table, message table and choice records are rebuilt.
+- Expression (FFDE, FFDD, FF55; EBOOT 0xDB44): clauses `x cmp val` joined by connector words, ended by FFFF.
+- Variable-length FF8C / FF42 (count from 0x8B5C) and FF79 / FF7A (EBOOT 0x874C) never occur in the data.
+- **Messages**: `FFF0 msgno speaker  FFFF <glyphs> (FFFE <glyphs>)* FFFB|FFFD`. FFFE = line break, FFFB =
+  wait for key and close, FFFD = end without wait (410 times). Message ids (msgno) are kept as they are.
+- **Choices** (records): each choice is `<glyphs> FFFF 0000 <label>`; FFEF / the story ops point at the block by
+  label. Text outside messages = only these choice blocks (0000: 15 runs, story files 61-162 runs each).
 
 Message count over all 32 files: 24,056 (sum of msgCount). sc/0000 is small (system/menu?), 0001-0005 the big
 story files, 0006 mid, 0007-0031 ~0x9000 each (25 near-identical sizes: per-character or per-episode extras?).
@@ -32,9 +65,7 @@ After FFFB the bytecode continues (`fffa 0 0 fff8 8 fff4 f ff34 ...`, `ff34 ff33
   and may themselves be 0xFFFF (`ff33 63 ffff`), so never scan for FFFF blindly: walk opcodes.
 - Message-skip walker in the EBOOT at 0x4EB80-0x4EED4 (dispatch tables at 0x12A088 for FF5E.., 0x12A0D0 for
   FFF0..FFFF; the walker steps FF2F-FF31 by 4 bytes, FF6F-FF94 range by 8, FFF0-type by 6, and calls 0x4E53C /
-  0x4E9A0 for variable-length ones). This is only the text walker, not the main VM. **Next step**: find the main
-  VM dispatch (same EBOOT; search for jump tables indexed by `op - 0xFFxx`) and write down every opcode's operand
-  count and which operands are code offsets (jumps, choices, calls). Needed before text can grow (phase 3/4).
+  0x4E9A0 for variable-length ones). This is only the backlog/skip text walker; the main VM is above.
 
 ## Font: lt.bin - verified
 

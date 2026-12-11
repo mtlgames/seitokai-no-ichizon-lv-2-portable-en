@@ -1,0 +1,16 @@
+# cold boot -> title menu -> はじめから (New Game) -> first story lines. OK = circle.
+2000 -
+10 start
+290 -
+10 start
+200 -
+10 circle
+600 -
+10 circle
+300 -
+10 circle
+300 -
+10 circle
+300 -
+10 circle
+300 -
