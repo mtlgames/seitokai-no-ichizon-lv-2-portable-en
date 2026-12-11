@@ -2,9 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b119 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001 and sc/0002, sc/0003 to m01131; 14,685/24,584 lines; next b120 = sc/0003 from m01132).
+- **Phase:** 6. Translate in progress (b001-b128 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001 and sc/0002, sc/0003 to m02153; 15,739/24,584 lines; next b129 = sc/0003 from m02154).
 - **Done:**
+  - Phase 6, session 15 (2026-12-12): b120-b128 merged (sc/0003 m01132-m02153, choices c011-c021: fortune-telling
+    (Chizuru's money-luck interrogation, Minatsu's kick reading, Mafuyu's seme/uke compatibility), the joke clubs
+    and the improv/one-person drama club, Ken's "pure gentleman" hostess club, Kurimu's death skit, the doujinshi and
+    merch ideas, first-name day, gender swap, "Happy Family Planning", chores and repair contests, the world-peace /
+    mastermind / unity letters (Ken wrote the last one)). Names in glossary.md §Decisions (sc/0003, cont.). All kept
+    to one page.
   - Phase 6, session 14 (2026-12-12): b110-b119 merged (sc/0003 m00000-m01131, choices c000-c010: route 3 "The
     Council Aims Higher", Kurimu wants the whole school's trust: incentives and the money/EXP gag, wizards and the
     Such-and-Such Club, the council's fake Lost Hundred Years and Heroic Spirits, dark-to-bright histories, Ken's
@@ -70,7 +76,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b120 (sc/0003 m01132-, the fortune-telling branch). Guard hook blocks `check ... | tail && commit`: run check
+  b129 (sc/0003 m02154-, after the light-bulb contest). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):

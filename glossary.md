@@ -197,3 +197,13 @@ spellings when a term from that game comes up here.
   kettle black" (Kurimu: "back? Like, on the phone?"); 情弱乙 = "Clueless noob, lol."; ヤンキーデレ = "yankee-dere";
   月の目計画 = "Moon's Eye Plan", 万華鏡紗輪眼 = "Mangekyou Sharingun"; 会報 = "newsletter"; 小さなことからコツコツと =
   "start small and work your way up".
+- sc/0003, cont. (b120-b128): club-name puns セレ部 "Celeb Club", 鈴木部 "Suzuki Club", 田中部 "Tanaka Club", 空をと部
+  "Up, Up and Away Club", そげ部 "Imagine Breaker Club", ひで部 "You're Already Dead Club", クリスマス・イ部 "Christmas Eve
+  Club"; 文殊 = "Manjusri"; 根掘り葉掘り (JoJo/Ghiaccio gag) = "nook and cranny" ("what's a cranny?"), スタンド使い = "Stand
+  user"; ピュア紳士 = "pure gentleman", イエスドリーム、ノータッチ = "Yes dreams, no touching"; 小芝居 = "skit"; エチュード =
+  "etude"; Death Crimson 緑のドア = "Since I'm here anyway, I'll open this green door!"; 演劇ひとり = "One-Man Troupe Club";
+  薄い本 = "thin book(s)" beside "doujinshi" (the thin/thick gag); 真っ赤に燃える (G Gundam) = "make this hand of mine burn
+  bright red", 愛と勇気の爆熱 = "burning finger of love and courage"; ダークネス = "Darkness" (To Love-Ru steam letter);
+  明るい家族計画 = "Happy Family Planning"; 逆刃刀 = "reverse-blade sword"; 燃える/萌える = "burnable trash" / "burn with
+  moe"; 宝具 = "Noble Phantasm", インビジブル・エア = "Invisible Air"; 三階級特進 = "a jump of three ranks"; 一存 alone =
+  "Discretion"; 修繕ファイト = "Repair Fight-- Readyyyy, GOOOOOOO!".
