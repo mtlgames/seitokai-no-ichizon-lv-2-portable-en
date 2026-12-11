@@ -3,7 +3,7 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 6. Translate in progress (b001-b073 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001, sc/0002 to m01768; next b074).
+  sc/0001, sc/0002 to m01768; 9,182/24,584 lines; next b074).
 - **Done:**
   - Phase 6, session 9 (2026-12-12): b065-b073 merged (sc/0002 m00682-m01768, choices c007-c009: custom armor
     materials, MPK rescue, bikini armor, swimming to the Demon Lord's island, the unfinished castle, Ken's all-night
