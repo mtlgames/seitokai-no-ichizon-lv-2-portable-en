@@ -239,3 +239,12 @@ spellings when a term from that game comes up here.
   萌え兵器 = "moe weapon"; ゲロイン = "barf-heroine"; 情弱乙 = "info-noob, lol"; 備えあれば嬉しいな = "better snacked than
   sorry"; 腐っていても純粋 = "Even rotten girls are pure!"; 少し嘘な嘘 + ラー油 = "a slightly lying lie" / "some chili oil
   ad"; 幻想殺し = "Imagine Breaker"; おねむの時間 = "beddy-bye time".
+- sc/0004, night council / culprit branches (b160-b169): 「夜の生徒会」編 = the "Night Council" arc; 生徒会の一存・真伝！
+  超武闘派霊媒師・ディープサマー = "The Student Council's Discretion: True Legend! Ultra-Militant Medium, Deep Summer";
+  もふもふ = "fluffy, floofy"; 鍋やるべー = "Hot pot time, y'all!"; 闇鍋 = "mystery hot pot"; 足軽女/尻軽 pun = "fusilier
+  girl" / "foot-sole-ier" / "floozy"; 「杉崎鍵のテンション殺し」ころけん = "Kill Ken Sugisaki's Hype", "Kill Ken!" (Kurimu:
+  "I've heard that somewhere" = Kill Bill); ころあか = "Kill Akaba!"; Ｌ５ = "Level 5 of the syndrome"; 出目金 = "pop-eyed
+  goldfish"; 円環の理 = "the Law of Cycles"; 碧陽学園生徒会連続殺人事件 = "The Hekiyou Academy Council Serial Murders";
+  視界ジャック / 赤い水 = "sightjack" / "the red water"; 美少女探偵 = "beautiful girl detective"; トイズ = "Toys" ("What
+  kind of Holmes are you?!"); お前の罪を数えろ = "Now, count up your sins!"; しごこーちょこ = "rigor mor-tella"
+  ("Mortella").

@@ -22831,80 +22831,80 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それよりも話を進めようぜ。[n]会長さんは、この事件の犯人は[n]どんなやつだと思う？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind that, let's move this along. Prez, what kind of person do you think the culprit is?",
+   "status": "done"
   },
   {
    "id": "0004:m02809",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うーん、まず犯人は典型的なＡ型ね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, first of all, the culprit is a textbook blood type A.",
+   "status": "done"
   },
   {
    "id": "0004:m02810",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ほう……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh...?",
+   "status": "done"
   },
   {
    "id": "0004:m02811",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それから、何かというと[n]セクハラ発言をするエロ人間よ！[n]将来の夢はハーレムを作ることらしいわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And a perv who makes sexual harassment comments at every chance! Apparently his dream for the future is to build a harem!",
+   "status": "done"
   },
   {
    "id": "0004:m02812",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ずいぶんと詳しく……って、[n]それ俺のことじゃないですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's awfully detailed... wait, isn't that me?!",
+   "status": "done"
   },
   {
    "id": "0004:m02813",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そう！　犯人は杉崎よ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes! The culprit is Sugisaki!",
+   "status": "done"
   },
   {
    "id": "0004:m02814",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どうして俺が犯人になるんですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How am I the culprit?!",
+   "status": "done"
   },
   {
    "id": "0004:m02815",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だって、中目黒君の一番近くにいたのは[n]杉崎だし。なのに事件に気付かないなんて[n]不自然よ。それってわざとでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You were the closest to Nakameguro-kun, Sugisaki. Not noticing is unnatural. You did it on purpose, right?",
+   "status": "done"
   },
   {
    "id": "0004:m02816",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "寝てたから気付かなかっただけですよ！[n]だいたい犯人だったら、隣でゆっくり寝たり[n]なんてできませんから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't notice because I was asleep! Besides, if I were the culprit, I couldn't sleep soundly right next to him!",
+   "status": "done"
   },
   {
    "id": "0004:m02817",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……っていうかさ、[n]そもそもなんで善樹がここにいるんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Like, why is Zenki here in the first place?",
+   "status": "done"
   },
   {
    "id": "0004:m02818",
@@ -22912,184 +22912,184 @@
    "speaker": "椎名真冬",
    "jp": "それは、杉崎先輩が恋しくなって[n]中目黒先輩を呼び出したからに決まってます！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Obviously because Sugisaki-senpai missed him and called Nakameguro-senpai over!",
+   "status": "done"
   },
   {
    "id": "0004:m02819",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はいはい。[n]で、名探偵の会長はこれをどう見ますか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, yeah. So, President, our great detective, what do you make of this?",
+   "status": "done"
   },
   {
    "id": "0004:m02820",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えー、ゴホン！[n]ひとまず、この２時間の間に[n]犯行が行われたとみて間違いないわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahem, ahem! For now, we can say for sure the crime was committed within these two hours.",
+   "status": "done"
   },
   {
    "id": "0004:m02821",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、あの、犯行現場はここなんでしょうか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-Um, is this the scene of the crime?",
+   "status": "done"
   },
   {
    "id": "0004:m02822",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そっか、殺された後で[n]生徒会室に運びこまれた可能性も[n]あるんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh yeah, couldn't he have been killed somewhere else and then carried into the council room?",
+   "status": "done"
   },
   {
    "id": "0004:m02823",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それはないわね。[n]中目黒君がここに運びこまれた形跡がないもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, that's not it. There's no sign that Nakameguro-kun was carried in here.",
+   "status": "done"
   },
   {
    "id": "0004:m02824",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なるほど、もしも運びこまれたなら[n]床に血の跡がついていても[n]おかしくないですよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see. If he'd been carried in, there'd probably be blood on the floor.",
+   "status": "done"
   },
   {
    "id": "0004:m02825",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なら、善樹はこの生徒会室で[n]誰かに殺されたのか……一体どうして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So Zenki was killed by someone right here in the council room... but why...",
+   "status": "done"
   },
   {
    "id": "0004:m02826",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "殺害の動機……それは、[n]あの件に関係があると思うわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The motive for the murder... I think it's related to that matter.",
+   "status": "done"
   },
   {
    "id": "0004:m02827",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あの件って？[n]もしかして、お菓子泥棒の件？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That matter? You mean the snack thief?",
+   "status": "done"
   },
   {
    "id": "0004:m02828",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そうか！　もしかしたら善樹は、[n]お菓子泥棒の犯人を突き止めて、[n]逆に犯人に殺されちまったんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's it! Maybe Zenki figured out who the snack thief was, and the thief killed him instead!",
+   "status": "done"
   },
   {
    "id": "0004:m02829",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "つ、つまり、お菓子泥棒さんは[n]殺人犯へ超進化してしまったんですか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-So the snack thief has super-evolved into a murderer...",
+   "status": "done"
   },
   {
    "id": "0004:m02830",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、罪の重さレベルがブッ飛んだな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, the crime level just went through the roof.",
+   "status": "done"
   },
   {
    "id": "0004:m02831",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そもそも凶悪犯なのよ！[n]私のお菓子を盗んじゃうんだもん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "They were a vicious criminal from the start! They stole my snacks!",
+   "status": "done"
   },
   {
    "id": "0004:m02832",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……待てよ？[n]よく考えてみれば――[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Wait a sec? If you think about it--",
+   "status": "done"
   },
   {
    "id": "0004:m02833",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "善樹がここにいるってことは、[n]犯人と何か約束があって呼び出された[n]可能性が高いんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If Zenki's here, isn't it pretty likely he had some kind of appointment with the culprit and got called over?",
+   "status": "done"
   },
   {
    "id": "0004:m02834",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "つ、つまり犯人は[n]中目黒先輩の顔見知りってこと？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-So the culprit is someone Nakameguro-senpai knows?",
+   "status": "done"
   },
   {
    "id": "0004:m02835",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "中目黒君の顔見知りで、[n]なおかつこの生徒会室に呼び出せる人物。[n]この中に犯人がいる可能性が高いわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Someone Nakameguro-kun knows, who could also call him to this council room. There's a good chance the culprit is among us.",
+   "status": "done"
   },
   {
    "id": "0004:m02836",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ま、待ってくださいよ！[n]この中に犯人だなんて――[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Wait a minute! The culprit, among us--",
+   "status": "done"
   },
   {
    "id": "0004:m02837",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "キー君は、私達の中に[n]犯人がいないと言い切れるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Key-kun, can you say for certain that the culprit isn't one of us?",
+   "status": "done"
   },
   {
    "id": "0004:m02838",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そ、それは……いや、でも、[n]そんな、おかしいですよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That's... no, but, that's crazy...",
+   "status": "done"
   },
   {
    "id": "0004:m02839",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうだよ、私達には中目黒君を殺す理由なんて[n]ないわけだし！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, we don't have any reason to kill Nakameguro-kun!",
+   "status": "done"
   },
   {
    "id": "0004:m02840",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ……真冬、分かっちゃいました！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah... Mafuyu's figured it out!",
+   "status": "done"
   },
   {
    "id": "0004:m02841",
@@ -23097,152 +23097,152 @@
    "speaker": "椎名真冬",
    "jp": "これはズバリ、杉崎先輩と[n]中目黒先輩の愛情のもつれが原因です！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Simply put, the cause is a love tangle between Sugisaki-senpai and Nakameguro-senpai!",
+   "status": "done"
   },
   {
    "id": "0004:m02842",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、そうそう……って、なぜそうなる！？[n]中目黒は男だよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, yeah, yeah... wait, how do you get that?! Nakameguro's a guy!",
+   "status": "done"
   },
   {
    "id": "0004:m02843",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "男性である前に中目黒先輩です！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Before he's a man, he's Nakameguro-senpai!",
+   "status": "done"
   },
   {
    "id": "0004:m02844",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "もう言ってる意味がさっぱり分からないよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I have no idea what you're even saying anymore!",
+   "status": "done"
   },
   {
    "id": "0004:m02845",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "愛情のもつれが殺人に発展するってケースは、[n]確かに王道パターンだもんな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A love tangle turning into murder is definitely a classic pattern, though.",
+   "status": "done"
   },
   {
    "id": "0004:m02846",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だから！　いつ、どこで！[n]俺と中目黒がどんな愛情を育んでたって[n]いうんだよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm telling you! When, where, and what kind of love were Nakameguro and I supposedly nurturing?!",
+   "status": "done"
   },
   {
    "id": "0004:m02847",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "いつでもどこでもです！[n]今、絵に描いて詳しい状況を説明します！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anytime, anywhere! Mafuyu will draw a picture right now to explain the details!",
+   "status": "done"
   },
   {
    "id": "0004:m02848",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "描かなくていいわっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You don't have to draw it!!",
+   "status": "done"
   },
   {
    "id": "0004:m02849",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はいはい、スルースルー。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, yeah, ignoring that, ignoring that.",
+   "status": "done"
   },
   {
    "id": "0004:m02850",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "スルーしないでください。[n]事件の原因を言い当てたんですから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Please don't ignore it. Mafuyu just figured out the cause of the case!",
+   "status": "done"
   },
   {
    "id": "0004:m02851",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "当たってないから！[n]だいたい中目黒だって、呼び出されても[n]こんな時間に来るわけないだろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You didn't! Besides, even if Nakameguro got called, he'd never come at this hour.",
+   "status": "done"
   },
   {
    "id": "0004:m02852",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "中目黒先輩は、杉崎先輩に呼び出されれば[n]いつでも現れるはずです！[n]なぜなら、固い絆で結ばれてるからです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nakameguro-senpai will come anytime Sugisaki-senpai calls! Because they share an unbreakable bond!",
+   "status": "done"
   },
   {
    "id": "0004:m02853",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなものはない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There's no such thing!",
+   "status": "done"
   },
   {
    "id": "0004:m02854",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でも確かに、中目黒君が自分の意志で[n]こんな時間に生徒会室へ来るとは[n]考えにくいわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But it's true, it's hard to imagine Nakameguro-kun coming to the council room at this hour of his own free will.",
+   "status": "done"
   },
   {
    "id": "0004:m02855",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあ、ひとまず[n]杉崎を逮捕しておけばいいよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then for now, we just arrest Sugisaki, right?",
+   "status": "done"
   },
   {
    "id": "0004:m02856",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんでそうなる！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How do you get that?!",
+   "status": "done"
   },
   {
    "id": "0004:m02857",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だって中目黒君がここにいるのは[n]杉崎のせいなんでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, Nakameguro-kun is here because of you, Sugisaki, isn't he?",
+   "status": "done"
   },
   {
    "id": "0004:m02858",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "違います！[n]全部、真冬ちゃんの脳内妄想です！[n]俺は呼び出したりしてません！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "He isn't! It's all a delusion in Mafuyu-chan's head! I didn't call him over!",
+   "status": "done"
   },
   {
    "id": "0004:m02859",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "仕方ないわね。[n]とりあえず、誰が呼び出したかは[n]保留にしておきましょうか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh well. Let's put the question of who called him on hold for now.",
+   "status": "done"
   },
   {
    "id": "0004:m02860",
@@ -23250,984 +23250,984 @@
    "speaker": "紅葉知弦",
    "jp": "それにしても……呼び出された後、[n]どうやって殺されたのかしら？[n]キー君はどう思う？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Still... after he was called here, how was he killed? What do you think, Key-kun?",
+   "status": "done"
   },
   {
    "id": "0004:c014.0",
    "kind": "choice",
    "jp": "刺殺だと思います。",
    "after": "0004:m02860",
-   "en": "",
-   "status": "todo"
+   "en": "I think he was stabbed.",
+   "status": "done"
   },
   {
    "id": "0004:c014.1",
    "kind": "choice",
    "jp": "撲殺だと思います。",
    "after": "0004:m02860",
-   "en": "",
-   "status": "todo"
+   "en": "I think he was bludgeoned.",
+   "status": "done"
   },
   {
    "id": "0004:c014.2",
    "kind": "choice",
    "jp": "呪殺だと思います。",
    "after": "0004:m02860",
-   "en": "",
-   "status": "todo"
+   "en": "I think he was cursed to death.",
+   "status": "done"
   },
   {
    "id": "0004:m02861",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "刺殺だと思います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I think he was stabbed.",
+   "status": "done"
   },
   {
    "id": "0004:m02862",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "刺殺ということは、刃物が凶器？[n]でも、それらしき物は見当たらないわ。[n]犯人が持ち去ったのかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Stabbed means a blade was the weapon? But I don't see anything like that. Did the culprit take it with them?",
+   "status": "done"
   },
   {
    "id": "0004:m02863",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いえ、凶器は刃物ではありません。[n]知弦さんの言葉です！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, the weapon wasn't a blade. It was your words, Chizuru-san!",
+   "status": "done"
   },
   {
    "id": "0004:m02864",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……へえ？[n]それは面白い推理ね、詳しく聞かせてくれる？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh? That's an interesting deduction. Would you tell me more?",
+   "status": "done"
   },
   {
    "id": "0004:m02865",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、貴女の鋭い言葉なら[n]人を物理的に刺し殺すくらいの威力は[n]ありますよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san, your sharp words have enough power to physically stab someone to death, right?",
+   "status": "done"
   },
   {
    "id": "0004:m02866",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "貴女はそうやって中目黒を[n]証拠の残らない方法で殺害したんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's how you killed Nakameguro, in a way that leaves no evidence.",
+   "status": "done"
   },
   {
    "id": "0004:m02867",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なっ、なるほど！[n]知弦さんならそれも可能……かも！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-Whoa, I see! Chizuru-san could pull that off... maybe!",
+   "status": "done"
   },
   {
    "id": "0004:m02868",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……ありえない話なのに[n]妙な説得力があるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...It's impossible, but it's weirdly convincing.",
+   "status": "done"
   },
   {
    "id": "0004:m02869",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "いくら私でも言葉で刺殺は難しいわね。[n]それとも、キー君は本気で[n]私を犯人にしたいのかしら……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even for me, stabbing someone with words would be hard. Or do you seriously want to make me the culprit, Key-kun...?",
+   "status": "done"
   },
   {
    "id": "0004:m02870",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ああ、ちなみに刺殺は無理だとしても[n]使い方次第では言葉でも人を殺せるのよ？[n]……体験してみたい？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, but even if stabbing is impossible, used the right way, words can still kill, you know? ...Want to find out?",
+   "status": "done"
   },
   {
    "id": "0004:m02871",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "お断りしますっ！[n]疑ってすみませんでしたっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, thank you! I'm sorry I suspected you!!",
+   "status": "done"
   },
   {
    "id": "0004:m02872",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "これは撲殺だと思います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I think he was bludgeoned.",
+   "status": "done"
   },
   {
    "id": "0004:m02873",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "撲殺？[n]でも、善樹に外傷っぽいのはないぜ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Bludgeoned? But Zenki doesn't have any visible injuries.",
+   "status": "done"
   },
   {
    "id": "0004:m02874",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "外傷を残さず内臓を一撃で仕留めたのでは？[n]そんなことが出来るのは……[n]深夏、お前だけだっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe someone took out his insides in one blow without leaving a mark? The only one who could do that is... you, Minatsu!",
+   "status": "done"
   },
   {
    "id": "0004:m02875",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "な、なんであたしが犯人になるんだよ！？[n]そもそも、あたしには善樹を殺す理由がない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-How am I the culprit?! I don't even have a reason to kill Zenki!",
+   "status": "done"
   },
   {
    "id": "0004:m02876",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうだ、動機はない。[n]けれど深夏は、ついカッとなって[n]手を出してしまったんだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right, there's no motive. But Minatsu just snapped and lashed out!",
+   "status": "done"
   },
   {
    "id": "0004:m02877",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "な、なんだとぉ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-What did you say?!",
+   "status": "done"
   },
   {
    "id": "0004:m02878",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ほ、ほら！[n]今だってそうだ！[n]思わず手が出そうになっている！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-See! Like right now! You're about to lash out on reflex!",
+   "status": "done"
   },
   {
    "id": "0004:m02879",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でも中目黒君は、キー君と違って[n]深夏を怒らせたりしないでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But unlike Key-kun, Nakameguro-kun would never make Minatsu angry, would he?",
+   "status": "done"
   },
   {
    "id": "0004:m02880",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺だって怒らせたりしませんよ！[n]俺はいつだってマジメに[n]深夏のことを想っているんですから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I never make her angry either! I'm always seriously thinking about Minatsu!",
+   "status": "done"
   },
   {
    "id": "0004:m02881",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そ、そういう態度がふざけてるっていうんだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That attitude is exactly what I mean by messing around!",
+   "status": "done"
   },
   {
    "id": "0004:m02882",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ええ？　俺はいつでもマジメだぞ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? I'm always serious, though?",
+   "status": "done"
   },
   {
    "id": "0004:m02883",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ、もうあたしが犯人でもいいや。[n]その代わり気が済むまで殴らせてくれ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, fine, I'll be the culprit. In exchange, let me punch you until I feel better.",
+   "status": "done"
   },
   {
    "id": "0004:m02884",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "呪殺だと思います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I think he was cursed to death.",
+   "status": "done"
   },
   {
    "id": "0004:m02885",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ず、ずいぶんとファンタジーな殺し方ですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That's a pretty fantasy way to kill someone.",
+   "status": "done"
   },
   {
    "id": "0004:m02886",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……何をとぼけてるんだ。[n]殺したのは真冬ちゃんだろう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Don't play dumb. You killed him, Mafuyu-chan!",
+   "status": "done"
   },
   {
    "id": "0004:m02887",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "えええええ～っ！？[n]真冬が犯人さんなんですか！？[n]真冬、魔法なんて使えませんよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaaaaat?! Mafuyu's the culprit?! Mafuyu can't use magic!",
+   "status": "done"
   },
   {
    "id": "0004:m02888",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "呪いってのは、魔法なんて使えなくても[n]強く想うだけで可能なんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You don't need magic to curse someone. Just wishing hard enough does it.",
+   "status": "done"
   },
   {
    "id": "0004:m02889",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃんは、現実の中目黒と理想の中目黒の[n]ギャップが許せなくなり、[n]とうとう殺害に及んでしまったんだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu-chan, you couldn't stand the gap between the real Nakameguro and your ideal Nakameguro, so you finally killed him!",
+   "status": "done"
   },
   {
    "id": "0004:m02890",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そんなことありません！[n]現実でも真冬の脳内でも、中目黒先輩は[n]杉崎先輩を愛しているじゃないですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not true! In reality and in Mafuyu's head, Nakameguro-senpai loves Sugisaki-senpai!",
+   "status": "done"
   },
   {
    "id": "0004:m02891",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "むしろ先輩の方が、現実と理想が違いすぎます！[n]もっと、真冬の前でも中目黒先輩に[n]優しくしてください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If anything, your reality and ideal are too far apart, Senpai! Be nicer to Nakameguro-senpai in front of Mafuyu too!",
+   "status": "done"
   },
   {
    "id": "0004:m02892",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんか裏では俺が中目黒とラブラブみたいな[n]言い方しないで！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't talk like Nakameguro and I are lovey-dovey behind the scenes!?",
+   "status": "done"
   },
   {
    "id": "0004:m02893",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もうっ、杉崎！　真面目に考えてよね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Geez, Sugisaki! Think about this seriously!",
+   "status": "done"
   },
   {
    "id": "0004:m02894",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "い、いや……人間誰しも一歩間違えば[n]他人を殺める恐れがあると、[n]そう言いたかった訳でして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well... what I meant to say was, anyone could end up killing someone if they took one wrong step...",
+   "status": "done"
   },
   {
    "id": "0004:m02895",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "まあ、誰が中目黒君を[n]殺してもおかしくないってことよね。[n]どんな可能性も考えておかないと……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, it means any of us could have killed Nakameguro-kun. We have to consider every possibility...",
+   "status": "done"
   },
   {
    "id": "0004:m02896",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "どんな可能性も考えるなら、[n]外部の犯行ってことも否定できないよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If we're considering every possibility, we can't rule out an outsider, right?",
+   "status": "done"
   },
   {
    "id": "0004:m02897",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "偶然、深夜に生徒会室へ遊びに来た[n]中目黒君が、偶然、殺人鬼に出会っちゃって[n]偶然、殺されたのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nakameguro-kun happened to visit the council room at night, happened to meet a killer, and happened to get killed!",
+   "status": "done"
   },
   {
    "id": "0004:m02898",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "一体、どれだけ偶然が重なったら[n]そうなるんですか。[n]会長こそ真面目に考えてくださいよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How many coincidences would have to pile up for that? You're the one who needs to think seriously, President.",
+   "status": "done"
   },
   {
    "id": "0004:m02899",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うーるーさーいー！[n]きっとそうなのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Be quiiiiet! I'm sure that's what happened!",
+   "status": "done"
   },
   {
    "id": "0004:m02900",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うわ、ちょ、会長！？[n]危ないですから物は投げないでください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, h-hey, President?! Don't throw things, it's dangerous!",
+   "status": "done"
   },
   {
    "id": "0004:m02901",
    "kind": "msg",
    "speaker": "？？？",
    "jp": "あいたっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ouch?!",
+   "status": "done"
   },
   {
    "id": "0004:m02902",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……え？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh?",
+   "status": "done"
   },
   {
    "id": "0004:m02903",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "な、なに、今の声……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-What was that voice just now...",
+   "status": "done"
   },
   {
    "id": "0004:m02904",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まさか……善樹が喋った！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way... did Zenki just talk?!",
+   "status": "done"
   },
   {
    "id": "0004:m02905",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "う、うーん……。[n]いたたた……何かが頭に……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-Uhhh... Owowow... Something hit my head...",
+   "status": "done"
   },
   {
    "id": "0004:m02906",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "な、中目黒～っ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-Nakameguroooo?!",
+   "status": "done"
   },
   {
    "id": "0004:m02907",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "あ、杉崎君、おはよう～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, Sugisaki-kun, good morning~.",
+   "status": "done"
   },
   {
    "id": "0004:m02908",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "な、な、中目黒君が生き返ったぁ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-N-Nakameguro-kun came back to life?!",
+   "status": "done"
   },
   {
    "id": "0004:m02909",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "も、もしかして……ゾンビ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "C-Could it be... a zombie?!",
+   "status": "done"
   },
   {
    "id": "0004:m02910",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんな馬鹿な！？[n]そんな非科学的なことがあってたまるか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's crazy?! There's no way something that unscientific could happen!",
+   "status": "done"
   },
   {
    "id": "0004:m02911",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だけど、現実として目の前にいるだろ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But he's right there in front of us, for real!",
+   "status": "done"
   },
   {
    "id": "0004:m02912",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "こ、これは……世界滅亡の第一歩なのよ！[n]次々と生徒がゾンビ化していって、[n]ついには学校の外にまで拡大していって……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-This is the first step to the end of the world! Students turn into zombies one by one, then it spreads beyond the school...",
+   "status": "done"
   },
   {
    "id": "0004:m02913",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そ、そういえば……以前、見た投書にも[n]世界滅亡の噂について書いてありましたよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-Now that you mention it... the letter we read before said something about the end-of-the-world rumor, didn't it?",
+   "status": "done"
   },
   {
    "id": "0004:m02914",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの投書は……もしかしてこのことを[n]指していたんでしょうか……！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That letter... could it have been talking about this...?!",
+   "status": "done"
   },
   {
    "id": "0004:m02915",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そういや確かに、[n]今学校内でそういう噂が流行ってるぜ。[n]世界滅亡の危機だとかなんだとか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, now that you mention it, that rumor's going around school right now. The world's about to end or whatever...",
+   "status": "done"
   },
   {
    "id": "0004:m02916",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私もその噂、聞いたことがあるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I've heard that rumor too.",
+   "status": "done"
   },
   {
    "id": "0004:m02917",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だったら、ここで食い止めないと！[n]でも、どうすれば……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then we have to stop it here! But how...!",
+   "status": "done"
   },
   {
    "id": "0004:m02918",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "あ、あの……盛り上がっているところ[n]申し訳ありません。[n]ボクはゾンビじゃないと思いますけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-Um... sorry to interrupt when you're all so worked up. But I don't think I'm a zombie...",
+   "status": "done"
   },
   {
    "id": "0004:m02919",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おいおい、お前は死んでたろ？[n]死から蘇っておいて、[n]ゾンビと違うってどういうことだよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hey, you were dead, right? You came back from the dead, so how are you not a zombie?",
+   "status": "done"
   },
   {
    "id": "0004:m02920",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "自覚症状がないのは厄介ね。[n]しかも見た目には普通の人間だし、[n]いつ凶暴化するのか警戒が必要だわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Not noticing his symptoms makes it worse. And he looks human, so we'll have to watch for when he turns violent.",
+   "status": "done"
   },
   {
    "id": "0004:m02921",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "え？　ええっ！？[n]ボク、自分も知らない間に[n]死んでたんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Whaaat?! I died without even knowing it?",
+   "status": "done"
   },
   {
    "id": "0004:m02922",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "残念だがそうなんだよ。[n]ほら、自分の顔を確認してみな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, but yeah. Here, take a look at your face.",
+   "status": "done"
   },
   {
    "id": "0004:m02923",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "……うわ、なんだこれ！[n]ち、血ですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Whoa, what is this! I-Is this blood?!",
+   "status": "done"
   },
   {
    "id": "0004:m02924",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、その出血じゃ、お前の命は……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, with that much bleeding, your life is...",
+   "status": "done"
   },
   {
    "id": "0004:m02925",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "そんな……ボク……[n]いつの間にか死んでいただなんて……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way... I... died at some point without noticing...",
+   "status": "done"
   },
   {
    "id": "0004:m02926",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "今はショックかもしれないけど、[n]死んで人気が上がったりすることもあるわ。[n]悪いことばかりじゃないかもね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It may be a shock now, but sometimes dying makes a character more popular. It may not be all bad.",
+   "status": "done"
   },
   {
    "id": "0004:m02927",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そうです！[n]中目黒先輩みたいなタイプは、[n]青白い方が人気が出ます！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! A type like Nakameguro-senpai gets more popular when he's pale!",
+   "status": "done"
   },
   {
    "id": "0004:m02928",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……あれ？[n]そういえば、死んでるはずなのに[n]やけに顔色がいいな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh? Now that you mention it, his color's awfully good for somebody who's supposed to be dead.",
+   "status": "done"
   },
   {
    "id": "0004:m02929",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そういえば……くんくん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now that you mention it... *sniff sniff*.",
+   "status": "done"
   },
   {
    "id": "0004:m02930",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん？[n]匂いなんて嗅いでどうしたの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan? Why are you sniffing him?",
+   "status": "done"
   },
   {
    "id": "0004:m02931",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うーん、なんかこの血……おいしそうな[n]匂いがするんだけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, this blood kinda smells... yummy.",
+   "status": "done"
   },
   {
    "id": "0004:m02932",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ぺロ……これはトマトジュース！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "*Lick*... This is tomato juice!",
+   "status": "done"
   },
   {
    "id": "0004:m02933",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ト、トマトジュース？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "T-Tomato juice?",
+   "status": "done"
   },
   {
    "id": "0004:m02934",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "あ、そうか！[n]さっきから口の中が変だと思ってたけど、[n]これ、トマトジュースの味です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that's it! I thought my mouth tasted weird, but this tastes like tomato juice.",
+   "status": "done"
   },
   {
    "id": "0004:m02935",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……えーっと。[n]つまり、それはあれか？[n]善樹は死んでなかった、と？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Uhh. So, what, that means... Zenki wasn't dead?",
+   "status": "done"
   },
   {
    "id": "0004:m02936",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ちょっといいかしら。[n]確認させて。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Excuse me a moment. Let me check.",
+   "status": "done"
   },
   {
    "id": "0004:m02937",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "は、はい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "O-Okay.",
+   "status": "done"
   },
   {
    "id": "0004:m02938",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……ちゃんと脈もあるわね。[n]呼吸もしているわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...He has a pulse. And he's breathing.",
+   "status": "done"
   },
   {
    "id": "0004:m02939",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "まぎらわしいな！[n]なんだって口からトマトジュースを吐いて[n]寝てたんだよ？　しかもこんな所で！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't scare us like that! Why were you sleeping with tomato juice coming out of your mouth? And here of all places!",
+   "status": "done"
   },
   {
    "id": "0004:m02940",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "ボ、ボクが知りたいくらいだよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I wish I knew...",
+   "status": "done"
   },
   {
    "id": "0004:m02941",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ねえ、そもそも中目黒君は、[n]どうして生徒会室に来たのかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Say, why did Nakameguro-kun come to the council room in the first place?",
+   "status": "done"
   },
   {
    "id": "0004:m02942",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "そ、それは……藤堂先輩に、[n]届け物があるから付き合いなさいって、[n]無理やり連れ出されたんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well... Todo-senpai said she had something to deliver and told me to come with her. She dragged me out.",
+   "status": "done"
   },
   {
    "id": "0004:m02943",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なんですって、リリシアに！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What did you say? Lilicia did?!",
+   "status": "done"
   },
   {
    "id": "0004:m02944",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "はい、それで一緒に生徒会室に来たのですが、[n]皆さんは寝ていたので[n]起きるまで待つことになって――[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, so we came to the council room together, but you were all asleep, so we decided to wait until you woke up--",
+   "status": "done"
   },
   {
    "id": "0004:m02945",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "飲み物でも飲んで待ちましょうって、[n]トマトジュースをくれたんです。[n]でも、それを飲んでからの記憶が……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "She said let's have a drink while we wait and gave me some tomato juice. But after I drank it, I don't remember...",
+   "status": "done"
   },
   {
    "id": "0004:m02946",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あらあら。[n]その様子だと、[n]藤堂さんに一服盛られてしまったのね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "My, my. By the sound of it, Todo-san slipped you something.",
+   "status": "done"
   },
   {
    "id": "0004:m02947",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "おーほほほほほ、その通りでしてよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohohohohoho, exactly so!",
+   "status": "done"
   },
   {
    "id": "0004:m02948",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "出たわね、藤堂リリシア！[n]いえ、真犯人リリシア！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There you are, Lilicia Todo! No, the true culprit, Lilicia!",
+   "status": "done"
   },
   {
    "id": "0004:m02949",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "リリシアさん！[n]なんでこんなことをしたんです？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Lilicia-san! Why did you do this?",
+   "status": "done"
   },
   {
    "id": "0004:m02950",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "それは簡単でしてよ。[n]全ては、生徒会のスキャンダルを[n]スクープするためですわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's simple. It was all to get the scoop on a council scandal!",
+   "status": "done"
   },
   {
    "id": "0004:m02951",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "『実録！　生徒会で行われた[n]　醜い罪の擦り付け』！[n]次号でしっかり特集を組ませていただきますわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"The True Story! The Ugly Blame Game Played by the Student Council\"! I'll run a full feature on it in the next issue!",
+   "status": "done"
   },
   {
    "id": "0004:m02952",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……もしかして、[n]会長のお菓子がなくなったのも[n]リリシアさんが絡んでるとか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Don't tell me Lilicia-san had something to do with the President's snacks going missing too?",
+   "status": "done"
   },
   {
    "id": "0004:m02953",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "ええ、そうですわ。ふふふ……！[n]あなた方の血で血を争う罪の擦り付け、[n]本当に醜かったですわぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, indeed. Fufufu...! Your bloodthirsty blame game against each other was truly ugly!",
+   "status": "done"
   },
   {
    "id": "0004:m02954",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "血まみれになって争ってなんか[n]いませんけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We weren't fighting covered in blood or anything...",
+   "status": "done"
   },
   {
    "id": "0004:m02955",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "ボ、ボクはトマトまみれで[n]ひどいことになってましたけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I was covered in tomato, though, and it was awful...",
+   "status": "done"
   },
   {
    "id": "0004:m02956",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お菓子泥棒、更に殺人事件もどきで[n]仲間割れを狙うとか……藤堂先輩、[n]ちょっと陰険すぎるんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A snack theft, then a fake murder, all to split us up... Todo-senpai, isn't that a little too underhanded?",
+   "status": "done"
   },
   {
    "id": "0004:m02957",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "あら？[n]ですが、生徒会の結束がしっかりしていれば[n]何も問題ないのではなくて？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my? But if the council's bonds were strong, there'd be no problem, would there?",
+   "status": "done"
   },
   {
    "id": "0004:m02958",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "不法侵入、窃盗、脅迫……それから殺人未遂。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Trespassing, theft, intimidation... and attempted murder.",
+   "status": "done"
   },
   {
    "id": "0004:m02959",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "紅葉知弦？[n]何のリストを作ってるんですの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru Akaba? What is that list you're making?",
+   "status": "done"
   },
   {
    "id": "0004:m02960",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "藤堂さんが犯した罪よ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The crimes you've committed, Todo-san.",
+   "status": "done"
   },
   {
    "id": "0004:m02961",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "さぁ、お前の罪を数えろ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, count up your sins!",
+   "status": "done"
   },
   {
    "id": "0004:m02962",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "こ、これはスクープのため、[n]生徒会の陰謀を暴くためにしたことです！[n]わたくしは学園のためを想って――[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-That was for a scoop, to expose the council's conspiracy! I was thinking of the academy's good--",
+   "status": "done"
   },
   {
    "id": "0004:m02963",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "はいはい。それじゃ、話は署で聞くからな。[n]善樹、お前も証人として付いてこい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, yeah. We'll hear the rest down at the station. Zenki, you come too, as a witness.",
+   "status": "done"
   },
   {
    "id": "0004:m02964",
    "kind": "msg",
    "speaker": "中目黒善樹",
    "jp": "あ、うん。[n]それじゃ杉崎君、また明日ね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, okay. See you tomorrow, then, Sugisaki-kun.",
+   "status": "done"
   },
   {
    "id": "0004:m02965",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "ちょっ、何をするんですか椎名深夏！？[n]どこへ連れて行く気ですのー！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Wait, what are you doing, Minatsu Shiina?! Where are you taking meee?!",
+   "status": "done"
   },
   {
    "id": "0004:m02966",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "えーっと、これで一件落着でしょうか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Umm, so is the case closed now?",
+   "status": "done"
   },
   {
    "id": "0004:m02967",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうだね、一件落着！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yep, case closed!",
+   "status": "done"
   },
   {
    "id": "0004:m02968",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でも……そもそもの原因は、[n]よく確かめもせずアカちゃんが[n]中目黒君を死んでいると言い出したからよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But... the whole thing started because Aka-chan declared Nakameguro-kun dead without checking properly, didn't it?",
+   "status": "done"
   },
   {
    "id": "0004:m02969",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "…………。[n]",
-   "en": "",
-   "status": "todo"
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "0004:m02970",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "…………。[n]",
-   "en": "",
-   "status": "todo"
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "0004:m02971",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "…………。[n]",
-   "en": "",
-   "status": "todo"
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "0004:m02972",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "つ、罪を憎んで人を憎まずなのよっ！[n]……だから、怒っちゃやだーっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-Hate the sin, not the sinner! ...So don't be mad at meee!",
+   "status": "done"
   },
   {
    "id": "0004:m02973",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "犯人探しなんて、俺達に可能ですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Can we actually find the culprit ourselves?",
+   "status": "done"
   },
   {
    "id": "0004:m02974",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "大丈夫よ！[n]探偵役はこの私がやるわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's fine! I'll play the detective!",
+   "status": "done"
   },
   {
    "id": "0004:m02975",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……会長さんが？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...The President?",
+   "status": "done"
   },
   {
    "id": "0004:m02976",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、無理じゃないですかねぇ。[n]可愛いだけが取り柄なんだし……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, I don't think you can. Being cute is your only selling point...",
+   "status": "done"
   },
   {
    "id": "0004:m02977",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "探偵って、可愛くないと出来ないでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But you have to be cute to be a detective, right?",
+   "status": "done"
   },
   {
    "id": "0004:m02978",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "まあ……確かに世の中の探偵は、[n]ハードボイルドか、はたまた少年か美少女かって[n]感じではありますけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well... it's true that detectives out there are either hard-boiled types, or boys, or pretty girls...",
+   "status": "done"
   },
   {
    "id": "0004:m02979",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でもアカちゃん。[n]探偵をやるには、鋭い観察力や推理力が[n]必要なのよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But Aka-chan, to be a detective, you need sharp powers of observation and deduction.",
+   "status": "done"
   },
   {
    "id": "0004:m02980",
@@ -24235,192 +24235,192 @@
    "speaker": "桜野くりむ",
    "jp": "問題ないわよ。[n]私、これからトイズの能力に目覚めるから。[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "No problem. I'm about to awaken my Toys.",
+   "status": "done"
   },
   {
    "id": "0004:m02981",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どこのホームズ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of Holmes are you?!",
+   "status": "done"
   },
   {
    "id": "0004:m02982",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "これを機に、皆も異能の力に目覚めて[n]生徒会シリーズは推理ものすら超えて[n]バトルものに殴り込みしちゃうのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This is our chance! Everyone awakens special powers, and the council series goes beyond mysteries and storms into battle stories!",
+   "status": "done"
   },
   {
    "id": "0004:m02983",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おお、その新展開は熱いな！[n]最強を求めて旅立とうぜ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ooh, that new direction's hot! Let's set out on a journey to be the strongest!",
+   "status": "done"
   },
   {
    "id": "0004:m02984",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんな旅立ちは永遠にない！[n]下手に最強になって、[n]人工衛星で監視され続ける人生はイヤだろ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We'll never set out on that! Become the strongest and you'll spend your life watched by satellites. You don't want that, right?!",
+   "status": "done"
   },
   {
    "id": "0004:m02985",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの、杉崎先輩。[n]それは異能じゃないですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, Sugisaki-senpai. That isn't a special power, you know?",
+   "status": "done"
   },
   {
    "id": "0004:m02986",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ、そうか。[n]あまりにも最強さが常識を逸してるから、[n]すっかり異能物になってしまったかと……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, right. That guy's strength is so far beyond common sense, I figured he'd become a superpower story...",
+   "status": "done"
   },
   {
    "id": "0004:m02987",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "異能の力で最強を名乗るならば、[n]最低でも銀河系を破壊してから[n]出直してきてください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If you want to call yourself the strongest with special powers, come back after you've destroyed a galaxy, at the very least.",
+   "status": "done"
   },
   {
    "id": "0004:m02988",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うん、それは無理だから異能バトルは諦めよう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yep, that's impossible, so let's give up on the superpower battles!",
+   "status": "done"
   },
   {
    "id": "0004:m02989",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "簡単に諦めんなよ！[n]ちょっと修行すれば出来るようになるって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't give up so easy! A little training and you'll be able to do it!",
+   "status": "done"
   },
   {
    "id": "0004:m02990",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "銀河を破壊出来るようになる修行って、[n]一体どんなんだよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of training lets you destroy a galaxy?!",
+   "status": "done"
   },
   {
    "id": "0004:m02991",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね、私にも無理だと思うわ。[n]私が破壊できるのは、[n]せいぜい他人の家庭くらいなものね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True, I don't think I could either. The most I could destroy is other people's families.",
+   "status": "done"
   },
   {
    "id": "0004:m02992",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、そっちも壊しちゃ駄目ですよ！[n]さらりとどす黒いことを言わないでください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, you can't destroy those either! Don't casually say such pitch-black things.",
+   "status": "done"
   },
   {
    "id": "0004:m02993",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "とにかく、調査を始めるわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, let's start the investigation.",
+   "status": "done"
   },
   {
    "id": "0004:m02994",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "調査といっても……警察のようには[n]出来ませんって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Investigation\"... we can't do it like the police, though.",
+   "status": "done"
   },
   {
    "id": "0004:m02995",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えー？[n]じゃあ、しごこーちょことかも調べられないの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat? Then we can't even check his rigor mor-tella or anything?",
+   "status": "done"
   },
   {
    "id": "0004:m02996",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょこって……死体を前に言って欲しくない[n]間違えをしてくれやがりましたね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mortella\"... You botched that in a way I really didn't want to hear in front of a corpse.",
+   "status": "done"
   },
   {
    "id": "0004:m02997",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そこまで専門的なことになると、[n]ますますもって難しいわ。[n]出来ることからやっていくしかないわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anything that technical is even harder. We'll just have to start with what we can do.",
+   "status": "done"
   },
   {
    "id": "0004:m02998",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うーん……それじゃあ、[n]この私が、自らプロファイリングをしてあげる！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm... then I'll do the profiling myself!",
+   "status": "done"
   },
   {
    "id": "0004:m02999",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "へえ、カッコイイな！[n]会長さん、プロファイリングなんて出来るのか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, cool! Prez, you can do profiling?",
+   "status": "done"
   },
   {
    "id": "0004:m03000",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もちろんよ！　会長だもの！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course! I'm the President!",
+   "status": "done"
   },
   {
    "id": "0004:m03001",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "私が思うに犯人は……１０代から３０代、[n]もしくは４０代から５０代ね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In my opinion, the culprit is... in their teens to thirties, or else their forties to fifties.",
+   "status": "done"
   },
   {
    "id": "0004:m03002",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "手口を見るに内部、あるいは外部の者の犯行。[n]当然、犯人は男性といわれているけど、[n]女性である可能性も否定できないわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Judging by the method, it was an inside or outside job. Of course, they say the culprit is male, but we can't rule out a female.",
+   "status": "done"
   },
   {
    "id": "0004:m03003",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "は、はあ……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-Um... okay...?",
+   "status": "done"
   },
   {
    "id": "0004:m03004",
@@ -24428,152 +24428,152 @@
    "speaker": "桜野くりむ",
    "jp": "どう？[n]私の完璧なプロファイリングは！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Well? How's my perfect profiling?",
+   "status": "done"
   },
   {
    "id": "0004:m03005",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "プロファイリングはもういいとして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Enough with the profiling...",
+   "status": "done"
   },
   {
    "id": "0004:m03006",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "スルー！？[n]それ、ひどくない！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ignored?! Isn't that mean?!",
+   "status": "done"
   },
   {
    "id": "0004:m03007",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それより聞きたいことがあります。[n]遺体の第一発見者は誰ですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "More importantly, I have a question. Who was the first to find the body?",
+   "status": "done"
   },
   {
    "id": "0004:m03008",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あ、それは私だけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that was me.",
+   "status": "done"
   },
   {
    "id": "0004:m03009",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そういえば、推理ものだと[n]第一発見者が一番怪しいって、[n]よくあるパターンですよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now that you mention it, in mysteries, the person who found the body is often the most suspicious.",
+   "status": "done"
   },
   {
    "id": "0004:m03010",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "確かに、第一発見者だったら[n]どんなトリックでも組めるものね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True, if you find the body first, you can set up any trick you like.",
+   "status": "done"
   },
   {
    "id": "0004:m03011",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　え？[n]そ、そうなの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Huh? R-Really?",
+   "status": "done"
   },
   {
    "id": "0004:m03012",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "会長さん……まさか善樹を殺したのって……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Prez... don't tell me you're the one who killed Zenki...",
+   "status": "done"
   },
   {
    "id": "0004:m03013",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そんな！[n]真冬、会長さんを信じてたのに！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way! Mafuyu believed in you, President!",
+   "status": "done"
   },
   {
    "id": "0004:m03014",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "わわー！？[n]なし！　私、第一発見者じゃない！[n]発見者じゃないよ～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Waaah?! Take it back! I didn't find him first! I'm not the one who found him~!",
+   "status": "done"
   },
   {
    "id": "0004:m03015",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "今更否定してないで、[n]発見した時の状況を教えてください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't deny it now. Just tell us what it looked like when you found him.",
+   "status": "done"
   },
   {
    "id": "0004:m03016",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……大丈夫？[n]私、犯人にならない？　本当に大丈夫？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Is it okay? I won't become the culprit? Is it really okay?",
+   "status": "done"
   },
   {
    "id": "0004:m03017",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "大丈夫よ、本当のことを話して？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's all right. Just tell us the truth.",
+   "status": "done"
   },
   {
    "id": "0004:m03018",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "う、うん。[n]えっとね、目が覚めてぼーっと周りを見渡したら[n]人影があったの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "O-Okay. Um, when I woke up and looked around all groggy, there was somebody there.",
+   "status": "done"
   },
   {
    "id": "0004:m03019",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "誰だろうと思って近くまで見に行ったら、[n]中目黒君が死んでたんだよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I wondered who it was and went closer to look, and Nakameguro-kun was dead.",
+   "status": "done"
   },
   {
    "id": "0004:m03020",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ふーむ。[n]これだけだと、全く何の手掛かりにも[n]なりませんね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm. That alone doesn't give us any clues at all.",
+   "status": "done"
   },
   {
    "id": "0004:m03021",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね……なら、[n]中目黒君の死因を考えてみましょうか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True... then let's think about Nakameguro-kun's cause of death.",
+   "status": "done"
   },
   {
    "id": "0004:m03022",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "が、外傷はないみたいですけど、[n]口から大量の血が流れています……[n]もしかして、毒殺でしょうか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-There don't seem to be any wounds, but there's a lot of blood coming from his mouth... Could he have been poisoned?",
+   "status": "done"
   },
   {
    "id": "0004:m03023",
@@ -24581,88 +24581,88 @@
    "speaker": "椎名深夏",
    "jp": "ってことは……今、毒薬を持っているやつが[n]犯人だな！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "So... whoever has poison on them right now is the culprit!",
+   "status": "done"
   },
   {
    "id": "0004:m03024",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "早速探しましょう！[n]今すぐに！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's search right away! Right this second!",
+   "status": "done"
   },
   {
    "id": "0004:m03025",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "キー君、やけに嬉しそうね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Key-kun, you look awfully happy.",
+   "status": "done"
   },
   {
    "id": "0004:m03026",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "どうせ鍵のことだ、それを口実に[n]あたし達のボディチェックをしようって[n]腹なんだろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Knowing Ken, he's planning to use that as an excuse to frisk us, right?",
+   "status": "done"
   },
   {
    "id": "0004:m03027",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そ、そそ、そんなことは……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-Th-That's not...!",
+   "status": "done"
   },
   {
    "id": "0004:m03028",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩、目が泳いでます……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki-senpai, your eyes are darting around...",
+   "status": "done"
   },
   {
    "id": "0004:m03029",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "んじゃ、ボディチェックはあたしがやる。[n]それでいいよな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, then I'll do the frisking. That good with everyone?",
+   "status": "done"
   },
   {
    "id": "0004:m03030",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ぐぬぬ、好きにしてくれ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Grrr, do whatever you want!",
+   "status": "done"
   },
   {
    "id": "0004:m03031",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ていうか、ボディチェックするなら[n]杉崎はロッカーに入ってて。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like, if we're doing body checks, Sugisaki, you go stand in the locker.",
+   "status": "done"
   },
   {
    "id": "0004:m03032",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……は？[n]な、なんでですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh? Wh-Why?!",
+   "status": "done"
   },
   {
    "id": "0004:m03033",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だって、絶対にいやらしい目で見てくるでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Because you'd totally watch with dirty eyes, right?",
+   "status": "done"
   },
   {
    "id": "0004:m03034",
