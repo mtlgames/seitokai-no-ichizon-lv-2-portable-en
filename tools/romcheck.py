@@ -8,6 +8,7 @@
   script-buffer lui, the sc sector table, the glyph string tables' pointer slots and string areas, the UTF-8 string
   rooms. The QA-only debug words (eboot.DEBUG) fail unless --debug-ok.
 - lt.bin: only the pair-font glyphs (enfont.FIRST..LAST) changed, and the checksum trailer seals it.
+- pr.bin: only the redrawn resources (prgfx.LAYOUT) changed, same length, sealed.
 - PARAM.SFO: only the keys the script translates (sfo:KEY in script/system.json) differ.
 Exit 1 on any problem.
 """
@@ -30,7 +31,25 @@ import sctext  # noqa: E402
 import sfo  # noqa: E402
 
 DATA = build.DATA
-CHANGED_OK = {"/PSP_GAME/SYSDIR/EBOOT.BIN", "/PSP_GAME/PARAM.SFO", f"{DATA}/lt.bin", f"{DATA}/sc.cpk"}
+CHANGED_OK = {"/PSP_GAME/SYSDIR/EBOOT.BIN", "/PSP_GAME/PARAM.SFO", f"{DATA}/lt.bin", f"{DATA}/sc.cpk",
+              f"{DATA}/pr.bin"}
+
+
+def pr_problems(old, new):
+    """pr.bin: same length, only the resources tools/gfx.py redraws (prgfx.LAYOUT) changed, trailer sealed."""
+    import prgfx
+    errs = []
+    if len(old) != len(new):
+        return [f"pr.bin length {len(new)} != {len(old)}"]
+    o = prgfx.offsets(old)
+    changed = [i for i in range(len(o) - 1) if old[o[i]:o[i + 1]] != new[o[i]:o[i + 1]]]
+    errs += [f"pr.bin resource {i} changed (not in prgfx.LAYOUT)" for i in changed if i not in prgfx.LAYOUT]
+    if old[:o[0]] != new[:o[0]]:
+        errs.append("pr.bin bytes before the first resource changed")
+    if not datasum.ok(new):
+        errs.append("pr.bin checksum trailer is not sealed")
+    print(f"pr.bin: resources {changed} redrawn" if not errs else f"pr.bin: {len(errs)} problems")
+    return errs
 
 
 def iso_files(path):
@@ -113,6 +132,7 @@ def main():
             print(f"sc.cpk: {len(eo)} leaves, {n} changed")
 
     errs += lt_problems(read(orig, *fo[f"{DATA}/lt.bin"]), read(new, *fn[f"{DATA}/lt.bin"]))
+    errs += pr_problems(read(orig, *fo[f"{DATA}/pr.bin"]), read(new, *fn[f"{DATA}/pr.bin"]))
 
     elf_o = eboot.decrypt(read(orig, *fo["/PSP_GAME/SYSDIR/EBOOT.BIN"]))
     elf_n = eboot.decrypt(read(new, *fn["/PSP_GAME/SYSDIR/EBOOT.BIN"]))

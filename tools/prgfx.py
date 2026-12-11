@@ -1,0 +1,141 @@
+"""prgfx.py: pr.bin images for redrawing (docs/re/graphics.md §pr.bin layouts): decode with the right layout and
+palette, encode edited pixels back, and replace a resource in place (same size, so the EBOOT offset table at
+0x12AAD0 stays valid; pr.bin is resealed with the checksum trailer like sc/union files).
+
+    python -X utf8 tools/prgfx.py show IDX OUT.png [--zoom N]     # the image as the game colours it
+    python -X utf8 tools/prgfx.py roundtrip                       # decode -> encode gives the same bytes, every layout
+
+Library:
+    LAYOUT[idx] = (bpp, width, height, swizzled, palette resource)
+    indices(pr, idx) -> 2-D numpy array of palette indices;  pack(idx, arr) -> resource bytes
+    palette(pr, idx) -> (n, 4) RGBA array;  quantize(rgba, pal) -> indices (nearest premultiplied colour)
+    replace(pr, {idx: bytes}) -> new sealed pr.bin
+"""
+import os
+import struct
+import sys
+
+import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import datasum  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PR = os.path.join(ROOT, "work", "iso", "PSP_GAME", "USRDIR", "DATA", "pr.bin")
+EBOOT = os.path.join(ROOT, "work", "re", "eboot", "text.bin")
+TABLE = 0x12AAD0
+
+# Measured layouts (raw resources only). Palette: the resource the game colours it with (white text, black alpha
+# shadow ramp; 99-101 are the same ramp in magenta / cyan / green).
+LAYOUT = {
+    13: (4, 128, 512, True, 97),   # speaker nameplates: 28 slots of 128 x 18, text centred on x ~50, <= 100 px
+}
+
+
+def offsets(pr):
+    e = open(EBOOT, "rb").read()
+    out, a = [], TABLE
+    while True:
+        v = struct.unpack_from("<I", e, a)[0]
+        if out and v <= out[-1]:
+            break
+        out.append(v)
+        a += 4
+    out = [o for o in out if o < len(pr)]
+    return out + [len(pr) - 16]   # the last resource ends at the checksum trailer
+
+
+def resource(pr, idx):
+    o = offsets(pr)
+    return pr[o[idx]:o[idx + 1]]
+
+
+def _swz(raw, rowbytes, h, un):
+    """PSP swizzle (16 bytes x 8 rows blocks); un=True unswizzles."""
+    src = np.frombuffer(raw, np.uint8)
+    blocks = src.reshape(h // 8, rowbytes // 16, 8, 16) if un else src.reshape(h // 8, 8, rowbytes // 16, 16)
+    return (blocks.transpose(0, 2, 1, 3) if un else blocks.transpose(0, 2, 1, 3)).reshape(-1).tobytes()
+
+
+def indices(pr, idx):
+    bpp, w, h, swz, _ = LAYOUT[idx]
+    raw = resource(pr, idx)
+    rowbytes = w * bpp // 8
+    raw = raw[:rowbytes * h]
+    if swz:
+        raw = _swz(raw, rowbytes, h, True)
+    b = np.frombuffer(raw, np.uint8).reshape(h, rowbytes)
+    if bpp == 4:
+        return np.stack([b & 15, b >> 4], 2).reshape(h, w)
+    return b.copy()
+
+
+def pack(idx, arr, pr=None):
+    bpp, w, h, swz, _ = LAYOUT[idx]
+    arr = np.asarray(arr, np.uint8)
+    assert arr.shape == (h, w), arr.shape
+    if bpp == 4:
+        assert arr.max() < 16
+        b = (arr[:, 0::2] | (arr[:, 1::2] << 4)).astype(np.uint8)
+    else:
+        b = arr
+    raw = b.tobytes()
+    if swz:
+        raw = _swz(raw, w * bpp // 8, h, False)
+    if pr is not None:   # keep any bytes after the image (padding) as they were
+        old = resource(pr, idx)
+        raw = raw + old[len(raw):]
+    return raw
+
+
+def palette(pr, idx):
+    p = resource(pr, LAYOUT[idx][4])
+    n = 16 if LAYOUT[idx][0] == 4 else 256
+    return np.frombuffer(p[:4 * n], np.uint8).reshape(n, 4).astype(int)
+
+
+def rgba(pr, idx):
+    from PIL import Image
+    return Image.fromarray(palette(pr, idx)[indices(pr, idx)].astype(np.uint8), "RGBA")
+
+
+def quantize(img, pal):
+    """RGBA image -> nearest palette index per pixel, compared premultiplied (so transparent pixels of any colour
+    map to the transparent entry)."""
+    a = np.asarray(img.convert("RGBA"), float)
+    pm = np.concatenate([a[..., :3] * a[..., 3:] / 255, a[..., 3:]], -1)
+    pp = pal.astype(float)
+    pp = np.concatenate([pp[:, :3] * pp[:, 3:] / 255, pp[:, 3:]], -1)
+    d = ((pm[..., None, :] - pp[None, None]) ** 2).sum(-1)
+    return d.argmin(-1).astype(np.uint8)
+
+
+def replace(pr, edits):
+    o = offsets(pr)
+    out = bytearray(pr)
+    for idx, data in edits.items():
+        n = o[idx + 1] - o[idx]
+        if len(data) != n:
+            raise ValueError(f"pr {idx}: {len(data):#x} bytes, slot holds {n:#x}")
+        out[o[idx]:o[idx] + n] = data
+    return datasum.seal(bytes(out))
+
+
+def main(argv):
+    pr = open(PR, "rb").read()
+    if argv[0] == "show":
+        from PIL import Image
+        im = rgba(pr, int(argv[1]))
+        z = int(argv[argv.index("--zoom") + 1]) if "--zoom" in argv else 1
+        bg = Image.new("RGBA", im.size, (200, 80, 110, 255))
+        bg.alpha_composite(im)
+        bg.resize((im.width * z, im.height * z), Image.NEAREST).save(argv[2])
+    elif argv[0] == "roundtrip":
+        for idx in LAYOUT:
+            assert pack(idx, indices(pr, idx), pr) == resource(pr, idx), idx
+            print(f"pr {idx}: ok")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

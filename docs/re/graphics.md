@@ -21,6 +21,13 @@ trailer (`tools/datasum.py`, docs/re/script.md):
 union's 0x1800 block (no palette in the resource), raw blocks, and palettes (0x100 / 0x400 bytes, resources
 97-199). Indices here are `tools/primg.py list` indices. Which palette goes with which image is not known yet (renders are grey); find it before redrawing.
 
+**pr.bin layouts (phase 8, measured; `tools/prgfx.py` LAYOUT):** pr 13 nameplates = raw 4bpp, 128 x 512, swizzled,
+28 slots of 18 rows (slot = speaker id, `tbl/speakers.tsv`; slot 26 blank), text centred on x 49.5, <= ~100 px,
+coloured with palette pr 97 (16 RGBA: 0 transparent, 1-4 black alpha shadow, 5-15 grey..white; pr 98 identical,
+99/100/101 the same ramp in magenta/cyan/green). Redraw: `tools/gfx.py` (text in `script/gfx/*.tsv`, PT Sans
+Narrow Bold 16 px, white + 1 px black shadow, quantised to the palette), build swaps pr.bin (same size, resealed),
+romcheck allows only LAYOUT resources to change. Verified in game: work/qa/np/sc0_L0_005.png.
+
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
 ## Japanese graphics text (to redraw; D5: all of it)

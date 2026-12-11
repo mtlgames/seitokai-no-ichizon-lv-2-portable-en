@@ -51,6 +51,11 @@ def collect_edits(marker=False, qa=None, debug=False):
         elf = eboot.patch_debug(elf)
     print(f"{len(sc)} sc files (largest {max(len(v) for v in sc.values()):#x}), {len(ins.pairs.ids)} letter pairs")
     iso = {f"{DATA}/lt.bin": lt, "/PSP_GAME/SYSDIR/EBOOT.BIN": eboot.sign(elf)}
+    if not marker:   # graphics text (tools/gfx.py): pr.bin images replaced in place, resealed
+        import gfx
+        import prgfx
+        pr = read_iso_file(ISO, f"{DATA}/pr.bin")
+        iso[f"{DATA}/pr.bin"] = prgfx.replace(pr, gfx.pr_edits(pr))
     if ins.sfo:
         import sfo
         param = read_iso_file(ISO, "/PSP_GAME/PARAM.SFO")
