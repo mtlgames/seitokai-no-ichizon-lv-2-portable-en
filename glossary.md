@@ -168,3 +168,13 @@ spellings when a term from that game comes up here.
   "Busty Hyper Battle"; 土下座 = "dogeza" (Jumping/Sliding/Back-Rolling Dogeza, c016); 団結の証 = "Proof of Unity";
   ドラゴン美少女 = "Dragon Pretty Girl"; skills 下手なダンス "Bad Dancing", 剣の舞 "Sword Dance", 魔法の歌 "Magic
   Song", 祈る "Pray", 応援 "Cheer", ど根性 "Endure"; 本アカ = "main account"; 車破壊 = "Car Smash".
+- MMO arc, cont. (b092-b100): もうひと狩りいこうぜ = "Let's go for one more hunt!" (c017.2); 四天王の面汚し = "the
+  weakest of the Dragon Four Heavenly Kings", １３使徒 "13 Apostles", １０８式 "108 Forms"; 杉崎が鍵 = "Sugisaki is the
+  KEY!"; 裏世界 = "the Underworld" (Ken: "'Under'... a naughty, pink world of underwear"); casino world: カウカウファイナンス
+  = "Cow Cow Finance", 倍プッシュ = "double or nothing", 金は命より重い = "Money is heavier than life!"; Cthulhu world: ＳＡＮ値
+  = "SAN" ("sanity points"), 邪神 = "Evil God", 這い寄る混沌 = "the Crawling Chaos"; Warring States world: 戦国時代 =
+  "Warring States period", 歴女 = "rekijo, a history girl", "Let's paaarty!!", サル崎 = "Monkeysaki" (サル = "Monkey"),
+  人間五十年 = "Fifty years of man's life~ set against the world below~ are but a dream and an illusion~"; Psycho-Pass
+  world: 犯罪係数 = "Crime Coefficient" (Kurimu's "Sex Crime Coefficient"), 潜在犯 = "latent criminal"; FPS world:
+  "Medic!", 死亡フラグ = "death flag"; アッーー = "AHHHHHHHHHHH--!!"; デバッガー = "debugger", 運営 = "the operators",
+  テストサーバー = "test server", 買い逃した嫁 = "the wife I missed buying".
