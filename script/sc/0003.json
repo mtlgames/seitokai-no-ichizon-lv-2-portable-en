@@ -292,7 +292,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ま、真冬は反対です。[n]お金だけじゃ、信用は得られないと思います。[n]",
-   "en": "M-Mafuyu is against it. She doesn't think you can earn trust with money alone.",
+   "en": "M-Mafuyu is against it. Mafuyu doesn't think you can earn trust with money alone.",
    "status": "done"
   },
   {
@@ -870,7 +870,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なんでよ！[n]私達の歴史は今から始まるの、[n]皆で生徒会の歴史をまとめ上げるのよ！[n]",
-   "en": "Why not!? Our history starts right now! We're all going to compile the history of the student council!",
+   "en": "Why would we!? Our history starts right now! We're all going to compile the history of the student council!",
    "status": "done"
   },
   {
@@ -3598,7 +3598,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ま、真冬は……どうしましょう？[n]でも、ゲームが面白くなるんでしたら、[n]やっぱりここは……。[n]",
-   "en": "M-Mafuyu... what should she do? But if it makes the game more fun, then here she really should...",
+   "en": "M-Mafuyu... what should Mafuyu do? But if it makes the game more fun, then here Mafuyu really should...",
    "status": "done"
   },
   {
@@ -4192,7 +4192,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "男の娘ですか？　それとも褐色ですか？[n]それともまさか禁断のＮＴＲ[0D80][0D80][n]",
-   "en": "A trap? Or a tan heroine? Or, could it be, forbidden NTR--",
+   "en": "An otokonoko? Or a dark-tanned girl? Or, could it be, forbidden NTR--",
    "status": "done"
   },
   {
@@ -4681,7 +4681,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ま、真冬ですか！？[n]でも、リアルマネートレードなんて[n]したことないですよ？[n]",
-   "en": "M-Mafuyu!? But she's never done any real-money trading, you know?",
+   "en": "M-Mafuyu!? But Mafuyu's never done any real-money trading, you know?",
    "status": "done"
   },
   {
@@ -4689,7 +4689,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "レアアイテムは知ってますが、[n]リアルで高騰しているアイテムまでは[n]知らないんです。[n]",
-   "en": "She knows about rare items, but she doesn't know which items are going for high prices in real life.",
+   "en": "Mafuyu knows about rare items, but not which ones go for high prices in real life.",
    "status": "done"
   },
   {
@@ -7095,7 +7095,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "真冬ちゃん、お願いがあるの。[n]この企画に一肌脱いでもらえるかしら？[n]",
-   "en": "Mafuyu-chan, I have a favor to ask. Would you be willing to bare a little for this project?",
+   "en": "Mafuyu-chan, I have a favor to ask. Would you give the shirt off your back for this project?",
    "status": "done"
   },
   {
@@ -7111,7 +7111,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "文字通り脱いでもらいたいの。[n]文字通り、ね？[n]",
-   "en": "I want you to bare it. Literally, you know?",
+   "en": "I mean the shirt off your back. Literally, you know?",
    "status": "done"
   },
   {
@@ -8581,7 +8581,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "正解です。[n]なら、知弦さんがいればいいじゃないですか。[n]腹黒いのは一人で十分です。[n]",
-   "en": "Correct. Then we already have Chizuru-san, don't we? One black heart is plenty.",
+   "en": "Correct. Then we already have Chizuru-san, don't we? One shady underbelly is plenty.",
    "status": "done"
   },
   {
@@ -8589,7 +8589,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "キー君？[n]私のお腹が真っ黒だなんていつ見たの？[n]証拠はあるのかしら……それとも、今見てみる？[n]",
-   "en": "Key-kun? When did you see that my insides were pitch-black? Do you have proof... Or would you like to look right now?",
+   "en": "Key-kun? When did you ever see my underbelly? Do you have proof... Or would you like to see it right now?",
    "status": "done"
   },
   {
@@ -10773,7 +10773,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "もう作りたいだけになってる気がします……。[n]",
-   "en": "Mafuyu feels like she just wants to make one now...",
+   "en": "Mafuyu feels like the President just wants to make one for the sake of it now...",
    "status": "done"
   },
   {
@@ -17703,7 +17703,7 @@
    "kind": "choice",
    "jp": "草刈りでいいんじゃないですか？",
    "after": "0003:m02146",
-   "en": "How about mowing the grass?",
+   "en": "How about weeding?",
    "status": "done"
   },
   {
@@ -18882,7 +18882,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺には萌えしかいりません。[n]修繕勝負するんなら俺の心を修繕してください。[n]皆の心無い言葉でボロボロです。[n]",
-   "en": "All I need is moe. If we're having a repair contest, repair my heart. Everyone's heartless words left it in tatters.",
+   "en": "I only burn with moe. If we're having a repair contest, repair my heart. Everyone's heartless words left it in tatters.",
    "status": "done"
   },
   {
@@ -20777,7 +20777,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺の名前を出すのはちょっと……。[n]出さないなら……好きなだけ頑張っていい。[n]",
-   "en": "Leaving my name out would be... If you don't use it... then work as hard as you like.",
+   "en": "Using my name would be a bit... As long as you leave it out... work as hard as you like.",
    "status": "done"
   },
   {
@@ -22528,7 +22528,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "犯人は犯行現場に戻るというからな。[n]今度はお前の自作自演か。[n]",
-   "en": "They say the culprit always returns to the scene of the crime. So this time it's your self-promotion, huh?",
+   "en": "They say the culprit always returns to the scene of the crime. So this time you planted it yourself, huh?",
    "status": "done"
   },
   {
@@ -22760,7 +22760,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、ちょっと待ってください。会長、[n]そろそろ真面目に探しませんか？[n]このままだと、当初の目的を果たせませんよ？[n]",
-   "en": "No, wait a second. President, shouldn't we start looking seriously? At this rate we'll fall short of our original goal.",
+   "en": "No, wait a second. President, shouldn't we start looking seriously? At this rate, our original goal is going to end in a let-down.",
    "status": "done"
   },
   {
@@ -27453,7 +27453,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長。人の振り見て我が振り直せ、[n]ってご存じですか？[n]",
-   "en": "Prez. Have you ever heard the saying \"learn from others' mistakes\"?",
+   "en": "President. Have you ever heard the saying \"learn from others' mistakes\"?",
    "status": "done"
   },
   {
@@ -27615,7 +27615,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "スクール水着やメイド服、あるいは獣耳が[n]流行ってたら、会長はそれに乗るつもり[n]なんですか？　俺は一向に構いませんが。[n]",
-   "en": "If school swimsuits, maid outfits or animal ears were trending, would you go along with it, Prez? I wouldn't mind at all.",
+   "en": "If school swimsuits, maid outfits or animal ears were trending, would you go along with it, President? I wouldn't mind at all.",
    "status": "done"
   },
   {
@@ -27945,7 +27945,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長……ねえ、会長？[n]",
-   "en": "Prez... Um, Prez?",
+   "en": "President... Um, President?",
    "status": "done"
   },
   {
@@ -28900,7 +28900,7 @@
    "kind": "choice",
    "jp": "ここは会長も言ってた……",
    "after": "0003:m03498",
-   "en": "What the Prez said earlier...",
+   "en": "What the President said earlier...",
    "status": "done"
   },
   {
@@ -29188,7 +29188,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ここは会長も言ってた……[n]ずばりハーレムでしょう！[n]",
-   "en": "What the Prez said earlier... A harem, plain and simple!",
+   "en": "What the President said earlier... A harem, plain and simple!",
    "status": "done"
   },
   {
@@ -29590,7 +29590,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……会長、実はまだ理解してないんですね？[n]",
-   "en": "...Prez, you still don't actually understand it, do you?",
+   "en": "...President, you still don't actually understand it, do you?",
    "status": "done"
   },
   {
@@ -30361,7 +30361,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "えーっと、とにかく会長！[n]こんな噂が広まった原因が気になります。[n]",
-   "en": "Um, anyway, Prez! I'm curious why this rumor spread.",
+   "en": "Um, anyway, President! I'm curious why this rumor spread.",
    "status": "done"
   },
   {
@@ -30659,7 +30659,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、しっかりしてください。[n]投書の数を増やす気ですか？[n]",
-   "en": "Prez, pull yourself together. Do you want to add to the letters?",
+   "en": "President, pull yourself together. Do you want to add to the letters?",
    "status": "done"
   },
   {
@@ -30771,7 +30771,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "納得してないで、会長を何とかしましょうよ。[n]じゃないと投書の数がまた一通増えますよ？[n]",
-   "en": "Instead of agreeing, let's do something about the Prez. Otherwise there'll be one more letter, you know?",
+   "en": "Instead of agreeing, let's do something about the President. Otherwise there'll be one more letter, you know?",
    "status": "done"
   },
   {
@@ -30803,7 +30803,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さんならともかく、普通の生徒には[n]間違いなくストレスの原因ですよ。[n]そうですよね、会長？[n]",
-   "en": "Not for you, Chizuru-san, but for ordinary students, it's definitely a source of stress. Right, Prez?",
+   "en": "Not for you, Chizuru-san, but for ordinary students, it's definitely a source of stress. Right, President?",
    "status": "done"
   },
   {
@@ -30819,7 +30819,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "簡単な解決策があるんですよ。[n]前夜の予習と放課後の復習です。[n]分かりますか、会長？[n]",
-   "en": "There's a simple solution. Preview the night before and review after school. Do you understand, Prez?",
+   "en": "There's a simple solution. Preview the night before and review after school. Do you understand, President?",
    "status": "done"
   },
   {
@@ -30851,7 +30851,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "か、会長、しっかりしてください！[n]投書の数を増やす気ですか？[n]",
-   "en": "P-Prez, pull yourself together! Do you want to add to the letters?",
+   "en": "P-President, pull yourself together! Do you want to add to the letters?",
    "status": "done"
   },
   {
@@ -31069,7 +31069,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "か、会長、それは駄目です！[n]",
-   "en": "P-Prez, you can't use that!",
+   "en": "P-President, you can't use that!",
    "status": "done"
   },
   {
@@ -31253,7 +31253,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうじゃないです。[n]会長、なんか頑張りすぎですよ。[n]",
-   "en": "That's not it. Prez, you're trying too hard.",
+   "en": "That's not it. President, you're trying too hard.",
    "status": "done"
   },
   {
@@ -31461,7 +31461,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "投票枠で選ばれた会長達だからこそ、[n]できることかもしれないな……。[n]",
-   "en": "Maybe that's something only the Prez and the others, chosen by popular vote, can do...",
+   "en": "Maybe that's something only the President and the others, chosen by popular vote, can do...",
    "status": "done"
   },
   {
@@ -31678,7 +31678,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、ちょっと落ち着きましょう。[n]さすがにそれはないです。[n]",
-   "en": "Prez, let's calm down a little. That's going too far.",
+   "en": "President, let's calm down a little. That's going too far.",
    "status": "done"
   },
   {
@@ -31710,7 +31710,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん、会長にお茶を。[n]深夏、お菓子を。[n]",
-   "en": "Mafuyu-chan, some tea for the Prez. Minatsu, snacks.",
+   "en": "Mafuyu-chan, some tea for the President. Minatsu, snacks.",
    "status": "done"
   },
   {
@@ -31718,7 +31718,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そして最後に知弦さん。[n]会長を抱きしめ、頭を撫で撫でしてください。[n]",
-   "en": "And lastly, Chizuru-san. Please hug the Prez and pat her head.",
+   "en": "And lastly, Chizuru-san. Please hug the President and pat her head.",
    "status": "done"
   },
   {
@@ -31750,7 +31750,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……会長、落ち着きましたか？[n]",
-   "en": "...Prez, have you calmed down?",
+   "en": "...President, have you calmed down?",
    "status": "done"
   },
   {
@@ -31815,7 +31815,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "とりあえず、明日から運命に立ち向かうための[n]作戦会議を始めましょう。[n]だから、会長。今日はゆっくり休んでください。[n]",
-   "en": "For now, let's start strategy meetings tomorrow to stand up to fate. So, Prez, get some good rest today.",
+   "en": "For now, let's start strategy meetings tomorrow to stand up to fate. So, President, get some good rest today.",
    "status": "done"
   },
   {
@@ -31887,7 +31887,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長だらけの世の中か……。[n]いや、それはそれで何か問題な気が[n]するけどな……。[n]",
-   "en": "A world full of Prezes, huh... No, I feel like that'd have its own problems...",
+   "en": "A world full of Presidents, huh... No, I feel like that'd have its own problems...",
    "status": "done"
   },
   {
@@ -31984,7 +31984,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "で、ですよね。俺もまさかの展開です。[n]さすが会長、斜め上の反応ですよ。[n]",
-   "en": "R-Right? Even I didn't see that coming. That's the Prez for you, reacting from out of left field.",
+   "en": "R-Right? Even I didn't see that coming. That's the President for you, reacting from out of left field.",
    "status": "done"
   },
   {
@@ -32552,7 +32552,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、明日もまた頑張りましょうね。[n]だから、今日はもうゆっくり休んでください。[n]",
-   "en": "Prez, let's do our best again tomorrow. So for today, get some good rest.",
+   "en": "President, let's do our best again tomorrow. So for today, get some good rest.",
    "status": "done"
   },
   {

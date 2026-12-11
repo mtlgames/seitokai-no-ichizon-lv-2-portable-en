@@ -28,7 +28,7 @@
    "kind": "msg",
    "speaker": "(none)",
    "jp": "会長がいつものように小さな胸を張って[n]何かの本の受け売りを偉そうに語っていた。[n]",
-   "en": "As usual, the Prez puffed out her little chest and pompously recited something she'd picked up from some book.",
+   "en": "As usual, the President puffed out her little chest and smugly recited something she'd read in a book.",
    "status": "done"
   },
   {
@@ -244,7 +244,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ど、どうしました、会長！？[n]",
-   "en": "Wh-What's wrong, Prez?!",
+   "en": "Wh-What's wrong, President?!",
    "status": "done"
   },
   {
@@ -332,7 +332,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "当然ですよ！[n]この俺が、会長を悲しませるわけないでしょう？[n]",
-   "en": "Of course not! Would I ever make you sad, Prez?",
+   "en": "Of course not! Would I ever make you sad, President?",
    "status": "done"
   },
   {
@@ -606,7 +606,7 @@
    "kind": "choice",
    "jp": "その通りです、会長！",
    "after": "0004:m00070",
-   "en": "You're exactly right, Prez!",
+   "en": "You're exactly right, President!",
    "status": "done"
   },
   {
@@ -750,7 +750,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ていうか会長、張り込みしたら[n]夜中まで学校に残ることになるって[n]分かってないのか？[n]",
-   "en": "Actually, doesn't the Prez realize a stakeout means staying at school until midnight?",
+   "en": "Actually, doesn't the President realize a stakeout means staying at school until midnight?",
    "status": "done"
   },
   {
@@ -951,7 +951,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなすがるような目をしなくても[n]大丈夫です、会長。[n]俺の心はいつでも貴女と同じですから！[n]",
-   "en": "No need for those pleading eyes, Prez. My heart is always one with yours!",
+   "en": "No need for those pleading eyes, President. My heart is always one with yours!",
    "status": "done"
   },
   {
@@ -983,7 +983,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え？　賛成だとまずかったですか？[n]会長、もしかしてオバケが怖いとか……。[n]",
-   "en": "Huh? Was agreeing bad? Prez, could it be you're scared of ghosts...?",
+   "en": "Huh? Was agreeing bad? President, could it be you're scared of ghosts...?",
    "status": "done"
   },
   {
@@ -1015,7 +1015,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（知弦さん、その気持ちよく分かりますよ！[n]　意地を張る会長、可愛すぎるっ！！）[n]",
-   "en": "(Chizuru-san, I know exactly how you feel! The Prez acting tough is way too cute!!)",
+   "en": "(Chizuru-san, I know exactly how you feel! The President acting tough is way too cute!!)",
    "status": "done"
   },
   {
@@ -1393,7 +1393,7 @@
    "kind": "choice",
    "jp": "会長、話を逸らそうとしてません？",
    "after": "0004:m00166",
-   "en": "Prez, are you changing the subject?",
+   "en": "President, are you changing the subject?",
    "status": "done"
   },
   {
@@ -1417,7 +1417,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、話を逸らそうとしてません？[n]",
-   "en": "Prez, are you changing the subject?",
+   "en": "President, are you changing the subject?",
    "status": "done"
   },
   {
@@ -1609,7 +1609,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、その一言で本音がバレバレです。[n]とにかく真冬ちゃん、進めちゃっていいから。[n]",
-   "en": "Prez, that one line gives away how you really feel. Anyway, Mafuyu-chan, go ahead.",
+   "en": "President, that one line gives away how you really feel. Anyway, Mafuyu-chan, go ahead.",
    "status": "done"
   },
   {
@@ -2234,7 +2234,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長をいじれるから面白いんですね……。[n]",
-   "en": "Fun because you get to tease the Prez...",
+   "en": "Fun because you get to tease the President...",
    "status": "done"
   },
   {
@@ -2250,7 +2250,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長は何かないんですか？[n]",
-   "en": "Don't you have anything, Prez?",
+   "en": "Don't you have anything, President?",
    "status": "done"
   },
   {
@@ -2338,7 +2338,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……あの、会長？[n]それで終わりですか？[n]",
-   "en": "...Um, Prez? Is that the end?",
+   "en": "...Um, President? Is that the end?",
    "status": "done"
   },
   {
@@ -2467,7 +2467,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（ああ……皆の投げやりな演技に[n]　騙されるなんて……会長、怖ろしい子！）[n]",
-   "en": "(Ahh... fooled by everyone's halfhearted acting... Prez, what a frightening child!)",
+   "en": "(Ahh... fooled by everyone's halfhearted acting... President, what a frightening child!)",
    "status": "done"
   },
   {
@@ -2515,7 +2515,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、なんで知弦さんと俺で[n]そんなに反応が違うんですか？[n]",
-   "en": "Prez, why do you react so differently to Chizuru-san and me?",
+   "en": "President, why do you react so differently to Chizuru-san and me?",
    "status": "done"
   },
   {
@@ -2795,7 +2795,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（いいぞ深夏、その調子だ！[n]　ここで会長を思い止まらせれば、[n]　とっとと帰れるからな……）[n]",
-   "en": "(Nice, Minatsu, keep it up! If we can talk the Prez out of this, we can go home already...)",
+   "en": "(Nice, Minatsu, keep it up! If we can talk the President out of this, we can go home already...)",
    "status": "done"
   },
   {
@@ -3950,7 +3950,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "これも生徒会活動だよ、諦めるしかないね。[n]",
-   "en": "This is council work too. We just have to give up.",
+   "en": "This is council work too, Mafuyu-chan. You'll just have to resign yourself to it.",
    "status": "done"
   },
   {
@@ -9114,7 +9114,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "このぐらまらすなわがままぼでぃは、[n]萌えというよりも[n]むしろ悩殺って感じじゃない？[n]",
-   "en": "This glamorous, va-va-voom body is more \"drop-dead sexy\" than \"moe,\" right?",
+   "en": "This glamorous body that's a real handful is more \"drop-dead sexy\" than \"moe,\" right?",
    "status": "done"
   },
   {
@@ -14504,7 +14504,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "お、おお！[n]俺ですか？　ついに俺を選びますか！？[n]いつでもウェルカムですよ、会長！[n]",
-   "en": "O-Ooh! Me? Are you finally choosing me?! I'm always welcome, President!",
+   "en": "O-Ooh! Me? Are you finally choosing me?! I'm all yours, anytime, President!",
    "status": "done"
   },
   {
@@ -24267,7 +24267,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんな旅立ちは永遠にない！[n]下手に最強になって、[n]人工衛星で監視され続ける人生はイヤだろ！？[n]",
-   "en": "We'll never set out on that! Become the strongest and you'll spend your life watched by satellites. You don't want that, right?!",
+   "en": "We'll never set out on that! Get that strong and you'll end up like a certain Ogre, watched by satellites for life. Want that?!",
    "status": "done"
   },
   {
@@ -25413,7 +25413,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "つーか、善樹がここに現れてる時点で[n]密室も何もないだろ。[n]",
-   "en": "Like, Zenki just showed up here, so there's no locked room or anything, right?",
+   "en": "Like, Zenki got in here somehow, so there's no locked room or anything, right?",
    "status": "done"
   },
   {
@@ -25677,7 +25677,7 @@
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "これを私物化と言わずして何と言うのでして？[n]",
-   "en": "If this isn't treating it as your own, then what is?",
+   "en": "Hoarding snacks in the council room? If that isn't treating school property as your own, I don't know what is!",
    "status": "done"
   },
   {
@@ -27289,7 +27289,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "くうっ！[n]き、既成事実作戦かよ、汚ねーぞ！？[n]",
-   "en": "Ngh! A fait accompli strategy?! That's dirty!",
+   "en": "Ngh! So you just make it true before anyone can argue?! That's dirty!",
    "status": "done"
   },
   {
