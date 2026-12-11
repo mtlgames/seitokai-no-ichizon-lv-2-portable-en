@@ -22,9 +22,14 @@ def main():
     ap.add_argument('state'); ap.add_argument('addrs')
     ap.add_argument('--keys', default='60 -'); ap.add_argument('--out', default='work/qa/bphit')
     ap.add_argument('--iso', default=warp.ISO)
+    ap.add_argument('--save', help='STATE is "-": cold boot with this save folder (save.py plain saves) instead')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
-    d = Dbg(a.iso, os.path.join(a.out, '_run'), state=os.path.abspath(a.state))
+    if a.save:
+        import save
+        d, _ = save.plain_dbg(a.out, a.save, os.path.abspath(a.iso))
+    else:
+        d = Dbg(a.iso, os.path.join(a.out, '_run'), state=os.path.abspath(a.state))
     hits = 0
     try:
         B = d.base

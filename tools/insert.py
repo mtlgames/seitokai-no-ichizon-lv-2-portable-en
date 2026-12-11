@@ -120,8 +120,9 @@ class Inserter:
 
     def system(self):
         """script/system.json -> self.glyph {(table, index): words} (EBOOT save labels and card titles, one line of
-        pairs) and self.utf8 {EBOOT file offset: bytes} (PSP system dialogs). Run before lt(): it allocates pairs."""
-        self.glyph, self.utf8 = {}, {}
+        pairs), self.utf8 {EBOOT file offset: bytes} (PSP system dialogs) and self.sfo {PARAM.SFO key: text} (XMB).
+        Run before lt(): it allocates pairs."""
+        self.glyph, self.utf8, self.sfo = {}, {}, {}
         for e in json.loads((ROOT / "script" / "system.json").read_text("utf-8"))["entries"]:
             if e["kind"] == "eboot":
                 cells = len(self.codec.encode(e["jp"]))
@@ -138,6 +139,12 @@ class Inserter:
                     if len(data) > e["max"]:
                         raise ValueError(f"{e['id']}: {len(data)} bytes, max {e['max']}")
                     self.utf8[int(e["id"].split(":u", 1)[1], 16)] = data
+            elif e["kind"] == "sfo":
+                text, english = self.text_of(e, e["max"])
+                if english:
+                    if len(text.encode("utf-8")) > e["max"]:
+                        raise ValueError(f"{e['id']}: {len(text.encode('utf-8'))} bytes, max {e['max']}")
+                    self.sfo[e["id"].split(":", 1)[1]] = text
 
     def lt(self):
         return self.pairs.build(LT.read_bytes())

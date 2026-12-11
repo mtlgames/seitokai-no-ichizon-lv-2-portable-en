@@ -42,13 +42,23 @@ gave a black screen right at boot). Box: 44 letters x 3 lines.
 - Save list slot label (プロローグ) and the save/overwrite dialogs (上書きしますか?, セーブが完了しました) are
   graphics (pr 0 / union atlases), not lt.bin text: phase 8.
 
+- **"card" titles are CG titles** (session 3): table 0x140110 is read only at 0x439C0, in 0x43944 = state 5 of the
+  CG-mode state table 0x129548 (dispatchers 0x45350/0x4539C hit only in `extras_cg`). The CG album's title bar draws
+  the selected CG's title: one line, 44 letters, the 45th cut (shot card_cg_title_44.png). Unseen CGs give card.80
+  (??????) unless `--debug` (eboot.DEBUG forces the title).
+- Backlog (marker build): page text shows with the id marker, 3 lines (work/qa/p5/backlog.png).
+- OS dialogs (`utf8`): PPSSPP draws sceUtility MsgDialog with a proportional font that wraps by itself; a truncated
+  SAVE.BIN gives u129358 (shot utf8_msgdialog.png). The game's own save-check box (記録メディアをチェック...) is a
+  graphic. The save PARAM.SFO strings (u1290B0/D8/F0) are only seen in the XMB save manager.
+
 ## Open (phase 5)
 
-- Where the EBOOT save labels (`eboot:save.NN`, table 0x140028) draw: readers at 0x3B88, 0x1899C, 0x3DAA8 (slot
-  status text through the glyph copy 0x4DDF8, width 0x16), 0x3DB80. Not the save list's route label (a graphic).
-- Card titles (`eboot:card.NN`, table 0x140110): reader 0x43940 draws the title of the selected card if its id <
-  0x6B, else card.80 (??????); `build.py --debug` forces the title on (eboot.DEBUG). The card list's ?????? are
-  graphics, so the reader belongs to another screen (card detail / event view?). `tools/debug/bphit.py` (bp probe
-  from a state) is the way to find it: its first try reported one bogus hit at frame 1 (base read before the state
-  loaded?): fix that first.
-- Backlog view and the PSP system dialogs (`utf8` strings, drawn by the OS dialog) not shot yet.
+- **Save labels** (`eboot:save.NN`, table 0x140028): the only real reader is 0x3DAA8-0x3DB8C in 0x3D9EC, the text
+  builder of a window grid (2 x 5 windows of 0xCA4 at static 0x1721D0; 0x3C764 -> 0x3D9EC; dispatcher 0x3DE5C
+  called from 0x9828 (pointer at 0x13D8F4), 0x4BF14, 0x4C30C). It copies 22 cells per line (0x4DDF8, width 0x16)
+  and adds play time / clear info: a save-slot detail panel of some screen. Other xrefs (0x3B88, 0x1899C, 0x255D0,
+  0x29138, 0x3744) are other structs. bphit on 0x3DE5C/0x3D9EC: no hit on title, load (with saves), save, system
+  menu, card screen, extras, options, install, backlog, end mark. Next: bp 0x3DE5C on the S.SHOT entry of the system
+  menu and from a choice (FF5F calls 0x3C95C(1,0,1)), or find who calls 0x9828 via table 0x13D8F4.
+- XMB title (`sfo:TITLE`): written into PARAM.SFO by build.py; no in-game shot is possible (PPSSPPHeadless has no
+  XMB): needs a `px` row whose shot is the windowed PPSSPP game list, or a byte-max-only ruling.

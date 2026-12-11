@@ -49,7 +49,14 @@ def collect_edits(marker=False, qa=None, debug=False):
     if debug:
         elf = eboot.patch_debug(elf)
     print(f"{len(sc)} sc files (largest {max(len(v) for v in sc.values()):#x}), {len(ins.pairs.ids)} letter pairs")
-    return {"sc": sc, "union": {}}, {f"{DATA}/lt.bin": lt, "/PSP_GAME/SYSDIR/EBOOT.BIN": eboot.sign(elf)}
+    iso = {f"{DATA}/lt.bin": lt, "/PSP_GAME/SYSDIR/EBOOT.BIN": eboot.sign(elf)}
+    if ins.sfo:
+        import sfo
+        param = read_iso_file(ISO, "/PSP_GAME/PARAM.SFO")
+        for key, text in ins.sfo.items():
+            param = sfo.set_str(param, key, text)
+        iso["/PSP_GAME/PARAM.SFO"] = param
+    return {"sc": sc, "union": {}}, iso
 
 
 def build(out, cpk_edits, iso_edits, force_cpks=(), work=ROOT / "build" / "tmp"):

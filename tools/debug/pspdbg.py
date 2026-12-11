@@ -78,6 +78,8 @@ class Dbg:
     def run_until_bp(self, frames, timeout=120):
         """Resume until a breakpoint fires or FRAMES pass. Returns the stop pc, or None when time ran out."""
         target = self.r.base + round((self.frame() + frames) * psp.FRAME_US)
+        # a stale cpu.stepping (state load, an earlier run_to) would end this wait at once: the "bogus hit" at frame 1
+        self.ws.events = [e for e in self.ws.events if e.get('event') != 'cpu.stepping']
         self.ws.call('cpu.runUntilTime', us=target)
         self.ws.s.settimeout(timeout)
         self.ws.wait('cpu.stepping')

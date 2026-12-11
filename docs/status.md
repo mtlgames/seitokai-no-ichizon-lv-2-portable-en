@@ -2,10 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build in progress (2026-12-12: page breaks, torture line, message box and
-  choice measured; EBOOT strings inserted; save-label / card-title screens, backlog, system dialogs, boxes.py export
-  still to do).
+- **Phase:** 5. Engine spike and marker build in progress (2026-12-12: msg, choice, card (= CG titles), utf8
+  measured; `boxes.py` reports 2 problems: `save` and `sfo` rows still missing).
 - **Done:**
+  - Phase 5, session 3 (2026-12-12; notes `docs/re/font.md` §Measured/§Open):
+    - `eboot:card.NN` are the **CG album titles** (title bar, 44 letters; row `card`). Backlog shows marker pages.
+    - OS dialog shot (row `utf8`, `px`): truncated SAVE.BIN (work/saves/bad_size) -> Continue -> MsgDialog.
+    - `sfo:TITLE` goes into PARAM.SFO (`tools/sfo.py`, copy of the skill's; insert `self.sfo`, build.py).
+    - `tools/boxes_export.py` -> work/boxes_text.tsv (en pre-wrapped like insert.py); `tools/boxes.py` copied.
+    - Debug tools: `pspdbg.run_until_bp` drops stale cpu.stepping events (the "bogus hit"); `bphit.py --save DIR`
+      (cold boot with a save, STATE "-"); `save.py shot --iso`; `tools/debug/cardpoke.py` (deck table dump/poke on
+      the card screen; ids there were all 0 with no cards owned, so it did not show titles).
+    - Marker build smoke ok (sha1 24693bed...), check.py 116 passed.
   - Phase 5, session 2 (2026-12-12; notes `docs/re/font.md` §Measured, `docs/boxes.tsv`, shots
     `docs/screenshots/boxes/`):
     - `build.py --qa ID=TEXT` (repeatable; TEXT `TORTURE` = all ASCII, `FILL:N` = N letters) overrides any string;
@@ -76,15 +84,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 5, rest):** (1) Find where `eboot:save.NN` and `eboot:card.NN` draw (font.md §Open: fix
-  `bphit.py`'s base/state issue, bp the readers, or try the card screen's CARD DETAILS / イベントへ views with
-  `build.py --marker --debug`); measure both -> rows `save`, `card` in `docs/boxes.tsv`. (2) Backlog (TRIANGLE
-  with a finished page; scene `backlog`) with a 2-page message: both pages listed? voice replay on page 2? (3) PSP
-  system dialogs (`utf8` group: OS-drawn, byte max; shot one, e.g. a save to a full memstick or the install
-  prompt) and `sfo:TITLE` (XMB; write it into PARAM.SFO in build.py, `$SKILL/scripts/sfo.py`). (4) Add a boxes
-  export (`tools/boxes_export.py`: id/group/jp/en with en pre-wrapped by insert.wrap) and run `boxes.py` in
-  check.py; done-when = it exits 0. (5) `warp.py --all` on the marker build (heap headroom with the bigger script
-  buffer) and `jp_left.py` on it. Font polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).
+- **Next (phase 5, rest):** (1) Find where `eboot:save.NN` draws (font.md §Open has the window-grid leads and every
+  screen already ruled out); measure -> row `save` (copy width is 22 cells = 44 letters, like `card`). (2) `sfo`
+  row: shot the title in the windowed PPSSPP game list (tools/ppsspp) or rule it byte-max-only (`px`). (3) Then
+  `python -X utf8 tools/boxes_export.py && python -X utf8 tools/boxes.py work/boxes_text.tsv docs/boxes.tsv`
+  exits 0: add both to check.py (not before: the pre-commit hook would block). (4) Backlog with a 2-page message
+  (both pages listed? voice replay on page 2?). (5) `warp.py --all` on the marker build (heap headroom with the
+  bigger script buffer) and `jp_left.py` on it. Font polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).
 - **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story

@@ -76,8 +76,7 @@ def dump_system(codec):
         ents.append({"id": f"eboot:{name}.{i:02d}", "kind": "eboot", "jp": codec.decode(sctext.words(elf, o, n))})
     for o, text, room in sctext.eboot_utf8_strings(elf):
         ents.append({"id": f"eboot:u{o:06X}", "kind": "utf8", "max": room - 1, "jp": text})
-    sys.path.insert(0, str(Path(__import__("skill").SKILL) / "scripts"))
-    import sfo
+    import sfo   # tools/sfo.py (copy of the skill's)
     fmt, ln, mx, off, val = sfo.read(SFO.read_bytes())["TITLE"]
     ents.append({"id": "sfo:TITLE", "kind": "sfo", "max": mx - 1, "jp": val})
     return {"file": "EBOOT.BIN + PARAM.SFO", "entries": ents}

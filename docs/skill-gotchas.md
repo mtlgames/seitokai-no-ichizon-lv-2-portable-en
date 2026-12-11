@@ -23,3 +23,5 @@ One line per gotcha: the reference file it belongs in, then the fact.
 - pipeline.md (Marker): glyph cells showed ~3 hidden left columns in-game; pair glyphs designed for the full cell lost their left letter's left half. Boot an alphabet line before tuning the font.
 - references/emulator-qa.md: PPSSPP WebSocket `gpu.buffer.screenshot` fails with "Neither CPU or GPU is stepping" while the CPU sits at a breakpoint; shoot only after resuming.
 - references/platform-psp.md: a pair-font letter wider than the half cell (m, w, M, W) squeezed with LANCZOS reads badly at 7 px ("w" like "#"); hand-draw those few as 1-px-stroke bitmaps.
+- references/platform-psp.md: PPSSPP WebSocket debugger: a stale cpu.stepping event (left by a state load or an earlier run) ends the next breakpoint wait at once and looks like a hit at frame 1; drop queued cpu.stepping events before cpu.runUntilTime.
+- references/platform-psp.md: PPSSPPHeadless draws sceUtility MsgDialog (proportional font, self-wrapping); a truncated save file is a cheap way to make a game show one for a shot.

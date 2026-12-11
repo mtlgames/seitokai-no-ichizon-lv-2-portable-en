@@ -129,15 +129,15 @@ def store(src, dst, save, system):
 
 
 # ---- emulator ----
-def plain_dbg(out, sav=None):
-    """A Dbg run whose memstick writes plain saves; SAV (a save folder) is copied in first."""
+def plain_dbg(out, sav=None, iso=None):
+    """A Dbg run whose memstick writes plain saves; SAV (a save folder) is copied in first. ISO: default the dump."""
     ms = os.path.abspath(os.path.join(out, 'memstick'))
     shutil.rmtree(ms, ignore_errors=True)
     os.makedirs(os.path.join(ms, 'PSP', 'SYSTEM'))
     ini = os.path.join(ms, 'PSP', 'SYSTEM', 'ppsspp.ini')
     open(ini, 'w').write(PLAIN_INI)
     if sav: shutil.copytree(game_dir(sav), os.path.join(ms, 'PSP', 'SAVEDATA', GAME_DIR))
-    return Dbg(ISO, os.path.join(out, 'run'), memstick=ms, extra=[f'--appendconfig={ini}']), ms
+    return Dbg(iso or ISO, os.path.join(out, 'run'), memstick=ms, extra=[f'--appendconfig={ini}']), ms
 
 
 def make(name, at, slot=1, keys='', base=None, save_keys=None):
@@ -171,10 +171,10 @@ def make(name, at, slot=1, keys='', base=None, save_keys=None):
     return dst, state
 
 
-def boot(sav, route, out, shots=True):
+def boot(sav, route, out, shots=True, iso=None):
     """Cold boot with save folder SAV, run ROUTE (a route string), shoot OUT/<n>.png after each wait step (no keys
     held) when SHOTS. Returns the Dbg (still running: close it)."""
-    d, _ = plain_dbg(out, sav)
+    d, _ = plain_dbg(out, sav, iso)
     for i, (frames, k) in enumerate(psp.parse_route(route.replace(';', '\n'))):
         d.r.press(k); d.wait(frames); d.r.press(set())
         if shots and not k: d.shot(os.path.abspath(os.path.join(out, f'{i:02d}.png')))
@@ -263,6 +263,7 @@ def main(argv=None):
     p.add_argument('--expect', nargs='*', default=[])
     p = sub.add_parser('shot', help='boot with a save and run a route, one shot per key press')
     p.add_argument('dir'); p.add_argument('route'); p.add_argument('--out', required=True)
+    p.add_argument('--iso', help='ISO to boot (default: the original dump), e.g. build/seitokai2_en.iso')
     p = sub.add_parser('stress')
     a = ap.parse_args(argv)
     if a.cmd == 'make':
@@ -297,7 +298,7 @@ def main(argv=None):
         print(('ok  ' if ok else 'FAIL'), note)
         return 0 if ok else 1
     elif a.cmd == 'shot':
-        boot(a.dir, a.route, a.out).close()
+        boot(a.dir, a.route, a.out, iso=a.iso and os.path.abspath(a.iso)).close()
     elif a.cmd == 'stress':
         return stress()
     return 0

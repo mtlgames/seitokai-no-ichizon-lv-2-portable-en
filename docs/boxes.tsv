@@ -3,3 +3,5 @@
 # (pair font: 2 letters a 16 px cell). Shots: marker / --qa builds, measured 2026-12-12.
 msg	stored	44	docs/screenshots/boxes/msg_full_page.png	message box: 22 cells x 3 lines; insert.py wraps at 44 letters and cuts pages (FFFB FFF0 same msgno, verified: page 2 shows, same speaker; msg_page2.png). Torture line msg_torture.png
 choice	none	44	docs/screenshots/boxes/choice_44.png	choice bar: one line, 22 cells drawn (44 letters; the 45th is cut), --qa 0000:c001.0 digits 0-9A..E
+card	none	44	docs/screenshots/boxes/card_cg_title_44.png	CG album title bar (extras_cg; the EBOOT 'card' table 0x140110 is the CG title list, reader 0x43944 in the CG-mode state table 0x129548): one line, 22 cells = 44 letters, the 45th is cut (--marker --debug --qa eboot:card.00=FILL:46; the card string pool is full: shorten others to test longer lines)
+utf8	px	0	docs/screenshots/boxes/utf8_msgdialog.png	PSP OS dialogs (sceUtility MsgDialog, proportional font, wraps by itself) and the save PARAM.SFO strings: insert.py enforces each string's byte max (extract `max`). Shot: truncated SAVE.BIN -> Continue -> u129358 marker (save.py shot work/saves/bad_size)
