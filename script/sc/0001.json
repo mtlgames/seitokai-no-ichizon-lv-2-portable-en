@@ -33538,64 +33538,64 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（……って、多分[n]　明日には忘れてるだろうなぁ。[n]　へたすると夜には覚えてないかも）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(...Though she'll probably have forgotten by tomorrow. Maybe even by tonight.)",
+   "status": "done"
   },
   {
    "id": "0001:m04102",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ねえねえ杉崎ぃ、[n]他に、ネットで何か面白いとこないの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hey, Sugisakiii, isn't there anything else fun on the internet?",
+   "status": "done"
   },
   {
    "id": "0001:m04103",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "賛成です。[n]会長は、そこから始めたほうが良さそうですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I agree. It'd be best for you to start there, President.",
+   "status": "done"
   },
   {
    "id": "0001:m04104",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "じゃあ、このＰＣで見てみるか？[n]このブックマークから……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then wanna look on this PC? From this bookmark...",
+   "status": "done"
   },
   {
    "id": "0001:m04105",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "これ？　何か殺風景なデザインね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This? What a bleak-looking design.",
+   "status": "done"
   },
   {
    "id": "0001:m04106",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "これぐらい地味なほうが、ちょうどいいのよ。[n]派手にしすぎると色々言われるもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Something this plain is just right. If it's too flashy, people start complaining about all sorts of things.",
+   "status": "done"
   },
   {
    "id": "0001:m04107",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふーん……このスレッドっていうのが[n]掲示板というかコーナーなの？[n]色々あるね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm... So these \"threads\" are like boards, or sections? There are lots of them.",
+   "status": "done"
   },
   {
    "id": "0001:m04108",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあ、さっき言ったとおり、[n]学年とクラス、それからクラブの話題が[n]主だけどな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, like I said earlier, it's mostly grades and classes, plus club stuff.",
+   "status": "done"
   },
   {
    "id": "0001:m04109",
@@ -33603,504 +33603,504 @@
    "speaker": "桜野くりむ",
    "jp": "とりあえず、どこから見ればいいの？[n]お勧めのとこある？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "So where should I start looking? Any you'd recommend?",
+   "status": "done"
   },
   {
    "id": "0001:c029.0",
    "kind": "choice",
    "jp": "定番ならクラスのスレッドですか。",
    "after": "0001:m04109",
-   "en": "",
-   "status": "todo"
+   "en": "The classic would be your class thread.",
+   "status": "done"
   },
   {
    "id": "0001:c029.1",
    "kind": "choice",
    "jp": "生徒会のスレッドなんてどうです？",
    "after": "0001:m04109",
-   "en": "",
-   "status": "todo"
+   "en": "How about the council thread?",
+   "status": "done"
   },
   {
    "id": "0001:c029.2",
    "kind": "choice",
    "jp": "杉崎鍵スレッドをどうぞ！",
    "after": "0001:m04109",
-   "en": "",
-   "status": "todo"
+   "en": "Please, enjoy the Ken Sugisaki thread!",
+   "status": "done"
   },
   {
    "id": "0001:m04110",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "定番ならクラスのスレッドですか。[n]会長は３年Ａ組ですよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The classic would be your class thread. You're in Class 3-A, right, President?",
+   "status": "done"
   },
   {
    "id": "0001:m04111",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あ！　あった、そこ！　右下！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh! There it is, there! Bottom right!",
+   "status": "done"
   },
   {
    "id": "0001:m04112",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "えーと……これですね。[n]はい、どうぞ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um... This one. Here you go.",
+   "status": "done"
   },
   {
    "id": "0001:m04113",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ありがと……って、あれ？[n]これ、うちのクラスじゃないよ。[n]こんな名前の子達なんていないもん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Thanks... Huh? This isn't my class. There's nobody with names like these.",
+   "status": "done"
   },
   {
    "id": "0001:m04114",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "当然ですよ。[n]ローカルな掲示板とはいえ、ネットですからね。[n]本名での書き込みは避けるのが当たり前です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course not. Even if it's a local board, it's still the internet. Not posting under your real name is common sense.",
+   "status": "done"
   },
   {
    "id": "0001:m04115",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、そうなんだ。[n]じゃあ、このミドルランドって……[n]中島くんなのかな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "O-oh, I see. Then this \"Middleland\"... could that be Nakajima-kun?",
+   "status": "done"
   },
   {
    "id": "0001:m04116",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうじゃないかしら？[n]書き込みも、似たような口調だもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'd say so. The posts sound just like him.",
+   "status": "done"
   },
   {
    "id": "0001:m04117",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……あれ？[n]明日、数学の小テストなの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh? There's a math quiz tomorrow!?",
+   "status": "done"
   },
   {
    "id": "0001:m04118",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ああ、そう言えば、告知したのは[n]アカちゃんが寝ていた時だったわ。[n]ほら、どこが出そうかって予想してるわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, come to think of it, it was announced while you were asleep, Aka-chan. Look, they're guessing what'll be on it.",
+   "status": "done"
   },
   {
    "id": "0001:m04119",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ほんとだ、これって凄く便利じゃない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're right, this is super useful!",
+   "status": "done"
   },
   {
    "id": "0001:m04120",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あれ？[n]会長さん、下の方の書き込み見てみろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Prez, look at the posts further down.",
+   "status": "done"
   },
   {
    "id": "0001:m04121",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……ええええっ！？　何これ！？[n]わ、私に彼氏がいるってどういうこと！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Whaaaaat!? What is this!? Wh-what do they mean, I have a boyfriend!?",
+   "status": "done"
   },
   {
    "id": "0001:m04122",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あらあら、こっちの書き込みでは[n]私とアカちゃんが付き合っていることにも[n]なってるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, and according to this post, Aka-chan and I are dating.",
+   "status": "done"
   },
   {
    "id": "0001:m04123",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ああ……ネットでありがちな展開ですね。[n]誰かが嘘を書き込んでるんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah... That's typical of the internet. Somebody's posting lies.",
+   "status": "done"
   },
   {
    "id": "0001:m04124",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ひどい……これってひどいよ！[n]こんなデタラメを書き込むなんて！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's awful... This is just awful! Posting such nonsense!",
+   "status": "done"
   },
   {
    "id": "0001:m04125",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "生徒会のスレッドなんてどうです？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How about the council thread?",
+   "status": "done"
   },
   {
    "id": "0001:m04126",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "見る！　どこどこ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I wanna see! Where, where!?",
+   "status": "done"
   },
   {
    "id": "0001:m04127",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "え～と……あ、ありましたよ。[n]ここです、左下の……はい、それです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um... Oh, here it is. Right here, bottom left... Yes, that one.",
+   "status": "done"
   },
   {
    "id": "0001:m04128",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "へへー、何が書いてあるのかな～？[n]きっと私達を絶賛する声ばかりよね！[n]えーっと……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ehehe, I wonder what it says~? I bet it's nothing but praise for us! Let's see...",
+   "status": "done"
   },
   {
    "id": "0001:m04129",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "「アイツら、ちゃんと仕事してるのか？[n]　生徒会室の前を通りがかったら[n]　奇声が聞こえたぞ」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are those guys even doing their job? When I walked past the council room, I heard weird shrieking.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04130",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "これ、アカちゃんのことよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's you, isn't it, Aka-chan?",
+   "status": "done"
   },
   {
    "id": "0001:m04131",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ち、違うもん！　杉崎だもん！[n]私のは美声だから奇声じゃないもん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-it is not! It's Sugisaki! My voice is beautiful, so it's not shrieking!",
+   "status": "done"
   },
   {
    "id": "0001:m04132",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いや、間違いなく会長さんだろ。[n]それにほら。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, it's definitely you, Prez. And look.",
+   "status": "done"
   },
   {
    "id": "0001:m04133",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "「桜野さんって、腹ペコキャラらしい。[n]　鬼の勢いでチョコ食ってたぞ」だって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It says, \"Apparently Sakurano-san's a hungry-girl character. She was wolfing down chocolate like a demon.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04134",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "他には……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What else...",
+   "status": "done"
   },
   {
    "id": "0001:m04135",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "「椎名姉妹可愛いよな。[n]　妹の方、桜野さんにハグされてた。[n]　チクショー、真冬は俺の嫁」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Shiina sisters are so cute. The younger one was getting hugged by Sakurano-san. Dammit, Mafuyu is my waifu.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04136",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "こ、後輩とのスキンシップだもん！[n]ていうかほら、知弦とかだって！[n]「あの人黒い、黒すぎる」って書かれてあるよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-that's just bonding with my underclassman! And look, here's Chizuru! It says, \"That girl's dark. Way too dark.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04137",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "むしろ褒め言葉よ。[n]ただ、見過ごせないのもあるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a compliment, if anything. There are some I can't overlook, though.",
+   "status": "done"
   },
   {
    "id": "0001:m04138",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ、これだろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, this one, right?",
+   "status": "done"
   },
   {
    "id": "0001:m04139",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "「杉崎マジムカつく。[n]　ていうか全員に手を出してる。[n]　フルボッコ賛同者求む」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sugisaki pisses me off so bad. He's hitting on all of them. Looking for volunteers to beat him to a pulp.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04140",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、気にすんな。[n]こういうの、もう慣れっこだからさ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, don't worry about it. I'm used to this kind of thing by now.",
+   "status": "done"
   },
   {
    "id": "0001:m04141",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "で、でも、見るに耐えないことまで[n]書かれてますよ？[n]これ、ひどすぎます……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-but there are things written here that are painful to read. This is just too awful...",
+   "status": "done"
   },
   {
    "id": "0001:m04142",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "もちろん俺[0D80][0D80][n]杉崎鍵スレッドをどうぞ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Me, of course-- Please, enjoy the Ken Sugisaki thread!",
+   "status": "done"
   },
   {
    "id": "0001:m04143",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "嘘！？　何であるの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way!? Why does that exist!?",
+   "status": "done"
   },
   {
    "id": "0001:m04144",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺が作りましたらからね。[n]いやぁ、人気者は辛い！[n]あっという間に殺害予告までされました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Because I made it. Man, it's tough being popular! I got a death threat in no time.",
+   "status": "done"
   },
   {
    "id": "0001:m04145",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それ人気あるの！？[n]ていうかヤバくない！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "THAT means popular!? Actually, isn't that bad!?",
+   "status": "done"
   },
   {
    "id": "0001:m04146",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ネットなら日常茶飯事です。[n]でも飽きてきたので、[n]ここしばらく放置してますが。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "On the internet, that's an everyday thing. But I got bored of it, so I've left it alone for a while.",
+   "status": "done"
   },
   {
    "id": "0001:m04147",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "だったら見てみましょう。[n]……ああ、ここにあるのがそうね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then let's have a look. ...Ah, this must be it.",
+   "status": "done"
   },
   {
    "id": "0001:m04148",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩、[n]スレッド名を【自演乙】とするのは、[n]ちょっとイタいです……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki-senpai, naming your own thread \"Nice Sockpuppeting\" is a little cringey...",
+   "status": "done"
   },
   {
    "id": "0001:m04149",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、そっちの方が清々しいかなって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, I just figured it'd be more refreshing that way.",
+   "status": "done"
   },
   {
    "id": "0001:m04150",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でも、内容はそうではないようね。[n]かなり荒されてるというか……[n]書かれたい放題になっているじゃない。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But the content doesn't seem to be. It's been pretty badly trolled... People are writing whatever they please.",
+   "status": "done"
   },
   {
    "id": "0001:m04151",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "この程度、予想通りでつまらないですよ。[n]あと、俺になりすまして日記書いてるやつも[n]いますよ。ほら、ここです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This much is just what I expected. Boring. There's also a guy pretending to be me and writing a diary. Look, here.",
+   "status": "done"
   },
   {
    "id": "0001:m04152",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そんなやつまでいるのかよ……。[n]引くわ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There's even somebody like that...? That's creepy...",
+   "status": "done"
   },
   {
    "id": "0001:m04153",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "「今日は桜野さんとデートだ。[n]　紅葉さんに断ってくれと泣かれたが、[n]　彼女にはもう飽きているので仕方ない……」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Today's my date with Sakurano-san. Akaba-san begged me in tears to call it off, but I'm bored of her, so it can't be helped...\"",
+   "status": "done"
   },
   {
    "id": "0001:m04154",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "「ああ、深夏？　あいつは今俺の隣で寝てるよ。[n]　もちろん真冬も寝てるけど」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Minatsu? She's asleep right next to me. Mafuyu's asleep here too, of course.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04155",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……おい鍵、これマジで偽者だよな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hey, Ken, this really is a fake, right?",
+   "status": "done"
   },
   {
    "id": "0001:m04156",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "マジで偽物だって。[n]多分、他のスレッドにはお前や会長達の[n]なりすましもいるだろうな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It really is a fake, I swear. Other threads probably have fakes of you and the President and everyone too.",
+   "status": "done"
   },
   {
    "id": "0001:m04157",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そ、それ、ありえます。[n]ここではない別の掲示板で、[n]真冬のなりすましが出たことがありましたから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-that could be. On another board, not this one, somebody once pretended to be Mafuyu.",
+   "status": "done"
   },
   {
    "id": "0001:m04158",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……ああ、本当ね。[n]アカちゃんのなりすましが、[n]キー君へのラブコールを書いてるわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh, you're right. Someone impersonating Aka-chan is writing a love call to Key-kun.",
+   "status": "done"
   },
   {
    "id": "0001:m04159",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "「私以外の誰ともデートしちゃ駄目。[n]　一緒に寝るのも駄目。お願いだから今日、[n]　生徒会室で[0D80][0D80]」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't go on dates with anyone but me. Don't sleep with them either. Please, today, in the council room--\"",
+   "status": "done"
   },
   {
    "id": "0001:m04160",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なっ、何勝手なこと書いてるのよ！！[n]とっとと削除して！　早く、早くぅぅぅぅ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-what are they writing without permission!! Delete it right now! Hurry, hurryyyyy!",
+   "status": "done"
   },
   {
    "id": "0001:m04161",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺は賛成できないですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I can't say I'm for it.",
+   "status": "done"
   },
   {
    "id": "0001:m04162",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら。[n]その理由はやっぱり、書き込みの内容、かしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh? Is it because of the kind of things people post, I wonder?",
+   "status": "done"
   },
   {
    "id": "0001:m04163",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ええ。[n]校内限定であっても、会長達の知名度なら[n]悪意からの書き込みも当然あるはずです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes. Even if it's school-only, with how well known you all are, there are bound to be malicious posts.",
+   "status": "done"
   },
   {
    "id": "0001:m04164",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬も先輩の意見に賛成です。[n]そういうのは……できれば、見たくないですし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu agrees with Senpai too. If possible... she'd rather not see that kind of thing.",
+   "status": "done"
   },
   {
    "id": "0001:m04165",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だよな、やめよう。[n]イヤな気分になってまで見るもんじゃない。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, let's not. It's not worth looking at if it just makes you feel lousy.",
+   "status": "done"
   },
   {
    "id": "0001:m04166",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、あの、その代わりに、[n]ゲラ動を見に行きませんか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "U-um, instead, why don't we go look at GuffawTube?",
+   "status": "done"
   },
   {
    "id": "0001:m04167",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それ……ゲラゲラ動画のことだよな。[n]あまり見たことないんだけど、面白いのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's... the GuffawTube video thing, right? I've never really watched it. Is it fun?",
+   "status": "done"
   },
   {
    "id": "0001:m04168",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "うん、動画にコメントを[n]書き込むのがすっごく面白いの。[n]あれだったら大丈夫だと思うんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, writing comments on the videos is super fun. I think that one would be okay.",
+   "status": "done"
   },
   {
    "id": "0001:m04169",
@@ -34108,56 +34108,56 @@
    "speaker": "紅葉知弦",
    "jp": "そうね。[n]イヤならコメントを消す機能もあるし……[n]ゲラ動なら大丈夫そうね。[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Let me see. You can delete comments you don't like... GuffawTube seems safe enough.",
+   "status": "done"
   },
   {
    "id": "0001:m04170",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ううう……うううううううううう～！！[n]誰か知らないけど、絶対に許さない！[n]とりあえずこれは嘘だって書き込まなきゃ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu... Uuuuuuuuuuuuuu!! I don't know who you are, but I'll never forgive you! First, I have to post that this is a lie!",
+   "status": "done"
   },
   {
    "id": "0001:m04171",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、それは駄目。[n]書き込んでもどうにもならないわ。[n]相手にするだけ無駄よ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan, no. Posting won't change anything. It's a waste of time even to respond.",
+   "status": "done"
   },
   {
    "id": "0001:m04172",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "で、でも……！[n]だからってこのままでいいの？[n]学校の掲示板よ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-but...! Does that mean we just leave it like this? It's the school's message board!",
+   "status": "done"
   },
   {
    "id": "0001:m04173",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "公式なものではないわ。[n]だから、正式には学校とは無関係なの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It isn't official. So, formally, it has nothing to do with the school.",
+   "status": "done"
   },
   {
    "id": "0001:m04174",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "け、けど……せめて[n]この書き込みだけでも何とかしようよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-but... Let's at least do something about this one post!",
+   "status": "done"
   },
   {
    "id": "0001:m04175",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "何とかって、どうするの？[n]掲示板の管理者ではない私達では、[n]書き込んだ人を特定することはできないのよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Do something, how? We're not the board's admins, so we can't identify who wrote it, you know.",
+   "status": "done"
   },
   {
    "id": "0001:m04176",
@@ -34165,96 +34165,96 @@
    "speaker": "桜野くりむ",
    "jp": "する必要はないよ。[n]けれど、見つけた時に注意すればいいの。[n]私達がそれをやればいいのよ！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "We don't have to. We just warn them when we find them. We can be the ones who do that!",
+   "status": "done"
   },
   {
    "id": "0001:m04177",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それは難しいですよ。[n]特にこういう掲示板では、注意している俺達が[n]偽者扱いされて叩かれる危険性もありますよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's tough. Especially on a board like this, there's a risk that we'd be the ones called fakes and bashed for warning people.",
+   "status": "done"
   },
   {
    "id": "0001:m04178",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うう、なんでよ。[n]なんでそうなっちゃうのよ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu, why? Why does it end up like that...",
+   "status": "done"
   },
   {
    "id": "0001:m04179",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "匿名ゆえ、でしょうね。[n]それがイヤなら二度と来ないようにするか、[n]自分で作るしかないわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Because it's anonymous, I suppose. If you don't like that, you either never come back, or you make your own.",
+   "status": "done"
   },
   {
    "id": "0001:m04180",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "作る……何を？　掲示板を？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Make... make what? A message board?",
+   "status": "done"
   },
   {
    "id": "0001:m04181",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それも可能ね。[n]あとは会員制ＳＮＳかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's possible too. Or else a members-only SNS, perhaps?",
+   "status": "done"
   },
   {
    "id": "0001:m04182",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……えすえぬえす？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...S-N-S?",
+   "status": "done"
   },
   {
    "id": "0001:m04183",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ソーシャルネットワーキングサービスの略。[n]要は、会員制のコミュニティサイトなの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It stands for \"social networking service.\" Basically, it's a members-only community site.",
+   "status": "done"
   },
   {
    "id": "0001:m04184",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "これなら誰が書き込んだかも表示されますよ。[n]自分が許可した人じゃないと[n]メッセージの交換もできません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "With that, it shows who posted what. And you can't exchange messages with anyone you haven't approved.",
+   "status": "done"
   },
   {
    "id": "0001:m04185",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それよそれ！[n]会員制ＳＮＳを作りましょう！[n]ねえ、作り方教えて！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's it, that's it! Let's make a members-only SNS! Hey, show me how to make one!",
+   "status": "done"
   },
   {
    "id": "0001:m04186",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "簡単に言いますけど……[n]そんなこと、できるわけないじゃないですか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You make it sound simple... but there's no way we could do that.",
+   "status": "done"
   },
   {
    "id": "0001:m04187",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、いえ、そうでもないです。[n]真冬、前に調べたことがあるんですけど、[n]簡単にＳＮＳを作れるサイトがありますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no, not really. Mafuyu looked into it before, and there are sites where you can easily make an SNS.",
+   "status": "done"
   },
   {
    "id": "0001:m04188",
@@ -34262,288 +34262,288 @@
    "speaker": "桜野くりむ",
    "jp": "だったらいけるわね！[n]よーっし、早速作ってみましょ！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Then we can do it! All riiight, let's make one right now!",
+   "status": "done"
   },
   {
    "id": "0001:m04189",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どこまでできるか分かりませんが、[n]頑張ってみましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know how far we'll get, but let's give it a shot.",
+   "status": "done"
   },
   {
    "id": "0001:m04190",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うん、ありがと杉崎！[n]皆はどう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, thanks, Sugisaki! What about everyone else?",
+   "status": "done"
   },
   {
    "id": "0001:m04191",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃんが決めたのなら反対しないわ。[n]協力しましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If Aka-chan has decided, I won't object. Let's help out.",
+   "status": "done"
   },
   {
    "id": "0001:m04192",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そうだな、とりあえず掲示板の中を覗いて[n]明らかにヤバい書き込みをやめるように[n]注意してみるか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, for now let's look through the board and warn people to stop posting the obviously nasty stuff.",
+   "status": "done"
   },
   {
    "id": "0001:m04193",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "じゃ、じゃあ、これはどう？[n]野球部の部長さんを名指しで馬鹿にしてるの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-then how about this one? It's making fun of the baseball club captain by name.",
+   "status": "done"
   },
   {
    "id": "0001:m04194",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あー……アウトだな。[n]それに、野球部が練習してないとか[n]誰でも分かる嘘をついていやがるし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah... That's out. Plus, they're lying that the baseball club doesn't practice, which anybody can tell is false.",
+   "status": "done"
   },
   {
    "id": "0001:m04195",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それじゃ[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then--",
+   "status": "done"
   },
   {
    "id": "0001:m04196",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "「嘘をつかないでください、[n]　書き込むならその証拠と、あなたの名前を[n]　明記しなさい。桜野くりむ」と。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please don't lie. If you're going to post, state your proof and your name clearly. Kurimu Sakurano.\" There.",
+   "status": "done"
   },
   {
    "id": "0001:m04197",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "か、会長さん、[n]今、本名で書き込みましたか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "P-President, did you just post under your real name!?",
+   "status": "done"
   },
   {
    "id": "0001:m04198",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃないと説得力ないでしょ？[n]て、あれ？　また書き込みだ。[n]えーと……嘘をつくな？　ふえ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Otherwise it's not convincing, right? Huh? Another post. Let's see... \"Don't lie\"? Hweh?",
+   "status": "done"
   },
   {
    "id": "0001:m04199",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "「桜野さんがここに書き込むはずはない。[n]　帰れ偽者、生徒会を騙るな」[n]これ……どうしましょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's no way Sakurano-san would post here. Go home, faker, stop pretending to be the council.\" What... should we do?",
+   "status": "done"
   },
   {
    "id": "0001:m04200",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "嘘つき呼ばわりされているけど、[n]これって、私達を支持してくれているのと[n]同じことよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "They're calling her a liar, but that's basically the same as supporting us, isn't it?",
+   "status": "done"
   },
   {
    "id": "0001:m04201",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、どうするの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan, what will you do?",
+   "status": "done"
   },
   {
    "id": "0001:m04202",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "と、とりあえず[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "F-for now--",
+   "status": "done"
   },
   {
    "id": "0001:m04203",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "「私は本物です。[n]　今、生徒会室から書き込んでいます。[n]　窓から手を振ってもいいですよ」と。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm the real one. I'm posting from the council room right now. I can wave from the window if you like.\" There.",
+   "status": "done"
   },
   {
    "id": "0001:m04204",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お、レス早っ！[n]えーと[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, that was a fast reply! Let's see--",
+   "status": "done"
   },
   {
    "id": "0001:m04205",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "「嘘だと分かってるから帰れ、必死だな、[n]　お前は全校男子生徒を敵に回した」だって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It says, \"We know you're lying, go home. Try-hard much? You just made an enemy of every guy at this school.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04206",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あっちゃー……。[n]会長、この調子じゃ、信じてもらうのは[n]どう考えても無理ですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh boy... President, at this rate, there's no way you'll ever get them to believe you.",
+   "status": "done"
   },
   {
    "id": "0001:m04207",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うう……偽者呼ばわりされるなんて……。[n]かなりショック……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu... Being called a fake... That's a big shock...",
+   "status": "done"
   },
   {
    "id": "0001:m04208",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ネットなんてこういうものよ。[n]アカちゃん、スルーしましょ……ね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's just how the internet is. Aka-chan, let's ignore it... okay?",
+   "status": "done"
   },
   {
    "id": "0001:m04209",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "分かった……。[n]ねえ、他に何か面白いとこ、ない？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay... Hey, isn't there anywhere else fun?",
+   "status": "done"
   },
   {
    "id": "0001:m04210",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうですねぇ……。[n]ニュースをまとめたサイトなんてどうですか？[n]色々載ってますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's see... How about a news roundup site? They've got all kinds of stuff.",
+   "status": "done"
   },
   {
    "id": "0001:m04211",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えっと、月に巨大ロボットの配備開始？[n]ついに群馬が日本より独立宣言？[n]……なにこれ、どれも眉唾じゃない。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, \"Giant robots deployed on the Moon\"? \"Gunma finally declares independence from Japan\"? ...What? It's all fishy.",
+   "status": "done"
   },
   {
    "id": "0001:m04212",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "気分転換の読み物として見てください。[n]こういうところにある記事は、[n]基本ネタですから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Just read it for a change of pace. The articles on sites like this are basically jokes.",
+   "status": "done"
   },
   {
    "id": "0001:m04213",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふーん。[n]確かに、ただの読み物だって思えば楽しいわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm. True, it's fun if you think of it as just something to read.",
+   "status": "done"
   },
   {
    "id": "0001:m04214",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……ところで、妙に世界が終わる系の[n]ニュースが多いですね。流行ってるのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...By the way, there's a weird amount of end-of-the-world news. Is that a trend or something?",
+   "status": "done"
   },
   {
    "id": "0001:m04215",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの、真冬も、そう思います。[n]最近、そんなニュースが多くなってて……[n]特に隕石がぶつかって、みたいなのです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, Mafuyu thinks so too. There's been a lot of news like that lately... especially stuff about a meteor hitting us.",
+   "status": "done"
   },
   {
    "id": "0001:m04216",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺もそう思います。[n]ゲラ動ぐらいなら大丈夫ですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I think so too. GuffawTube should be fine.",
+   "status": "done"
   },
   {
    "id": "0001:m04217",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "じゃあ、ノートＰＣで見てみましょうか。[n]アカちゃん、そこに座ってちょうだい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then shall we look on the laptop? Aka-chan, sit right there.",
+   "status": "done"
   },
   {
    "id": "0001:m04218",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "う、うん！[n]えへへ、ドキドキするな～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "O-okay! Ehehe, my heart's pounding~.",
+   "status": "done"
   },
   {
    "id": "0001:m04219",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、そこまで期待されると……。[n]要は動画を集めただけのサイトですから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh, don't get your hopes up that much... It's basically just a site full of videos.",
+   "status": "done"
   },
   {
    "id": "0001:m04220",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "他と違うのは、見ている動画に[n]コメントを書き込めることです。[n]え～と……これ、見てください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What's different from the others is that you can write comments on the video you're watching. Um... Look at this.",
+   "status": "done"
   },
   {
    "id": "0001:m04221",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ほんとだ、文字が流れてきた！[n]これって全部、見てる人達が書き込んだの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're right, words are flying across the screen! Did the people watching write all of these?",
+   "status": "done"
   },
   {
    "id": "0001:m04222",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい、そうです。[n]リアルタイムで書き込まれてますから、[n]どんどん増えてきますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, that's right. They're written in real time, so more and more keep coming.",
+   "status": "done"
   },
   {
    "id": "0001:m04223",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "生放送の時とかだと凄いしな。[n]画面全部がコメントに埋め尽くされますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's crazy during live streams, too. The whole screen gets buried in comments.",
+   "status": "done"
   },
   {
    "id": "0001:m04224",
@@ -34551,608 +34551,608 @@
    "speaker": "桜野くりむ",
    "jp": "へー、楽しそう！[n]ねえねえ、何かお勧めはないの？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Wow, sounds fun! Hey, hey, do you have any recommendations?",
+   "status": "done"
   },
   {
    "id": "0001:c030.0",
    "kind": "choice",
    "jp": "アニメなんてどうですか？",
    "after": "0001:m04224",
-   "en": "",
-   "status": "todo"
+   "en": "How about some anime?",
+   "status": "done"
   },
   {
    "id": "0001:c030.1",
    "kind": "choice",
    "jp": "生放送でも見ますか？",
    "after": "0001:m04224",
-   "en": "",
-   "status": "todo"
+   "en": "Want to watch a live stream?",
+   "status": "done"
   },
   {
    "id": "0001:c030.2",
    "kind": "choice",
    "jp": "ランダムで見てみませんか？",
    "after": "0001:m04224",
-   "en": "",
-   "status": "todo"
+   "en": "Why not watch something at random?",
+   "status": "done"
   },
   {
    "id": "0001:m04225",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "アニメなんてどうですか？[n]実は、昨日放映したばかりのものが[n]もうありまして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How about some anime? Actually, there's already one up that only aired yesterday...",
+   "status": "done"
   },
   {
    "id": "0001:m04226",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ちょ、ちょっと杉崎先輩、それは駄目です！[n]違法ですから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-hey, Sugisaki-senpai, you can't do that! It's illegal!",
+   "status": "done"
   },
   {
    "id": "0001:m04227",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "違法なの！？[n]杉崎、碧陽学園生徒会の副会長たる者が[n]何をやってるの！？　恥を知りなさい！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's illegal!? Sugisaki, what are you doing, as the vice president of the Hekiyou Academy student council!? Have some shame!",
+   "status": "done"
   },
   {
    "id": "0001:m04228",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやでも、俺が[n]アップロードしたわけでもなければ[n]ダウンロードしたわけでもないですし……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, but I'm not the one who uploaded it, and I didn't download it either...",
+   "status": "done"
   },
   {
    "id": "0001:m04229",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そういうことを言ってるんじゃないの！[n]意識の問題よ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not what I'm talking about! It's a matter of principle!",
+   "status": "done"
   },
   {
    "id": "0001:m04230",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "す、すみません……。[n]会長の好きなアニメだったから[n]喜んでくれるかなって……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-sorry... It was an anime you like, President, so I thought you'd be happy...",
+   "status": "done"
   },
   {
    "id": "0001:m04231",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……杉崎、確認しましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Sugisaki, let's check it.",
+   "status": "done"
   },
   {
    "id": "0001:m04232",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え？　見ないんじゃないですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? I thought you weren't watching it?",
+   "status": "done"
   },
   {
    "id": "0001:m04233",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "見ないわよ！[n]け、けど、通報するためには、本当に違法か[n]確認しなきゃ！　だから早くして！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm not watching it! B-but to report it, I need to confirm that it's really illegal! So hurry up!",
+   "status": "done"
   },
   {
    "id": "0001:m04234",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あー……はい、分かりました。[n]えーと……これかな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah... Yes, understood. Um... this one?",
+   "status": "done"
   },
   {
    "id": "0001:m04235",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……実は、昨日寝オチして[n]見逃しちゃったのよね。[n]えへへ、ラッキ～♪[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Actually, I fell asleep and missed it last night. Ehehe, lucky me~.",
+   "status": "done"
   },
   {
    "id": "0001:m04236",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……何これ？　何で蛍の光なの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...What's this? Why is it playing \"Auld Lang Syne\"?",
+   "status": "done"
   },
   {
    "id": "0001:m04237",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "これ、動画が削除されちゃった時の画面です。[n]さすがはゲラ動の監視員さんですね。[n]素早い仕事です！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's the screen you get when a video has been deleted. That's GuffawTube's moderators for you. Speedy work!",
+   "status": "done"
   },
   {
    "id": "0001:m04238",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃ、じゃあ……動画は見れないってこと？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "S-so... that means I can't watch the video?",
+   "status": "done"
   },
   {
    "id": "0001:m04239",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、削除されたということは[n]違法ということですから、[n]目的は達成されてますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But if it got deleted, that means it was illegal, so you've achieved your goal.",
+   "status": "done"
   },
   {
    "id": "0001:m04240",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "会長さん、お疲れ様でしたっ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Good work, President.",
+   "status": "done"
   },
   {
    "id": "0001:m04241",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "う、うん、ありがとう。[n]はは……そっかー……削除かー……。[n]やっぱり違法は駄目だよねー……はあ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Y-yeah, thanks. Haha... I see... Deleted, huh... Illegal stuff really is bad, isn't it... Sigh.",
+   "status": "done"
   },
   {
    "id": "0001:m04242",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "生放送でも見ますか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Want to watch a live stream?",
+   "status": "done"
   },
   {
    "id": "0001:m04243",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "見る見る！[n]どんなのがあるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, yes! What's on?",
+   "status": "done"
   },
   {
    "id": "0001:m04244",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "待ってください、探してみます。[n]まあ、平日の夕方だと、[n]かなり少ないと思うんですが……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hang on, I'll look. Well, on a weekday evening, I don't think there'll be very many...",
+   "status": "done"
   },
   {
    "id": "0001:m04245",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、先輩、ありますよ！[n]１件だけですけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, Senpai, there is one! Just one, though.",
+   "status": "done"
   },
   {
    "id": "0001:m04246",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "えーと……「最近のアニメを語る！」か。[n]これでもいいですよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's see... \"Talking About Recent Anime!\" huh. This one okay?",
+   "status": "done"
   },
   {
    "id": "0001:m04247",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah!",
+   "status": "done"
   },
   {
    "id": "0001:m04248",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふんふん……[n]あ、私が見てるアニメのこと、[n]凄く面白いって言ってる！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm hmm... Oh, they're saying the anime I watch is really fun!",
+   "status": "done"
   },
   {
    "id": "0001:m04249",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "それに、この人、どの作品もけなさないです。[n]面白いところばかり言ってくれるから、[n]見てて楽しいですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And this person doesn't trash any show. They only talk about the good parts, so it's fun to watch.",
+   "status": "done"
   },
   {
    "id": "0001:m04250",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だな。[n]こういう人ばかりだと、[n]コメントも荒れないんだけどなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah. If everyone was like this, the comments wouldn't get so nasty.",
+   "status": "done"
   },
   {
    "id": "0001:m04251",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "けど、折角のいい放送なのに、[n]時間のせいかコメント数が少ないですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But for such a good stream, there aren't many comments. Maybe it's the time of day.",
+   "status": "done"
   },
   {
    "id": "0001:m04252",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だったら、何か書き込もうよ。[n]ここのスペースに書けばいいんだよね？[n]えーと……頑張ってください、と。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then let's write something. I just write it in this space, right? Let's see... \"Keep up the good work.\" There.",
+   "status": "done"
   },
   {
    "id": "0001:m04253",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、喜んでます！[n]ありがとうって言ってくれましたよ。[n]あと、何か質問とかないですかって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, they're happy! They said thank you. And they asked if anyone has any questions.",
+   "status": "done"
   },
   {
    "id": "0001:m04254",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "質問？[n]えーと……それじゃあ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A question? Um... Okay then...",
+   "status": "done"
   },
   {
    "id": "0001:m04255",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "「この時間帯に家にいるんですね、[n]　お仕事は何をされてるんですか？」と。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're at home at this time of day? What do you do for work?\" There.",
+   "status": "done"
   },
   {
    "id": "0001:m04256",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ……黙っちゃいました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh... They went quiet.",
+   "status": "done"
   },
   {
    "id": "0001:m04257",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "[0D80][0D80]って、あれ？　何これ！？[n]放送が終わっちゃったよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "--Huh? What's this!? The stream ended!?",
+   "status": "done"
   },
   {
    "id": "0001:m04258",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "どうやら、聞いてはならない質問だったようね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It seems that was a question you weren't supposed to ask.",
+   "status": "done"
   },
   {
    "id": "0001:m04259",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そんな……悪いことしちゃったかな……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way... Did I do something bad...",
+   "status": "done"
   },
   {
    "id": "0001:m04260",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ま、まあ、こういうこともありますよ。[n]いい放送だっただけに、残念ですが。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-well, these things happen. It's a shame, since it was a good stream.",
+   "status": "done"
   },
   {
    "id": "0001:m04261",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ランダムで見てみませんか？[n]指定するんじゃなくて、[n]勝手に選んでもらうんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Why not watch something at random? Instead of picking one, we let the site choose for us.",
+   "status": "done"
   },
   {
    "id": "0001:m04262",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それ、楽しそう！　お願い！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That sounds fun! Please!",
+   "status": "done"
   },
   {
    "id": "0001:m04263",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それじゃ、このボタンをクリックして……と。[n]あ、最初は歌ですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, then I click this button and... Oh, first up is a song.",
+   "status": "done"
   },
   {
    "id": "0001:m04264",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うわ、上手い！　何これ、プロの歌手？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wow, they're good! What is this, a professional singer?",
+   "status": "done"
   },
   {
    "id": "0001:m04265",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "いえ、素人さんですよ。[n]趣味で作ったオリジナル曲を[n]ここで発表してるんですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, it's an amateur. They're posting original songs they made as a hobby.",
+   "status": "done"
   },
   {
    "id": "0001:m04266",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ええ～！？[n]これで素人なの？　すっごー……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat!? This is an amateur? Amaaazing...",
+   "status": "done"
   },
   {
    "id": "0001:m04267",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ええ、大したものだわ。[n]野生のプロって言われるタイプね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, that's quite something. The type people call a \"wild pro.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04268",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お、切り替わったな。[n]……どこかの風景みたいだけど、なんだこれ？[n]映画のシーンとか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, it switched. ...Looks like scenery from somewhere, but what is this? A scene from a movie?",
+   "status": "done"
   },
   {
    "id": "0001:m04269",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "いいえ、このブレ具合といい[n]自分で撮影したものでしょうね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No. Judging by how shaky it is, they must have filmed it themselves.",
+   "status": "done"
   },
   {
    "id": "0001:m04270",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ただ景色を撮って投稿してるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "They just film the scenery and post it?",
+   "status": "done"
   },
   {
    "id": "0001:m04271",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そういった動画もよくありますよ。[n]旅先とか、自分の住んでる場所を「歩いてみた」[n]とか「撮ってみた」とかいって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There are a lot of videos like that. Places they traveled, or where they live, called \"I tried walking around\" or \"I tried filming.\"",
+   "status": "done"
   },
   {
    "id": "0001:m04272",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあ、これもそうなのかな？[n]……って、あれ？　何この廃墟？[n]ちょ、ちょっと不気味すぎない？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So is this one of those? ...Huh? What's this ruin? I-isn't it way too creepy?",
+   "status": "done"
   },
   {
    "id": "0001:m04273",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "おかしいですね。[n]この動画、さっきまで昼間だったのに[n]いつの間にか夜になってます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's strange. It was daytime in this video a second ago, but now it's somehow night.",
+   "status": "done"
   },
   {
    "id": "0001:m04274",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それに、あれは何かしら？[n]廃墟の奥から変な影が歩いてきて[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "And what is that? A strange shadow is walking out from deep inside the ruins--",
+   "status": "done"
   },
   {
    "id": "0001:m04275",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ま、待て。[n]何かイヤな予感がする……。[n]おい鍵、早く動画を変えろ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-wait. I've got a bad feeling about this... Hey, Ken, change the video, quick!",
+   "status": "done"
   },
   {
    "id": "0001:m04276",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "や、やってる！[n]けど、変わらないんだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I'm trying! But it won't change!",
+   "status": "done"
   },
   {
    "id": "0001:m04277",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やだ、なにこの声？[n]ちょっと待って！[n]やめて……やめてーーーーっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, what's that voice? Wait a second! Stop... STOOOOOP!",
+   "status": "done"
   },
   {
    "id": "0001:m04278",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あれ？　動画が変わった。[n]また別のになったみたいですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? The video changed. Looks like it went to a different one.",
+   "status": "done"
   },
   {
    "id": "0001:m04279",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "…………今の、何？[n]",
-   "en": "",
-   "status": "todo"
+   "en": ".........What was that?",
+   "status": "done"
   },
   {
    "id": "0001:m04280",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "分かりません。[n]ただ、サイトに登録されている動画の中には[n]ヤバめのものもあるってことでしょうね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No idea. I guess some of the videos on the site are on the dangerous side.",
+   "status": "done"
   },
   {
    "id": "0001:m04281",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "か、会長さん、どうします？[n]見るの、やめますか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "P-President, what should we do? Should we stop watching?",
+   "status": "done"
   },
   {
    "id": "0001:m04282",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "み、見続けるに決まってるじゃない！[n]今のはドッキリよ！　絶対にヤラセだもん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "O-of course we keep watching! That was a prank! It was definitely staged!",
+   "status": "done"
   },
   {
    "id": "0001:m04283",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そ、そうですよねっ！[n]さっきぐらいの映像なら、[n]ＣＧで作れちゃいますし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Y-yes, of course! You could make footage like that with CG.",
+   "status": "done"
   },
   {
    "id": "0001:m04284",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だ、だよなっ。[n]まさか動画サイトに[n]心霊映像があるわけないよな、あはははは！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "R-right? There's no way there'd be real ghost footage on a video site, ahahahaha!",
+   "status": "done"
   },
   {
    "id": "0001:m04285",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ね、ねえキー君、ランダムはもうやめない？[n]私、見たいプロモーションビデオがあるから、[n]それを探してもらえないかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "H-hey, Key-kun, why don't we stop with the random ones? There's a music video I want to see, so could you find that for me?",
+   "status": "done"
   },
   {
    "id": "0001:m04286",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "分かりました。[n]ランダムはもういいですよね、[n]はは……ははははっ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Understood. We're done with random, right? Haha... hahahaha.",
+   "status": "done"
   },
   {
    "id": "0001:m04287",
    "kind": "msg",
    "speaker": "みんな",
    "jp": "あはははははははははは……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahahahahahahahahaha...",
+   "status": "done"
   },
   {
    "id": "0001:m04288",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それも、ちょっと……。[n]コメントは辛辣なものも少なくないし、[n]会長にはおすすめできないですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a bit, um... A lot of the comments are pretty harsh, so I can't recommend it for you, President.",
+   "status": "done"
   },
   {
    "id": "0001:m04289",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それに、ゲラ動は中毒性が高いです。[n]その気になれば一日中、[n]いや、一年中でも見続けられますからね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Plus, GuffawTube is really addictive. If you wanted to, you could keep watching all day, no, all year.",
+   "status": "done"
   },
   {
    "id": "0001:m04290",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ですよね……。[n]実況とか新着のアニメ配信見てると、[n]一日があっという間に過ぎますよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It is... When you watch let's plays or the newest anime streams, the day just flies by.",
+   "status": "done"
   },
   {
    "id": "0001:m04291",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなサイトを自制の効かない会長に教えたら、[n]明日から学校に来なくなりますよ。[n]それも含めて反対です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Show a site like that to the President, with her zero self-control, and she'd stop coming to school tomorrow. Another reason I'm against it.",
+   "status": "done"
   },
   {
    "id": "0001:m04292",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……確かにあり得そうね。[n]アカちゃん、ネットで何かするのは[n]もう少し先にしましょうか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...That does seem likely. Aka-chan, let's wait a little longer before you do anything online.",
+   "status": "done"
   },
   {
    "id": "0001:m04293",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "な、なんで決めつけてるのよ！[n]私は大丈夫だからゲラ動見せて！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-why are you so sure about that!? I'll be fine, so show me GuffawTube!!",
+   "status": "done"
   },
   {
    "id": "0001:m04294",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はいはい、もう少し大人になったらね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, yes, once you're a little more grown up.",
+   "status": "done"
   },
   {
    "id": "0001:m04295",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "私は充分、大人だもん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm plenty grown up!",
+   "status": "done"
   },
   {
    "id": "0001:m04296",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あらあら、ごめんなさい。[n]お詫びにキャラメル、あげるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, I'm sorry. Here, have a caramel to make up for it.",
+   "status": "done"
   },
   {
    "id": "0001:m04297",
