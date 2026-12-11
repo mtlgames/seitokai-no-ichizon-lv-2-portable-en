@@ -102,3 +102,10 @@ spellings when a term from that game comes up here.
 - King's Game: アカにゃん = "Aka-nyan", ちづにゃん = "Chizu-nyan", にゃんにゃん = "nyan-nyan", すぎしゃき = "Shugishaki"
   (b018). ツブヤイター (Twitter parody) = "Mutter" (b017). Wedding priest おまえ/あなた = "Honey"/"darling" (b014).
 - RPG-narrator lines (＊...＊ in hiragana) = one line starting "* ", Dragon Quest English style (b016-b017).
+- Ken's maid disguise 杉宮ピー子 = "Peeko Sugimiya" ("Pee-chan"); Minatsu's パー子 = "Pooko" ("they're both bathroom
+  words") (b021). うさまろ (Kurimu's bunny marshmallows, in a bag) = "Usamaro" (b028).
+- Kurimu as 苦離無 (impression gag) = she thought her name was spelled "Cream" -> "smooth, sweet, and whipped" /
+  "leaves you pretty whipped" (b029). Minatsu's chuuni attack 死拘束地獄魔咆 = "Death-Bind Inferno Roar", 死魂魔犬 =
+  "Death-Soul Hellhound"; her sniper alias イレイザーキャット = "Eraser Cat" (b029-b030).
+- 最強の盾/最強の眼 = "Ultimate Shield"/"Ultimate Eye"; Kurimu's android gear: ロケットパンチ "Rocket Punch",
+  加速装置 "accelerator" (b022, b027). Mafuyu imitating Chizuru keeps her polite tail as ", desu" (b029).

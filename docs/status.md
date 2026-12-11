@@ -2,9 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b020 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
-  m02105; next b021).
+- **Phase:** 6. Translate in progress (b001-b030 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
+  m03421; next b031).
 - **Done:**
+  - Phase 6, session 4 (2026-12-12): b021-b030 merged (sc/0001 m02106-m03421, choices c017-c024: King's Game maid
+    disguise, days-off profiles, android President, impressions, personality quizzes). New gag rulings in
+    glossary.md §Decisions (Peeko/Pooko, Usamaro, "Cream", Minatsu's chuuni names).
   - Phase 6, session 3 (2026-12-12): b011-b020 merged (sc/0001 m00829-m02105, choices c008-c016: profiles,
     wedding dress and rehearsals, King's Game). 0001:c000 is Ken's "go along with it or not" branch choice (reused
     across scenes), reworded. New gag rulings in glossary.md §Decisions (Aka-nyan/Chizu-nyan, Mutter, DQ narrator).
@@ -22,7 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b021 (sc/0001 m02106-, days-off profiles). Batches are read in parts (Read offset/limit ~45 lines: files
+  b031 (sc/0001 m03422-, end of the personality-quiz scene: Chizuru's verdict on Key-kun). Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a
