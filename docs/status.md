@@ -2,9 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b147 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001, sc/0002 and sc/0003, sc/0004 to m00338; 17,940/24,584 lines; next b148 = sc/0004 from m00339).
+- **Phase:** 6. Translate in progress (b001-b159 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001, sc/0002 and sc/0003, sc/0004 to m01809; 19,432/24,584 lines; next b160 = sc/0004 from m01810).
 - **Done:**
+  - Phase 6, session 18 (2026-12-12): b148-b159 merged (sc/0004 m00339-m01809, choices c005-c011: the stakeout
+    branches: Minatsu's "Kurimu-chan's ghost", Categories game, test of courage (Magiru on night duty, Lilicia, the
+    treasure book on the roof, the blackboard ghost/JoJo prophecy, Mafuyu's nurse's-office BL plot), chuunibyou
+    conspiracies (Kadokawa, Academy City, Team Pocket), aliens / MIB vs MIW, the summoning ritual and sleep
+    paralysis, expired snacks, Kurimu's hunger fantasies). Names in glossary.md §Decisions (sc/0004 stakeout
+    branches). All kept to one page.
   - Phase 6, session 17 (2026-12-12): b139-b147 merged. sc/0003 finished (m03310-m03949, choices c033-c039: trend
     settings (band, idol unit, sentai), superpowers / another world / sex appeal, "underground but mainstream" and
     glasses / dark-tan / otokonoko traits, the world-is-ending letters (homework, tests, frozen RPG; dreams / money /
@@ -90,7 +96,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b148 (sc/0004 m00339-, Minatsu's "Kurimu-chan's ghost" story in the night stakeout). Guard hook blocks `check ... | tail && commit`: run check
+  b160 (sc/0004 m01810-, Minatsu/Ken after Ken's "pitiful man" eroge story in the hunger branch). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
