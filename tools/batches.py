@@ -266,7 +266,8 @@ def main(argv=None):
         for b in a.args:
             bad, rows = check_batch(b, idx, terms)
             mp = multipage(rows, idx)
-            print("\n".join(bad) if bad else f"{b}: OK ({len(rows)} lines, {len(mp)} over one page)")
+            print("\n".join(bad) if bad else f"{b}: OK ({len(rows)} lines, {len(mp)} over one page)"
+                  + "".join(f"\n  2+ pages: {i}" for i in ([] if bad else mp)))
             rc |= bool(bad)
         return rc
     elif a.cmd == "merge":

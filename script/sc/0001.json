@@ -36122,480 +36122,480 @@
    "speaker": "杉崎鍵",
    "jp": "（会長の言うとおり、おとなしく[n]　どっちか選んでみるべきなのか……？）[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "(Should I just do as the President says and pick one...?)",
+   "status": "done"
   },
   {
    "id": "0001:m04413",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、もう奴隷でいいです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Fine, then. I'll just be the slave.",
+   "status": "done"
   },
   {
    "id": "0001:m04414",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "んー、なんかノリが悪いわね。[n]折角国王が選ばせてあげたのよ？[n]名誉なことだと思わない？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, you're no fun. Your king went to the trouble of letting you choose, you know? Don't you think that's an honor?",
+   "status": "done"
   },
   {
    "id": "0001:m04415",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いいえ。全く。[n]選んだ挙句が奴隷ですからね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No. Not at all. After all that choosing, I end up a slave.",
+   "status": "done"
   },
   {
    "id": "0001:m04416",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "国王に尽くすことが出来るというのに[n]この者はどこに不満があるというのじゃ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "He hath the chance to serve his king, and yet what doth this one find wanting?",
+   "status": "done"
   },
   {
    "id": "0001:m04417",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "何のキャラですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What character is that supposed to be?",
+   "status": "done"
   },
   {
    "id": "0001:m04418",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ならば国王として最後の望みを叶えてやろう。[n]杉崎は…………地下牢に幽閉！！[n]牢名主と仲良くね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then as king, I'll grant your last wish. Sugisaki is to be... locked in the dungeon!! Get along with the cell boss, okay?",
+   "status": "done"
   },
   {
    "id": "0001:m04419",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ろ、牢名主！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-the cell boss!?",
+   "status": "done"
   },
   {
    "id": "0001:m04420",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬には見えます！[n]湿った狭い地下牢で、牢名主さんと先輩の[n]愛が触れあう光景が！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu can see it! In a damp, cramped dungeon, the cell boss and Senpai, their love brushing together!",
+   "status": "done"
   },
   {
    "id": "0001:m04421",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "奴隷でお願いします奴隷がいいです、[n]ぜひ奴隷にしてください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Slave, please. I want to be a slave. By all means, make me a slave.",
+   "status": "done"
   },
   {
    "id": "0001:m04422",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "やっぱり地下牢幽閉の方が面白そうね。[n]杉崎（囚人）で登録、っと。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Actually, the dungeon sounds more fun. Registering \"Sugisaki (Prisoner)\"... done.",
+   "status": "done"
   },
   {
    "id": "0001:m04423",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやぁぁぁぁぁぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Noooooooo!",
+   "status": "done"
   },
   {
    "id": "0001:m04424",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さてと、杉崎の任務も決まったことだし、[n]今度は他の三人の役職も決めないとね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now then, since Sugisaki's duty is decided, next we need to decide the posts for the other three.",
+   "status": "done"
   },
   {
    "id": "0001:m04425",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あー、やっぱり全員分やるのか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh, so we really are doing everyone...",
+   "status": "done"
   },
   {
    "id": "0001:m04426",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ま、真冬は遠慮させていただけると……。[n]特になりたい役職とかないので……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "M-Mafuyu would like to politely pass... There isn't any post Mafuyu especially wants...",
+   "status": "done"
   },
   {
    "id": "0001:m04427",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えー？　なんでもいいのよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? It can be anything, you know?",
+   "status": "done"
   },
   {
    "id": "0001:m04428",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そう言われても……[n]真冬、本当に希望もないですし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even if you say that... Mafuyu really doesn't have any hopes.",
+   "status": "done"
   },
   {
    "id": "0001:m04429",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "進路希望の調査に「将来の希望・特になし」[n]なんて書いたら職員室に呼び出されるわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If you wrote \"Hopes for the future: none in particular\" on a career survey, you'd get called to the staff room.",
+   "status": "done"
   },
   {
    "id": "0001:m04430",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ま、真冬はちゃんと書きました！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "M-Mafuyu filled it out properly!",
+   "status": "done"
   },
   {
    "id": "0001:m04431",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら、そう？[n]じゃあ、なんて書いたのかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, really? Then what did you write?",
+   "status": "done"
   },
   {
    "id": "0001:m04432",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "欄内を１ミリの隙間もないように、[n]真っ黒に塗りつぶしました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu colored in the whole box solid black, without leaving a single millimeter blank.",
+   "status": "done"
   },
   {
    "id": "0001:m04433",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "むしろ空欄の方が健全だ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A blank would've been healthier!?",
+   "status": "done"
   },
   {
    "id": "0001:m04434",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そう、真冬の将来なんて真っ暗なんですよ。[n]分かってるんです、ふふふふふふ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, Mafuyu's future is pitch black. Mafuyu knows it, ufufufufufu.",
+   "status": "done"
   },
   {
    "id": "0001:m04435",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "その笑い方やめっ！[n]自虐もいいかげんにする！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Stop laughing like that! Enough with the self-deprecation!",
+   "status": "done"
   },
   {
    "id": "0001:m04436",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの時は……先生が[n]家にまで押しかけてきましたね……。[n]完全に腫れ物を見る目で真冬をうかがって……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Back then... the teacher even came all the way to Mafuyu's house... Eyeing Mafuyu like she'd shatter if touched...",
+   "status": "done"
   },
   {
    "id": "0001:m04437",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……周りの皆も苦労してるんだな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Everyone around her has it rough too, huh.",
+   "status": "done"
   },
   {
    "id": "0001:m04438",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあ、もう慣れたもんだけどな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, we're used to it by now.",
+   "status": "done"
   },
   {
    "id": "0001:m04439",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "真冬ちゃんのことだから[n]将来の夢は自宅警備員とかだと[n]思ったのだけど、これは斜め上だったわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Knowing Mafuyu-chan, I assumed her dream would be \"home security guard\" or some such, but this came from an angle I didn't see.",
+   "status": "done"
   },
   {
    "id": "0001:m04440",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、それいいですね！[n]会長さん、真冬、この国で[n]自宅警備員になりたいです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that sounds nice! President, Mafuyu wants to be a home security guard in this country.",
+   "status": "done"
   },
   {
    "id": "0001:m04441",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え、ええと……まぁ、いいけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh, umm... well, fine, I guess...",
+   "status": "done"
   },
   {
    "id": "0001:m04442",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それが役職！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a post!?",
+   "status": "done"
   },
   {
    "id": "0001:m04443",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あと、お仕事に必要な備品は、[n]国のお金で買っていいんですよね？[n]公務員みたいなものですし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And Mafuyu can buy the supplies the job needs with the nation's money, right? It's kind of like being a civil servant.",
+   "status": "done"
   },
   {
    "id": "0001:m04444",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "この子、国家予算でネトゲとか[n]薄い本を買う気だ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This girl's planning to buy online games and doujinshi with the national budget!",
+   "status": "done"
   },
   {
    "id": "0001:m04445",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ぐぬぬ……。[n]うっかり負の財産を抱えてしまったわ。[n]こ、こうなったら……深夏！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Grrr... I've accidentally taken on a liability. Th-then in that case... Minatsu!",
+   "status": "done"
   },
   {
    "id": "0001:m04446",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What?",
+   "status": "done"
   },
   {
    "id": "0001:m04447",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "妹の責任をとって、深夏には[n]まっとうな職務についてもらうわよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "To take responsibility for your sister, Minatsu, you're taking a proper job!",
+   "status": "done"
   },
   {
    "id": "0001:m04448",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "うわ、そう来るか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, so that's how you're playing it...",
+   "status": "done"
   },
   {
    "id": "0001:m04449",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なんでも好きな役職でいいから、言ってみて！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Any post you like is fine, so tell me!",
+   "status": "done"
   },
   {
    "id": "0001:m04450",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "んー、そうだなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm, lemme think.",
+   "status": "done"
   },
   {
    "id": "0001:m04451",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あたしは安寧とした日々を送るより、[n]ギリギリのところで命のやりとりをするような[n]戦いの日々に明け暮れたいんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Rather than living peaceful days, I wanna spend my days in battle, trading blows on the razor's edge between life and death.",
+   "status": "done"
   },
   {
    "id": "0001:m04452",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だから違うんだよなぁ、国仕えとかは。[n]悪いけど他を当たってくれ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So serving a country just isn't my thing, y'know. Sorry, but go ask someone else.",
+   "status": "done"
   },
   {
    "id": "0001:m04453",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それ、つまり敵と戦えればいいんでしょ？[n]将軍とかじゃ駄目なの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So basically, you just want to fight enemies, right? Wouldn't a general work?",
+   "status": "done"
   },
   {
    "id": "0001:m04454",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "......!",
+   "status": "done"
   },
   {
    "id": "0001:m04455",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "分かりやすいな、おい！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You are SO easy to read!",
+   "status": "done"
   },
   {
    "id": "0001:m04456",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "よかったわね、適材適所じゃない。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How nice. The right person in the right place.",
+   "status": "done"
   },
   {
    "id": "0001:m04457",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "はい、深夏は将軍に決定！[n]あとは知弦だけね。何がしたい？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, Minatsu is our general! That just leaves Chizuru. What do you want to do?",
+   "status": "done"
   },
   {
    "id": "0001:m04458",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね、同じく適材適所だとしたら……[n]私は財務大臣かしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's see. If it's the right person in the right place for me too... I suppose I'd be the finance minister?",
+   "status": "done"
   },
   {
    "id": "0001:m04459",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうねぇ。知弦が財務大臣……。[n]まぁ、順当よね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm. Chizuru as finance minister... Well, that makes sense, right?",
+   "status": "done"
   },
   {
    "id": "0001:m04460",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょっと待った！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hold it right there!",
+   "status": "done"
   },
   {
    "id": "0001:m04461",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……会長、いいんですか？[n]この国のお財布を知弦さんが[n]一手に握るんですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...President, are you sure? Chizuru-san would hold this country's purse strings all by herself, you know?",
+   "status": "done"
   },
   {
    "id": "0001:m04462",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "む！　むむむ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm! Hmmmm!",
+   "status": "done"
   },
   {
    "id": "0001:m04463",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長のお菓子予算だって、[n]知弦さんの思うままですよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even your snack budget, President, would be at Chizuru-san's mercy, you know?",
+   "status": "done"
   },
   {
    "id": "0001:m04464",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "むむむむむ！[n]知弦、財務大臣任命、ちょっと待った！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmmmmm! Chizuru, about appointing you finance minister... hold it right there!",
+   "status": "done"
   },
   {
    "id": "0001:m04465",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan.",
+   "status": "done"
   },
   {
    "id": "0001:m04466",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "な、何？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-what?",
+   "status": "done"
   },
   {
    "id": "0001:m04467",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "聞き分けのない王様だと、謀反しちゃうわよ☆[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If my king won't listen to reason, I might just stage a rebellion~.",
+   "status": "done"
   },
   {
    "id": "0001:m04468",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "認定！[n]知弦は財務大臣に大・決・定！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Approved! Chizuru is officially, def-i-nite-ly finance minister!",
+   "status": "done"
   },
   {
    "id": "0001:m04469",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ふふふ。[n]よろしくね、アカちゃん国王様。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ufufu. I look forward to working with you, King Aka-chan.",
+   "status": "done"
   },
   {
    "id": "0001:m04470",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "か、傀儡政権だ……。[n]駄目だこの国、早く何とかしないと……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-a puppet government... This country's hopeless. Someone needs to fix it, fast...",
+   "status": "done"
   },
   {
    "id": "0001:m04471",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "なんだかこの碧陽国、[n]始まる前から終わってる気がしますぅ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Somehow, Mafuyu feels like this Hekiyou Kingdom is over before it's even begun.",
+   "status": "done"
   },
   {
    "id": "0001:m04472",
@@ -36603,504 +36603,504 @@
    "speaker": "椎名深夏",
    "jp": "つか、それは会長さんが王様になった時点で、[n]分かってたことなのかもな。[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "Like, maybe we all knew that the moment the Prez became king.",
+   "status": "done"
   },
   {
    "id": "0001:m04473",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "まったくだな……。[n]この国、このままだとすぐに崩壊だ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No kidding... At this rate, this country's going to collapse in no time.",
+   "status": "done"
   },
   {
    "id": "0001:m04474",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うるさい！！[n]私はここから碧陽国を立ち直らせてみせるわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Shut up!! I'll put the Hekiyou Kingdom back on its feet, starting right here!",
+   "status": "done"
   },
   {
    "id": "0001:m04475",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まだ始まってもいないけどな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It hasn't even started yet, though.",
+   "status": "done"
   },
   {
    "id": "0001:m04476",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "立ち上げようにも王様がこの調子だし、[n]あとは囚人と悪徳財務大臣と中二将軍と[n]自宅警備員ですからね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This king, a prisoner, a crooked finance minister, a chuuni general and a home security guard? It'll never take off.",
+   "status": "done"
   },
   {
    "id": "0001:m04477",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "中二将軍じゃねぇよ！[n]劫火の超銀河神将軍と呼べ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm not a chuuni general! Call me the Hellfire Super-Galactic Divine General!",
+   "status": "done"
   },
   {
    "id": "0001:m04478",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "よくそんなにスラスラでてくるな[n]中二ネーミング！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How do you come up with chuuni names that smoothly!",
+   "status": "done"
   },
   {
    "id": "0001:m04479",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "普段からそういうのを考えるのが[n]お姉ちゃんのライフワークなんです……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Thinking up stuff like that every day is Big Sis's life's work...",
+   "status": "done"
   },
   {
    "id": "0001:m04480",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "しかし会長、勇猛な将軍がいた所で[n]この国が崩壊するのは間違いありません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But President, even with a valiant general, this country is certain to collapse.",
+   "status": "done"
   },
   {
    "id": "0001:m04481",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "どうしてそう言い切れるのよ！[n]やってみなきゃ、分からないじゃない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How can you be so sure! You won't know until you try!",
+   "status": "done"
   },
   {
    "id": "0001:m04482",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いえ、やらなくても分かります。[n]この国には今、建国史上、[n]最悪の事態が迫っているからです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, I know without trying. Because right now, this country faces the worst crisis since its founding.",
+   "status": "done"
   },
   {
    "id": "0001:m04483",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "最悪の、事態？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The worst... crisis?",
+   "status": "done"
   },
   {
    "id": "0001:m04484",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "過去に会長は幾度となく敗北しています。[n]彼女相手に勝ち目はありません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You have lost to her countless times in the past, President. You don't stand a chance against her.",
+   "status": "done"
   },
   {
    "id": "0001:m04485",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "誰よ彼女って！！[n]杉崎、何の話をしてるのよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Who's \"her\"!! Sugisaki, what are you talking about!?",
+   "status": "done"
   },
   {
    "id": "0001:m04486",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さんが……[n]いえ、財務大臣がクーデターを起こしました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san has... no, the finance minister has staged a coup.",
+   "status": "done"
   },
   {
    "id": "0001:m04487",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wha--!",
+   "status": "done"
   },
   {
    "id": "0001:m04488",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "大勢の兵を率いて、[n]国王を討ちとろうとしています！[n]財務大臣の魔の手はもうすぐそこに！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "She's leading a huge army to strike down the king! The finance minister's evil clutches are almost upon you!",
+   "status": "done"
   },
   {
    "id": "0001:m04489",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "くっ……！　なんてこと！[n]し、親衛隊！　来なさい！　私を守りなさい！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ngh...! How could this happen! R-Royal Guard! Come here! Protect me!",
+   "status": "done"
   },
   {
    "id": "0001:m04490",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "親衛隊は来ないわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The Royal Guard isn't coming.",
+   "status": "done"
   },
   {
    "id": "0001:m04491",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "で、出たわね財務大臣！[n]親衛隊が来ないってどういうことよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-there you are, Finance Minister! What do you mean the Royal Guard isn't coming!",
+   "status": "done"
   },
   {
    "id": "0001:m04492",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ここにいるからよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Because she's right here.",
+   "status": "done"
   },
   {
    "id": "0001:m04493",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "悪いな、王様。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, Your Majesty.",
+   "status": "done"
   },
   {
    "id": "0001:m04494",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "将軍！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "General!?",
+   "status": "done"
   },
   {
    "id": "0001:m04495",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "残念だったわね、王様。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Too bad, Your Majesty.",
+   "status": "done"
   },
   {
    "id": "0001:m04496",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ま、まさか……買収されたの！？[n]街の隅でくすぶっていた深夏を拾い、[n]将軍にしてあげた恩を忘れたの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "N-no way... did she buy you off!? Have you forgotten how I found you, Minatsu, rotting in a back alley, and made you a general!?",
+   "status": "done"
   },
   {
    "id": "0001:m04497",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "財務大臣との間に、金品のやりとりは一切ない。[n]それに、助けてもらった恩は忘れちゃいないさ。[n]だからこそ、今日まであんたの下で働いてきた。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The finance minister never paid me a cent. And I haven't forgotten that you saved me. That's why I served you till today.",
+   "status": "done"
   },
   {
    "id": "0001:m04498",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だがそれもお終いだ！[n]恩はもう返した……[n]何より、あたしは財務大臣に惚れたんだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But that ends now! My debt is repaid... And more than anything, I've fallen for the finance minister!",
+   "status": "done"
   },
   {
    "id": "0001:m04499",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ほ、惚れたぁ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "F-fallen for her!?",
+   "status": "done"
   },
   {
    "id": "0001:m04500",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ、そうさ。[n]この人は一見冷静そうに見えて、[n]瞳の奥では熱い野心の炎を燃やしている。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, that's right. She looks calm at first glance, but deep in her eyes burns the hot fire of ambition.",
+   "status": "done"
   },
   {
    "id": "0001:m04501",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だから、財務大臣についていけば[n]あたしはもっと強い敵と戦える！[n]そう思ったんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So I figured if I follow the finance minister, I'll get to fight even stronger enemies!",
+   "status": "done"
   },
   {
    "id": "0001:m04502",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "元々、あたしにこんな小国は似合わない。[n]だから、王様を倒して[n]あたしはもっと強いやつに会いに行く！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A tiny country like this never suited me anyway. So I'll take down the king, and then I'm off to find someone stronger!",
+   "status": "done"
   },
   {
    "id": "0001:m04503",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ぬううう……飼い犬に手を噛まれた気分よ……。[n]こうなったら、こっちだって全力で[n]迎え撃つんだからねっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nnngh... I feel like I've been bitten by my own dog... Fine, then I'll meet you head-on with everything I've got!",
+   "status": "done"
   },
   {
    "id": "0001:m04504",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "この期に及んで何を。[n]一体、どこに抵抗する力が残っているのかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What can you do at this late stage? Just where do you have any strength left to resist?",
+   "status": "done"
   },
   {
    "id": "0001:m04505",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "私には今日まで隠してきた[n]秘密兵器があるのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I have a secret weapon that I've kept hidden until today!",
+   "status": "done"
   },
   {
    "id": "0001:m04506",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "秘密兵器？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A secret weapon?",
+   "status": "done"
   },
   {
    "id": "0001:m04507",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そんなの、聞いたことないわ。[n]負け惜しみもほどほどにね、アカちゃん国王。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I've never heard of such a thing. Don't be a sore loser, King Aka-chan.",
+   "status": "done"
   },
   {
    "id": "0001:m04508",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "へへ～ん！[n]さぁ、注目しなさい！[n]これが我が碧陽国最強の警備兵、真冬ちゃんよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Heh-heh~! Now, pay attention! This is the Hekiyou Kingdom's strongest guard, Mafuyu-chan!",
+   "status": "done"
   },
   {
    "id": "0001:m04509",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はうう～、早く部屋に戻って[n]ネトゲの続きをやりたいですぅ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hauuu~, Mafuyu wants to hurry back to her room and keep playing her online game.",
+   "status": "done"
   },
   {
    "id": "0001:m04510",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "駄目ぇぇぇ！　勝てる気がしないぃぃぃ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nooooo! I don't feel like we can wiiiin!",
+   "status": "done"
   },
   {
    "id": "0001:m04511",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "失礼ですね！　真冬は強いんですよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How rude! Mafuyu is strong, you know!",
+   "status": "done"
   },
   {
    "id": "0001:m04512",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬が落ちようとするとパーティの皆が[n]「全滅しちゃうから落ちないで！」という[n]くらいの羅刹型の一級ウィザードなんですから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu is a first-class rakshasa wizard! When Mafuyu tries to log off, the whole party begs, \"Don't go, we'll get wiped out!\"",
+   "status": "done"
   },
   {
    "id": "0001:m04513",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ごめん！　真冬ちゃんは[n]自分のお仕事を続けてて！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry! Mafuyu-chan, you just keep doing your job!",
+   "status": "done"
   },
   {
    "id": "0001:m04514",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、それから王様、今月の経費ください。[n]新しい課金アイテムをコンプしないと、[n]レアアイテムの聖王の[0DEE]がもらえないんです～。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, Your Majesty, Mafuyu needs this month's expenses. Mafuyu must buy every new paid item to get the rare Holy King's Armor~.",
+   "status": "done"
   },
   {
    "id": "0001:m04515",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あうううう、真冬ちゃんの維持費だけで[n]財政破綻しそうだよ～！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Auuuu, Mafuyu-chan's upkeep alone is going to bankrupt the kingdom~!",
+   "status": "done"
   },
   {
    "id": "0001:m04516",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……もしかしてこの国、[n]何もしないでも勝手に崩壊するんじゃないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hey, maybe this country will collapse all on its own even if we do nothing?",
+   "status": "done"
   },
   {
    "id": "0001:m04517",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "こ、こうなったら仕方ないわね。[n]本当はこの手は使いたくなかったのだけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-then I've got no choice. I really didn't want to use this move...",
+   "status": "done"
   },
   {
    "id": "0001:m04518",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "最後ぐらい潔くなさい。[n]でないと、後世まで恥が語り継がれるわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "At least go out gracefully at the end. Otherwise your shame will be told for generations.",
+   "status": "done"
   },
   {
    "id": "0001:m04519",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いいえ、それは違うわ財務大臣。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, you're wrong, Finance Minister.",
+   "status": "done"
   },
   {
    "id": "0001:m04520",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "私は、碧陽国を世界有数の大国にするの。[n]そして、人生を最期の瞬間まで楽しんで、[n]大勢の家臣に見守られながら逝くのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll make the Hekiyou Kingdom a world power. Then I'll enjoy life to the very end, and pass on surrounded by loyal retainers!",
+   "status": "done"
   },
   {
    "id": "0001:m04521",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そのためにはもう、手段は選んでられないわ！[n]……行きなさい！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And for that, I can't be picky about how! ...Go!",
+   "status": "done"
   },
   {
    "id": "0001:m04522",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "な、何！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-what!?",
+   "status": "done"
   },
   {
    "id": "0001:m04523",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "来る！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Here it comes!",
+   "status": "done"
   },
   {
    "id": "0001:m04524",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……きひっ。[n]きひひひひひひひひひひっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Kihih. Kihihihihihihihihihi!",
+   "status": "done"
   },
   {
    "id": "0001:m04525",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あ、あれは！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-that's...!?",
+   "status": "done"
   },
   {
    "id": "0001:m04526",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "くっ！　間違いない！[n]あれは……碧陽国に伝わる怪物。[n]エンシェント・ケン・スギサキだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ngh! No doubt about it! That's... the monster of Hekiyou Kingdom legend. Ancient Ken Sugisaki!",
+   "status": "done"
   },
   {
    "id": "0001:m04527",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ひゃーはっはっはっは！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hyaa-hahahahaha!",
+   "status": "done"
   },
   {
    "id": "0001:m04528",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あれが伝説の！？[n]まさか城の地下に幽閉されていたなんて……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's the legendary one!? To think he was locked up beneath the castle...",
+   "status": "done"
   },
   {
    "id": "0001:m04529",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "女の子って下着の下は裸で歩いてるんだよね？[n]恥ずかしくないのかな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Girls walk around naked under their underwear, right? Don't they get embarrassed?",
+   "status": "done"
   },
   {
    "id": "0001:m04530",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ぐはっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Gwah!",
+   "status": "done"
   },
   {
    "id": "0001:m04531",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "す、すさまじい破壊力だわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-what terrifying destructive power!",
+   "status": "done"
   },
   {
    "id": "0001:m04532",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふっふっふ、形勢逆転ね。[n]どう？　降伏するなら奴隷として[n]使ってあげてもいいわよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmhmhm, the tables have turned. Well? If you surrender, I might let you serve me as slaves.",
+   "status": "done"
   },
   {
    "id": "0001:m04533",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "だ、誰が……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "L-like hell...!",
+   "status": "done"
   },
   {
    "id": "0001:m04534",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "この私が追い詰められるなんて[n]いつ以来かしらね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "When was the last time someone backed me into a corner like this, I wonder...",
+   "status": "done"
   },
   {
    "id": "0001:m04535",
