@@ -14,6 +14,7 @@ Library:
 import os
 import struct
 import sys
+import zlib
 
 import numpy as np
 
@@ -28,8 +29,51 @@ TABLE = 0x12AAD0
 # Measured layouts (raw resources only). Palette: the resource the game colours it with (white text, black alpha
 # shadow ramp; 99-101 are the same ramp in magenta / cyan / green).
 LAYOUT = {
+    12: (8, 512, 272, True, 102),  # system menu atlas (gz): SAVE..TITLE, help lines, S.SHOT button bar, copyright
     13: (4, 128, 512, True, 97),   # speaker nameplates: 28 slots of 128 x 18, text centred on x ~50, <= 100 px
 }
+
+
+def is_gz(res):
+    """A gzip resource: {u32 n, u32 hdr, u32 ends[n]} padded to hdr; at hdr the first chunk (docs/re/graphics.md)."""
+    n, hdr = struct.unpack_from("<II", res)
+    return 0 < n <= 8 and hdr in (0x10, 0x20) and res[hdr + 0x10:hdr + 0x13] == b"\x1f\x8b\x08"
+
+
+def gz_parse(res):
+    """-> (hdr, [decompressed chunks]). Chunk k = 16-byte block {u32 size, 0, 0, 0} at S_k, then the gzip stream;
+    S_0 = hdr, S_k+1 = ends[k] = the 16-aligned end of chunk k's stream."""
+    n, hdr = struct.unpack_from("<II", res)
+    ends = struct.unpack_from("<%dI" % n, res, 8)
+    out, s = [], hdr
+    for k in range(n):
+        size = struct.unpack_from("<I", res, s)[0]
+        d = zlib.decompressobj(31)
+        data = d.decompress(res[s + 0x10:ends[k]])
+        assert len(data) == size and d.eof, (k, len(data), size)
+        out.append(data)
+        s = ends[k]
+    return hdr, out
+
+
+def gz_pack(raw, n, hdr, slot):
+    """raw -> a gzip resource of n equal chunks, padded with zeros to `slot` bytes (ValueError if it doesn't fit)."""
+    size = len(raw) // n
+    assert size * n == len(raw)
+    head = bytearray(hdr)
+    struct.pack_into("<II", head, 0, n, hdr)
+    body, ends = bytearray(), []
+    for k in range(n):
+        c = zlib.compressobj(9, zlib.DEFLATED, 31)
+        z = c.compress(raw[k * size:(k + 1) * size]) + c.flush()
+        body += struct.pack("<4I", size, 0, 0, 0) + z
+        body += bytes(-len(body) % 16)
+        ends.append(hdr + len(body))
+    struct.pack_into("<%dI" % n, head, 8, *ends)
+    out = bytes(head) + bytes(body)
+    if len(out) > slot:
+        raise ValueError(f"gz resource {len(out):#x} bytes, slot holds {slot:#x}")
+    return out + bytes(slot - len(out))
 
 
 def offsets(pr):
@@ -60,6 +104,8 @@ def _swz(raw, rowbytes, h, un):
 def indices(pr, idx):
     bpp, w, h, swz, _ = LAYOUT[idx]
     raw = resource(pr, idx)
+    if is_gz(raw):
+        raw = b"".join(gz_parse(raw)[1])
     rowbytes = w * bpp // 8
     raw = raw[:rowbytes * h]
     if swz:
@@ -82,10 +128,12 @@ def pack(idx, arr, pr=None):
     raw = b.tobytes()
     if swz:
         raw = _swz(raw, w * bpp // 8, h, False)
-    if pr is not None:   # keep any bytes after the image (padding) as they were
-        old = resource(pr, idx)
-        raw = raw + old[len(raw):]
-    return raw
+    old = resource(pr if pr is not None else open(PR, "rb").read(), idx)
+    if is_gz(old):
+        hdr, chunks = gz_parse(old)
+        full = b"".join(chunks)
+        return gz_pack(raw + full[len(raw):], len(chunks), hdr, len(old))
+    return raw + old[len(raw):]   # keep any bytes after the image (padding) as they were
 
 
 def palette(pr, idx):
@@ -131,8 +179,12 @@ def main(argv):
         bg.alpha_composite(im)
         bg.resize((im.width * z, im.height * z), Image.NEAREST).save(argv[2])
     elif argv[0] == "roundtrip":
-        for idx in LAYOUT:
-            assert pack(idx, indices(pr, idx), pr) == resource(pr, idx), idx
+        for idx in LAYOUT:   # raw: same bytes; gz: re-compressed, so same decoded chunks and slot size
+            old, new = resource(pr, idx), pack(idx, indices(pr, idx), pr)
+            if is_gz(old):
+                assert len(new) == len(old) and gz_parse(new)[1] == gz_parse(old)[1], idx
+            else:
+                assert new == old, idx
             print(f"pr {idx}: ok")
     return 0
 

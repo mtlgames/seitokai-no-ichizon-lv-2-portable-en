@@ -28,6 +28,19 @@ coloured with palette pr 97 (16 RGBA: 0 transparent, 1-4 black alpha shadow, 5-1
 Narrow Bold 16 px, white + 1 px black shadow, quantised to the palette), build swaps pr.bin (same size, resealed),
 romcheck allows only LAYOUT resources to change. Verified in game: work/qa/np/sc0_L0_005.png.
 
+**gz resources** (`prgfx.is_gz/gz_parse/gz_pack`): `{u32 n, u32 hdr, u32 ends[n]}` padded to hdr (0x10 or 0x20);
+chunk k = a 16-byte block `{u32 decompressed size, 0, 0, 0}` at S_k then the gzip stream (16-aligned); S_0 = hdr,
+S_k+1 = ends[k]. Re-packed at level 9 they fit the same slot; the game takes Python's gzip header.
+
+**pr 12** = 8bpp 512 x 272 swizzled (gz x4), palette pr 102 (found by matching SAVE red / help white). Items and
+their rects (probed with `gfx.probe` blocks, GFX_PROBE=1 build, work/qa/probe12): help lines x 0-167 at rows
+192 + 12k (white alpha 204, right-aligned, the engine adds the shadow; shown bottom right of the system menu);
+copyright line 1 x 165-403 rows 213-231, line 2 x 165-347 rows 232-251 (S.SHOT mode joins them on one row at
+~0.57 scale); the help-line and copyright rects overlap at x 165-167 (keep ink out of it). S.SHOT button bar
+(rows 188-209, shown ~0.6 scale) is 4 pieces: [◎撮影 △ウインドウ] to x ~294, [消去] 294-324 (hide state),
+[表示] 325-~354 (show state, drawn where 消去 was), [✕終了] from ~355. Deck help line デッキ画面に戻ります
+x 217-335 rows 252-263 (not seen in game yet). Text in `script/gfx/sysmenu.tsv`; in game work/qa/sm12.
+
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
 ## Japanese graphics text (to redraw; D5: all of it)

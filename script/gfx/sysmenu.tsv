@@ -1,0 +1,15 @@
+id	x0	y0	x1	y1	align	style	jp	en
+help.save	0	192	167	203	r	help	データを保存します	Saves your game
+help.load	0	204	167	215	r	help	データをロードします	Loads a saved game
+help.card	0	216	167	227	r	help	カードの確認をします	Shows your cards
+help.option	0	228	167	239	r	help	オプションメニューを開きます	Opens the options menu
+help.sshot	0	240	167	251	r	help	スクリーンショットを撮ります	Takes a screenshot
+help.title	0	252	167	263	r	help	タイトル画面に戻ります	Returns to the title screen
+help.deck	217	252	335	263	r	help	デッキ画面に戻ります	Returns to the deck screen
+bar.shoot	189	195	222	206	l	bar	撮影	Shoot
+bar.window	236	195	293	206	c	bar	ウインドウ	Window
+bar.hide	294	195	324	206	l	bar	消去	Off
+bar.show	325	195	353	206	l	bar	表示	On
+bar.exit	370	195	394	206	l	bar	終了	Exit
+copy.1	165	213	403	231	j	copy	©2012 葵せきな・狗神煌／富士見書房／新・	©2012 Sekina Aoi, Kira Inugami / Fujimi Shobo / New Hekiyou
+copy.2	165	232	347	251	j	copy	碧陽学園生徒会 ©2013 角川書店	Academy Student Council ©2013 Kadokawa Shoten

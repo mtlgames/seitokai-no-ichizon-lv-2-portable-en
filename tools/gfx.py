@@ -72,9 +72,106 @@ def nameplates(pr):
     return {idx: prgfx.pack(idx, arr, pr)}
 
 
+SYSMENU = os.path.join(ROOT, "script", "gfx", "sysmenu.tsv")
+# pr 12 text styles (measured from the JP atlas): help lines = white at alpha 204 (the engine adds the shadow);
+# S.SHOT bar = dark grey on the pill (palette (255,255,255,179)); copyright = white, 1 px black outline.
+# pad: blank columns kept inside the cleared box on the aligned side. The help-line rects (x 0-167) and the
+# copyright rects (from x 165) overlap by 3 columns, so neither draws ink there.
+STYLE = {
+    "help": dict(size=12, base=9, stroke=0, pad=3),
+    "bar": dict(size=12, base=9, stroke=0, pad=2),
+    "copy": dict(size=14, base=14, stroke=1, pad=3),
+}
+PILL, BAR_INK, HELP_ALPHA = (255, 255, 255, 179), (52, 48, 48), 204
+
+
+def place(text, size, base, stroke, w, h, align):
+    """-> (fill, outline) float masks of w x h: text on baseline `base`, aligned l / r / c; wider text is squeezed
+    to w (j = left, expected to squeeze)."""
+    f = ImageFont.truetype(FONT, size)
+    tw = int(np.ceil(f.getlength(text))) + 2 + 2 * stroke
+    ims = []
+    for s in (0, stroke):
+        im = Image.new("L", (tw, h), 0)
+        ImageDraw.Draw(im).text((1 + stroke, base), text, font=f, fill=255, anchor="ls",
+                                stroke_width=s, stroke_fill=255)
+        ims.append(im)
+    box = ims[1].getbbox()
+    ims = [im.crop((box[0], 0, box[2], h)) for im in ims]
+    if ims[0].width > w:
+        ims = [im.resize((w, h), Image.LANCZOS) for im in ims]
+    x = {"r": w - ims[0].width, "c": (w - ims[0].width) // 2}.get(align, 0)
+    out = []
+    for im in ims:
+        o = Image.new("L", (w, h), 0)
+        o.paste(im, (x, 0))
+        out.append(np.asarray(o, float) / 255)
+    return out
+
+
+def styled(style, fill, outline):
+    """Masks -> RGBA float array in the item's style (straight alpha, 0..255)."""
+    if style == "help":
+        return np.stack([np.full_like(fill, 255)] * 3 + [fill * HELP_ALPHA], -1)
+    if style == "bar":
+        pa = PILL[3] / 255
+        a = pa * (1 - fill) + fill
+        rgb = [(255 * pa * (1 - fill) + c * fill) / a for c in BAR_INK]
+        return np.stack(rgb + [a * 255], -1)
+    a = np.maximum(outline, fill)
+    v = np.where(a > 0, fill / np.maximum(a, 1e-6), 0) * 255
+    return np.stack([v, v, v, a * 255], -1)
+
+
+def sysmenu(pr):
+    idx = 12
+    arr = prgfx.indices(pr, idx).copy()
+    pal = prgfx.palette(pr, idx)
+    pill = int(((pal - PILL) ** 2).sum(1).argmin())
+    for r in read_tsv(SYSMENU):
+        if not r["en"]:
+            continue
+        x0, y0, x1, y1 = (int(r[k]) for k in ("x0", "y0", "x1", "y1"))
+        st = STYLE[r["style"]]
+        w, p = x1 - x0 + 1, st["pad"]
+        fill, outline = (np.pad(m, ((0, 0), (0, p)) if r["align"] == "r" else ((0, 0), (p, 0)))
+                         for m in place(r["en"], st["size"], st["base"], st["stroke"], w - p, y1 - y0 + 1,
+                                        r["align"]))
+        px = styled(r["style"], fill, outline).clip(0, 255).astype(np.uint8)
+        if r["style"] == "bar":   # the pill under the text, not transparency
+            px[(fill == 0)] = PILL
+        arr[y0:y1 + 1, x0:x1 + 1] = prgfx.quantize(Image.fromarray(px, "RGBA"), pal)
+        if r["style"] == "bar":
+            arr[y0:y1 + 1, x0:x1 + 1][fill == 0] = pill
+    return {idx: prgfx.pack(idx, arr, pr)}
+
+
+def probe(pr, idx, blocks):
+    """Rect probe: paint each (x0, y0, x1, y1, rgb) block (inclusive) in its nearest palette colour, to see in game
+    which atlas pixels a sprite rect reaches. GFX_PROBE=1 python tools/build.py --out build/probe.iso"""
+    arr = prgfx.indices(pr, idx).copy()
+    pal = prgfx.palette(pr, idx)
+    for x0, y0, x1, y1, rgb in blocks:
+        d = ((pal[:, :3] - rgb) ** 2).sum(1) + (255 - pal[:, 3]) * 100
+        arr[y0:y1 + 1, x0:x1 + 1] = int(d.argmin())
+    return {idx: prgfx.pack(idx, arr, pr)}
+
+
+PROBE_12 = [   # system menu atlas: the gaps around each Japanese item
+    (211, 196, 222, 205, (255, 0, 0)), (316, 196, 324, 205, (0, 0, 255)), (346, 196, 358, 205, (0, 200, 0)),
+    (393, 196, 398, 205, (255, 220, 0)),                       # S.SHOT button bar gaps
+    (349, 234, 385, 250, (255, 0, 0)), (405, 214, 418, 230, (0, 0, 255)),   # copyright line 2 / line 1 tails
+    (168, 253, 212, 263, (0, 200, 0)),                         # deck help line, left of the ink
+] + [(20, 191 + 12 * k, 44, 198 + 12 * k, (255, 0, 255)) for k in range(3)]   # short help lines, left of the ink
+
+
 def pr_edits(pr=None):
     pr = pr or open(prgfx.PR, "rb").read()
-    return nameplates(pr)
+    out = nameplates(pr)
+    out.update(sysmenu(pr))
+    if os.environ.get("GFX_PROBE"):
+        out.update(probe(pr, 12, PROBE_12))
+    return out
 
 
 def main(argv):

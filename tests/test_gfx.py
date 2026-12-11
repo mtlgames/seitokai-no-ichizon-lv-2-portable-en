@@ -17,7 +17,11 @@ def pr():
 def test_layout_roundtrip():
     p = pr()
     for idx in prgfx.LAYOUT:
-        assert prgfx.pack(idx, prgfx.indices(p, idx), p) == prgfx.resource(p, idx)
+        old, new = prgfx.resource(p, idx), prgfx.pack(idx, prgfx.indices(p, idx), p)
+        if prgfx.is_gz(old):   # re-compressed: same decoded chunks, same slot
+            assert len(new) == len(old) and prgfx.gz_parse(new)[1] == prgfx.gz_parse(old)[1]
+        else:
+            assert new == old
 
 
 def test_pr_edits_in_place_and_sealed():
@@ -27,6 +31,24 @@ def test_pr_edits_in_place_and_sealed():
     o = prgfx.offsets(p)
     changed = {i for i in range(len(o) - 1) if p[o[i]:o[i + 1]] != new[o[i]:o[i + 1]]}
     assert changed <= set(prgfx.LAYOUT)
+
+
+def test_sysmenu_changes_only_inside_item_boxes():
+    p = pr()
+    old, new = prgfx.indices(p, 12), prgfx.indices(prgfx.replace(p, gfx.pr_edits(p)), 12)
+    inside = np.zeros(old.shape, bool)
+    for r in gfx.read_tsv(gfx.SYSMENU):
+        assert r["style"] in gfx.STYLE and r["align"] in "lrjc", r
+        inside[int(r["y0"]):int(r["y1"]) + 1, int(r["x0"]):int(r["x1"]) + 1] = True
+    assert not (old != new)[~inside].any()
+
+
+def test_sysmenu_text_not_squeezed_much():
+    for r in gfx.read_tsv(gfx.SYSMENU):
+        st = gfx.STYLE[r["style"]]
+        f = gfx.ImageFont.truetype(gfx.FONT, st["size"])
+        room = int(r["x1"]) - int(r["x0"]) + 1 - st["pad"]
+        assert f.getlength(r["en"]) <= room / 0.7, r   # copyright lines are squeezed; nothing below 70 %
 
 
 def test_nameplates_fit():
