@@ -2,9 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b175 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001-sc/0004, sc/0005 to m00110; 21,299/24,584 lines; next b176 = sc/0005 from m00111).
+- **Phase:** 6. Translate in progress (b001-b179 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001-sc/0004, sc/0005 to m00615; 21,813/24,584 lines; next b180 = sc/0005 from m00616).
 - **Done:**
+  - Phase 6, session 21 (2026-12-12): b176-b179 merged (sc/0005 m00111-m00615, choices c002-c004: Kurimu's
+    broadcast ("Tasting, tasting"), "The No-Laughing Student Council" (Gaki no Tsukai parody: foam bat, Magiru
+    says "Oh, goodie." / "Whee." aloud, Project X narration), rule-change choice (No retorting / No feeling moe /
+    No breathing), Magiru's shiritori ending every word in "ya hear" so they always start with "r", mime "wall" =
+    wharf roach, Skyrim guard impressions (arrow in the knee; 年越しだ -> "someone stole your sweetroll"), the
+    edited shiritori show (starts on "i", Ken: "igloo"), radio idea, world-record skills (c004)). All one page.
   - Phase 6, session 20 (2026-12-12): b170-b174 merged; sc/0004 finished (m03034-m03548, choice c015: Lilicia in
     the locker and her fake murder for a scoop, Chizuru's cliffside talk, Kurimu's Toys / profiling, the mystery
     toys (jigsaw, 3D puzzle, crossword, King Game, "Sugisaki-senpai's Close Shave", iroha karuta) whose letters
@@ -109,7 +115,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b176 (sc/0005 m00111-, route 5: the meteorite panic). Guard hook blocks `check ... | tail && commit`: run check
+  b180 (sc/0005 m00616-, route 5: the world-record branches). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
