@@ -12937,80 +12937,80 @@
    "speaker": "椎名真冬",
    "jp": "可能な時も困難な時も、[n]これを愛し敬い慰め遣えて共に助け合い、[n]永久に節操を守ることを誓いますか？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "in ease and in hardship, swear to love, honor, comfort and serve her, help each other, and stay faithful forever?",
+   "status": "done"
   },
   {
    "id": "0001:c012.0",
    "kind": "choice",
    "jp": "・はい",
    "after": "0001:m01581",
-   "en": "",
-   "status": "todo"
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "0001:c012.1",
    "kind": "choice",
    "jp": "・いいえ",
    "after": "0001:m01581",
-   "en": "",
-   "status": "todo"
+   "en": "No",
+   "status": "done"
   },
   {
    "id": "0001:c012.2",
    "kind": "choice",
    "jp": "・待ってくれ、これは一体どういうこと？",
    "after": "0001:m01581",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, what is all this?",
+   "status": "done"
   },
   {
    "id": "0001:m01582",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "待ってくれ、これは一体どういうこと？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, what is all this?",
+   "status": "done"
   },
   {
    "id": "0001:m01583",
    "kind": "msg",
    "speaker": "(none)",
    "jp": "＊しんろう　よ　　　　　　　　　　　　　　＊[n]＊はやく　えらびなさい　　　　　　　　　　＊[n]",
-   "en": "",
-   "status": "todo"
+   "en": "* Groom. Choose quickly.",
+   "status": "done"
   },
   {
    "id": "0001:m01584",
    "kind": "msg",
    "speaker": "(none)",
    "jp": "＊わが　ぐんもんに　くだれば　　　　　　　＊[n]＊せかいのはんぶんを　そなたに　　　　　　＊[n]＊わけあたえよう！！　　　　　　　　　　　＊[n]",
-   "en": "",
-   "status": "todo"
+   "en": "* If you join my army, I shall give you half the world!!",
+   "status": "done"
   },
   {
    "id": "0001:m01585",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "新郎[0D80][0D80]杉崎先輩。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Groom-- Sugisaki-senpai.",
+   "status": "done"
   },
   {
    "id": "0001:m01586",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "先輩は今、神の祝福により[n]新婦である会長さんと結ばれようとしています。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Senpai, by God's blessing, you are now about to be joined with your bride, the President.",
+   "status": "done"
   },
   {
    "id": "0001:m01587",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "汝、健康の時も病める時も、[n]富める時も貧しき時も、[n]幸福の時も災いにあう時も[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Do you, in health and in sickness, in wealth and in poverty, in happiness and in misfortune--",
+   "status": "done"
   },
   {
    "id": "0001:m01588",
@@ -13018,176 +13018,176 @@
    "speaker": "椎名真冬",
    "jp": "可能な時も困難な時も、[n]これを愛し敬い慰め遣えて共に助け合い、[n]永久に節操を守ることを誓いますか？[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "in ease and in hardship, swear to love, honor, comfort and serve her, help each other, and stay faithful forever?",
+   "status": "done"
   },
   {
    "id": "0001:c013.0",
    "kind": "choice",
    "jp": "・はい",
    "after": "0001:m01588",
-   "en": "",
-   "status": "todo"
+   "en": "Yes",
+   "status": "done"
   },
   {
    "id": "0001:c013.1",
    "kind": "choice",
    "jp": "・いいえ",
    "after": "0001:m01588",
-   "en": "",
-   "status": "todo"
+   "en": "No",
+   "status": "done"
   },
   {
    "id": "0001:c013.2",
    "kind": "choice",
    "jp": "・待ってくれ、これは一体どういうこと？",
    "after": "0001:m01588",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, what is all this?",
+   "status": "done"
   },
   {
    "id": "0001:m01589",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いいえ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No.",
+   "status": "done"
   },
   {
    "id": "0001:m01590",
    "kind": "msg",
    "speaker": "(none)",
    "jp": "＊このけっこんしき　は　　　　　　　　　　＊[n]＊しんろうのいけんによって　　　　　　　　＊[n]＊かんぜんに　はきされた　　　　　　　　　＊[n]",
-   "en": "",
-   "status": "todo"
+   "en": "* By the groom's own will, this wedding has been completely annulled.",
+   "status": "done"
   },
   {
    "id": "0001:m01591",
    "kind": "msg",
    "speaker": "(none)",
    "jp": "＊しんぷは　すくわれたのだ！　　　　　　　＊[n]",
-   "en": "",
-   "status": "todo"
+   "en": "* The bride has been saved!",
+   "status": "done"
   },
   {
    "id": "0001:m01592",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "おめでとうございます、会長さん。[n]これで貴女は自由の身です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Congratulations, President. You are now free.",
+   "status": "done"
   },
   {
    "id": "0001:m01593",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "さあ、おゆきなさい……。[n]心の赴くままに……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now go forth... wherever your heart leads you...!",
+   "status": "done"
   },
   {
    "id": "0001:m01594",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ああ、ありがとうございます……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, thank you so much...!",
+   "status": "done"
   },
   {
    "id": "0001:m01595",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "待って、どうして[n]エンディングみたいな雰囲気になってるの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, why does this suddenly feel like an ending?!",
+   "status": "done"
   },
   {
    "id": "0001:m01596",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "可憐な少女、会長さんが[n]色欲の権化である大魔王の求婚に[n]耐えきったからです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Because the lovely maiden, the President, withstood the marriage proposal of the Demon King, the very incarnation of lust.",
+   "status": "done"
   },
   {
    "id": "0001:m01597",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "色欲の権化って俺か！[n]というか、なんで急に昔のＲＰＧ風な[n]結婚式になってるんだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The incarnation of lust is me?! And why did this suddenly turn into an old-school RPG wedding?!",
+   "status": "done"
   },
   {
    "id": "0001:m01598",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬が結婚式を取り仕切るなら[n]こんな感じかなぁ、って思いまして……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu thought that if she were running a wedding, it'd be something like this...",
+   "status": "done"
   },
   {
    "id": "0001:m01599",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ていうか永久ループ設定だったよね、さっきの！[n]「いいえ」を選ぶまで[n]進めない仕様だったよねぇ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And that was set up as an infinite loop! It was designed so you couldn't move on until I picked \"No,\" wasn't it?!",
+   "status": "done"
   },
   {
    "id": "0001:m01600",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "世の中には、分かれ道に見えても[n]結局一本の道でしかなかった……ということが[n]たくさんあるんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In this world, there are lots of paths that look like forks in the road but turn out to be just one road after all.",
+   "status": "done"
   },
   {
    "id": "0001:m01601",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "つまりそれって、俺には[n]会長を攻略することはできないと！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So you're saying I can't win the President's route?!",
+   "status": "done"
   },
   {
    "id": "0001:m01602",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……ええと、少なくとも[n]今はフラグのフの字も見えませんよね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Um, at least for now, there's not even a hint of a flag, is there?",
+   "status": "done"
   },
   {
    "id": "0001:m01603",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら、でも将来的には分からないわね。[n]結局、私達に一番近い男の子って[n]キー君だもの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, but who knows about the future? After all, the boy closest to us is Key-kun.",
+   "status": "done"
   },
   {
    "id": "0001:m01604",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え……そ、それは……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eh... Th-That's...",
+   "status": "done"
   },
   {
    "id": "0001:m01605",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ま、まあ、あくまで可能性、だけどな。[n]夢見るだけならタダ、っていうか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, it's only a possibility, though. Dreaming's free, or whatever.",
+   "status": "done"
   },
   {
    "id": "0001:m01606",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "で、でも、杉崎先輩がハーレムを諦めて[n]真冬達の誰かのルートに[n]本気で入ろうとしたら……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But what if Sugisaki-senpai gave up on his harem and seriously tried to go down one of our routes...?",
+   "status": "done"
   },
   {
    "id": "0001:m01607",
@@ -13195,616 +13195,616 @@
    "speaker": "桜野くりむ",
    "jp": "そうなると……[n]どうなるの、私達の未来……。[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "If that happens... what'll become of our future...?",
+   "status": "done"
   },
   {
    "id": "0001:m01608",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、安心してください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "President, rest assured!",
+   "status": "done"
   },
   {
    "id": "0001:m01609",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺は、特定の誰かとだけ[n]ハッピーエンドを迎えるつもりはありません。[n]それだけは、絶対にありません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I have no intention of reaching a happy ending with just one particular person. That will never, ever happen.",
+   "status": "done"
   },
   {
    "id": "0001:m01610",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "幸せになる時は、全員一緒。[n]これは、俺の絶対に曲げられない[n]ポリシーですから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "When it's time to be happy, it's everyone together. That's my policy, and I will never bend it!",
+   "status": "done"
   },
   {
    "id": "0001:m01611",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "はぁ……やっぱりね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Haah... I knew it.",
+   "status": "done"
   },
   {
    "id": "0001:m01612",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "思った通りの答えだったわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Just the answer I expected.",
+   "status": "done"
   },
   {
    "id": "0001:m01613",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "結局、ハーレムしか頭にないのかよ、鍵はさぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In the end, all you've got in your head is your harem, huh, Ken?",
+   "status": "done"
   },
   {
    "id": "0001:m01614",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "で、でも、先輩らしくていいと思います。[n]受けるかどうかは……また別ですけど。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "B-But Mafuyu thinks it's very like you, Senpai. Whether she'd accept it is... another matter, though.",
+   "status": "done"
   },
   {
    "id": "0001:m01615",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さすが真冬ちゃん、理解があるね。[n]今、フラグが立った音が聞こえてきたよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "As expected of Mafuyu-chan, so understanding. I just heard the sound of a flag going up.",
+   "status": "done"
   },
   {
    "id": "0001:m01616",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "残念ですけど、その音は[n]「でろでろでーん」っていう音だと思います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, but Mafuyu thinks that sound was more like the \"dun-dun-duuun\" of a curse.",
+   "status": "done"
   },
   {
    "id": "0001:m01617",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いいや、ぴろりろりーん！[n]っていう音だったよ！[n]ルートに入った手ごたえがあったから！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, it was a \"ding-ding-diiing!\" I could feel myself entering the route!",
+   "status": "done"
   },
   {
    "id": "0001:m01618",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そっか、バッドエンドルートに入ったのね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see, so you entered the bad end route.",
+   "status": "done"
   },
   {
    "id": "0001:m01619",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ハッピーエンドです！[n]それもハーレムな感じの！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's a happy ending! The harem kind, at that!",
+   "status": "done"
   },
   {
    "id": "0001:m01620",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "はぁ……なんかもう、[n]こういう杉崎を相手にするのも疲れてくるよぉ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Haah... Dealing with Sugisaki like this is getting so tiring...",
+   "status": "done"
   },
   {
    "id": "0001:m01621",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ご安心ください、会長。[n]嫉妬する暇がないくらい、俺の大きな愛が[n]会長を包み込んでみせますから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Rest assured, President. My great love will envelop you so completely, you won't even have time to be jealous.",
+   "status": "done"
   },
   {
    "id": "0001:m01622",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それはもう気持ち悪いレベルだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's already at creepy levels!",
+   "status": "done"
   },
   {
    "id": "0001:m01623",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "２４時間、俺の愛が会長を包み込み続けます！[n]綜合警備会社なんかに頼むより、[n]よっぽどセキュリティ高いですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "My love will keep you enveloped twenty-four hours a day, President! That's way better security than hiring some security company.",
+   "status": "done"
   },
   {
    "id": "0001:m01624",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "むしろ杉崎がその綜合警備会社の人に[n]捕まるべきね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If anything, Sugisaki should be the one getting caught by that security company!",
+   "status": "done"
   },
   {
    "id": "0001:m01625",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "もちろん、知弦さんにも[n]俺の愛は向けられていますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course, my love is directed at Chizuru-san too.",
+   "status": "done"
   },
   {
    "id": "0001:m01626",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら、そうなのね。[n]ふふっ、楽しみにしてるわよ、キー君。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, is that so? Ufufu, I'll be looking forward to it, Key-kun.",
+   "status": "done"
   },
   {
    "id": "0001:m01627",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "深夏、お前も俺のハーレムの一員だ。[n]だからもっと胸張って生きていけばいいんだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Minatsu, you're a member of my harem too. So you can hold your head high as you go through life.",
+   "status": "done"
   },
   {
    "id": "0001:m01628",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "どっちかというと[n]一生の汚点だと思うぞ、あたしは……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "If anything, I think it'd be the biggest stain on my whole life...",
+   "status": "done"
   },
   {
    "id": "0001:m01629",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "願書に書いてもいいくらいだぞ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You could even put it on your college applications!",
+   "status": "done"
   },
   {
    "id": "0001:m01630",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "書くわけないだろ！？[n]なんの足しになるんだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Like I'd ever put that down?! What good would it do me?!",
+   "status": "done"
   },
   {
    "id": "0001:m01631",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん、俺達の未来は[n]もうすぐそこまでやってきているよ。[n]さあ、手を取って……共に歩き出そう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu-chan, our future is right around the corner. Come, take my hand... let's walk forward together!",
+   "status": "done"
   },
   {
    "id": "0001:m01632",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの、杉崎先輩？[n]皆と結ばれるってことは[n]一夫多妻制の国に移住するんでしょうか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, Sugisaki-senpai? If you're going to be united with everyone, does that mean you're moving to a country that allows polygamy?",
+   "status": "done"
   },
   {
    "id": "0001:m01633",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "その点はもう考えているから大丈夫。[n]俺はいつか、この国の長となり[n]一夫多妻制を認める法律を作りますから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I've already thought about that, so don't worry. Someday I'll become the leader of this country and pass a law allowing polygamy.",
+   "status": "done"
   },
   {
    "id": "0001:m01634",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それ、真顔で言うことか！？[n]夢の大きさの割に動機がショボすぎる！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're saying that with a straight face?! For a dream that big, your motive's way too lame!",
+   "status": "done"
   },
   {
    "id": "0001:m01635",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "大丈夫よ、そう簡単に[n]大臣になんてなれるわけないじゃない。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's fine. There's no way he could become a minister that easily.",
+   "status": "done"
   },
   {
    "id": "0001:m01636",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ふふ……お忘れですか、会長。[n]俺がこの生徒会に入ったいきさつを。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hehe... Have you forgotten, President? How I came to join this student council?",
+   "status": "done"
   },
   {
    "id": "0001:m01637",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……あー、そうだった。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Ah, right.",
+   "status": "done"
   },
   {
    "id": "0001:m01638",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "下から数えた方が早かった成績のキー君が、[n]猛勉強して学年のトップを取って[n]優良枠に入ったんだったわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Key-kun, whose grades were closer to the bottom than the top, studied like mad, took first in his year and got in through the honors slot.",
+   "status": "done"
   },
   {
    "id": "0001:m01639",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "つまり、本気になった俺は[n]誰にも止められないのです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In other words, once I get serious, nobody can stop me!",
+   "status": "done"
   },
   {
    "id": "0001:m01640",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "こういう時の杉崎のパワーは侮りがたいのよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki's power at times like this really can't be underestimated.",
+   "status": "done"
   },
   {
    "id": "0001:m01641",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "純粋な愛ですよ、愛。[n]この生徒会を包み込む愛です。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's pure love. Love. The love that envelops this student council.",
+   "status": "done"
   },
   {
    "id": "0001:m01642",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……よくそんなに恥ずかしげもなく[n]愛だ愛だって言えるよなぁ。[n]そういうところだけは無駄に尊敬するよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...How can you keep saying \"love, love\" without any shame? That's the one thing I pointlessly respect about you.",
+   "status": "done"
   },
   {
    "id": "0001:m01643",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "でもまあ……そうよね。[n]杉崎からそういう部分を取ったら、[n]何も残らないし。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But well... I guess so. If you took that part away from Sugisaki, there'd be nothing left.",
+   "status": "done"
   },
   {
    "id": "0001:m01644",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "うーん……。[n]念のため、注意喚起だけでも[n]しておきましょうか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm... Just to be safe, maybe Mafuyu should at least put out a warning.",
+   "status": "done"
   },
   {
    "id": "0001:m01645",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "注意喚起って……何してるんだ、真冬ちゃん？[n]急に携帯をいじりだして。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A warning...? What are you doing, Mafuyu-chan? You suddenly started fiddling with your phone.",
+   "status": "done"
   },
   {
    "id": "0001:m01646",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ツブヤイターです。[n]そこに、碧陽の生徒は杉崎先輩の発言に注意と[n]書き込んでおこうかと思いまして。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's Mutter. Mafuyu thought she'd post that Hekiyou students should beware of what Sugisaki-senpai says.",
+   "status": "done"
   },
   {
    "id": "0001:m01647",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さぁ……どうなるんでしょうね。[n]未来は誰にも分かりません。[n]でも、だからこそ面白いと俺は思うんです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well... who knows what'll happen? Nobody knows the future. But I think that's exactly what makes it interesting.",
+   "status": "done"
   },
   {
    "id": "0001:m01648",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あっ、誤魔化したね。[n]ちゃんと答えなさい！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, you're dodging the question. Answer properly!",
+   "status": "done"
   },
   {
    "id": "0001:m01649",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "べ、別に誤魔化してなんていませんよ。[n]俺は一般的な考えをちょっと呟いただけで……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I'm not dodging anything. I just muttered a general thought, that's all...",
+   "status": "done"
   },
   {
    "id": "0001:m01650",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それを誤魔化してるっていうのよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's what we call dodging, you know?",
+   "status": "done"
   },
   {
    "id": "0001:m01651",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あ、そうだ！[n]あまりサボってるわけにもいきませんし[n]仕事しましょうか、仕事！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, I know! We can't slack off too much, so let's get to work! Work!",
+   "status": "done"
   },
   {
    "id": "0001:m01652",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "露骨に逃げましたよ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "He's blatantly running away?!",
+   "status": "done"
   },
   {
    "id": "0001:m01653",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "に、逃げてないって。[n]生徒会役員としてやるべきこと、[n]使命に目覚めたんだよ俺は！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I'm not running. I've awakened to what I must do as a council officer! My mission!!",
+   "status": "done"
   },
   {
    "id": "0001:m01654",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "急に何言ってんだか。[n]おい、どこ見てんだよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you going on about all of a sudden? Hey, where are you looking?",
+   "status": "done"
   },
   {
    "id": "0001:m01655",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "…………。[n]",
-   "en": "",
-   "status": "todo"
+   "en": ".........",
+   "status": "done"
   },
   {
    "id": "0001:m01656",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "おい、鍵？　どうした？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, Ken? What's up?",
+   "status": "done"
   },
   {
    "id": "0001:m01657",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "使命に目覚めた今の俺には、[n]見逃せない物が見えるんですけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now that I've awakened to my mission, I see something I can't overlook...",
+   "status": "done"
   },
   {
    "id": "0001:m01658",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　なに？[n]可愛い動物さんでもいた？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Eh? What? Did you see a cute little animal?",
+   "status": "done"
   },
   {
    "id": "0001:m01659",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "違います。……いつから生徒会室に[n]こんな物が置かれてたんでしょう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No. ...Since when has this been sitting in the student council room?",
+   "status": "done"
   },
   {
    "id": "0001:m01660",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "キナ臭いなんて失礼だよ。[n]こういうのは、きちんと誰かが[n]音頭を取らないと進まないものなんだから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Calling it fishy is rude. Things like this don't get anywhere unless someone properly takes the lead.",
+   "status": "done"
   },
   {
    "id": "0001:m01661",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "音頭を取るのはいいとして、[n]それと王様ゲームは関係なくないか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Taking the lead is fine and all, but what's that got to do with the King's Game?",
+   "status": "done"
   },
   {
    "id": "0001:m01662",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "普通にするんじゃ、つまらないじゃない。[n]少しは意外性を持たせないと。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Doing it the normal way would be boring. We need a little surprise.",
+   "status": "done"
   },
   {
    "id": "0001:m01663",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……アイデアはいいと思うの。[n]でも、少し危険じゃないかしら。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...I think the idea is good. But isn't it a little dangerous?",
+   "status": "done"
   },
   {
    "id": "0001:m01664",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "や、やっぱり、皆さん[n]同じことを考えますよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Y-Yeah, everyone's thinking the same thing, aren't they?",
+   "status": "done"
   },
   {
    "id": "0001:m01665",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "自ら危険に身を委ねるって[n]シチュエーションは燃えるけどさ、[n]でもこれはまた話が違うからなぁ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Throwing yourself into danger is a situation that gets me fired up, but this is a whole different story.",
+   "status": "done"
   },
   {
    "id": "0001:m01666",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "な、なんで俺を見るんだよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-Why are you all looking at me?",
+   "status": "done"
   },
   {
    "id": "0001:m01667",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "分からない？[n]皆、キー君がこれ幸いとセクハラまがいの[n]命令をしてきそうだって思ってるのよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You don't know? Everyone thinks Key-kun will seize the chance to give orders that border on sexual harassment.",
+   "status": "done"
   },
   {
    "id": "0001:m01668",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そそそ、そんなことを[n]紳士の僕がするわけなぁいじゃないですかぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-wh-why would a gentleman like myself ever do such a thiiing?!",
+   "status": "done"
   },
   {
    "id": "0001:m01669",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "滅茶苦茶動揺してるじゃない！[n]一人称も変わってるし口調も変だし！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're totally rattled! You changed how you refer to yourself, and your tone's weird too!",
+   "status": "done"
   },
   {
    "id": "0001:m01670",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "自分、良識ある人間っすから！[n]ところで皆さんリアル女性ですか？[n]どこ住みっすか？　オフ会とか興味あるっすか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm a guy with good sense, yo! By the way, are you all real girls? Where do you live? Interested in an offline meetup?",
+   "status": "done"
   },
   {
    "id": "0001:m01671",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ど、どうしてネトゲの[n]気持ち悪い子みたいになってるんですか！？[n]ここはリアルですよ、杉崎先輩！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-Why are you acting like a creepy guy from an online game?! This is real life, Sugisaki-senpai!",
+   "status": "done"
   },
   {
    "id": "0001:m01672",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "取り乱しすぎだよ、杉崎……。[n]ちょっと落ち着きなさい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You're way too worked up, Sugisaki... Calm down a little.",
+   "status": "done"
   },
   {
    "id": "0001:m01673",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "取り乱してなんていませんよ！[n]どこからどう見ても普段の俺じゃないですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm not worked up! No matter how you look at it, I'm my usual self!",
+   "status": "done"
   },
   {
    "id": "0001:m01674",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それはそれで問題発言のような気がするけどな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That kinda sounds like a problem statement in its own way.",
+   "status": "done"
   },
   {
    "id": "0001:m01675",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "とにかく、今の言動で[n]キー君がよからぬ命令をするというのが[n]よく分かったわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In any case, from how you just acted, it's quite clear Key-kun would give some sinister orders.",
+   "status": "done"
   },
   {
    "id": "0001:m01676",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "皆が嫌がるような[n]命令なんてしませんよ、俺を信じてください！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I wouldn't give orders anyone would hate! Please trust me!",
+   "status": "done"
   },
   {
    "id": "0001:m01677",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "と、言われましても……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even if you say that...",
+   "status": "done"
   },
   {
    "id": "0001:m01678",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうだ、今までの俺を思い出してくださいよ！[n]皆が嫌がることを率先してするような[n]不埒な人間に思えますか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, remember how I've been up to now! Do I seem like a shameless person who goes out of his way to do things everyone hates?!",
+   "status": "done"
   },
   {
    "id": "0001:m01679",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それって聞く意味あるのか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Is there even any point asking that?",
+   "status": "done"
   },
   {
    "id": "0001:m01680",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "むしろ考える必要もありません。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There's no need to even think about it.",
+   "status": "done"
   },
   {
    "id": "0001:m01681",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "間違いなくするわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You'd definitely do it.",
+   "status": "done"
   },
   {
    "id": "0001:m01682",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "悩みもしないでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We don't even have to wonder, do we?",
+   "status": "done"
   },
   {
    "id": "0001:m01683",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "有無を言わさぬ勢いで全会一致ですね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A unanimous vote, with no room for argument!",
+   "status": "done"
   },
   {
    "id": "0001:m01684",
