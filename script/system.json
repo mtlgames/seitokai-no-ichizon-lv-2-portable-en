@@ -12,14 +12,14 @@
    "id": "eboot:save.01",
    "kind": "eboot",
    "jp": "【自己紹介する生徒会】",
-   "en": "Council Intros",
+   "en": "Council Introductions",
    "status": "done"
   },
   {
    "id": "eboot:save.02",
    "kind": "eboot",
    "jp": "【ＲＰＧする生徒会】　",
-   "en": "Council RPG",
+   "en": "Council Plays an RPG",
    "status": "done"
   },
   {
@@ -33,7 +33,7 @@
    "id": "eboot:save.04",
    "kind": "eboot",
    "jp": "【張り込みする生徒会】",
-   "en": "Council Stakeout",
+   "en": "Council on Stakeout",
    "status": "done"
   },
   {
@@ -61,7 +61,7 @@
    "id": "eboot:save.08",
    "kind": "eboot",
    "jp": "クリアデータ　　　　　",
-   "en": "Clear Data",
+   "en": "Game Cleared",
    "status": "done"
   },
   {
@@ -89,14 +89,14 @@
    "id": "eboot:save.12",
    "kind": "eboot",
    "jp": "クリア情報",
-   "en": "Clear Record",
+   "en": "Completion Record",
    "status": "done"
   },
   {
    "id": "eboot:card.00",
    "kind": "eboot",
    "jp": "偉そうに小さな胸を張って",
-   "en": "Chest Puffed Proudly",
+   "en": "Puffing Out Her Little Chest",
    "status": "done"
   },
   {
@@ -138,7 +138,7 @@
    "id": "eboot:card.06",
    "kind": "eboot",
    "jp": "おねむの時間",
-   "en": "Sleepy Time",
+   "en": "Beddy-Bye Time",
    "status": "done"
   },
   {
@@ -201,7 +201,7 @@
    "id": "eboot:card.15",
    "kind": "eboot",
    "jp": "抱きしめたいくらいに",
-   "en": "Huggable",
+   "en": "So Cute I Could Hug You",
    "status": "done"
   },
   {
@@ -236,14 +236,14 @@
    "id": "eboot:card.20",
    "kind": "eboot",
    "jp": "流派・砲塔不敗",
-   "en": "Undefeated Turret Style",
+   "en": "School of the Undefeated Turret",
    "status": "done"
   },
   {
    "id": "eboot:card.21",
    "kind": "eboot",
    "jp": "チヅえもん式ひみつ道具",
-   "en": "Chizu-emon's Gadget",
+   "en": "Chizu-emon's Secret Gadget",
    "status": "done"
   },
   {
@@ -264,7 +264,7 @@
    "id": "eboot:card.24",
    "kind": "eboot",
    "jp": "世界の終わりに",
-   "en": "World's End",
+   "en": "At the World's End",
    "status": "done"
   },
   {
@@ -306,7 +306,7 @@
    "id": "eboot:card.30",
    "kind": "eboot",
    "jp": "月すら撃ちぬく",
-   "en": "Could Shoot the Moon",
+   "en": "Can Even Shoot Down the Moon",
    "status": "done"
   },
   {
@@ -334,14 +334,14 @@
    "id": "eboot:card.34",
    "kind": "eboot",
    "jp": "強いられてしまったんだ",
-   "en": "I Was Forced To",
+   "en": "We Were Forced!",
    "status": "done"
   },
   {
    "id": "eboot:card.35",
    "kind": "eboot",
    "jp": "予約済みの心の空席",
-   "en": "Heart's Reserved Seat",
+   "en": "A Reserved Seat in My Heart",
    "status": "done"
   },
   {
@@ -397,7 +397,7 @@
    "id": "eboot:card.43",
    "kind": "eboot",
    "jp": "我慢の限界",
-   "en": "At the Limit",
+   "en": "Patience at Its Limit",
    "status": "done"
   },
   {
@@ -411,7 +411,7 @@
    "id": "eboot:card.45",
    "kind": "eboot",
    "jp": "水を得た魚のような",
-   "en": "A Fish in Water",
+   "en": "Like a Fish Back in Water",
    "status": "done"
   },
   {
@@ -467,14 +467,14 @@
    "id": "eboot:card.53",
    "kind": "eboot",
    "jp": "深淵を覗くとき",
-   "en": "Into the Abyss",
+   "en": "When You Gaze into the Abyss",
    "status": "done"
   },
   {
    "id": "eboot:card.54",
    "kind": "eboot",
    "jp": "謎の美少女出現",
-   "en": "Mystery Beauty Appears",
+   "en": "A Mysterious Beauty Appears!",
    "status": "done"
   },
   {
@@ -502,14 +502,14 @@
    "id": "eboot:card.58",
    "kind": "eboot",
    "jp": "碧陽学園生徒会室殺人事件",
-   "en": "Hekiyou Academy Council Room Murder",
+   "en": "Hekiyou Academy Council Room Murder Case",
    "status": "done"
   },
   {
    "id": "eboot:card.59",
    "kind": "eboot",
    "jp": "生徒会の耳はケモノ耳",
-   "en": "Council Animal Ears",
+   "en": "The Council Has Animal Ears",
    "status": "done"
   },
   {
@@ -736,7 +736,7 @@
    "kind": "utf8",
    "max": 119,
    "jp": "生徒会の一存 Lv.2 PORTABLEの \nセーブデータです。 \n進行やクリア情報も含まれています。",
-   "en": "Save data for Seitokai no Ichizon Lv.2 PORTABLE. \nIncludes progress and clear records.",
+   "en": "Save data for Seitokai no Ichizon Lv.2 PORTABLE. \nIncludes progress and completion records.",
    "status": "done"
   },
   {
@@ -760,7 +760,7 @@
    "kind": "utf8",
    "max": 91,
    "jp": "データのファイルサイズが違うため、 \nロードできませんでした。",
-   "en": "The file size of the data is wrong, \nso it could not be loaded.",
+   "en": "Could not load the data because \nits file size is incorrect.",
    "status": "done"
   },
   {

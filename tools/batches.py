@@ -28,6 +28,14 @@ PAGES_MAX = 3            # error past this; >1 page is allowed (D4/D10) but coun
 EXTRA = set("…—’“”‘")    # enfont.PRINTABLE beyond ASCII
 FREE = re.compile(r"\[(n|p)\]")
 HONORIFICS = {"先輩": ("senpai",), "先生": ("sensei", "teacher")}
+# a name + さん/くん/君/ちゃん in the JP needs that honorific in the English (D1), except the ids ruled below
+NAMES = ("杉崎", "鍵", "くりむ", "桜野", "知弦", "紅葉", "深夏", "真冬", "椎名", "真儀瑠", "リリシア", "藤堂", "エリス",
+         "中目黒", "善樹", "巡", "守", "林檎")
+NAME_SUFFIX = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan"}
+HONORIFIC_OK = {
+    "0001:m01488": "announcer's Ms. Akaba", "0001:m01492": "announcer's Ms. Sakurano",
+    "0005:m01191": "a radio sender's name read out",
+}
 SPEAKERS = {"杉崎鍵": "Ken", "桜野くりむ": "Kurimu", "紅葉知弦": "Chizuru", "椎名深夏": "Minatsu",
             "椎名真冬": "Mafuyu", "真儀瑠紗鳥": "Magiru-sensei", "藤堂リリシア": "Lilicia", "中目黒善樹": "Zenki",
             "みんな": "Everyone", "くりむ達": "Kurimu & co.", "杉崎達": "Ken & co.", "？？？": "???",
@@ -137,6 +145,11 @@ def problems(e, en, terms):
     for j, forms in HONORIFICS.items():
         if j in jp and not any(f in low for f in forms):
             out.append(f"honorific {j} needs {forms[0]}")
+    if e["id"] not in HONORIFIC_OK:
+        for name in NAMES:
+            for j, form in NAME_SUFFIX.items():
+                if name + j in jp and form not in low:
+                    out.append(f"honorific {name}{j} needs {form}")
     return out
 
 

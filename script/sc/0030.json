@@ -54,7 +54,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（……それは出来ない相談だ。[n]　せっかくのチラリズムを[n]　堪能できなくなるじゃないか！）[n]",
-   "en": "(...No can do. Then I couldn't savor this precious peekaboo action!)",
+   "en": "(...No can do. Then I couldn't savor the precious art of the 'peek'!)",
    "status": "done"
   },
   {
@@ -150,7 +150,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "見えたっ！？　黒っ！　黒なのかっ！？[n]意外に大胆じゃないか深夏！！[n]",
-   "en": "I saw it?! Black! Is it black?! You're bolder than I thought, Minatsu!!",
+   "en": "I saw it! Black! Was that black?! You're bolder than I thought, Minatsu!!",
    "status": "done"
   },
   {
@@ -254,7 +254,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵が目尻を下げながら見てたこれ……[n]ブルマだから。[n]",
-   "en": "That thing you were ogling with your eyes all droopy, Ken... it's bloomers.",
+   "en": "That thing you were ogling with your eyes all droopy, Ken... those are gym bloomers.",
    "status": "done"
   },
   {
@@ -303,7 +303,7 @@
    "speaker": "椎名深夏",
    "jp": "だから訳が分からないって……。[n]",
    "nowait": true,
-   "en": "Like I said, I have no idea what you're on about...",
+   "en": "I'm tellin' ya, I have no idea what you're on about...",
    "status": "done"
   }
  ]

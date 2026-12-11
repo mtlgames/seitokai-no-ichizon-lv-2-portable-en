@@ -5,7 +5,7 @@
 One file per reviewer run, in story order: each sc file is a chapter (docs/synopsis.md); a chapter longer than
 --size entries is cut into parts (NNNN-pKK.txt, cut at a speaker change near the size), and the short card events
 (sc/0007-0031) are grouped into parts of about --size entries (events-pKK.txt). system.json is left out (menus, CG
-titles: reviewed per batch). Entry format:
+titles, save dialogs: reviewed by tools/system_review.py). Entry format:
     >> id | speaker | JP
        EN
 Choices are marked [choice] and sit after the message they follow. Rerun after every script edit, then

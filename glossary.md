@@ -67,7 +67,7 @@ spellings when a term from that game comes up here.
 | 生徒会長 | president | | | |
 | 会長 | President / Prez | | how Ken and the others address Kurimu; Minatsu's 会長さん = "Prez" | |
 | 副会長 | vice president | | | |
-| 書記 | secretary | | | |
+| 書記 | secretary / minutes | | 書記をお願い (do the note-taking) = "take the minutes" | |
 | 会計 | treasurer | | | |
 | 顧問 | adviser | | | |
 | 議事録 | minutes | | the council's meeting minutes | |
@@ -90,6 +90,96 @@ spellings when a term from that game comes up here.
 | ギャルゲ | dating sim / galge | | | |
 | 最終兵器 | Ultimate Weapon | | Minatsu's nickname | |
 | 鍵盤連合 | Keyboard Alliance | | Ken's old gang | |
+
+## Recurring terms from the batches (lint-enforced)
+Rulings first made in §Decisions below, for terms that come back. The prose keeps the why and the one-off gags.
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 王様ゲーム | King's Game | | | King Game |
+| 廃人 | game addict / internet addict / addict / vegetable | | Mafuyu's online-game habit; "vegetable" only for a person broken by torture (0001:m06531) | |
+| カップリング | shipping / ship / pairing / coupling | | | |
+| 土下座 | dogeza | | | |
+| 裏世界 | Underworld | | the RPG route | |
+| 運営 | operators / running / operating | | the game's operators; 運営する = run (an SNS) | |
+| 薄い本 | doujinshi / thin book / thinner book | | | |
+| 黒歴史 | dark histor / dark past | | dark history / dark histories | |
+| 白歴史 | bright | | | |
+| 魔法使い予備軍 | wizard in training | | the running virgin-wizard gag | wizard in the making |
+| 男の娘 | otokonoko | | | |
+| 隕石 | meteor | | "meteorite" in the finale | |
+| 閃閃風神 | Flashing Wind God | | | |
+| 褐色 | tan / dark skin | | | |
+| 眼鏡っ娘 | glasses | | glasses girl | |
+| 助っ人 | ringer / help out / helped out | | Minatsu's club work | |
+| 官能 | erotic | | erotica / erotic novel | |
+| オマージュ | homage / original | | | |
+| チラリズム | peek | | the art of the 'peek' | |
+| リア充 | charmed / couples / lucky bastard / lucky-bastard / fun and romance | | "Ken Sugisaki's Charmed Life!" | |
+| ロリ巨乳 | loli | | | |
+| 株 | stock | | the stock-trading game | |
+| カンスト | max | | | |
+| アカにゃん | Aka-nyan | | | |
+| ツブヤイター | Mutter | | Twitter parody | |
+| パー子 | Pooko | | | |
+| 死拘束地獄魔咆 | Death-Bind Inferno Roar | | | |
+| 最強の盾 | Ultimate Shield | | | |
+| 最強の眼 | Ultimate Eye | | | |
+| ゲラゲラ動画 / ゲラ動 | GuffawTube | | | |
+| ニクシィ | Nixi | | | |
+| フェーズブック | Phasebook | | | |
+| 狐面の暗音 | Fox-Mask Anne | | | |
+| 碧陽国 | Hekiyou Kingdom | | | |
+| 牢名主 | cell boss | | | |
+| 自宅警備員 | home security guard | | | |
+| 中二将軍 | chuuni general | | | |
+| 奴隷崎 | Slavezaki | | | |
+| キー公 | Keychiko | | | |
+| アバター議事録 | Avatar Minutes | | | |
+| 恐怖の大魔王 / 恐怖の大王 | King of Terror | | | |
+| クソゲー | crap game | | | |
+| ビキニアーマー | bikini armor | | | |
+| お使いクエスト | errand quest | | | |
+| 妖精の竪琴 | Fairy Harp | | | |
+| 金の針 | Gold Needle | | | |
+| パンストタイム | Bust Time | | | |
+| 上位職 | advanced class | | | |
+| 就活クエスト | job-hunting quest | | | |
+| 職業斡旋所 | job center | | | |
+| 反転のキューブ | Reversal Cube | | | |
+| アイスソード | Ice Sword | | | |
+| ヘタレ | wimp | | | |
+| 垢ＢＡＮ | acc-BAN | | | |
+| 団結の証 | Proof of Unity | | | |
+| ドラゴン美少女 | Dragon Pretty Girl | | | |
+| 本アカ | main account | | | |
+| ＳＡＮ値 | SAN | | | |
+| 邪神 | Evil God | | | |
+| サル崎 | Monkeysaki | | | |
+| 犯罪係数 | Crime Coefficient | | | |
+| 死亡フラグ | death flag | | | |
+| テストサーバー | test server | | | |
+| ニートゴブリン | NEET Goblin | | | |
+| 通販カタログ | Mail-Order Catalog | | | |
+| デスペナ | death penalty | | | |
+| モブキャラ | background character | | | |
+| ホニャララ部 | Such-and-Such Club | | | |
+| 英霊 | Heroic Spirit | | | |
+| 会報 | newsletter | | | |
+| ピュア紳士 | pure gentleman | | | |
+| 影武者 | body double | | | |
+| こっくりさん | Kokkuri-san | | | |
+| 合宿 | training camp | | | |
+| 宝本 | treasure book | | | |
+| 公安 | Public Security | | | |
+| アサシン教団 | Assassin Order | | | |
+| 情報生命体 | information life-form | | | |
+| 萌え兵器 | moe weapon | | | |
+| ゲロイン | barf-heroine | | | |
+| 美少女探偵 | beautiful girl detective | | | |
+| トイズ | Toys | | | |
+| 夢魔 | incubus | | | |
+| ご主人様 | Master | | | |
+| 仕様です | working as intended | | | It's a feature |
 
 ## Decisions from earlier batches
 - (added as batches merge)

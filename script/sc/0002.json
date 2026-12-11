@@ -332,7 +332,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なるほど、それは一理あるかも。[n]",
-   "en": "I see. That might have a point.",
+   "en": "Huh, she's kinda got a point.",
    "status": "done"
   },
   {
@@ -484,7 +484,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "何だよそれ、ややこしいな……。[n]",
-   "en": "What? That's confusing...",
+   "en": "What the heck? That's confusing...",
    "status": "done"
   },
   {
@@ -991,7 +991,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "わ、分かったから。[n]そんなに怒らないで、真冬ちゃん？[n]",
-   "en": "O-okay, I get it. Don't be so mad, Mafuyu-chan?",
+   "en": "O-okay, I get it. Don't be so mad, okay, Mafuyu-chan?",
    "status": "done"
   },
   {
@@ -1128,7 +1128,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いつの間にか妥協された風になってる！[n]",
-   "en": "Somehow it's like she's compromising!",
+   "en": "Somehow she's acting like SHE's the one making a concession!",
    "status": "done"
   },
   {
@@ -1314,7 +1314,7 @@
    "kind": "choice",
    "jp": "ラスボスじゃないですからっ！",
    "after": "0002:m00151",
-   "en": "She's not a final boss!",
+   "en": "The singer's not a final boss!",
    "status": "done"
   },
   {
@@ -1531,7 +1531,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ラスボスじゃないですからっ！[n]衣装が凄いだけでただの人間です。[n]トリを取ったこともないですし。[n]",
-   "en": "She's not a final boss! She just has amazing costumes; she's only human. She never even closed the show.",
+   "en": "The singer's not a final boss! She just has amazing costumes; she's only human. She never even closed the show.",
    "status": "done"
   },
   {
@@ -2228,7 +2228,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "私、一度、遊び人と一緒に[n]思う存分遊んでみたかったのよ。[n]",
-   "en": "I've always wanted to goof off to my heart's content with a Goof-Off.",
+   "en": "I've always wanted to play with a Goof-Off to my heart's content.",
    "status": "done"
   },
   {
@@ -3182,7 +3182,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そこ、三途の川ですよね！？[n]",
-   "en": "That's the river of the dead, isn't it!?",
+   "en": "That's the riverbank of the dead, isn't it!? You'd have me dead!?",
    "status": "done"
   },
   {
@@ -3310,7 +3310,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ぜーーーーーったいに、イヤ！[n]",
-   "en": "Abso-lutely-NOT!",
+   "en": "Absoluuuuutely NOT!",
    "status": "done"
   },
   {
@@ -3366,7 +3366,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "皆が主人公でも構わないけど……[n]勇者でないのは嫌！[n]",
-   "en": "I don't mind everyone being the main character... but I won't not be the Hero!",
+   "en": "I don't mind everyone being the main character... but I refuse to be anything but the Hero!",
    "status": "done"
   },
   {
@@ -3478,7 +3478,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（まあ、実際はなんの職業にも[n]　ついていないわけで……[n]　つまり無職なんだけどな！）[n]",
-   "en": "(Well, actually she has no class at all... In other words, she's Jobless!)",
+   "en": "(Well, actually she has no class at all... In other words, she's unemployed!)",
    "status": "done"
   },
   {
@@ -3518,7 +3518,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……結局、普段のイメージどおりに[n]落ち着いた感じだなぁ。[n]",
-   "en": "...So in the end, it settled into our usual images.",
+   "en": "...So in the end, everyone's class just matches how they usually are.",
    "status": "done"
   },
   {
@@ -3526,7 +3526,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "それじゃ、皆さんの職業も[n]的確に決めましたので、ゲームスタートです！[n]",
-   "en": "Well then, everyone's classes are perfectly decided, so let's start the game!",
+   "en": "Well then, now that everyone's classes are nicely settled, let's start the game!",
    "status": "done"
   },
   {
@@ -3542,7 +3542,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ……。[n]そういえば、言い忘れてました。[n]勇者って職業はないんです。[n]",
-   "en": "Ah... Now that you mention it, Mafuyu forgot to say. There's no Hero class.",
+   "en": "Ah... Come to think of it, Mafuyu forgot to mention it. There's no Hero class.",
    "status": "done"
   },
   {
@@ -3806,7 +3806,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……結局、普段のイメージどおりに[n]落ち着いた感じだなぁ。[n]",
-   "en": "...So in the end, it settled into our usual images.",
+   "en": "...So in the end, everyone's class just matches how they usually are.",
    "status": "done"
   },
   {
@@ -3958,7 +3958,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "最近は過程よりも結果が全てですから！[n]",
-   "en": "These days, results are everything, not the process!",
+   "en": "These days, it's results that count, not good intentions!",
    "status": "done"
   },
   {
@@ -4206,7 +4206,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はあ！？[n]なんで俺が遊び人なんですか！！[n]",
-   "en": "Huh!? Why am I a Goof-Off!!",
+   "en": "Huh!? Why should I be a Goof-Off?!",
    "status": "done"
   },
   {
@@ -4302,7 +4302,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そこも含めて精進しろ、鍵。[n]",
-   "en": "Apply yourself to that too, Ken.",
+   "en": "Then train up and figure that out too, Ken.",
    "status": "done"
   },
   {
@@ -4334,7 +4334,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんだよ、そんなに驚いちゃってさ。[n]本名だと何かまずいのか？[n]",
-   "en": "What, why so surprised? Is your real name a problem?",
+   "en": "What, why so surprised? Is something wrong with using real names?",
    "status": "done"
   },
   {
@@ -4614,7 +4614,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あ、あたしも布の服１枚だ。[n]",
-   "en": "Oh, me neither. All I've got is one set of cloth clothes.",
+   "en": "Oh, me neither. All I've got is a set of plain clothes.",
    "status": "done"
   },
   {
@@ -4846,7 +4846,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "全部無料とはいえ、さすがにこの手の[n]アイテムは課金しないといけないんだな。[n]",
-   "en": "Even if everything's free, I guess items like that still cost real money.",
+   "en": "Even if the game's free-to-play, I guess items like that still cost real money.",
    "status": "done"
   },
   {
@@ -4862,7 +4862,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "一回百円で使い切りです！[n]",
-   "en": "One hundred yen per use, single-use only!",
+   "en": "One hundred yen each, and they're single-use!",
    "status": "done"
   },
   {
@@ -5263,7 +5263,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "へーい……。[n]",
-   "en": "Yeahhh...",
+   "en": "Fiiine...",
    "status": "done"
   },
   {
@@ -5383,7 +5383,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "確か、５００Ｇぐらいでしたね。[n]",
-   "en": "I think it was about 500G.",
+   "en": "If Mafuyu remembers right, it was about 500G.",
    "status": "done"
   },
   {
@@ -5640,7 +5640,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "こんな鎧でも、布の服よりはマシかぁ。[n]",
-   "en": "Even armor like this beats clothes made of cloth, I guess.",
+   "en": "Even armor like this beats plain clothes, I guess.",
    "status": "done"
   },
   {
@@ -5784,7 +5784,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "まさか、システムの想定よりも[n]小さかったなんて……。[n]",
-   "en": "Mafuyu never thought she'd be smaller than the system allows for...",
+   "en": "Mafuyu never thought the President would be smaller than the system allows for...",
    "status": "done"
   },
   {
@@ -5953,7 +5953,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "なんとっ！　説教部屋送りにされますっ！[n]",
-   "en": "Brace yourself! They get sent to the Lecture Room!",
+   "en": "Get this! They get sent to the Lecture Room!",
    "status": "done"
   },
   {
@@ -6692,7 +6692,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ、後で吠え面をかくなよ！[n]じゃな！[n]",
-   "en": "Yeah, and don't go crying to me later! See ya!",
+   "en": "Yeah, and don't come crying when you lose! See ya!",
    "status": "done"
   },
   {
@@ -7149,7 +7149,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いや、クマに襲われた時って、[n]死んだフリしても駄目なんじゃなかったか？[n]",
-   "en": "Wait, doesn't playing dead not work when a bear attacks you?",
+   "en": "Wait, isn't playing dead useless when a bear attacks you?",
    "status": "done"
   },
   {
@@ -7469,7 +7469,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふーん。それじゃ[n]ユーザーさんって人を探せばいいのね？[n]",
-   "en": "Hmm. So we just have to find this person called Users?",
+   "en": "Hmm. So we just have to find this Mr. User person?",
    "status": "done"
   },
   {
@@ -7477,7 +7477,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長、ユーザーというのは個人名じゃなく、[n]このゲームをやっている人の[n]ことを言うんですよ。[n]",
-   "en": "President, \"users\" isn't somebody's name. It means the people playing this game.",
+   "en": "President, \"User\" isn't somebody's name. It's what you call the people playing this game.",
    "status": "done"
   },
   {
@@ -7645,7 +7645,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬も、さすがにどうかと思っているので[n]後でクレームを入れてみます……。[n]",
-   "en": "Even Mafuyu thinks it's a bit much, so she'll try filing a complaint later...",
+   "en": "Even Mafuyu thinks it's a bit much, so Mafuyu will try filing a complaint later...",
    "status": "done"
   },
   {
@@ -7693,7 +7693,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ええ。野球拳の対戦相手が、[n]ネカマなのか女子プレイヤーなのか[n]区別がつかないなんて大問題です。[n]",
-   "en": "Right. Not being able to tell if your strip rock-paper-scissors opponent is a guy in disguise or a real girl is a huge problem.",
+   "en": "Right. Not being able to tell if your strip rock-paper-scissors opponent is a net okama or a real girl is a huge problem.",
    "status": "done"
   },
   {
@@ -7725,7 +7725,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "結局、どっちでもいいんじゃねーか。[n]",
-   "en": "So in the end, you don't care either way.",
+   "en": "So you don't care either way, huh!",
    "status": "done"
   },
   {
@@ -8037,7 +8037,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "格ゲーの女キャラって大抵そんなだろ？[n]軽装が基本っていうか。[n]",
-   "en": "The girls in fighting games are mostly like that, right? Light gear is the basics, kinda.",
+   "en": "The girls in fighting games are mostly like that, right? Light gear's kinda the default.",
    "status": "done"
   },
   {
@@ -8365,7 +8365,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "リサイクルでもサイクリングでも[n]なんでもいいけど、こんな裸みたいじゃ、[n]防御力が低くてすぐに死んじゃうよ！[n]",
-   "en": "Cycles, recycling, whatever! If I'm basically naked like this, my defense is low and I'll die right away!",
+   "en": "Recycling, bicycling, whatever! If I'm basically naked like this, my defense is low and I'll die right away!",
    "status": "done"
   },
   {
@@ -8693,7 +8693,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "はっはっはーっ！[n]圧倒的じゃないの、我が軍は！[n]",
-   "en": "Hahahaa! Our army is overwhelming, isn't it!",
+   "en": "Hahahaa! Is our army not overwhelming!?",
    "status": "done"
   },
   {
@@ -8837,7 +8837,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "で、知弦さんが僧侶、真冬が魔法使い、[n]鍵は遊び人か。[n]",
-   "en": "So Chizuru-san's a priest, Mafuyu's a Wizard, and Ken's a Goof-Off.",
+   "en": "So Chizuru-san's a Priest, Mafuyu's a Wizard, and Ken's a Goof-Off.",
    "status": "done"
   },
   {
@@ -9085,7 +9085,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そうそう、そんな感じだよな。[n]あとは大なり小なりの違いしかないって。[n]",
-   "en": "Yeah, yeah, something like that. Everything else is just big or small differences.",
+   "en": "Yeah, yeah, something like that. The rest is all just minor variations.",
    "status": "done"
   },
   {
@@ -9093,7 +9093,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんな乱暴な……。[n]",
-   "en": "That's awfully crude...",
+   "en": "That's a pretty rough way to sum it up...",
    "status": "done"
   },
   {
@@ -9238,7 +9238,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え、見ちゃまずいの？[n]",
-   "en": "Huh, am I not allowed pictures?",
+   "en": "Huh? What's wrong with pictures?",
    "status": "done"
   },
   {
@@ -9647,7 +9647,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それに、ゲームのキャラとはいえ、[n]ここまで自分に似てるんだよ？[n]杉崎の前で服脱ぐなんてヤダ～！[n]",
-   "en": "Besides, it's a game character, but she looks just like me, you know? No way am I undressing in front of Sugisaki~!",
+   "en": "Besides, even if she's just a game character, she looks exactly like me! No way am I undressing in front of Sugisaki~!",
    "status": "done"
   },
   {
@@ -9656,7 +9656,7 @@
    "speaker": "紅葉知弦",
    "jp": "困ったわね。[n]他の方法であの島へ渡るには……。[n]",
    "nowait": true,
-   "en": "What a problem. Some other way to get to that island...",
+   "en": "My, that is troublesome. I wonder how else we could get to that island...",
    "status": "done"
   },
   {
@@ -9816,7 +9816,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どこかの星の王子かよっ！[n]",
-   "en": "What are you, a prince from some other planet!?",
+   "en": "What are you, a prince from the planet of fart-powered flight!?",
    "status": "done"
   },
   {
@@ -10176,7 +10176,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それじゃ、魔王討伐に向かうよー！[n]えいえい、おー！[n]",
-   "en": "Okay, we're off to defeat the Demon Lord! Hip, hip, hooray!",
+   "en": "Okay, we're off to defeat the Demon Lord! Ready, set, gooo!",
    "status": "done"
   },
   {
@@ -10289,7 +10289,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……さて、どうやってお金を集めようか？[n]",
-   "en": "...So, how should we gather money?",
+   "en": "...So, how should we go about raising money?",
    "status": "done"
   },
   {
@@ -10698,7 +10698,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "だ、だって、怖かったんだもん……。[n]やっぱり楽しくないよぉ、知弦ぅ。[n]",
-   "en": "B-but it was scary... This isn't fun after all, Chizuru...",
+   "en": "B-but it was scary... This isn't fun after all, Chizuruuu...",
    "status": "done"
   },
   {
@@ -10810,7 +10810,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もちろん、罠よけ？[n]",
-   "en": "To set off the traps, of course?",
+   "en": "As our trap shield, obviously?",
    "status": "done"
   },
   {
@@ -10826,7 +10826,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵……骨は拾ってやる。[n]",
-   "en": "Ken... I'll gather up your bones.",
+   "en": "Ken... I'll make sure you get a proper burial.",
    "status": "done"
   },
   {
@@ -10842,7 +10842,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いってらっしゃーい！[n]",
-   "en": "Have a nice tiiime!",
+   "en": "Bye-byeee! Good luuuck!",
    "status": "done"
   },
   {
@@ -11282,7 +11282,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんかアクシデントのひとつでも起きれば、[n]まだ張り合いがあるんだけどなぁ。[n]",
-   "en": "If even one accident happened, it'd be worth it, at least.",
+   "en": "If even one accident happened, at least it'd keep things interesting.",
    "status": "done"
   },
   {
@@ -12419,7 +12419,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "お姉ちゃん、ＭＭＯに[n]ゲームクリアという概念はないよ？[n]",
-   "en": "Big Sis, MMOs don't have such a thing as beating the game, you know?",
+   "en": "Big Sis, there's no such thing as beating an MMO, you know?",
    "status": "done"
   },
   {
@@ -12443,7 +12443,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "クリアが……ない？[n]なのに、なんで皆プレイしてるんだ？[n]",
-   "en": "No... ending? Then why does everybody play it?",
+   "en": "You can't... beat it? Then why does everybody play it?",
    "status": "done"
   },
   {
@@ -12691,7 +12691,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ええ、もう感動と目と指の疲れで[n]涙がとまりません！[n]こうなったら豪快にかましてやりますよ！[n]",
-   "en": "Yes, between the emotion and my tired eyes and fingers, I can't stop crying! Now I'll go out with a bang!",
+   "en": "Yes, between the emotion and my tired eyes and fingers, I can't stop crying! Now I'm gonna go all out!",
    "status": "done"
   },
   {
@@ -12915,7 +12915,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、大丈夫だ。[n]アイテムももらえちゃったしラッキーだな。[n]",
-   "en": "Yeah, I'm fine. We even got items, too. Lucky.",
+   "en": "Yeah, I've got it. We even got items, too. Lucky.",
    "status": "done"
   },
   {
@@ -13051,7 +13051,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "でもまあ、俺の遊び人、真冬ちゃんの魔法使い、[n]知弦さんの僧侶、深夏の戦士。[n]キャラ的に正しい選択か。[n]",
-   "en": "Well, my Goof-Off, Mafuyu-chan's Wizard, Chizuru-san's priest, Minatsu's warrior... They do fit our characters.",
+   "en": "Well, my Goof-Off, Mafuyu-chan's Wizard, Chizuru-san's Priest, Minatsu's Warrior... They do fit our characters.",
    "status": "done"
   },
   {
@@ -13131,7 +13131,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "その前に、準備が必要ということです！[n]",
-   "en": "What Mafuyu means is you need to prepare first!",
+   "en": "The point is, you need to prepare first!",
    "status": "done"
   },
   {
@@ -13187,7 +13187,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……会長、駄目です。[n]完全に真冬ちゃんの目がイッてますよ。[n]",
-   "en": "...President, it's no use. Mafuyu-chan's eyes have gone completely somewhere else.",
+   "en": "...President, it's no use. Mafuyu-chan's got that crazed gamer look in her eyes.",
    "status": "done"
   },
   {
@@ -14092,7 +14092,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "落ち着いている時間があったら、[n]ワンクリックでも多く狩りをして[n]レベルを上げてください！！[n]",
-   "en": "If you have time to calm down, hunt even one more click's worth and level up!!",
+   "en": "If you have time to calm down, use it to click one more monster and level up!!",
    "status": "done"
   },
   {
@@ -14405,7 +14405,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あれ、すっごく面白いから[n]余計に腹が立つのよね！[n]",
-   "en": "It's super interesting, so that makes it even more infuriating!",
+   "en": "It's sooo good, and that makes it even more infuriating!",
    "status": "done"
   },
   {
@@ -14838,7 +14838,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "お姉ちゃん、よく知ってるね。[n]",
-   "en": "Big Sis, you know a lot.",
+   "en": "Big Sis, you really know your stuff!",
    "status": "done"
   },
   {
@@ -15353,7 +15353,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "え？　十年に一度って言いましたよ？[n]",
-   "en": "Huh? Mafuyu said it was once a decade, didn't she?",
+   "en": "Huh? Mafuyu said once a decade, remember?",
    "status": "done"
   },
   {
@@ -16468,7 +16468,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それはやばいから変身以外で。[n]",
-   "en": "That's way too dangerous, so anything but transforming.",
+   "en": "That's way too dangerous. Anything but transforming, please.",
    "status": "done"
   },
   {
@@ -16548,7 +16548,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "怖ろしくあっさり騙されてるな。[n]",
-   "en": "Tricked scarily easily.",
+   "en": "Scary how easily she fell for it, too.",
    "status": "done"
   },
   {
@@ -16564,7 +16564,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "もはや名前だけね。[n]",
-   "en": "It's only the name at this point.",
+   "en": "At this point, it's a \"boss\" in name only.",
    "status": "done"
   },
   {
@@ -16684,7 +16684,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ボス自体は弱いのですが、サポート役の[n]外人の顔をした宇宙人と、日本語を喋る[n]白い犬が強敵なんですよね……。[n]",
-   "en": "The boss itself is weak, but its backup, an alien with a foreigner's face and a white dog that speaks Japanese, are tough...",
+   "en": "The boss is weak, but its backup, an alien with a Hollywood star's face and a white dog that speaks Japanese, are tough...",
    "status": "done"
   },
   {
@@ -16908,7 +16908,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ま、真冬ちゃんが素でツッコムだなんて……[n]いやいや、準備も何もどうしたらいいんだ？[n]",
-   "en": "M-Mafuyu-chan doing a straight-faced correction... No, wait, how are we supposed to get ready?",
+   "en": "M-Mafuyu-chan, playing the straight man for real... No, wait, how are we even supposed to get ready?",
    "status": "done"
   },
   {
@@ -17276,7 +17276,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "この場合、会長の言うような[n]リアルの転職じゃないと思うのですが……。[n]",
-   "en": "I don't think she means changing jobs in real life, like you're thinking, President...",
+   "en": "I don't think Mafuyu-chan means a real-life job change like you're thinking, President...",
    "status": "done"
   },
   {
@@ -17556,7 +17556,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あい……？[n]あい、らぶ、ゆー、の、らぶ？[n]",
-   "en": "Love...? Love, like \"I love you\"?",
+   "en": "Love...? Like the \"love\" in \"I... love... you\"?",
    "status": "done"
   },
   {
@@ -17588,7 +17588,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩、よく言いますよね。[n]出来が悪い子ほど可愛い、と。[n]",
-   "en": "Sugisaki-senpai, you always say it, don't you? The worse the kid turns out, the cuter they are.",
+   "en": "Sugisaki-senpai, you know how the saying goes, right? The worse the kid turns out, the cuter they are.",
    "status": "done"
   },
   {
@@ -17893,7 +17893,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "自分が家を買った村に、[n]動物達が一緒に暮らしてるんじゃ[n]ないですかね……？[n]",
-   "en": "Maybe the animals live together with you in the village where you bought the house...?",
+   "en": "Maybe the animals are your neighbors in the village where you bought the house...?",
    "status": "done"
   },
   {
@@ -18029,7 +18029,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "おそらく動物園から動物が逃げ出すんです。[n]捕まえるのに失敗したら[n]園長から「クビだ！」とか言われるんですよ。[n]",
-   "en": "Animals probably escape from a zoo. If you fail to catch them, the zookeeper says something like \"You're fired!\"",
+   "en": "Animals probably escape from a zoo. If you fail to catch them, the zoo director says something like \"You're fired!\"",
    "status": "done"
   },
   {
@@ -18037,7 +18037,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "それって……動物園の激務で妻を亡くした[n]園長さんが、動物を憎んでいるっていう[n]パターンですよね。[n]",
-   "en": "That's... the setup where the zookeeper lost his wife to the zoo's grueling work, so he hates animals, right?",
+   "en": "That's... the setup where the zoo director lost his wife to the zoo's grueling work, so he hates animals, right?",
    "status": "done"
   },
   {
@@ -18045,7 +18045,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "何だよそれ、面倒くさい設定だなぁ。[n]人類が消えた街で、動物が生き残りをかけて[n]戦ってる……とかじゃ駄目なのか？[n]",
-   "en": "What's with that? What a bothersome setup. Can't it just be animals fighting to survive in a city where humans vanished?",
+   "en": "Ugh, what a pain of a setup. Can't it just be animals fighting to survive in a city where all the humans vanished?",
    "status": "done"
   },
   {
@@ -18920,7 +18920,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そのまま帰らぬ人になってもいいわよ。[n]",
-   "en": "Feel free to never come back from it.",
+   "en": "Feel free to get so excited your heart just stops.",
    "status": "done"
   },
   {
@@ -19240,7 +19240,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ゲームの話かよ！[n]",
-   "en": "So it's from games!",
+   "en": "So it was a game all along?!",
    "status": "done"
   },
   {
@@ -19360,7 +19360,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なんだか……。[n]",
-   "en": "Somehow...",
+   "en": "Somehow that's kind of...",
    "status": "done"
   },
   {
@@ -19368,7 +19368,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "イラっと……。[n]",
-   "en": "That's annoying...",
+   "en": "...really...",
    "status": "done"
   },
   {
@@ -19376,7 +19376,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "するわね……。[n]",
-   "en": "Isn't it...",
+   "en": "...irritating, isn't it?",
    "status": "done"
   },
   {
@@ -19401,7 +19401,7 @@
    "speaker": "桜野くりむ",
    "jp": "私が皆にエサをあげれば、[n]認められると思うのよね！[n]",
    "nowait": true,
-   "en": "If I feed everyone, I think they'll pass me!",
+   "en": "If I feed everyone, I think the quest will accept me!",
    "status": "done"
   },
   {
@@ -19489,7 +19489,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "会長さん、こっちを馬鹿にするなよ！[n]もう絶版でプレミア付いてるんだからなっ！[n]",
-   "en": "Prez, don't make light of mine! It's out of print and goes for a premium now!",
+   "en": "Prez, don't knock my manga! It's out of print and goes for a premium now!",
    "status": "done"
   },
   {
@@ -20010,7 +20010,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "よし、この調子で他のも食べてみるぞ。[n]それっ！[n]",
-   "en": "Alright, at this rate I'll try the others too. Here goes!",
+   "en": "Alright, I'm on a roll. Time to try the others. Here goes!",
    "status": "done"
   },
   {
@@ -20042,7 +20042,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "でも、どのみちいずれは食べることに[n]なるわけだからな。[n]早いか遅いかだけの違いさ。[n]",
-   "en": "But I'll have to eat it sooner or later anyway. It's only a matter of sooner or later.",
+   "en": "But I'll have to eat it eventually anyway. It's only a question of when.",
    "status": "done"
   },
   {
@@ -20186,7 +20186,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "命張ってんのは、俺なんですけどねぇ！[n]まあ、食べますけど……じゃあ行きますよ？[n]それ！[n]",
-   "en": "I'm the one risking my life here! Well, I'll eat it... Okay, here I go? Hyah!",
+   "en": "I'm the one risking my life here! Well, I'll eat it... Okay, ready? Hyah!",
    "status": "done"
   },
   {
@@ -20482,7 +20482,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そっ、そんな大胆な！？[n]",
-   "en": "Wh-What, so bold?!",
+   "en": "Wh-Whoa, right here?! How bold!",
    "status": "done"
   },
   {
@@ -20506,7 +20506,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい。ただ、先輩の職業……つまり遊び人には[n]装備できないのですが……。[n]",
-   "en": "Yes. Except your class, Senpai... the Goof-Off, can't equip it...",
+   "en": "Yes. Though your class, Senpai... Goof-Off, can't equip it...",
    "status": "done"
   },
   {
@@ -20826,7 +20826,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それと同じことをすれば、[n]認められるんじゃないですかね？[n]",
-   "en": "If you do the same thing, they'll probably pass you, don't you think?",
+   "en": "If you do the same thing, the quest will probably accept you, don't you think?",
    "status": "done"
   },
   {
@@ -21437,7 +21437,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そんな……杉崎先輩がそこまでＭだったなんて！[n]先輩の、攻×受の設定を[n]根本的に見直さないと……！[n]",
-   "en": "No way... Sugisaki-senpai was that much of a masochist?! Mafuyu has to completely rethink her top-and-bottom settings for you...!",
+   "en": "No way... Sugisaki-senpai was that much of a masochist?! Mafuyu has to completely rethink your seme/uke settings...!",
    "status": "done"
   },
   {
@@ -21549,7 +21549,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "勝手に殺さないでください！[n]っていうか、デスペナはマジ勘弁です！[n]",
-   "en": "Don't kill me off on your own! And seriously, spare me the death penalty!",
+   "en": "Don't go killing me off! And seriously, spare me the death penalty!",
    "status": "done"
   },
   {
@@ -21861,7 +21861,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え……嘘……。[n]",
-   "en": "Huh... You're lying...",
+   "en": "Huh... No way... You're lying...",
    "status": "done"
   },
   {
@@ -21893,7 +21893,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そんなことより、ゲームの中だとしても[n]自分で怪我をしろっていうのは無茶振りすぎよ。[n]",
-   "en": "More importantly, even in a game, telling him to hurt himself is too much to ask.",
+   "en": "Never mind that. Even in a game, telling him to hurt himself is too much to ask.",
    "status": "done"
   },
   {
@@ -21901,7 +21901,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "俺のドＭ問題がさらりと「そんなこと」に[n]分類されたっ！[n]",
-   "en": "My masochism issue just got casually filed under \"more importantly\"!",
+   "en": "My masochism issue just got casually brushed aside as \"never mind that\"!",
    "status": "done"
   },
   {
@@ -22253,7 +22253,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "なによぅ、皆して……。[n]ちゃんとくまちゃん以外にも、[n]必要そうな装備はチェックしてるんだから。[n]",
-   "en": "What's thaaat, all of you... I've checked out gear I need too, not just the teddy bear.",
+   "en": "Hmph, all of youuu... I've checked out gear I need too, not just the teddy bear.",
    "status": "done"
   },
   {
@@ -22357,7 +22357,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "気が遠くなるね！[n]",
-   "en": "That makes my head spin!",
+   "en": "That'll take forever!",
    "status": "done"
   },
   {
@@ -22429,7 +22429,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "面目ないです。なので、俺はここで[n]お留守番をさせていただきます。[n]",
-   "en": "I'm ashamed. So I'll stay here and keep watch.",
+   "en": "Guilty as charged. So I'll stay here and keep watch.",
    "status": "done"
   },
   {
@@ -22453,7 +22453,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あうう！！[n]くまちゃん高いっ！　高すぎる！[n]",
-   "en": "Auuu!! The teddy bear's expensive! Way too expensive!",
+   "en": "Auuu!! The bear suit's expensive! Way too expensive!",
    "status": "done"
   },
   {
@@ -22622,7 +22622,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "誤魔化し方がひどい上に理不尽！！[n]",
-   "en": "What a terrible way to dodge it, and unfair too!!",
+   "en": "What a terrible dodge, and totally unfair too!!",
    "status": "done"
   },
   {
@@ -22694,7 +22694,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "例えば、バージョンアップの情報が先にバレて、[n]これから先、特定のアイテムが必要と分かると[n]皆さん買われるので高くなります。[n]",
-   "en": "Like, if update info leaks early and people learn an item will be needed, everyone buys it, so it gets pricey.",
+   "en": "For example, if update info leaks early and people learn an item will be needed, everyone buys it, so it gets pricey.",
    "status": "done"
   },
   {
@@ -22790,7 +22790,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちゃんと日頃から[n]整理整頓をしておきましょうよ！[n]",
-   "en": "Keep it neat and organized from day to day, please!",
+   "en": "Then keep your stuff organized from now on, please!",
    "status": "done"
   },
   {
@@ -22870,7 +22870,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……もらえたお金は今までと同じなのに、[n]この残念な気持ちは[n]どこにぶつけたらいいんだよ。[n]",
-   "en": "...We got the same money as always, so where am I supposed to vent this disappointment?",
+   "en": "...Same money as always. So where am I supposed to vent this disappointment?",
    "status": "done"
   },
   {
@@ -22878,7 +22878,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "杉崎ね、杉崎しかないわ！[n]",
-   "en": "On Sugisaki, that's the only choice!",
+   "en": "On Sugisaki! It has to be Sugisaki!",
    "status": "done"
   },
   {
@@ -22886,7 +22886,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんでですか！[n]それより、ひとまず酒場で[n]真面目に情報収集してみましょうよ。[n]",
-   "en": "Why?! More importantly, let's go to the tavern and gather info seriously for now.",
+   "en": "Why me?! More importantly, let's head to the tavern and actually gather some info for once.",
    "status": "done"
   },
   {
@@ -23047,7 +23047,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あ……うん！[n]そうでしょ！　えっへん！[n]",
-   "en": "Ah... Yeah! That's right! Ahem!",
+   "en": "Ah... Yeah! That's right! Hmph, I'm amazing!",
    "status": "done"
   },
   {
@@ -23785,7 +23785,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……だって。[n]",
-   "en": "...It says.",
+   "en": "...is what it says.",
    "status": "done"
   },
   {
@@ -24002,7 +24002,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "今、武器の強化をしておけば、[n]バージョンアップした時に[n]２倍の強化値になる、とかですね。[n]",
-   "en": "Like, \"If you upgrade your weapons now, the bonus will be doubled when the next version comes out.\"",
+   "en": "For instance, \"If you upgrade your weapons now, the bonus will be doubled when the next version comes out.\"",
    "status": "done"
   },
   {
@@ -24307,7 +24307,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょ、待て、おい！！[n]そんな馬鹿なことあるかぁぁぁぁ！！[n]",
-   "en": "Wh-Wait, hey!! How does this even make sense!?",
+   "en": "Wh-Wait, hey!! This is totally ridiculouuuuus!!",
    "status": "done"
   },
   {
@@ -24899,7 +24899,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬的には、ヒューガくんからの[n]鬼畜攻めを受け止めるモリサキくんに[n]きゅんきゅんします！[n]",
-   "en": "Personally, Mafuyu's heart goes doki-doki for Morisaki-kun taking all of Hyuga-kun's brutal, savage shots!",
+   "en": "Personally, Mafuyu's heart goes doki-doki for Morisaki-kun taking all of Hyuga-kun's brutal seme shots!",
    "status": "done"
   },
   {
@@ -25219,7 +25219,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん。[n]世の中、そんなに甘くないのよ。[n]",
-   "en": "Aka-chan. The world isn't that kind.",
+   "en": "Aka-chan. Life isn't that sweet.",
    "status": "done"
   },
   {
@@ -25403,7 +25403,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "相手が運営さんだから、[n]お金が無制限に引き出せているんだと[n]思うのです。[n]",
-   "en": "Since it's the operators, Mafuyu thinks the money she's drawing out has no limit.",
+   "en": "Since it's the operators, Mafuyu thinks Akaba-senpai can draw out unlimited money.",
    "status": "done"
   },
   {
@@ -25427,7 +25427,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい……。[n]調整を施す前に、あっという間に[n]吸い取られたんじゃないかと。[n]",
-   "en": "Yes... Mafuyu thinks she drained them dry in no time, before they could make any adjustments.",
+   "en": "Yes... Mafuyu thinks Akaba-senpai drained them dry in no time, before they could make any adjustments.",
    "status": "done"
   },
   {
@@ -25675,7 +25675,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんな、自宅にあったら[n]不用品ナンバーワンみたいな物が……？[n]",
-   "en": "Those things that'd be the number one junk item if you had one at home...?",
+   "en": "Those? The kind of thing that'd be the number-one piece of junk if you had one at home...?",
    "status": "done"
   },
   {
@@ -25875,7 +25875,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あるある、桁数が多くなるとどうしてもなぁ。[n]まあ、安くしたわけじゃないから問題ないだろ？[n]それにしてもこの値段じゃ[0D80][0D80][n]",
-   "en": "Happens all the time with lots of digits. Well, you didn't make it cheaper, so no harm done. Still, at this price--",
+   "en": "Yeah, that happens a ton with big numbers. Well, you didn't go cheaper, so no harm, right? Still, at this price--",
    "status": "done"
   },
   {
@@ -25979,7 +25979,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さすが知弦ね！[n]これで貧乏脱出よ！[n]",
-   "en": "That's Chizuru for you! Now we're out of poverty!",
+   "en": "That's Chizuru for you! Bye-bye, poverty!",
    "status": "done"
   },
   {
@@ -26003,7 +26003,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それにしても、ロデオマシン必須の[n]ストーリーミッションって[n]どんな話なのかしら……。[n]",
-   "en": "Still, I wonder what kind of story a Story Mission that needs a rodeo machine has...",
+   "en": "Still, I wonder what kind of Story Mission needs a rodeo machine...",
    "status": "done"
   },
   {
@@ -26043,7 +26043,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい、だからロデオマシンは[n]大事にとっておいてくださいね。[n]",
-   "en": "Yes, so please take good care of a rodeo machine.",
+   "en": "Yes, so please be sure to keep one rodeo machine safe.",
    "status": "done"
   },
   {
@@ -26139,7 +26139,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ま、まあ、落ち着こうぜ。[n]ひとつぐらいなら買戻しできるだろ[0D80][0D80]って。[n]",
-   "en": "W-Well, let's all calm down. We can surely buy back just one-- Whoa.",
+   "en": "W-Well, let's all calm down. We can just buy one back, right-- Whoa.",
    "status": "done"
   },
   {
@@ -26243,7 +26243,7 @@
    "kind": "msg",
    "speaker": "(none)",
    "jp": "会長がいつものように小さな胸を張って[n]なにかの本の受け売りを偉そうに語っていた。[n]",
-   "en": "As always, the President puffed out her little chest and grandly recited something she'd read in a book.",
+   "en": "As usual, the President puffed out her little chest and smugly recited something she'd read in a book.",
    "status": "done"
   },
   {
@@ -26876,7 +26876,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（それでは、全国１億２千万人の[n]　美少女滝打ち鑑賞ファンの皆様っ！[n]　お待たせしましたっ！）[n]",
-   "en": "(And now, to all 120 million fans of pretty-girls-under-waterfalls across the nation! Thank you for waiting!)",
+   "en": "(And now, to all 120 million fans of pretty-girls-under-waterfalls across the nation! Sorry to keep you waiting!)",
    "status": "done"
   },
   {
@@ -26932,7 +26932,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "いい滝夢気分でしたです～。[n]",
-   "en": "It was a dreamy-dreamy waterfall~.",
+   "en": "What a dreamy little waterfall soak~.",
    "status": "done"
   },
   {
@@ -29041,7 +29041,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いつの間に俺、仇になってたのっ！？[n]",
-   "en": "Since when am I the one she's avenging someone against!?",
+   "en": "Since when did I kill Mafuyu-chan!?",
    "status": "done"
   },
   {
@@ -29121,7 +29121,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "つまり刀と一緒に悪人を狩る正義の味方ね！[n]うん、私にピッタリじゃない！[n]",
-   "en": "So we'd be heroes of justice who hunt villains along with swords! Yeah, that's perfect for me!",
+   "en": "So we'd be heroes of justice who hunt down villains as well as swords! Yeah, that's perfect for me!",
    "status": "done"
   },
   {
@@ -29305,7 +29305,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いやいや、設定だから。[n]逆に、真冬ちゃんは深夏の無念を晴らすため、[n]ってことで。[n]",
-   "en": "No, no, it's just a backstory. Then instead, Mafuyu-chan is out to avenge Minatsu's regrets.",
+   "en": "No, no, it's just a backstory. Then instead, Mafuyu-chan is out to avenge Minatsu.",
    "status": "done"
   },
   {
@@ -29777,7 +29777,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "寒い、寒すぎますぅ！[n]",
-   "en": "So cold, way too cold!",
+   "en": "So cold, it's way too coooold!",
    "status": "done"
   },
   {
@@ -29873,7 +29873,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "でも、この調子で避けてれば勝てるんじゃない？[n]当たらなければどうということはないって[n]言うじゃない。[n]",
-   "en": "But if you keep dodging like this, can't you win? They say it doesn't matter if it doesn't hit you, right?",
+   "en": "But if you keep dodging like this, can't you win? You know, \"It doesn't matter if it doesn't hit you!\"",
    "status": "done"
   },
   {
@@ -30082,7 +30082,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "やったことないから、[n]面白いかどうかは分からないけど……。[n]",
-   "en": "Mafuyu has never played it, so she doesn't know if it'll be fun...",
+   "en": "Mafuyu has never played it, so Mafuyu doesn't know if it'll be fun...",
    "status": "done"
   },
   {
@@ -30266,7 +30266,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "何それ、どれを選んでも全部土下座じゃない。[n]",
-   "en": "What? No matter which you pick, they're all bowing down in apology!",
+   "en": "What? No matter which one you pick, it's a dogeza!",
    "status": "done"
   },
   {
@@ -30395,7 +30395,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "全員で滑り込んでの土下座とは、[n]意外な演出ね。[n]",
-   "en": "All of us sliding in to bow down. What an unexpected effect.",
+   "en": "All of us sliding in for a dogeza. What an unexpected effect.",
    "status": "done"
   },
   {
@@ -31982,7 +31982,7 @@
    "speaker": "椎名真冬",
    "jp": "あの、危険な深読みはそのくらいにして[n]……どうしますか？[n]",
    "nowait": true,
-   "en": "Um, let's stop the dangerous over-reading there... What should we do?",
+   "en": "Um, let's stop reading too deep into it there... What should we do?",
    "status": "done"
   },
   {
@@ -32046,7 +32046,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "反応無し、ね。[n]そもそもこの魔法、モンスターに[n]効果ないんじゃない？[n]",
-   "en": "No response. Doesn't this spell have no effect on monsters to begin with?",
+   "en": "No response. Isn't this spell useless on monsters to begin with?",
    "status": "done"
   },
   {
@@ -32166,7 +32166,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うるさいなあ。[n]どうしても理由が必要なら、[n]杉崎だからってことにしておくよ。[n]",
-   "en": "You're so noisy. If you really need a reason, let's just say it's because you're Sugisaki.",
+   "en": "Geez, you're so noisy! If you really need a reason, let's just say it's because you're Sugisaki.",
    "status": "done"
   },
   {
@@ -32431,7 +32431,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい……それじゃ、いきます！[n]当りそうになったらうまく避けてください！[n]",
-   "en": "Yes... Here I go! If it's about to hit you, dodge it nicely!",
+   "en": "Okay... Here I go! If it looks like it'll hit you, dodge!",
    "status": "done"
   },
   {
@@ -32455,7 +32455,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "無理。もう詠唱止まらないから！[n]",
-   "en": "Too late. The chant won't stop now!",
+   "en": "Too late! The chant's already going, Mafuyu can't stop it!",
    "status": "done"
   },
   {
@@ -33177,7 +33177,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "アドバイスと言いますか……。[n]その、この戦いは時間が掛かることを[n]覚悟しておいてください……。[n]",
-   "en": "More like advice... Um, please be prepared for this fight to take a long time...",
+   "en": "I wouldn't exactly call it advice... Um, please be prepared for this fight to take a long time...",
    "status": "done"
   },
   {
@@ -34116,7 +34116,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵！　現状維持でいいんだよ、現状維持で！[n]",
-   "en": "Ken! Just keep things the way they are! Status quo!",
+   "en": "Ken! Just hold the line! Hold the line!",
    "status": "done"
   },
   {
@@ -34124,7 +34124,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それが難しいから、ヘルプを頼んでるんだろ！[n]もう何十週マラソンしてると思ってんだ！[n]",
-   "en": "That's hard, so I'm asking for help! How many dozens of laps do you think I've run already?!",
+   "en": "That's the hard part, that's why I'm asking for help! How many dozens of laps do you think I've run already?!",
    "status": "done"
   },
   {
@@ -34628,7 +34628,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ふふふ……知りたい？[n]",
-   "en": "Hehehe... Want to know?",
+   "en": "Ufufu... Want to know?",
    "status": "done"
   },
   {
@@ -34853,7 +34853,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そんな、国民的ＲＰＧに出てくるような[n]生易しいカジノじゃないんです。[n]",
-   "en": "It's not some gentle casino like the ones in that famous national RPG.",
+   "en": "It's not some gentle casino like the ones in a certain beloved national RPG.",
    "status": "done"
   },
   {
@@ -35029,7 +35029,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "懲りずに何を言ってんだろうなこの人は！[n]そのうち取り返しのつかないことになりますよ！[n]",
-   "en": "What is she saying, learning nothing?! You'll end up somewhere you can never come back from!",
+   "en": "Has she learned nothing?! You're going to end up somewhere there's no coming back from!",
    "status": "done"
   },
   {
@@ -35045,7 +35045,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "開き直った！？[n]",
-   "en": "She's turned defiant?!",
+   "en": "Now she's just owning it?!",
    "status": "done"
   },
   {
@@ -35190,7 +35190,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "では、行きますよ？[n]",
-   "en": "Then, here we go?",
+   "en": "Okay, here goes!",
    "status": "done"
   },
   {
@@ -35390,7 +35390,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "確かに、命がいくつあっても足りなさそうね。[n]",
-   "en": "True, it looks like no number of lives would be enough.",
+   "en": "True. It looks like we'd need far more lives than we have.",
    "status": "done"
   },
   {
@@ -35519,7 +35519,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬も黒で！[n]大敗組が推す赤は、イヤな予感しかしません！[n]",
-   "en": "Mafuyu says black too! Red, pushed by the big losers, gives me nothing but a bad feeling!",
+   "en": "Mafuyu says black too! The big losers are pushing red, so Mafuyu has nothing but a bad feeling about it!",
    "status": "done"
   },
   {
@@ -35896,7 +35896,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "こ、ここで……赤……だと……？[n]",
-   "en": "R-Red... at a time like this...?",
+   "en": "R-Red...? Now, of all times...? No way...",
    "status": "done"
   },
   {
@@ -35928,7 +35928,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "もうっ！[n]杉崎のくせに、なに調子に乗ってるのよ！[n]",
-   "en": "Geez! You're just Sugisaki, so why'd you get carried away?!",
+   "en": "Geez! Who do you think you are, Sugisaki, getting all carried away?!",
    "status": "done"
   },
   {
@@ -36144,7 +36144,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "それは……１０００万Ｇが[n]借りられるカードです……。[n]",
-   "en": "That's... a card that lets you borrow 10,000,000 G...",
+   "en": "That's... a card that lets you borrow 10,000,000G...",
    "status": "done"
   },
   {
@@ -36217,7 +36217,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "正気ですか、先輩……。[n]",
-   "en": "Are you sane, Senpai...?",
+   "en": "Have you lost your mind, Senpai...?",
    "status": "done"
   },
   {
@@ -36273,7 +36273,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "早速他人事ですか！[n]",
-   "en": "It's already not your problem?!",
+   "en": "So now it's suddenly not your problem?!",
    "status": "done"
   },
   {
@@ -36914,7 +36914,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さあ、いつでもいいから、[n]ニコニコ俺の隣に這い寄ってきてくれーっ！[n]",
-   "en": "Come on, anytime's fine! Come crawl up beside me with a big smile!",
+   "en": "Come on, anytime's fine! Always smiling, come crawl up right beside me!",
    "status": "done"
   },
   {
@@ -37330,7 +37330,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ねぇよ！[n]",
-   "en": "They didn't!",
+   "en": "Like hell they did!",
    "status": "done"
   },
   {
@@ -37571,7 +37571,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "…………。[n]なワケあるかーーっ！[n]",
-   "en": "......... As if!",
+   "en": "......... Like THAT would ever happen!!",
    "status": "done"
   },
   {
@@ -37628,7 +37628,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "御意！[n]仰せのままに！[n]",
-   "en": "As you command! Your wish is my command!",
+   "en": "As you command! Your will be done!",
    "status": "done"
   },
   {
@@ -37796,7 +37796,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "開き直った！[n]",
-   "en": "She's turned defiant!",
+   "en": "Now she's just owning it!",
    "status": "done"
   },
   {
@@ -38140,7 +38140,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あれ？[n]性犯罪係数＋５００って出てるけど？[n]",
-   "en": "Huh? It says \"Sex Crime Coefficient +500\"?",
+   "en": "Huh? It says \"Sex Crime Coefficient: 500+\"?",
    "status": "done"
   },
   {
@@ -38645,7 +38645,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "鍵、気付け薬だ。[n]これで相手が良く見えるようになるだろ。[n]",
-   "en": "Ken, here's a stimulant. Now you'll be able to see who it is.",
+   "en": "Ken, here, smelling salts. That oughta let you get a good look at who it is.",
    "status": "done"
   },
   {
@@ -38693,7 +38693,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ああ、なるほど。[n]ユーザーの要望だから、[n]世界観もここまでバラバラなのね。[n]",
-   "en": "Ah, I see. Since they're user requests, the settings are this scattered.",
+   "en": "Ah, I see. Since they're all user requests, no wonder the worlds are such a hodgepodge.",
    "status": "done"
   },
   {
@@ -38757,7 +38757,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "こんな物騒な世界にいるのはやめて、[n]早く他の世界に移動しようよ！[n]",
-   "en": "Let's stop staying in this violent world and hurry to another one!",
+   "en": "Let's get out of this violent world and hurry to another one!",
    "status": "done"
   },
   {
@@ -38918,7 +38918,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "大丈夫なんじゃないかしら？[n]お菓子で出来ているのが[n]当たり前の世界なんだもの。[n]",
-   "en": "I'd say it's fine? It's a world where things being made of candy is normal.",
+   "en": "I imagine it's fine, don't you think? In this world, things made of candy are perfectly normal.",
    "status": "done"
   },
   {
@@ -39526,7 +39526,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ああ。[n]何だか不完全燃焼のまま終わっちまったな。[n]",
-   "en": "Yeah. Feels like it ended without us getting to cut loose.",
+   "en": "Yeah. Feels kinda anticlimactic, ending it like this.",
    "status": "done"
   },
   {
@@ -39582,7 +39582,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "さっき、運営さんに[n]メッセを入れておきましたから。[n]すぐに返事が来ると思います。[n]",
-   "en": "Mafuyu already messaged the operators a moment ago. I think we'll get a reply soon.",
+   "en": "Mafuyu already messaged the operators a moment ago. Mafuyu thinks they'll reply soon.",
    "status": "done"
   },
   {
@@ -39590,7 +39590,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さ、さすが……こういう時は[n]仕事が早いね……。[n]",
-   "en": "Y-You're really quick at times like this...",
+   "en": "Th-That's our Mafuyu-chan... you sure work fast at times like this...",
    "status": "done"
   },
   {
@@ -39647,7 +39647,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬のＰＣでデバッグツールを[n]立ち上げておきますから、何か不具合を[n]見つけたらすぐに教えてください。[n]",
-   "en": "Mafuyu will start up the debug tool on her PC, so tell me right away if you find any glitches.",
+   "en": "Mafuyu will start up the debug tool on her PC, so tell Mafuyu right away if you find any glitches.",
    "status": "done"
   },
   {
@@ -39784,7 +39784,7 @@
    "speaker": "桜野くりむ",
    "jp": "よーし！　皆、報酬が欲しいかー！[n]",
    "nowait": true,
-   "en": "All riiight! Everyone, do you want your reward?!",
+   "en": "All riiight! Everyone! Who wants their reward?!",
    "status": "done"
   },
   {
@@ -40161,7 +40161,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "お前はいつも勢いだけだな！[n]",
-   "en": "You always just go with the momentum!",
+   "en": "You always just run your mouth without thinking!",
    "status": "done"
   },
   {
@@ -40898,7 +40898,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬のＰＣでデバッグツールを[n]立ち上げておきますから、[n]何か不具合を見つけたらすぐに教えてください。[n]",
-   "en": "Mafuyu will start up the debug tool on her PC, so tell me right away if you find any glitches.",
+   "en": "Mafuyu will start up the debug tool on her PC, so tell Mafuyu right away if you find any glitches.",
    "status": "done"
   },
   {
@@ -41003,7 +41003,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そこで、皆のキャラをシャッフルして[n]会話するんですよ。[n]",
-   "en": "So we shuffle everyone's characters and talk that way.",
+   "en": "So we shuffle everyone's personalities and talk that way.",
    "status": "done"
   },
   {
@@ -41123,7 +41123,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあ、スタート！[n]皆それぞれの人になりきって！[n]",
-   "en": "Okay, start! Everyone become your person!",
+   "en": "Okay, start! Everyone, get into your new character!",
    "status": "done"
   },
   {
@@ -41877,7 +41877,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それじゃあ、このゲームはもうおしまい！[n]もうこれ以上続ける気にならないもん！[n]",
-   "en": "Then this game is over! I don't feel like playing it any more!",
+   "en": "Then this game is over! I don't feel like playing it anymore!",
    "status": "done"
   },
   {
@@ -42085,7 +42085,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "完全に自分を棚に上げちゃってるよ！[n]",
-   "en": "She's completely ignoring her own behavior!",
+   "en": "Look who's talking! She's totally forgotten her own behavior!",
    "status": "done"
   },
   {
@@ -42277,7 +42277,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ジョブレスが開き直った！？[n]",
-   "en": "The Jobless one's owning it!?",
+   "en": "The Jobless one's gone totally shameless about it!?",
    "status": "done"
   },
   {
@@ -42975,7 +42975,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "でしょ？[n]杉崎のくせに分かってるじゃない。[n]",
-   "en": "Right? You get it, for Sugisaki.",
+   "en": "Right? You actually get it for once, Sugisaki.",
    "status": "done"
   },
   {
@@ -43031,7 +43031,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "よーし、みなの者！　私に続けー！[n]未知のダンジョンにレッツゴー！[n]",
-   "en": "All right, everyone! Follow me! Let's go into the unknown dungeon!",
+   "en": "All right, everyone! Follow me! Onward to the unknown dungeon! Let's go!",
    "status": "done"
   },
   {
@@ -43039,7 +43039,7 @@
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ちょ、ちょっと待て会長さん！[n]先頭はあたしが引き受けるって！[n]",
-   "en": "H-hey, wait, Prez! I said I'd take the lead!",
+   "en": "H-hey, wait, Prez! I'm taking point, okay!?",
    "status": "done"
   },
   {
@@ -43183,7 +43183,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "また面倒な道具があったものね。[n]",
-   "en": "What a troublesome item to have.",
+   "en": "Of all the troublesome items to have.",
    "status": "done"
   },
   {
@@ -43465,7 +43465,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はあ……気が遠くなるわね。[n]",
-   "en": "Sigh... that makes me feel faint.",
+   "en": "Sigh... just thinking about it makes my head spin.",
    "status": "done"
   },
   {
@@ -44027,7 +44027,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "というわけで、どうやらこれは詰んだわね。[n]",
-   "en": "And so, it seems we're checkmated.",
+   "en": "And so, it seems this is checkmate.",
    "status": "done"
   },
   {
@@ -44187,7 +44187,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "唇を尖らせてよく言いますよ。[n]",
-   "en": "You're saying that with your lips pouted out.",
+   "en": "Says the girl with her lips pouted out.",
    "status": "done"
   },
   {
@@ -44276,7 +44276,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうよ。[n]どんな時でも、アカちゃんは[n]私達の中心なんだから。[n]",
-   "en": "That's right. No matter what, Aka-chan, you're always at the center of us.",
+   "en": "That's right. No matter what, Aka-chan, you're always the heart of our group.",
    "status": "done"
   },
   {
@@ -44316,7 +44316,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うぐっ……何だか手のひらで[n]うまく踊らされた気分……。[n]",
-   "en": "Ugh... somehow I feel like I got made to dance in the palm of his hand...",
+   "en": "Ugh... somehow I feel like he had me dancing in the palm of his hand...",
    "status": "done"
   },
   {
@@ -44548,7 +44548,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "笑顔で何をのたまっておりますか！？[n]",
-   "en": "What are you proclaiming with that smile!?",
+   "en": "What are you so graciously declaring with that smile!?",
    "status": "done"
   },
   {
@@ -44708,7 +44708,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "言っちゃったっていうか？[n]",
-   "en": "\"Or\"?",
+   "en": "\"Or\"...? Or what, Aka-chan?",
    "status": "done"
   },
   {
@@ -44724,7 +44724,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "いいわ、いい子ね。[n]それじゃあ、皆で冒険を楽しみましょう。[n]",
-   "en": "Fine, good girl. Now then, let's all enjoy our adventure.",
+   "en": "Very well. That's a good girl. Now then, let's all enjoy our adventure.",
    "status": "done"
   },
   {
@@ -44820,7 +44820,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "この世は犠牲と代償なのよ。[n]「魔法で狩ろうぜ！」なんでしょ？[n]",
-   "en": "This world runs on sacrifice and compensation. It's \"Hunt it with magic!\", right?",
+   "en": "This world runs on sacrifice and compensation. Isn't this game's slogan \"Let's hunt with magic!\"?",
    "status": "done"
   },
   {
@@ -45198,7 +45198,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩、弱すぎです……。[n]",
-   "en": "Sugisaki-senpai, you're way too weak...",
+   "en": "Sugisaki-senpai, you're such a pushover...",
    "status": "done"
   },
   {
@@ -45511,7 +45511,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬も頑張ります！[n]お姉ちゃんじゃないけど……何だか、[n]みなぎってきました！[n]",
-   "en": "Mafuyu will do her best too! She's not Big Sis, but... somehow she's all fired up!",
+   "en": "Mafuyu will do her best too! Mafuyu's no Big Sis, but... somehow even Mafuyu's getting all fired up!",
    "status": "done"
   },
   {
@@ -45543,7 +45543,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あっ！？[n]あれは……ボス狩り専門の[n]廃人パーティです！[n]",
-   "en": "Ah!? That's... a hardcore party that only hunts bosses!",
+   "en": "Ah!? That's... a party of hardcore game addicts who only hunt bosses!",
    "status": "done"
   },
   {
@@ -45599,7 +45599,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……帰りましょうか。[n]",
-   "en": "...Shall we go home?",
+   "en": "...Shall we head back to town?",
    "status": "done"
   },
   {
@@ -45791,7 +45791,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "杉崎……どんまい！[n]",
-   "en": "Sugisaki... don't mind!",
+   "en": "Sugisaki... better luck next time!",
    "status": "done"
   },
   {
@@ -45895,7 +45895,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "今度こそ来たか嬉しい時間！[n]",
-   "en": "Has the happy time finally come for real!?",
+   "en": "Is it finally here for real this time? The happy Bust Time!?",
    "status": "done"
   },
   {
@@ -46345,7 +46345,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "開き直ったわね！[n]しかも逆ギレ！[n]",
-   "en": "Now he's owning it! And getting mad about it!",
+   "en": "Now he's owning it! And he's getting mad at ME!",
    "status": "done"
   },
   {
@@ -46689,7 +46689,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "しないわよこのエロ崎！[n]どうしていつも、そういうことしか[n]言えないの！[n]",
-   "en": "They do not, you Pervzaki! Why is that the only kind of thing you ever say!",
+   "en": "It does NOT, you Pervzaki! Why is that the only kind of thing you ever say!?",
    "status": "done"
   },
   {
@@ -47636,7 +47636,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "分かりました。それなら真冬的に、[n]休憩にうってつけのものがあるんです。[n]",
-   "en": "Understood. Then, in Mafuyu's opinion, there's something perfect for a break.",
+   "en": "Understood! Then Mafuyu knows just the thing for a break.",
    "status": "done"
   },
   {
@@ -48085,7 +48085,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬もです……。[n]誰か真冬を適当に養ってください。[n]",
-   "en": "Neither does Mafuyu... Somebody just support Mafuyu, whatever.",
+   "en": "Neither does Mafuyu... Somebody please just feed and house Mafuyu. Any old way is fine.",
    "status": "done"
   },
   {
@@ -48125,7 +48125,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "嘘です。[n]",
-   "en": "Liar.",
+   "en": "That's a lie.",
    "status": "done"
   },
   {
@@ -48397,7 +48397,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "うぅぅ、怖いです。[n]皆に忘れられたら、真冬は、真冬はぁ！[n]",
-   "en": "Uuuu, that's scary. If everyone forgot her, Mafuyu would, Mafuyu would...!",
+   "en": "Uuuu, that's scary. If everyone forgot Mafuyu, Mafuyu would, Mafuyu would...!",
    "status": "done"
   },
   {
@@ -48462,7 +48462,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そんな、本当に迷惑な存在なのよ、キー君は！[n]",
-   "en": "That's what a truly troublesome existence you are, Key-kun!",
+   "en": "That's just how truly troublesome you are, Key-kun!",
    "status": "done"
   },
   {
@@ -48486,7 +48486,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "真冬もです。[n]攻めとか受けとか、[n]どちらでもいい気がして来ました……。[n]",
-   "en": "Mafuyu too. Seme or uke, she's starting to feel like either one's fine...",
+   "en": "Mafuyu too. Seme or uke... Mafuyu's starting to feel like either one's fine...",
    "status": "done"
   },
   {
@@ -48543,7 +48543,7 @@
    "speaker": "杉崎鍵",
    "jp": "会長の、否定できるだけのキャラ……。[n]",
    "nowait": true,
-   "en": "The President's character, enough of one to deny...",
+   "en": "Something about the President's character that's worth denying...",
    "status": "done"
   },
   {
@@ -48743,7 +48743,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ん～、真冬、無気力状態です。[n]はぁん、一生だらだらして過ごしたいなぁ。[n]",
-   "en": "Mmm~, Mafuyu's in no-motivation mode. Haaah, she wants to laze around for the rest of her life.",
+   "en": "Mmm~, Mafuyu's in no-motivation mode. Haaah, Mafuyu wants to laze around for the rest of her life.",
    "status": "done"
   },
   {
@@ -49135,7 +49135,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ですよね！[n]会長さんなら、きっとＭＭＯの良さを[n]分かってくれると思ってました！[n]",
-   "en": "Right!? I knew you'd understand how great MMOs are, President!",
+   "en": "Right!? Mafuyu knew you'd understand how great MMOs are, President!",
    "status": "done"
   },
   {

@@ -191,7 +191,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そういうことかぁぁぁぁ！[n]",
-   "en": "So THAT'S what she meant!",
+   "en": "So THAT'S what she meeeeant!",
    "status": "done"
   },
   {
@@ -359,7 +359,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "噛んだわね。[n]",
-   "en": "She flubbed it.",
+   "en": "She flubbed it, didn't she?",
    "status": "done"
   },
   {
@@ -367,7 +367,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "噛みましたね。[n]",
-   "en": "She flubbed it.",
+   "en": "She flubbed it, yes.",
    "status": "done"
   },
   {
@@ -399,7 +399,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "また噛んだわね。[n]",
-   "en": "Flubbed it again.",
+   "en": "Flubbed it again, didn't she?",
    "status": "done"
   },
   {
@@ -407,7 +407,7 @@
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "また噛みましたね。[n]",
-   "en": "She flubbed it again.",
+   "en": "She flubbed it again, yes.",
    "status": "done"
   },
   {
@@ -831,7 +831,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "当然、私達がモデルになるわね。[n]",
-   "en": "Us as the models, naturally.",
+   "en": "We'd be the models, naturally.",
    "status": "done"
   },
   {
@@ -871,7 +871,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やれやれ。皆何を言ってるんだ。[n]全校男子生徒が、皆のあられもない姿を[n]楽しみにしてるはずだぞ？[n]",
-   "en": "Good grief. What are you all saying? Every boy in the school must be looking forward to seeing you in a state of undress!",
+   "en": "Good grief. What are you all talking about? Every boy in school is surely dying to see you in a state of undress!",
    "status": "done"
   },
   {
@@ -935,7 +935,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "はあ……分かりました。[n]",
-   "en": "Huh... Okay.",
+   "en": "Uh... All right, I guess.",
    "status": "done"
   },
   {
@@ -1200,7 +1200,7 @@
    "speaker": "桜野くりむ",
    "jp": "ね、寝てるー！！[n]生徒会活動が始まったばかりなのに！？[n]",
    "nowait": true,
-   "en": "Sh-she's asleep!! Council activities only just started!",
+   "en": "Sh-she's asleep!! Council activities only just started?!",
    "status": "done"
   },
   {
@@ -1441,7 +1441,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "って、皆は言ってるけど、[n]アカちゃんはどうするの？[n]",
-   "en": "That's what everyone says. What will you do, Aka-chan?",
+   "en": "So says everyone. What'll it be, Aka-chan?",
    "status": "done"
   },
   {
@@ -1474,7 +1474,7 @@
    "speaker": "桜野くりむ",
    "jp": "何よぅ、その言い方。[n]私は会長として、皆の話し合いを[n]正しい方向に導こうとしてるの！[n]",
    "nowait": true,
-   "en": "What's that supposed to mean? As President, I'm trying to steer everyone's discussion in the right direction!",
+   "en": "Whaaat's that supposed to mean? As President, I'm trying to steer everyone's discussion in the right direction!",
    "status": "done"
   },
   {
@@ -1506,7 +1506,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "言われなくても発表するわよ。[n]それじゃ……。[n]",
-   "en": "I'll announce it without you asking. Well then...",
+   "en": "You don't have to tell me! I was going to announce it anyway. Well then...",
    "status": "done"
   },
   {
@@ -1522,7 +1522,7 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "う……。[n]き、気まぐれなんかじゃない！[n]ちゃんと、学校の皆のことを考えてるよ。[n]",
-   "en": "Ugh... I-it's not on a whim! I'm thinking properly about everyone at school.",
+   "en": "Ugh... I-it's not on a whim! I really do think about everyone at school!",
    "status": "done"
   },
   {
