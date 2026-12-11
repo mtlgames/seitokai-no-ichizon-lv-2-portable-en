@@ -127,6 +127,8 @@ def problems(e, en, terms):
         n = len(insert.pages(insert.wrap(en)))
         if n > PAGES_MAX:
             out.append(f"{n} pages (max {PAGES_MAX})")
+        if st := insert.stubs(en):
+            out.append(f"stub last line {st} (under {insert.STUB} letters: rephrase)")
     elif e["kind"] == "choice":
         if len(en) > insert.CHOICE_WIDTH or "[" in en:
             out.append(f"choice over {insert.CHOICE_WIDTH} letters or has a code")

@@ -46,10 +46,25 @@ def word(elf, vaddr):
     return struct.unpack_from("<I", elf, SEG0 + vaddr)[0]
 
 
-def put_word(elf, vaddr, old, new):
+# Every write the patchers make: (file offset, bytes before, bytes after, writer). build.py clears it, saves it next to
+# the ISO, and romcheck.py hands it to romdiff.check (wrong original bytes, overlaps, overwrites fail).
+LOG = []
+
+
+def put(elf, off, data, by):
+    data = bytes(data)
+    LOG.append((off, bytes(elf[off:off + len(data)]), data, by))
+    elf[off:off + len(data)] = data
+
+
+def log_text():
+    return "".join(f"{o:X} {a.hex()} {b.hex()} {by}\n" for o, a, b, by in LOG)
+
+
+def put_word(elf, vaddr, old, new, by="word"):
     if word(elf, vaddr) != old:
         raise ValueError(f"EBOOT {vaddr:#x}: {word(elf, vaddr):08x}, expected {old:08x}")
-    struct.pack_into("<I", elf, SEG0 + vaddr, new)
+    put(elf, SEG0 + vaddr, struct.pack("<I", new), by)
 
 
 def sc_table(elf):
@@ -66,7 +81,7 @@ DEBUG = [
 def patch_debug(elf):
     elf = bytearray(elf)
     for vaddr, old, new, _ in DEBUG:
-        put_word(elf, vaddr, old, new)
+        put_word(elf, vaddr, old, new, "debug")
     return bytes(elf)
 
 
@@ -107,11 +122,14 @@ def patch_strings(elf, glyph=None, utf8=None):
             old = struct.unpack_from("<I", old_bytes, p)[0]
             if old != o - SEG0:
                 raise ValueError(f"EBOOT {name}.{i:02d}: pointer {old:#x}, expected {o - SEG0:#x}")
-            struct.pack_into("<I", elf, p, st[1] - SEG0)
+            if st[1] != o:
+                put(elf, p, struct.pack("<I", st[1] - SEG0), f"ptr:{name}.{i:02d}")
             st.append(raw)
             st[1] += len(raw)
-    for start, fill, end, *blobs in areas.values():
-        elf[start:end] = b"".join(blobs) + b"\0" * (end - fill)
+    for a, (start, fill, end, *blobs) in areas.items():
+        new = b"".join(blobs) + b"\0" * (end - fill)
+        if new != elf[start:end]:
+            put(elf, start, new, f"area:{a}")
     return _patch_utf8(elf, utf8)
 
 
@@ -122,7 +140,7 @@ def _patch_utf8(elf, utf8):
         room = rooms[o]
         if len(data) >= room:
             raise ValueError(f"EBOOT utf8 {o:#x}: {len(data)} bytes, room {room - 1}")
-        elf[o:o + room] = data + b"\0" * (room - len(data))
+        put(elf, o, data + b"\0" * (room - len(data)), f"utf8:{o:x}")
     return bytes(elf)
 
 
@@ -132,12 +150,14 @@ def patch(elf, sc_sizes):
     elf = bytearray(elf)
     need = max(0x12, (max(sc_sizes) + 0xFFFF) >> 16)
     if need != 0x12:
-        put_word(elf, SCRIPT_BUF, LUI_A0 | 0x12, LUI_A0 | need)
+        put_word(elf, SCRIPT_BUF, LUI_A0 | 0x12, LUI_A0 | need, "script_buf")
     if len(sc_sizes) != 32:
         raise ValueError("need all 32 sc sizes")
-    pos = 0
-    for i, n in enumerate(sc_sizes):
+    pos, table = 0, b""
+    for n in sc_sizes:
         cnt = (n + 0x7FF) // 0x800
-        struct.pack_into("<HH", elf, SEG0 + SC_TABLE + 4 * i, pos, cnt)
+        table += struct.pack("<HH", pos, cnt)
         pos += cnt
+    if table != elf[SEG0 + SC_TABLE:SEG0 + SC_TABLE + 128]:
+        put(elf, SEG0 + SC_TABLE, table, "sc_table")
     return bytes(elf)

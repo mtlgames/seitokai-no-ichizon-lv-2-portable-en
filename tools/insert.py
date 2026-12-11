@@ -27,29 +27,85 @@ FILLER = ("The quick brown fox jumps over the lazy dog while five wizards box jo
           "pack my box with five dozen liquor jugs. ")
 
 
+def balance(words, n, width):
+    """-> `words` cut into exactly n lines of at most `width` letters with the least raggedness (sum of squared line
+    lengths), or None when they don't fit. Greedy filling leaves a lone word on the last line ("...you[n]know?");
+    for the same line count this spreads the words evenly instead."""
+    k = len(words)
+    INF = float("inf")
+    # best[j][m]: least cost to lay words[:j] on m lines
+    best = [[INF] * (n + 1) for _ in range(k + 1)]
+    back = [[0] * (n + 1) for _ in range(k + 1)]
+    best[0][0] = 0
+    for j in range(1, k + 1):
+        size = -1
+        for i in range(j - 1, -1, -1):          # last line = words[i:j]
+            size += len(words[i]) + 1
+            if size > width:
+                break
+            for m in range(1, n + 1):
+                c = best[i][m - 1] + size * size
+                if c < best[j][m]:
+                    best[j][m], back[j][m] = c, i
+    if best[k][n] == INF:
+        return None
+    lines, j = [], k
+    for m in range(n, 0, -1):
+        i = back[j][m]
+        lines.append(" ".join(words[i:j]))
+        j = i
+    return lines[::-1]
+
+
 def wrap(text, width=WIDTH):
-    """-> list of lines; '[n]' forces a break, '[p]' becomes an empty-string page marker None."""
+    """-> list of lines; '[n]' forces a break, '[p]' becomes an empty-string page marker None.
+    Each paragraph takes as many lines as greedy filling needs, balanced so the last line is no stub."""
     out = []
     for para in text.replace("[p]", "\0[p]\0").split("\0"):
         if para == "[p]":
             out.append(None)
             continue
         for hard in para.split("[n]"):
-            line = ""
-            for word in hard.split(" "):
-                while len(word) > width:                 # a word longer than a line: cut it
-                    if line:
-                        out.append(line)
-                        line = ""
-                    out.append(word[:width])
-                    word = word[width:]
-                cand = word if not line else line + " " + word
-                if len(cand) <= width:
-                    line = cand
-                else:
-                    out.append(line)
-                    line = word
+            words = hard.split(" ")
+            if all(0 < len(w) <= width for w in words):
+                greedy = wrap_greedy(hard, width)
+                if len(greedy) > 1 and (bal := balance(words, len(greedy), width)):
+                    out += bal
+                    continue
+            out += wrap_greedy(hard, width)
+    return out
+
+
+STUB = 6      # a paragraph's last line shorter than this many letters is a stub (an orphaned word)
+
+
+def stubs(text, width=WIDTH):
+    """-> the stub last lines of the multi-line paragraphs of `text` as wrap() lays them out."""
+    out = []
+    for para in text.replace("[p]", "[n]").split("[n]"):
+        lines = wrap(para, width)
+        if len(lines) > 1 and len(lines[-1]) < STUB and " " in para.strip():   # one long run ("....") has no break
+            out.append(lines[-1])
+    return out
+
+
+def wrap_greedy(hard, width):
+    """-> one paragraph (no codes) cut at word breaks, first fit."""
+    out, line = [], ""
+    for word in hard.split(" "):
+        while len(word) > width:                 # a word longer than a line: cut it
+            if line:
+                out.append(line)
+                line = ""
+            out.append(word[:width])
+            word = word[width:]
+        cand = word if not line else line + " " + word
+        if len(cand) <= width:
+            line = cand
+        else:
             out.append(line)
+            line = word
+    out.append(line)
     return out
 
 

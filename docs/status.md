@@ -4,6 +4,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 27 (2026-12-12): phase-7 review fixed first. `insert.wrap` balances each paragraph's lines
+    (same line count as first fit, least raggedness): the 943 messages that ended on an orphaned word now don't;
+    `batches.py check` fails a stub last line (< `insert.STUB` = 6 letters; a single unbreakable run is exempt);
+    `tests/test_wrap.py`. EBOOT writes go through `eboot.put` into `eboot.LOG`; build.py saves it beside the ISO
+    (`<iso>.eboot-writes.txt`) and romcheck passes it to `romdiff.check` (116 writes, each inside an allowed
+    range). romcheck checks lt.bin (glyphs below 0x200 and the tail unchanged, trailer sealed). `check.py --slow`
+    runs `markercheck.py` after the build. Pair font: 1,692 letter pairs.
   - Phase 7, session 26 (2026-12-12): phase-6 review fixed first (commit 643f6fb): docs/polish.md settled
     (`tools/polish.py`: review agent fix/waive per line, 859 lines fixed, all 838 ticked); 85 recurring terms moved
     into glossary.md §Recurring terms (lint-enforced; drift fixed: King's Game, wizard in training, otokonoko,
@@ -13,7 +20,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     change; sc.cpk leaves; EBOOT diff inside its allowed ranges; SFO keys), wired into `check.py --slow`. Backlog
     bug closed by D11: all 69 two-page messages tightened to one page (`tools/onepage.py`), lint PAGES_MAX = 1.
     Card titles + save labels share 1,562 bytes of EBOOT pool (save.10 now FFFF only); test_shipped_strings_fit
-    gates it. Pair font: 1,695 of 3,116 pairs. Story pass re-run on every changed chapter: qa_gate 64/64.
+    gates it. Pair font: 1,695 of 3,116 pairs (1,692 after session 27). Story pass re-run on every changed chapter: qa_gate 64/64.
     Smoke passes.
   - Phase 6, session 25 (2026-12-12): story pass rounds 3-4. 0003-p02, 0004-p09, 0005-p05 re-reviewed `fixed`;
     0001-p16's round-2 fix of m06028 was wrong (Ken's "LOL" mocks Kurimu's own argument, see m06034), so s003
@@ -291,5 +298,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
     previous cell's right half ("game|where", "unthinkable!|Games" in work/qa/pilot/zoom.png); those halves are
     blank in lt.bin, so it is not the left letter's shadow. Find which cell columns the game really draws (marker
     build, zoomed shot vs `enfont.py sample`) and fix enfont.cell. Phase 8.
-  - (closed) Pair budget: 1,695 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).
+  - (closed) Pair budget: 1,692 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).
 - **Waiting on the user:** nothing.

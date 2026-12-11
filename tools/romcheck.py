@@ -7,6 +7,7 @@
 - EBOOT (both decrypted): same length, and `romdiff.check` finds no changed byte outside the allowed ranges: the
   script-buffer lui, the sc sector table, the glyph string tables' pointer slots and string areas, the UTF-8 string
   rooms. The QA-only debug words (eboot.DEBUG) fail unless --debug-ok.
+- lt.bin: only the pair-font glyphs (enfont.FIRST..LAST) changed, and the checksum trailer seals it.
 - PARAM.SFO: only the keys the script translates (sfo:KEY in script/system.json) differ.
 Exit 1 on any problem.
 """
@@ -20,7 +21,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import build  # noqa: E402
 import cpk  # noqa: E402
+import datasum  # noqa: E402
 import eboot  # noqa: E402
+import enfont  # noqa: E402
 import iso9660  # noqa: E402
 import romdiff  # noqa: E402
 import sctext  # noqa: E402
@@ -52,6 +55,26 @@ def eboot_ranges(elf):
         out.append(range(min(o for o, _p, _n in tab), max(o + 2 * n + 2 for o, _p, n in tab)))
     out += [range(o, o + room) for o, _t, room in sctext.eboot_utf8_strings(elf)]
     return out
+
+
+def lt_problems(old, new):
+    """lt.bin: the pair font overwrites glyphs FIRST..LAST only; the game's own glyphs below FIRST (digits, symbols,
+    the ids the renderer special-cases), the padding after LAST and the length stay, and the trailer seals it."""
+    errs = []
+    lo, hi = enfont.FIRST * enfont.CELL, (enfont.LAST + 1) * enfont.CELL
+    if len(old) != len(new):
+        errs.append(f"lt.bin length {len(new)} != {len(old)}")
+    if old[:lo] != new[:lo]:
+        errs.append(f"lt.bin glyph {next(i for i in range(lo) if old[i] != new[i]) // enfont.CELL:#x} below FIRST changed")
+    if old[hi:-16] != new[hi:-16]:
+        errs.append("lt.bin bytes after the last glyph changed")
+    if not datasum.ok(new):
+        errs.append("lt.bin checksum trailer is not sealed")
+    pairs = sum(old[g * enfont.CELL:(g + 1) * enfont.CELL] != new[g * enfont.CELL:(g + 1) * enfont.CELL]
+                for g in range(enfont.FIRST, enfont.LAST + 1))
+    print(f"lt.bin: {pairs} pair glyphs written, glyphs below {enfont.FIRST:#x} unchanged" if not errs else
+          f"lt.bin: {len(errs)} problems")
+    return errs
 
 
 def main():
@@ -89,6 +112,8 @@ def main():
                     n += f1.read(x.csize) != f2.read(y.csize)
             print(f"sc.cpk: {len(eo)} leaves, {n} changed")
 
+    errs += lt_problems(read(orig, *fo[f"{DATA}/lt.bin"]), read(new, *fn[f"{DATA}/lt.bin"]))
+
     elf_o = eboot.decrypt(read(orig, *fo["/PSP_GAME/SYSDIR/EBOOT.BIN"]))
     elf_n = eboot.decrypt(read(new, *fn["/PSP_GAME/SYSDIR/EBOOT.BIN"]))
     if len(elf_o) != len(elf_n):
@@ -96,10 +121,17 @@ def main():
     allowed = eboot_ranges(elf_o)
     if a.debug_ok:
         allowed += [range(eboot.SEG0 + v, eboot.SEG0 + v + 4) for v, *_ in eboot.DEBUG]
-    e, nallowed = romdiff.check(elf_o, elf_n, allowed, [])
+    log = build.writes_log(new)
+    writes = romdiff.load_writes(str(log)) if log.exists() else []
+    if not log.exists():
+        errs.append(f"EBOOT write log {log.name} missing (build.py writes it beside the ISO)")
+    for off, old, _new, by in writes:      # a logged write still has to land inside an allowed range
+        if not any(r.start <= off and off + len(old) <= r.stop for r in allowed):
+            errs.append(f"EBOOT write {by} at {off:#x}+{len(old)} is outside the allowed ranges")
+    e, nallowed = romdiff.check(elf_o, elf_n, allowed, writes)
     errs += [f"EBOOT {x}" for x in e]
-    print(f"EBOOT: {nallowed} changed bytes, all inside {len(allowed)} allowed ranges" if not e else
-          f"EBOOT: {len(e)} problems")
+    print(f"EBOOT: {nallowed} changed bytes, all inside {len(allowed)} allowed ranges, {len(writes)} logged writes "
+          f"match their original and new bytes" if not e else f"EBOOT: {len(e)} problems")
 
     so = sfo.read(read(orig, *fo["/PSP_GAME/PARAM.SFO"]))
     sn = sfo.read(read(new, *fn["/PSP_GAME/PARAM.SFO"]))

@@ -44,6 +44,7 @@ def collect_edits(marker=False, qa=None, debug=False):
     for k, v in sc.items():
         (scdir / f"{int(k):04d}.bin").write_bytes(v)
     elf = eboot.decrypt(read_iso_file(ISO, "/PSP_GAME/SYSDIR/EBOOT.BIN"))
+    eboot.LOG.clear()
     elf = eboot.patch(elf, [len(sc[str(i)]) for i in range(32)])
     elf = eboot.patch_strings(elf, ins.glyph, ins.utf8)
     if debug:
@@ -74,6 +75,11 @@ def build(out, cpk_edits, iso_edits, force_cpks=(), work=ROOT / "build" / "tmp")
     return out
 
 
+def writes_log(iso):
+    """The EBOOT write log saved beside a built ISO (romdiff format: OFFSET ORIG_HEX NEW_HEX writer)."""
+    return iso.with_name(iso.stem + ".eboot-writes.txt")
+
+
 def sha1(path):
     with open(path, "rb") as f:
         return hashlib.file_digest(f, "sha1").hexdigest()
@@ -94,6 +100,8 @@ def main():
         out = build(a.out, {name: {} for name in CPKS}, {}, force_cpks=CPKS)
     else:
         out = build(a.out, *collect_edits(a.marker, a.qa, a.debug))
+    import eboot
+    writes_log(out).write_text(eboot.log_text() if not a.identity else "", encoding="utf-8")
     got = sha1(out)
     print(f"{out.relative_to(ROOT)}  {out.stat().st_size} bytes  sha1 {got}  ({time.time() - t:.1f}s)")
     if a.identity:

@@ -38,7 +38,9 @@ def main():
     if "--slow" in sys.argv:
         # ROM-level gate on a fresh build: nothing changed outside the allowed files, leaves and EBOOT ranges
         out = ROOT / "build" / "check" / "seitokai2_en.iso"
-        rc = run([str(ROOT / "tools" / "build.py"), "--out", str(out)]) or run([str(ROOT / "tools" / "romcheck.py"), str(out)])
+        # then no message left Japanese in the sc files that build wrote (build/sc; jp_left.py is noise on the pair font)
+        rc = (run([str(ROOT / "tools" / "build.py"), "--out", str(out)]) or run([str(ROOT / "tools" / "romcheck.py"), str(out)])
+              or run([str(ROOT / "tools" / "markercheck.py"), "--built", str(ROOT / "build" / "sc")]))
         if rc:
             return rc
     return 0
