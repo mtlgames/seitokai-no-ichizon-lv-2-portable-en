@@ -2,9 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b184 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001-sc/0004, sc/0005 to m01200; next b185 = sc/0005 from m01201).
+- **Phase:** 6. Translate in progress (b001-b185 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001-sc/0004, sc/0005 to m01323; 22,545/24,584 lines; next b186 = sc/0005 from m01324).
 - **Done:**
+  - Phase 6, session 21, end: b185 merged (sc/0005 m01201-m01323, c011-c012: radio wrap-up, the treasure-hunt
+    plan ("The Hekiyou Academy Legendary Treasure Murder Case"; ポロリ = "wardrobe malfunction, something popping
+    out" / "Sugisaki's head popping off?"), the no-hint test run with Lilicia, who Ken helps). All one page.
   - Phase 6, session 21, cont.: b180-b184 merged (sc/0005 m00616-m01200, choices c005-c010: world-record branches
     (bikini / school swimsuit / naked parade with Lilicia, Ken's "world's best harem", cordless bungee, 60-hour
     kiss with a male couple's record), radio show "Kurimu Sakurano's All Night All-Space-Time" (Magiru's karaoke
@@ -122,7 +125,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b185 (sc/0005 m01201-, route 5: after the radio show). Guard hook blocks `check ... | tail && commit`: run check
+  b186 (sc/0005 m01324-, route 5: the treasure-hunt answer). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):

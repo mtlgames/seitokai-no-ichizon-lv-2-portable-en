@@ -9893,280 +9893,280 @@
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うん、死んでる。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, he's dead.",
+   "status": "done"
   },
   {
    "id": "0005:m01202",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "生きてますよ！！[n]意識飛びかかってましたけど！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm alive!! I almost blacked out, though!",
+   "status": "done"
   },
   {
    "id": "0005:m01203",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ま、急所は外してやったからな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I made sure to miss the vital spots.",
+   "status": "done"
   },
   {
    "id": "0005:m01204",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "自慢することじゃねぇぇぇ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's nothing to brag abouuut!",
+   "status": "done"
   },
   {
    "id": "0005:m01205",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "はいはい、キー君。そこまで。[n]自分から言い出したことでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, okay, Key-kun. That's enough. You're the one who suggested it, aren't you?",
+   "status": "done"
   },
   {
    "id": "0005:m01206",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "う……それはそうですけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh... well, that's true, but...",
+   "status": "done"
   },
   {
    "id": "0005:m01207",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "で、どうするの？[n]引き続き、まだメールで募集を続ける？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So, what now? Keep taking submissions by email?",
+   "status": "done"
   },
   {
    "id": "0005:m01208",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、それなんですけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, about that...",
+   "status": "done"
   },
   {
    "id": "0005:m01209",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "お姉ちゃんが豪快かつ爽快に[n]叩きのめしてしまったせいか、[n]皆、もう満足しちゃったみたいです。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe because Big Sis beat him down so boldly and so refreshingly, everyone seems satisfied already.",
+   "status": "done"
   },
   {
    "id": "0005:m01210",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "何それ！？[n]自分のコーナーすら成立させられないなんて、[n]杉崎って想像以上に役立たずだよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What?! You can't even keep your own segment going? Sugisaki, you're even more useless than I imagined.",
+   "status": "done"
   },
   {
    "id": "0005:m01211",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "……ああ、もう泣きたい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Man, I just want to cry.",
+   "status": "done"
   },
   {
    "id": "0005:m01212",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "それじゃあ、どうします？[n]何か別のコーナーで[n]ラジオ番組を再開しますか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then what should we do? Restart the radio show with some other segment?",
+   "status": "done"
   },
   {
    "id": "0005:m01213",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ええ、そうね！[n]これからが本番なのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, let's! The real show starts now!",
+   "status": "done"
   },
   {
    "id": "0005:m01214",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さあ、皆をじゃんじゃん楽しませるわよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, let's entertain everyone like crazy!",
+   "status": "done"
   },
   {
    "id": "0005:m01215",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ラジオ番組はこれにて終了！[n]皆、お疲れ様ー！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And that's the end of our radio show! Good work, everyone!",
+   "status": "done"
   },
   {
    "id": "0005:m01216",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "何とか最後まで続けられたわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We somehow kept it going to the end.",
+   "status": "done"
   },
   {
    "id": "0005:m01217",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あの、皆さん。[n]ラジオを聞いた生徒から感想が[n]メールで届いてます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Um, everyone. Students who listened to the radio are sending in their thoughts by email.",
+   "status": "done"
   },
   {
    "id": "0005:m01218",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "え？　どんな感想？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? What do they say?",
+   "status": "done"
   },
   {
    "id": "0005:m01219",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "楽しかったとか、元気が出たとか、[n]そういう感想ばかりです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "They're all saying it was fun, or it cheered them up!",
+   "status": "done"
   },
   {
    "id": "0005:m01220",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ほんとか！？　やったじゃん！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Seriously?! We did it!",
+   "status": "done"
   },
   {
    "id": "0005:m01221",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "アカちゃん、頑張った甲斐があったわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Aka-chan, it was worth all the hard work.",
+   "status": "done"
   },
   {
    "id": "0005:m01222",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "うん、これで生徒会の役目を果たせたよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, now we've done the council's job!",
+   "status": "done"
   },
   {
    "id": "0005:m01223",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "皆、異論はないわね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No objections, everyone?",
+   "status": "done"
   },
   {
    "id": "0005:m01224",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "まあ、いいですけど……その宝は[n]どうやって用意するんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, that's fine, but... how are we going to get this treasure ready?",
+   "status": "done"
   },
   {
    "id": "0005:m01225",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "別に用意する必要はないわよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We don't need to get anything ready.",
+   "status": "done"
   },
   {
    "id": "0005:m01226",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "……用意する必要ないってどういうことだ？[n]それじゃ宝探しにならないだろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...What do you mean we don't need to? Then it's not a treasure hunt.",
+   "status": "done"
   },
   {
    "id": "0005:m01227",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "江戸時代くらいに埋められた埋蔵金を[n]ターゲットにすればいいでしょ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We can just go after some buried gold from the Edo period or so.",
+   "status": "done"
   },
   {
    "id": "0005:m01228",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなの一般生徒が見つけられるわけ[n]ないじゃないですか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There's no way regular students could find something like that!",
+   "status": "done"
   },
   {
    "id": "0005:m01229",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そもそも、埋まってるかどうかも[n]分からないわけだしね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We don't even know if any is buried in the first place.",
+   "status": "done"
   },
   {
    "id": "0005:m01230",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "う～ん……だったら、[n]もっと手近な所にあるものを[n]宝にしようよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm... then let's make something closer at hand the treasure.",
+   "status": "done"
   },
   {
    "id": "0005:m01231",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "校長室にトロフィーとかメダルとか[n]一杯あったよね。それを宝にしちゃえば……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There were lots of trophies and medals in the principal's office, right? If we make those the treasure...",
+   "status": "done"
   },
   {
    "id": "0005:m01232",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それ、探す必要ありませんよねぇ！？[n]ていうか、勝手にあげたら窃盗ですよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There's no need to search for those, is there?! And giving them away without asking is theft!",
+   "status": "done"
   },
   {
    "id": "0005:m01233",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でもＲＰＧの宝探しはそういうものですよ？[n]勝手に人の家に入って戸棚やツボを漁ったり、[n]宝箱を開けたり……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But that's RPG treasure hunting, you know? Barging into houses, rummaging through cabinets and pots, opening chests...",
+   "status": "done"
   },
   {
    "id": "0005:m01234",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それは、装備している武器で[n]脅しているのじゃないかしら？[n]抵抗したら容赦はしない……という意味で。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't you think they're threatening people with the weapons they have equipped? As in, resist and you'll get no mercy.",
+   "status": "done"
   },
   {
    "id": "0005:m01235",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それじゃ窃盗も飛び越えて強盗ですよ！[n]勇者はそんなことしません！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's past theft and into robbery! Heroes don't do that!",
+   "status": "done"
   },
   {
    "id": "0005:m01236",
@@ -10174,320 +10174,320 @@
    "speaker": "桜野くりむ",
    "jp": "とりあえず、宝物を何にするかは[n]後で考えるとして……このイベントのタイトルは[n]碧陽学園秘宝伝説殺人事件に決定！[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "We'll pick the treasure later... This event is called \"The Hekiyou Academy Legendary Treasure Murder Case\"!",
+   "status": "done"
   },
   {
    "id": "0005:m01237",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "殺人事件！？[n]そんなもの起きてませんよ！[n]意味が分かりません！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Murder case?! Nothing like that has happened! That makes no sense!",
+   "status": "done"
   },
   {
    "id": "0005:m01238",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えー？　秘宝伝説っていったら、[n]殺人事件がよくセットになってるでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? When there's a legendary treasure, a murder case usually comes with it, right?",
+   "status": "done"
   },
   {
    "id": "0005:m01239",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "テレビの見すぎです！[n]そもそも、ただの宝探しがいつの間に[n]秘宝伝説とやらになったんですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You watch too much TV! And when did a plain treasure hunt turn into some \"legendary treasure\" anyway?!",
+   "status": "done"
   },
   {
    "id": "0005:m01240",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "その方が何となく面白そうな感じがするし、[n]皆も喜ぶでしょ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It just sounds more fun that way, and everyone will love it, right?",
+   "status": "done"
   },
   {
    "id": "0005:m01241",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "誇大表現もいいとこですよ！[n]むしろイベントを面白くしたいなら、[n]ポロリとか入れましょうよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a huge exaggeration! If you want to make the event fun, let's throw in a little wardrobe malfunction, something popping out!",
+   "status": "done"
   },
   {
    "id": "0005:m01242",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "杉崎の首がポロリ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki's head popping off?",
+   "status": "done"
   },
   {
    "id": "0005:m01243",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなポロリはイヤだぁぁぁ！[n]殺人事件から離れてくださいっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Not that kind of popping ouuut! Get away from the murder case!",
+   "status": "done"
   },
   {
    "id": "0005:m01244",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "でも、宝探しをやるにしても、[n]いきなりは難しいんじゃないでしょうか。[n]どのくらいの難易度に設定するかとか……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But even if we do a treasure hunt, wouldn't it be hard to just jump into it? Like deciding how hard to make it...",
+   "status": "done"
   },
   {
    "id": "0005:m01245",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そうね。[n]だったら、まずは少人数で[n]テストしてみてはどうかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True. Then how about testing it with a small group first?",
+   "status": "done"
   },
   {
    "id": "0005:m01246",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いいけど、でもテストとはいえ[n]参加者は少しでも多い方がいいかも。[n]その方が楽しいし！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sure, but even if it's a test, maybe the more people, the better. It's more fun that way!",
+   "status": "done"
   },
   {
    "id": "0005:m01247",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "だったら、誰か呼んでみますか？[n]リリシアさんとか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then should we invite someone? Like Lilicia-san.",
+   "status": "done"
   },
   {
    "id": "0005:m01248",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうね、それでいいわ。[n]じゃあ今すぐ呼んできて！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, that works. Then go get her right now!",
+   "status": "done"
   },
   {
    "id": "0005:m01249",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "何かと思えば、宝探しですって？[n]これは一体何のお遊びですの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I wondered what this was about, and it's a treasure hunt? What sort of game is this?",
+   "status": "done"
   },
   {
    "id": "0005:m01250",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "正確に言うと、宝探しのテストです。[n]学園全体のイベントでやりたいんですけど、[n]その前に少人数で試そうってことになりまして。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "To be exact, it's a test run. We want a treasure hunt for the whole academy, but we're trying it with a few people first.",
+   "status": "done"
   },
   {
    "id": "0005:m01251",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "テストとはいえ[n]少しでも人数が多い方がいいので、[n]リリシアさんにもご協力をお願いします。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even for a test, the more people the better, so we'd like to ask for your help too, Lilicia-san.",
+   "status": "done"
   },
   {
    "id": "0005:m01252",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "まあ、学園のためになるのなら、[n]協力するのは構いませんが……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, if it's for the good of the academy, I don't mind helping, but...",
+   "status": "done"
   },
   {
    "id": "0005:m01253",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ありがとうございます！[n]お礼は、俺の体で[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Thank you very much! As thanks, my body is--",
+   "status": "done"
   },
   {
    "id": "0005:m01254",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "要りませんわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't want it!",
+   "status": "done"
   },
   {
    "id": "0005:m01255",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "うう、まだ最後まで言ってないのに……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu, I didn't even finish...",
+   "status": "done"
   },
   {
    "id": "0005:m01256",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "とにかくこれで、人数の方はＯＫね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, that settles the number of people.",
+   "status": "done"
   },
   {
    "id": "0005:m01257",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なぁ、肝心の宝物はどうするんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, what about the actual treasure?",
+   "status": "done"
   },
   {
    "id": "0005:m01258",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "あ、それは私が用意するよ！[n]皆はそれを探してくれる？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, I'll get that ready! Will you all look for it?",
+   "status": "done"
   },
   {
    "id": "0005:m01259",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "分かりました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Understood.",
+   "status": "done"
   },
   {
    "id": "0005:m01260",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "じゃあ、私は隠しに行って来るね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then I'll go hide it.",
+   "status": "done"
   },
   {
    "id": "0005:m01261",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "隠して来たわ！[n]それじゃあ、始めるわよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I hid it! Then let's begin!",
+   "status": "done"
   },
   {
    "id": "0005:m01262",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょっと待ってください。[n]宝物って、何を探せばいいんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hold on a sec. What exactly are we looking for?",
+   "status": "done"
   },
   {
    "id": "0005:m01263",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それは見つけてからのお楽しみ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a surprise until you find it!",
+   "status": "done"
   },
   {
    "id": "0005:m01264",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "でも、会長さんが用意した宝物だろ？[n]だいたい想像つくよな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But it's treasure Prez picked out, right? I can pretty much guess.",
+   "status": "done"
   },
   {
    "id": "0005:m01265",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そうだね……キレイなビー玉か、貝殻か……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True... a pretty marble, or a seashell...",
+   "status": "done"
   },
   {
    "id": "0005:m01266",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あるいは瓶の王冠……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Or a bottle cap...",
+   "status": "done"
   },
   {
    "id": "0005:m01267",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ぴかぴかの泥団子もありえますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A shiny mud ball is possible too.",
+   "status": "done"
   },
   {
    "id": "0005:m01268",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "皆、私にどういうイメージ持ってるの！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of image do you all have of me?!",
+   "status": "done"
   },
   {
    "id": "0005:m01269",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、どこに隠したかヒントはないんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, isn't there a hint about where you hid it?",
+   "status": "done"
   },
   {
    "id": "0005:m01270",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ヒ、ヒント？[n]うーん……ノーヒントで！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A-A hint? Hmm... no hints!",
+   "status": "done"
   },
   {
    "id": "0005:m01271",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "隠した物が何か分からないうえ、[n]場所のヒントもない状態では[n]探すのはかなり難しいのではなくて？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Not knowing what was hidden, with no hint about where... wouldn't finding it be rather difficult?",
+   "status": "done"
   },
   {
    "id": "0005:m01272",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "でも、だからと言って[n]アカちゃんに丁度いいヒントを考えさせるのは[n]相当骨が折れるわよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But even so, getting Aka-chan to come up with a hint that's just right would take a great deal of work, you know?",
+   "status": "done"
   },
   {
    "id": "0005:m01273",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "さりげなくひどいことを[n]言われてるよねぇ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You just casually said something mean about me, didn't you?!",
+   "status": "done"
   },
   {
    "id": "0005:m01274",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "まぁ、とりあえずテストですし。[n]今回はノーヒントのまま進めてみましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, it's just a test for now. Let's try it with no hints this time.",
+   "status": "done"
   },
   {
    "id": "0005:m01275",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "それじゃあ、スタート！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then, start!",
+   "status": "done"
   },
   {
    "id": "0005:m01276",
@@ -10495,40 +10495,40 @@
    "speaker": "杉崎鍵",
    "jp": "（さて……どうするかな。[n]　一人で探すか、それとも誰かを手伝うか。[n]　それともしばらく様子を見るか？）[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "(Now... what should I do? Search on my own, or help someone? Or wait and see for a while?)",
+   "status": "done"
   },
   {
    "id": "0005:c011.0",
    "kind": "choice",
    "jp": "一人で探そう！",
    "after": "0005:m01276",
-   "en": "",
-   "status": "todo"
+   "en": "I'll search on my own!",
+   "status": "done"
   },
   {
    "id": "0005:c011.1",
    "kind": "choice",
    "jp": "誰かを手伝おう！",
    "after": "0005:m01276",
-   "en": "",
-   "status": "todo"
+   "en": "I'll help someone!",
+   "status": "done"
   },
   {
    "id": "0005:c011.2",
    "kind": "choice",
    "jp": "しばらく様子を見よう……。",
    "after": "0005:m01276",
-   "en": "",
-   "status": "todo"
+   "en": "I'll wait and see for a while...",
+   "status": "done"
   },
   {
    "id": "0005:m01277",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（よし、一人で探そう！）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(All right, I'll search on my own!)",
+   "status": "done"
   },
   {
    "id": "0005:m01278",
@@ -10536,392 +10536,392 @@
    "speaker": "杉崎鍵",
    "jp": "（よし、誰かを手伝おう！[n]　問題は、誰にするかだな……）[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "(All right, I'll help someone! The question is who...)",
+   "status": "done"
   },
   {
    "id": "0005:c012.0",
    "kind": "choice",
    "jp": "真冬ちゃんにするか。",
    "after": "0005:m01278",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu-chan, maybe.",
+   "status": "done"
   },
   {
    "id": "0005:c012.1",
    "kind": "choice",
    "jp": "知弦さんにするか。",
    "after": "0005:m01278",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san, maybe.",
+   "status": "done"
   },
   {
    "id": "0005:c012.2",
    "kind": "choice",
    "jp": "深夏にするか。",
    "after": "0005:m01278",
-   "en": "",
-   "status": "todo"
+   "en": "Minatsu, maybe.",
+   "status": "done"
   },
   {
    "id": "0005:m01279",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（真冬ちゃんにするか）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Mafuyu-chan, maybe.)",
+   "status": "done"
   },
   {
    "id": "0005:m01280",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（知弦さんにするか）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Chizuru-san, maybe.)",
+   "status": "done"
   },
   {
    "id": "0005:m01281",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（深夏にするか）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(Minatsu, maybe.)",
+   "status": "done"
   },
   {
    "id": "0005:m01282",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "（しばらく様子を見よう……）[n]",
-   "en": "",
-   "status": "todo"
+   "en": "(I'll wait and see for a while...)",
+   "status": "done"
   },
   {
    "id": "0005:m01283",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "それでは、先に行かせてもらいますわ！[n]言っておきますが、[n]たとえテストでも負けませんわよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then I shall go on ahead! Let me tell you, I won't lose, even if it's only a test!",
+   "status": "done"
   },
   {
    "id": "0005:m01284",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "その言葉、そっくりそのまま返すわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll return those words to you, exactly as they are.",
+   "status": "done"
   },
   {
    "id": "0005:m01285",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "よし、あたし達も行くか！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "All right, let's go too!",
+   "status": "done"
   },
   {
    "id": "0005:m01286",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そうだね、頑張って探さなきゃ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, we have to search hard...",
+   "status": "done"
   },
   {
    "id": "0005:m01287",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "真冬ちゃん、待って！[n]一緒に探さない？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mafuyu-chan, wait! Want to search together?",
+   "status": "done"
   },
   {
    "id": "0005:m01288",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "えっ？　いいですけど……でも、[n]宝物を見つけたらどうするんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? That's fine, but... what happens when we find the treasure?",
+   "status": "done"
   },
   {
    "id": "0005:m01289",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それは真冬ちゃんの好きにしていいよ。[n]俺は、真冬ちゃんを手伝いたいだけだから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You can do whatever you like with it, Mafuyu-chan. I just want to help you.",
+   "status": "done"
   },
   {
    "id": "0005:m01290",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "杉崎先輩……ありがとうございます。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sugisaki-senpai... thank you.",
+   "status": "done"
   },
   {
    "id": "0005:m01291",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、行こうか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then, shall we go?",
+   "status": "done"
   },
   {
    "id": "0005:m01292",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay...!",
+   "status": "done"
   },
   {
    "id": "0005:m01293",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、待ってください！[n]一緒に探しませんか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san, wait! Won't you search with me?",
+   "status": "done"
   },
   {
    "id": "0005:m01294",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "別に構わないけど……宝物を見つけたら[n]どうするつもりなのかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't mind... but what do you plan to do when we find the treasure?",
+   "status": "done"
   },
   {
    "id": "0005:m01295",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それは知弦さんに差し上げますよ。[n]俺は、知弦さんを手伝いたいだけですから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You can have it, Chizuru-san. I just want to help you.",
+   "status": "done"
   },
   {
    "id": "0005:m01296",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら、意外ね。[n]キー君なら、アカちゃんの宝物を[n]欲しがると思ったのに。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, that's unexpected. I thought you'd want Aka-chan's treasure for yourself, Key-kun.",
+   "status": "done"
   },
   {
    "id": "0005:m01297",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ははは、それは知弦さんも一緒でしょう？[n]とにかく早く探しましょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hahaha, isn't that true of you too, Chizuru-san? Anyway, let's hurry and search.",
+   "status": "done"
   },
   {
    "id": "0005:m01298",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "おーい、深夏！[n]手伝ってやろうか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Heeey, Minatsu! Want a hand?",
+   "status": "done"
   },
   {
    "id": "0005:m01299",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "はあ？　お前、何を企んでるんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? What are you scheming?",
+   "status": "done"
   },
   {
    "id": "0005:m01300",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、別に何も？[n]俺はただ、深夏を手伝いたいって思っただけだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nothing, really? I just thought I'd like to help you, Minatsu.",
+   "status": "done"
   },
   {
    "id": "0005:m01301",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "に、似合わないこと言うんじゃねーよ。[n]あたしは一人で探せるし。[n]それに、宝物を見つけたらどうするんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "D-Don't say stuff that doesn't suit you. I can search by myself. Besides, what happens when we find the treasure?",
+   "status": "done"
   },
   {
    "id": "0005:m01302",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "それはお前がもらえばいいよ。[n]二人で探した方が楽だろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You can have it. Searching is easier with two, right?",
+   "status": "done"
   },
   {
    "id": "0005:m01303",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "ま、まあ、それはそうだけど。[n]付いてくるなら勝手にしろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, that's true. If you're tagging along, do what you want.",
+   "status": "done"
   },
   {
    "id": "0005:m01304",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ああ、そうさせてもらうよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, I'll do just that.",
+   "status": "done"
   },
   {
    "id": "0005:m01305",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "……あれ、杉崎。[n]何のんびりしてるの？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh, Sugisaki. Why are you just lazing around?",
+   "status": "done"
   },
   {
    "id": "0005:m01306",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "いや、ちょっと様子を見てからに[n]しようかなって思いまして。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, I just thought I'd wait and see for a bit first.",
+   "status": "done"
   },
   {
    "id": "0005:m01307",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "イベントのテストなんだから、[n]さっさと探しに行きなさいよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This is a test of the event, so hurry up and go search.",
+   "status": "done"
   },
   {
    "id": "0005:m01308",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "これもやり方のひとつですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This is one way of doing it too.",
+   "status": "done"
   },
   {
    "id": "0005:m01309",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どこに隠してあるかも分からないんだから、[n]闇雲に探すより、じっくり方策を考えてから[n]行動した方がいいと思いません？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We don't even know where it's hidden, so isn't it better to think up a plan first instead of searching blindly?",
+   "status": "done"
   },
   {
    "id": "0005:m01310",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ふ～ん。[n]そんなものかなぁ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm. Is that how it works?",
+   "status": "done"
   },
   {
    "id": "0005:m01311",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そんなもんですよ。あ、でも……こうやって[n]ぼけっと考えてるだけってのもどうかと思うし、[n]会長、俺と話をしましょうよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's how it works. Oh, but... just sitting here spacing out isn't great either, so President, let's talk.",
+   "status": "done"
   },
   {
    "id": "0005:m01312",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "えっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh?!",
+   "status": "done"
   },
   {
    "id": "0005:m01313",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "宝の隠し場所なんて、聞いたりしませんから。[n]ただの世間話ですよ。会長と喋ってれば、[n]それだけでも何かひらめくかなって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I won't ask where it's hidden. Just small talk. Chatting with you, President, might give me some inspiration.",
+   "status": "done"
   },
   {
    "id": "0005:m01314",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そ、それなら別にいいけど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, if that's all, then fine...",
+   "status": "done"
   },
   {
    "id": "0005:m01315",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "じゃあ、決まりですね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Then it's settled!",
+   "status": "done"
   },
   {
    "id": "0005:m01316",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "しばらく喋ったら、[n]ちゃんと探しに行きなさいよ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "After we talk for a bit, go search properly, okay?",
+   "status": "done"
   },
   {
    "id": "0005:m01317",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "分かってますって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I know, I know.",
+   "status": "done"
   },
   {
    "id": "0005:m01318",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さて……俺はどうするかな。[n]とりあえず、会長の教室から探してみるか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now... what should I do? For starters, I'll try searching the President's classroom.",
+   "status": "done"
   },
   {
    "id": "0005:m01319",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "結局、誰も見つけられませんでしたね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In the end, nobody found it...",
+   "status": "done"
   },
   {
    "id": "0005:m01320",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "これでも、会長さんが隠しそうな場所は[n]片っ端から全部探したんだけどなぁ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And I searched every place Prez might hide something, one after another...",
+   "status": "done"
   },
   {
    "id": "0005:m01321",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "どこにあるのか見当もつきませんわ……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I haven't the faintest idea where it could be...",
+   "status": "done"
   },
   {
    "id": "0005:m01322",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "やっぱり、隠し場所のヒントが何もない状態では[n]かなり難しいわね……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "As expected, it's quite hard with no hint at all about the hiding place...",
+   "status": "done"
   },
   {
    "id": "0005:m01323",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "会長……一体どこに何を隠したんですか？[n]そろそろ答えを教えてください。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "President... what did you hide, and where? Please tell us the answer already.",
+   "status": "done"
   },
   {
    "id": "0005:m01324",
