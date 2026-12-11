@@ -2,10 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: all batches merged (b001-b220, every line; `stats` shows 24,583/24,584 because
-  eboot:save.10 is a blank label, full-width spaces, left empty on purpose). Story pass: 60 of 64 chapters
-  ok/fixed; 4 await a re-review (see Next).
+- **Phase:** 7. Insert, fit, check (phase 6 done: every line translated, story pass gate exits 0 on all 64
+  chapters).
 - **Done:**
+  - Phase 6, session 25 (2026-12-12): story pass rounds 3-4. 0003-p02, 0004-p09, 0005-p05 re-reviewed `fixed`;
+    0001-p16's round-2 fix of m06028 was wrong (Ken's "LOL" mocks Kurimu's own argument, see m06034), so s003
+    restored "Sugisaki, I'm being serious here!" and the re-review passed. `qa_gate.py check
+    work/qa/story/manifest.tsv work/qa/story/verdicts` exits 0 (64/64); `tools/check.py` green.
   - Phase 6, session 24 (2026-12-12): story pass. `docs/story-reviewer-brief.md`; `tools/story_review.py run|parse`
     (prompt = brief + synopsis + style ref + glossary + chapter, review agent `claude`, 4 at a time; parse writes
     work/qa/story/verdicts, Minors to `docs/polish.md`, Critical/Important to work/qa/story/findings.tsv);
@@ -251,15 +254,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 6, finish the story pass):** round 3 (re-review of 0001-p16 0003-p02 0004-p09 0005-p05 after the s002
-  fixes) was stopped by Claude Code for low system memory, not by a fault. Run
-  `python -X utf8 tools/story_review.py run --fixed` (it takes the todo list; the previous findings come from
-  reports/<ch>.prev.md), then `story_review.py parse --fixed <the 4>`. Fix any finding with `story_fix.py stage s003`
-  -> `s003.out.tsv` -> `batches.py check/merge s003 --overwrite`, rerun `tools/story.py` + `qa_gate.py init ...`,
-  repeat on the changed chapters. Phase 6 is done when `qa_gate.py check work/qa/story/manifest.tsv
-  work/qa/story/verdicts` exits 0. work/ is gitignored: if work/qa/story is gone, rerun the whole pass. Then phase 7.
-  Known pattern left for the polish pass: Mafuyu's English sometimes calls herself "she" after "Mafuyu"; reviewers
-  flagged it only where it read as a narrator.
+- **Next (phase 7, insert, fit, check):** build green with width/overflow lint clean, control codes matched and
+  `romdiff.py` showing no writes outside allowed ranges (`references/pipeline.md` §Checks). Open phase-7 items
+  from the bugs below: the backlog continuation-page bug (pick a/b/c), the pair-font column-7 shadow and the pair
+  budget on the full script. Any English line changed from here on costs its chapter its story verdict: after an
+  edit, rerun `tools/story.py` + `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`
+  and re-review the changed chapters (`story_review.py run --fixed CH`, which feeds reports/CH.md's findings back
+  and rotates it to CH.prev.md; then `parse --fixed CH`). work/ is gitignored: if work/qa/story is gone, rerun
+  the whole pass. `docs/polish.md` holds 838 unticked Minors that phase 9's release check requires cleared
+  (fix or tick each). Known pattern among them: Mafuyu's English sometimes calls herself "she" after "Mafuyu".
 - **Translation notes (phase 6, done):** glossary from the DS game
   `../seitokai-no-ichizon-ds-suru-seitokai-en`. Box budgets in `docs/boxes.tsv`: msg 44 letters x 3 lines a page
   (insert.py wraps and pages; keep messages to one page where the meaning allows, see the backlog bug), choice 44,
