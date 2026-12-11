@@ -2,9 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b004 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
-  m00111; next b005).
+- **Phase:** 6. Translate in progress (b001-b009 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
+  m00708; next b010).
 - **Done:**
+  - Phase 6, session 2 (2026-12-12): b005-b009 merged (sc/0001 m00112-m00708, choices c004-c006). Gags adapted
+    are listed in glossary.md §Decisions from earlier batches.
   - Phase 6, session 1 (2026-12-12):
     - `tools/batches.py` (split/check/merge/fit/stats; check.py runs `check` on all shipped English). Batches
       b001-b220 split in work/tl (gitignored; b-numbers are stable while work/ survives; `split` refuses to
@@ -16,7 +18,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b005. UNSURE: 0001:c000 乗る/乗らない ("Get on board" / "Don't get on board") sits before sc/0001's first
+  b010. UNSURE: 0001:c000 乗る/乗らない ("Get on board" / "Don't get on board") sits before sc/0001's first
   message; find where it is used (scdis) and reword if it is literal riding. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a

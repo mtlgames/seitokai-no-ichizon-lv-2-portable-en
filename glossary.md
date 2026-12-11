@@ -93,3 +93,7 @@ spellings when a term from that game comes up here.
 
 ## Decisions from earlier batches
 - (added as batches merge)
+- 廃人 (Mafuyu's online-game habit) = "game addict" / "internet addict"; ホモォ = "Homooo."; カップリング = "shipping".
+- 気を練る = "focus my ki"; Minatsu's umbrella special move = "STRAAAASH!!" (b007).
+- sc/0001 四字熟語 gag (Chizuru's profile): "fair and lovely / Cool and collected / Prim and proper / Surf and turf",
+  Kurimu explains it as "this and that" phrases (b009); keep if the gag returns.
