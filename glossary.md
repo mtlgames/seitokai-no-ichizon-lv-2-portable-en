@@ -109,3 +109,10 @@ spellings when a term from that game comes up here.
   "Death-Soul Hellhound"; her sniper alias イレイザーキャット = "Eraser Cat" (b029-b030).
 - 最強の盾/最強の眼 = "Ultimate Shield"/"Ultimate Eye"; Kurimu's android gear: ロケットパンチ "Rocket Punch",
   加速装置 "accelerator" (b022, b027). Mafuyu imitating Chizuru keeps her polite tail as ", desu" (b029).
+- Ken's forged will (b031-b032): ポートアイランド連続殺人事件 = "The Port Island Serial Murder Case", culprit ヤスシ =
+  "Yasushi"; ホネ筋マン = "Bonemuscle Man"; テラワロス = "L-O-L-Z"; chapters "The Room, the Shirt, and Yasushi",
+  "101 Yasushis". Ken's eroge (b034): 萌え萌え大作戦 "Moe-Moe Grand Operation", "Doki-Doki Panty Operation: The
+  Sniff-Sniff Lick-Lick Nom-Nom Story". Mutter posts ツイート = "mutters" (verb "mutter").
+- Web parodies (b035-b036): ゲラゲラ動画/ゲラ動 = "GuffawTube", ニクシィ = "Nixi", ムリー = "Muree", フェーズブック =
+  "Phasebook", えすえぬけー (SNK gag) = "S-N-K" / "100 Mega Shock"; くりちゃん (innuendo) = "Cream Pie" (ties to
+  "Cream"); プチプチアイドル・マイスター = "Petit-Petit Idol Meister", 狐面の暗音 = "Fox-Mask Anne".
