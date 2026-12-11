@@ -5,111 +5,111 @@
    "id": "0005:c000.0",
    "kind": "choice",
    "jp": "乗る",
-   "en": "",
-   "status": "todo"
+   "en": "Go along with it",
+   "status": "done"
   },
   {
    "id": "0005:c000.1",
    "kind": "choice",
    "jp": "乗らない",
-   "en": "",
-   "status": "todo"
+   "en": "Don't go along with it",
+   "status": "done"
   },
   {
    "id": "0005:m00000",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "死を考えるのは死ぬためじゃない、[n]生きるためなのよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "We don't think about death in order to die! We think about it in order to live!",
+   "status": "done"
   },
   {
    "id": "0005:m00001",
    "kind": "msg",
    "speaker": "(none)",
    "jp": "会長がいつものように小さな胸を張って[n]何かの本の受け売りを偉そうに語っていた。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "As usual, the President puffed out her little chest and smugly recited something she'd read in a book.",
+   "status": "done"
   },
   {
    "id": "0005:m00002",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "会長さんにしては、[n]珍しく重いテーマだな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's an unusually heavy theme, for you, Prez.",
+   "status": "done"
   },
   {
    "id": "0005:m00003",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "気軽に死ぬだの生きるだのって話を[n]するのは、典型的な中二病の症状ですよ。[n]読者にウザがられますよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Tossing around talk of life and death so casually is a classic symptom of chuunibyou. The readers will find it annoying.",
+   "status": "done"
   },
   {
    "id": "0005:m00004",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "杉崎に言われたくないよっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't want to hear that from you, Sugisaki!",
+   "status": "done"
   },
   {
    "id": "0005:m00005",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "会長さん、真冬には分かります！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "President, Mafuyu understands!",
+   "status": "done"
   },
   {
    "id": "0005:m00006",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ゲームをやりながら、[n]今死んだら稼いだ経験値がパーになる！[n]死にたくない！　よくそう考えたりします。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "When Mafuyu plays games, she often thinks, \"If I die now, I'll lose all the EXP I earned! I don't want to die!\"",
+   "status": "done"
   },
   {
    "id": "0005:m00007",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "そうじゃなくて！[n]私が言いたいのは、校内で世界滅亡論が[n]流行ってるってことなの！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not it! What I'm trying to say is that end-of-the-world theories are all the rage at school!",
+   "status": "done"
   },
   {
    "id": "0005:m00008",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "確かに……その噂は、[n]あちこちで耳にしますね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True... I've been hearing that rumor all over the place.",
+   "status": "done"
   },
   {
    "id": "0005:m00009",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "でもさー、その手の噂って[n]今まで色んなのが出てきては、[n]結局何も起こらずに消えてったよな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But, like, all sorts of rumors like that have popped up before, and they all just faded away without anything happening.",
+   "status": "done"
   },
   {
    "id": "0005:m00010",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "確かにそうね。でもそれは、[n]世界が滅亡せずに済んだということだから、[n]ありがたいことなんじゃないかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's true. But that means the world got away without ending, so isn't that something to be grateful for?",
+   "status": "done"
   },
   {
    "id": "0005:m00011",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "何もなかったのはいいことだけど、[n]人騒がせだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's good that nothing happened, but it's still a big fuss over nothing!",
+   "status": "done"
   },
   {
    "id": "0005:m00012",
@@ -117,816 +117,816 @@
    "speaker": "椎名真冬",
    "jp": "でも、ものすごく盛り上がったのも[n]ありましたよね。[n]一番有名なのは……。[n]",
    "nowait": true,
-   "en": "",
-   "status": "todo"
+   "en": "But some of them got people really worked up, didn't they? The most famous one was...",
+   "status": "done"
   },
   {
    "id": "0005:c001.0",
    "kind": "choice",
    "jp": "ノストラダムスの予言だね。",
    "after": "0005:m00012",
-   "en": "",
-   "status": "todo"
+   "en": "Nostradamus's prophecy.",
+   "status": "done"
   },
   {
    "id": "0005:c001.1",
    "kind": "choice",
    "jp": "やっぱりマヤ暦だろう。",
    "after": "0005:m00012",
-   "en": "",
-   "status": "todo"
+   "en": "Gotta be the Mayan calendar.",
+   "status": "done"
   },
   {
    "id": "0005:c001.2",
    "kind": "choice",
    "jp": "どこかの大統領の予言かな。",
    "after": "0005:m00012",
-   "en": "",
-   "status": "todo"
+   "en": "Some president's prophecy, maybe.",
+   "status": "done"
   },
   {
    "id": "0005:m00013",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ノストラダムスの予言だね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nostradamus's prophecy.",
+   "status": "done"
   },
   {
    "id": "0005:m00014",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "はい、真冬もそう思います。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, Mafuyu thinks so too.",
+   "status": "done"
   },
   {
    "id": "0005:m00015",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "１９９９年７の月、[n]空から恐怖の大王が来るだろう……という[n]フレーズが大きな話題になったわね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"In the seventh month of 1999, a great King of Terror will come from the sky...\" That line was a huge topic, wasn't it?",
+   "status": "done"
   },
   {
    "id": "0005:m00016",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "恐怖の大王！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "King of Terror?!",
+   "status": "done"
   },
   {
    "id": "0005:m00017",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "あー、あいつか。[n]あたしが蹴散らしておいたけどな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, that guy. I kicked his butt for you, though.",
+   "status": "done"
   },
   {
    "id": "0005:m00018",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "さらりとすげぇこと言ったな、おい。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You just casually said something insane there, hey.",
+   "status": "done"
   },
   {
    "id": "0005:m00019",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "いやいや、そんなにすごくねーよ。[n]随分とてこずっちまったし……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nah, nah, it wasn't that impressive. He gave me a pretty hard time...",
+   "status": "done"
   },
   {
    "id": "0005:m00020",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そこじゃねぇよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not the part I meant!",
+   "status": "done"
   },
   {
    "id": "0005:m00021",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……まあ、もともと解釈の仕方は[n]数多くあるわけだから、その中のひとつと[n]考えておけばいいんじゃないかしら？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Well, there were always many ways to interpret it, so why not just think of that as one of them?",
+   "status": "done"
   },
   {
    "id": "0005:m00022",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "解釈の許容範囲が広すぎませんかねぇ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Isn't that a little too broad a range of interpretation?!",
+   "status": "done"
   },
   {
    "id": "0005:m00023",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "滅亡論なんて、そんなものでしょ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's what doomsday theories are like.",
+   "status": "done"
   },
   {
    "id": "0005:m00024",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やっぱりマヤ暦だろう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Gotta be the Mayan calendar.",
+   "status": "done"
   },
   {
    "id": "0005:m00025",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "あ、そっちですか。[n]真冬的にはノストラダムスかと[n]思っていましたが……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that one? Mafuyu thought you'd go with Nostradamus...",
+   "status": "done"
   },
   {
    "id": "0005:m00026",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ねぇねぇ、マヤ暦って何のこと？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hey, what's the Mayan calendar?",
+   "status": "done"
   },
   {
    "id": "0005:m00027",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "マヤ文明で用いられていた暦のことよ。[n]それが２０１２年の１２月で途切れていると[n]解釈されて、滅亡論に繋がったの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The calendar the Maya civilization used. It was interpreted as stopping in December 2012, which led to doomsday theories.",
+   "status": "done"
   },
   {
    "id": "0005:m00028",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "それで、結局どうなったんだ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "So what ended up happening?",
+   "status": "done"
   },
   {
    "id": "0005:m00029",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "どうもなってないわね。[n]途切れているのではなく、それはただの区切りで[n]新しい周期に入ったのだとも言われているし[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Nothing at all. Some say it doesn't stop, it just marks the end of one cycle and the start of a new one--",
+   "status": "done"
   },
   {
    "id": "0005:m00030",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "実は２０１５年だったとも言われているわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "And some say it was actually 2015.",
+   "status": "done"
   },
   {
    "id": "0005:m00031",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なーんだ、結局はいろんな解釈があって[n]確固たる根拠はないってことか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Pfft, so there are all kinds of interpretations and no solid proof, huh?",
+   "status": "done"
   },
   {
    "id": "0005:m00032",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "滅亡論なんて、そんなもんだろ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's what doomsday theories are like.",
+   "status": "done"
   },
   {
    "id": "0005:m00033",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どこかの大統領の予言かな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Some president's prophecy, maybe.",
+   "status": "done"
   },
   {
    "id": "0005:m00034",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "ええと……何ですか、それ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ummm... What's that?",
+   "status": "done"
   },
   {
    "id": "0005:m00035",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "あれ、知らない？[n]世界が終わるのはおよそ４５億年後だって[n]予言した大統領がいるんだよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, you don't know it? There's a president who predicted the world will end in about 4.5 billion years.",
+   "status": "done"
   },
   {
    "id": "0005:m00036",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "大統領が予言！？[n]それって、何だかかっこいいかも。[n]私も会長として、何か予言してみようかな！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A president making prophecies?! That sounds kind of cool. Maybe I'll try making a prophecy too, as president!",
+   "status": "done"
   },
   {
    "id": "0005:m00037",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やめてください。どうせ、[n]世界の滅亡は私の活躍で回避されるのよ！[n]……とか、適当な予言をするつもりでしょう。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Please don't. You're just going to make some random prophecy like \"The end of the world will be averted thanks to me!\"",
+   "status": "done"
   },
   {
    "id": "0005:m00038",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "…………。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "............",
+   "status": "done"
   },
   {
    "id": "0005:m00039",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "ち……違うもん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Th... That's not it.",
+   "status": "done"
   },
   {
    "id": "0005:m00040",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "まさかの図星！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I actually hit the bullseye?!",
+   "status": "done"
   },
   {
    "id": "0005:m00041",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "でもさー、４５億年後って言われても[n]あまりにも遠すぎてピンと来ないよな？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "But, like, 4.5 billion years from now is so far off it doesn't feel real, y'know?",
+   "status": "done"
   },
   {
    "id": "0005:m00042",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "ああ、それは太陽の寿命がそのくらいだと[n]言われているからよ。太陽が寿命を迎えれば、[n]当然、地球もなくなるわよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that's because the sun's lifespan is said to be about that long. When the sun dies, naturally, the Earth goes too.",
+   "status": "done"
   },
   {
    "id": "0005:m00043",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "なーんだ。[n]そんなの予言でもなんでもないじゃん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Pfft. Then that's not even a prophecy.",
+   "status": "done"
   },
   {
    "id": "0005:m00044",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "ですが、今流行っている世界滅亡論の噂は[n]何だかおかしいのですわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "However, there is something strange about the end-of-the-world rumor going around now!",
+   "status": "done"
   },
   {
    "id": "0005:m00045",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "リリシアさん！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Lilicia-san?!",
+   "status": "done"
   },
   {
    "id": "0005:m00046",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "何よ、いきなり入ってきて……！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What do you want, barging in here all of a sudden...!",
+   "status": "done"
   },
   {
    "id": "0005:m00047",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "藤堂先輩、おかしいって……何がですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Todo-senpai, strange how?",
+   "status": "done"
   },
   {
    "id": "0005:m00048",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "たいていの場合、こうした噂が広がる時には[n]なぜ滅亡すると考えるに至ったのかという根拠が[n]セットになっているはずですの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Normally, when a rumor like this spreads, it comes with a reason why people came to believe the world would end.",
+   "status": "done"
   },
   {
    "id": "0005:m00049",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "根拠？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A reason?",
+   "status": "done"
   },
   {
    "id": "0005:m00050",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そうか……確かにそうですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I see... You're right.",
+   "status": "done"
   },
   {
    "id": "0005:m00051",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "解釈の違いはあっても、[n]ノストラダムスの予言もマヤ暦も、[n]滅亡論の根拠として語られてるわけですもんね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Interpretations may differ, but Nostradamus and the Mayan calendar were both given as the basis for doomsday theories.",
+   "status": "done"
   },
   {
    "id": "0005:m00052",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "ところが今の噂は、原因や根拠には一切触れず、[n]ただ単に世界が滅亡するという言葉だけが[n]一人歩きしているのですわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yet this rumor gives no cause or basis at all. \"The world will end\" has simply taken on a life of its own.",
+   "status": "done"
   },
   {
    "id": "0005:m00053",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……それは、私も気になっていたのよね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...That's been bothering me as well.",
+   "status": "done"
   },
   {
    "id": "0005:m00054",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "世界の滅亡を信じた人が流した噂ではなくて、[n]噂を流したい人が流した……とでもいうような[n]感じがして。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It feels less like it came from people who believe the world will end, and more like someone wanted it spread.",
+   "status": "done"
   },
   {
    "id": "0005:m00055",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、それって……どういう意味ですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san, what... what do you mean by that?",
+   "status": "done"
   },
   {
    "id": "0005:m00056",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そのままの意味よ、キー君。[n]あくまでも私が感じたことにすぎないから、[n]それ以上は上手く言えないけれど……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Exactly what I said, Key-kun. It's only a feeling I have, so I can't put it any better than that...",
+   "status": "done"
   },
   {
    "id": "0005:m00057",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "何だか、気味が悪いですね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's kind of creepy.",
+   "status": "done"
   },
   {
    "id": "0005:m00058",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "まあでも、どうせ噂は噂だろ。[n]こういうのは、放置しておくに限るんじゃね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, a rumor's just a rumor anyway, right? Best thing to do with stuff like this is leave it alone, isn't it?",
+   "status": "done"
   },
   {
    "id": "0005:m00059",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "生徒会として、それでいいんですの！？[n]学園の風紀に影響を及ぼしかねませんわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Is that acceptable for the student council?! It could affect the school's discipline.",
+   "status": "done"
   },
   {
    "id": "0005:m00060",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そんなこと言われても、[n]噂するのをやめさせるわけにもいかねーし。[n]放っておくしかないと思うけどな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Even if you say that, we can't exactly make people stop talking. I think we just gotta leave it be.",
+   "status": "done"
   },
   {
    "id": "0005:m00061",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "リリシアはどうするつもりなの？[n]偉そうなことを言うのなら、[n]何か考えがあるんでしょうね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you planning to do, Lilicia? If you're going to talk so big, you must have some idea, right?",
+   "status": "done"
   },
   {
    "id": "0005:m00062",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "わたくしはジャーナリストとして、[n]調査で得た真実を正確に伝えるだけですわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "As a journalist, I merely report the truth I uncover through my investigation, accurately.",
+   "status": "done"
   },
   {
    "id": "0005:m00063",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "何かを強制したり、人心をコントロールするのは[n]わたくしの役目ではありませんの。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Forcing anything on people or controlling their hearts is not my role.",
+   "status": "done"
   },
   {
    "id": "0005:m00064",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "いつもでたらめな記事を書いて、[n]私達を悪者に仕立てあげようとしてるじゃない！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You always write made-up articles trying to make us look like the bad guys!",
+   "status": "done"
   },
   {
    "id": "0005:m00065",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "覚えにありませんわ！　ほーほほほ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I have no recollection of that! Ohohoho!",
+   "status": "done"
   },
   {
    "id": "0005:m00066",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "よし、分かった！[n]皆、ここはハーレムキングの俺に任せ[0D80][0D80][n]",
-   "en": "",
-   "status": "todo"
+   "en": "All right, I've got it! Everyone, leave this to me, the Harem King--",
+   "status": "done"
   },
   {
    "id": "0005:m00067",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "入るぞ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Coming in.",
+   "status": "done"
   },
   {
    "id": "0005:m00068",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ちょっ！？[n]真儀瑠先生、空気を読んでくださいよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey?! Magiru-sensei, read the room!",
+   "status": "done"
   },
   {
    "id": "0005:m00069",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "空気は見えない。[n]よって読めるものじゃない。[n]それとも杉崎、お前は空気が見える異能力者か？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A room has no words. Therefore it can't be read. Or are you saying, Sugisaki, that you're some psychic who can read rooms?",
+   "status": "done"
   },
   {
    "id": "0005:m00070",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "そういう意味じゃありません。[n]俺が言いたいのは、人の見せ場を[n]壊さないで欲しいということです！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not what I mean. What I'm saying is, please don't ruin my big moment!",
+   "status": "done"
   },
   {
    "id": "0005:m00071",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "ほう……？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh...?",
+   "status": "done"
   },
   {
    "id": "0005:m00072",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "原作でもこれといった出番がなく、[n]このゲームでも登場シーンがほとんどない[n]私にそんなことを言うのか……いい根性だな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You say that to me, who barely appears in the books and hardly gets a scene in this game? You've got nerve.",
+   "status": "done"
   },
   {
    "id": "0005:m00073",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "え？[n]あ……いや、そういうわけでは……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Oh... no, I didn't mean it like that...",
+   "status": "done"
   },
   {
    "id": "0005:m00074",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "って、なぜポケットからアンパン！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, why's there a bean-paste bun coming out of your pocket?!",
+   "status": "done"
   },
   {
    "id": "0005:m00075",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "差し入れだ。[n]たっぷり食べるといい。[n]ただし、口からではなく鼻からだが。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A gift. Eat as much as you like. Through your nose, not your mouth, mind you.",
+   "status": "done"
   },
   {
    "id": "0005:m00076",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "入るわけないでしょっ！？[n]誰か止めて！　真儀瑠先生、目がマジだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's not gonna fit!! Somebody stop her! Magiru-sensei's eyes are dead serious!",
+   "status": "done"
   },
   {
    "id": "0005:m00077",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "それより先生？[n]何をしに来たんです？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "More importantly, Sensei? What did you come here for?",
+   "status": "done"
   },
   {
    "id": "0005:m00078",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "紅葉、空気を読め。[n]私の見せ場を潰すつもりか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Akaba, read the room. Are you trying to ruin my big moment?",
+   "status": "done"
   },
   {
    "id": "0005:m00079",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "あら……見せ場だったのですか。[n]それは失礼しました。では、ごゆるりと。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh... was this your big moment? Pardon me, then. Please, take your time.",
+   "status": "done"
   },
   {
    "id": "0005:m00080",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "知弦さん、引き下がらないでぇぇぇぇぇ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Chizuru-san, don't back dooooooown!",
+   "status": "done"
   },
   {
    "id": "0005:m00081",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "少しくらいいいだろう？[n]お前の鼻にアンパンを半分……いや、[n]三分の一詰めたら出ていくから。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A little won't hurt, will it? I'll leave once I've stuffed half a bun up your nose... no, a third.",
+   "status": "done"
   },
   {
    "id": "0005:m00082",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "やめてください！[n]ていうか、用事はそれだけですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Please don't! And wait, is that all you came for?!",
+   "status": "done"
   },
   {
    "id": "0005:m00083",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "いや、お前らに残念な知らせを届けに来た。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, I came to deliver some unfortunate news to you lot.",
+   "status": "done"
   },
   {
    "id": "0005:m00084",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "残念な知らせ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Unfortunate news?",
+   "status": "done"
   },
   {
    "id": "0005:m00085",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "うむ。[n]明日、世界は滅亡するそうだ。誠に残念。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Mm. Apparently the world is going to end tomorrow. Truly unfortunate.",
+   "status": "done"
   },
   {
    "id": "0005:m00086",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "なんだ、真儀瑠先生が顧問を辞めるとか、[n]そういう話かと思いましたよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, I thought you were going to say you were quitting as our adviser or something, Magiru-sensei.",
+   "status": "done"
   },
   {
    "id": "0005:m00087",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "確かにそっちの方が悲しいな。[n]これ以上、出番が減ってはかなわん。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "True, that would be sadder. I can't afford any less screen time.",
+   "status": "done"
   },
   {
    "id": "0005:m00088",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "ですよねぇー。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Right? Ha ha.",
+   "status": "done"
   },
   {
    "id": "0005:m00089",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "…………。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "............",
+   "status": "done"
   },
   {
    "id": "0005:m00090",
    "kind": "msg",
    "speaker": "みんな",
    "jp": "……って、えええええええええっっっ！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Wait, WHAAAAAAAAAAT?!",
+   "status": "done"
   },
   {
    "id": "0005:m00091",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "世界が滅亡！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The world is ending?!",
+   "status": "done"
   },
   {
    "id": "0005:m00092",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "平然と何恐ろしいこと言ってんですか！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "How can you say something that terrifying with a straight face?!",
+   "status": "done"
   },
   {
    "id": "0005:m00093",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "冗談にもほどがありますわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A joke can only go so far!",
+   "status": "done"
   },
   {
    "id": "0005:m00094",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "いや、冗談ではない。[n]先ほど関係各所から連絡があってな。[n]明日、地球に隕石が衝突するそうだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No, it's no joke. I just got word from the relevant authorities. A meteorite is going to hit the Earth tomorrow.",
+   "status": "done"
   },
   {
    "id": "0005:m00095",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "隕石……ですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A meteorite... you say?",
+   "status": "done"
   },
   {
    "id": "0005:m00096",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "ああ。専門機関の発表によれば、[n]直径約１０キロメートル。[n]文明をリセットするには十分な大きさらしいぞ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes. According to the experts' announcement, it's about ten kilometers across. Plenty big enough to reset civilization, apparently.",
+   "status": "done"
   },
   {
    "id": "0005:m00097",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そんな……何かの間違いだろ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No way... That's gotta be some kind of mistake, right?",
+   "status": "done"
   },
   {
    "id": "0005:m00098",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "そうですよ！　それほど大きな隕石なら、[n]そんなに近付くまで[n]見つからないわけがないじゃないですか。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! A meteorite that big couldn't possibly go unnoticed until it got this close.",
+   "status": "done"
   },
   {
    "id": "0005:m00099",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "その意見はもっともだ。[n]ひょっとすると、地球を改造するために[n]異星人が送り込んできたのかもしれないな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A fair point. Maybe aliens sent it to remodel the Earth.",
+   "status": "done"
   },
   {
    "id": "0005:m00100",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "青い肌をした異星人の話はいいです！[n]ていうか真儀瑠先生、やけに落ち着いてますけど[n]どうしてそんなに冷静でいられるんですか？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind the blue-skinned aliens! And Magiru-sensei, you're awfully calm. How can you stay so cool about this?",
+   "status": "done"
   },
   {
    "id": "0005:m00101",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "心構えの問題だ。[n]心頭滅却すれば火もまた涼し。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It's all a matter of mindset. Clear your mind, and even fire feels cool.",
+   "status": "done"
   },
   {
    "id": "0005:m00102",
    "kind": "msg",
    "speaker": "椎名深夏",
    "jp": "そんなレベルの話じゃねーよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "This ain't that kind of situation!",
+   "status": "done"
   },
   {
    "id": "0005:m00103",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "……そうか？[n]今や、突拍子も無い出来事や事故で[n]あっけなく死んだりするような世の中だ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Isn't it? We live in a world where people die in a flash from absurd events and accidents.",
+   "status": "done"
   },
   {
    "id": "0005:m00104",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "今回はたまたま、[n]地球が追突事故に巻き込まれたとでも思えば[n]何となく納得できるだろう？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Just think of it as the Earth happening to get caught in a rear-end collision this time. That sort of makes sense, doesn't it?",
+   "status": "done"
   },
   {
    "id": "0005:m00105",
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "到底納得できませんって！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It makes no sense at all!",
+   "status": "done"
   },
   {
    "id": "0005:m00106",
    "kind": "msg",
    "speaker": "藤堂リリシア",
    "jp": "今、携帯で確認してみましたけど、[n]どのサイトも隕石のニュース一色ですわ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I just checked on my phone, and every site is nothing but news of the meteorite!",
+   "status": "done"
   },
   {
    "id": "0005:m00107",
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "……そのようね。[n]暴動が起きて、非常事態宣言が出されている[n]国もあるみたいだわ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...So it seems. There are riots, and some countries have even declared a state of emergency.",
+   "status": "done"
   },
   {
    "id": "0005:m00108",
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "この碧陽学園も危険な状態だ。[n]そろそろ事態に気付いた生徒達が[n]騒ぎ始める頃だからな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hekiyou Academy is in danger too. The students will start noticing what's happening and making a fuss any minute now.",
+   "status": "done"
   },
   {
    "id": "0005:m00109",
    "kind": "msg",
    "speaker": "椎名真冬",
    "jp": "……そうなったら、[n]間違いなくパニックになりますよ！？[n]もしかしたら怪我人が出るかも……。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...If that happens, there's going to be a panic for sure! Someone might even get hurt...",
+   "status": "done"
   },
   {
    "id": "0005:m00110",
    "kind": "msg",
    "speaker": "桜野くりむ",
    "jp": "怪我人！？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Get hurt?!",
+   "status": "done"
   },
   {
    "id": "0005:m00111",

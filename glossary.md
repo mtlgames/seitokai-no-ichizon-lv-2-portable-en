@@ -255,3 +255,6 @@ spellings when a term from that game comes up here.
   games): found order "THE CUTEST RAGNAROK IS NIGH" + I, A, M left over; number order "RIGHT ON. I ATE THE SNACKS.
   MAGIRU". Per-game letters: jigsaw S, 3D puzzle I, crossword centre U, karuta extra card H. Crossword Q1 = 14 squares,
   only "Kurimu Sakurano" fits.
+- sc/0005, route 5 (b175-): 恐怖の大王 = "King of Terror" (as sc/0001); ハーレムキング = "Harem King"; 空気を読め = "read
+  the room" (Magiru: "A room has no words"); アンパン = "bean-paste bun"; 心頭滅却すれば火もまた涼し = "Clear your mind,
+  and even fire feels cool"; 隕石 = "meteorite".
