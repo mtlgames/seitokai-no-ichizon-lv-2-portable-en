@@ -2,9 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b185 merged: system strings, CG titles, prologue sc/0000, all of
-  sc/0001-sc/0004, sc/0005 to m01323; 22,545/24,584 lines; next b186 = sc/0005 from m01324).
+- **Phase:** 6. Translate in progress (b001-b193 merged: system strings, CG titles, prologue sc/0000, all of
+  sc/0001-sc/0005; 23,431/24,584 lines; next b194 = sc/0006 finale from m00000).
 - **Done:**
+  - Phase 6, session 22 (2026-12-12): b186-b193 merged; sc/0005 finished (m01324-m02197, choices c013-c016:
+    Kurimu's "treasure = time with everyone" answer and treasure hunt part two, the rules and Chizuru's insurance
+    waiver, the broadcast "The Hekiyou Academy Legendary Treasure! Sorry, No Wardrobe Malfunctions Special!",
+    the hint question (nearby things / where it isn't / bust sizes), Lilicia's SD-card game ("Where do you hide a
+    leaf? In a forest"), the wish ticket ("Ticket for Whoever Finds It: Sugisaki Grants Your Wish Even If It Kills
+    Him"; Zenki and the legendary tree, the girl who wants Minatsu as big sister), Kurimu's phone hide test, the
+    meteorite, free time and the four confessions with "Hold it right therrre!" interruptions, the harem choice
+    (bath / "Master" (Master-kun, Master-senpai, Magiru's "Mashter-tan") / shogun's-harem blindman's buff),
+    the meteorite veering off, "HATE you!" and the memory wipe). ♪ is "~" (check rejects ♪). All one page.
+    sc/0005 now needs its story pass (review_agent.py, D8) before release.
   - Phase 6, session 21, end: b185 merged (sc/0005 m01201-m01323, c011-c012: radio wrap-up, the treasure-hunt
     plan ("The Hekiyou Academy Legendary Treasure Murder Case"; ポロリ = "wardrobe malfunction, something popping
     out" / "Sugisaki's head popping off?"), the no-hint test run with Lilicia, who Ken helps). All one page.
@@ -125,7 +135,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b186 (sc/0005 m01324-, route 5: the treasure-hunt answer). Guard hook blocks `check ... | tail && commit`: run check
+  b194 (sc/0006 m00000-, the finale / epilogue; then b195-b220 = sc/0007-0031 card-combination events). Guard hook blocks `check ... | tail && commit`: run check
   and merge without pipes. Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
