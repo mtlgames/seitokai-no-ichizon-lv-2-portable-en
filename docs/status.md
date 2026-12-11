@@ -3,8 +3,17 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 6. Translate: all batches merged (b001-b220, every line; `stats` shows 24,583/24,584 because
-  eboot:save.10 is a blank label, full-width spaces, left empty on purpose). Story pass set up, not yet run.
+  eboot:save.10 is a blank label, full-width spaces, left empty on purpose). Story pass: 60 of 64 chapters
+  ok/fixed; 4 await a re-review (see Next).
 - **Done:**
+  - Phase 6, session 24 (2026-12-12): story pass. `docs/story-reviewer-brief.md`; `tools/story_review.py run|parse`
+    (prompt = brief + synopsis + style ref + glossary + chapter, review agent `claude`, 4 at a time; parse writes
+    work/qa/story/verdicts, Minors to `docs/polish.md`, Critical/Important to work/qa/story/findings.tsv);
+    `tools/story_fix.py stage sNNN` (findings -> a merge batch in work/tl, applied with `batches.py merge --overwrite`).
+    Round 1: 64 reviewed, 825 Minors to docs/polish.md, 79 Critical/Important fixed (s001) plus a sweep: Ken's
+    "Prez" -> "President" (Prez is Minatsu's 会長さん only), 運営 = "operators" everywhere, Mafuyu's self-reference
+    "she" -> "Mafuyu" where flagged, Hentai Kamen named, 閃閃風神 = "Flashing Wind God". Round 2 (44 changed
+    chapters, `--fixed`): 5 more fixed (s002), incl. the toy-letter jigsaw "S" -> "R" (toy no. 1 opens "RIGHT ON").
   - Phase 6, session 23 (2026-12-12): b194-b220 merged. sc/0006 finale (the TCG decks; Magiru's reveal:
     《企業》 = "the Corporation", 世界の中心 = "the Center of the World", 情報発信基地 = "the Information Broadcast
     Base", 情報操作 = "spin"; the hope that turned the meteorite; Ken "just the errand boy"; the "pink" fantasy
@@ -242,15 +251,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 6, story pass):** per `references/translation.md` §Review, no subagents in this harness: copy
-  `$SKILL/assets/story-reviewer-brief.md` to `docs/story-reviewer-brief.md` (fill in synopsis/style pointers), then
-  for each chapter from `qa_gate.py todo work/qa/story/manifest.tsv work/qa/story/verdicts --size 1` run
-  `python -X utf8 $SKILL/scripts/review_agent.py claude --out work/qa/story/reports/<ch>.md < prompt` in the
-  background (prompt = brief + docs/synopsis.md + docs/style-reference.md + the chapter file; ~80 KB each, up to 4
-  at a time). Write `work/qa/story/verdicts/<ch>.tsv` (`chapter<TAB>ok|issue<TAB>note`), Minors to
-  `docs/polish.md`, fix Critical/Important in script/ (file-edit tool), rerun `tools/story.py` + `init`, re-review
-  changed chapters (`fixed`). Phase 6 is done when `qa_gate.py check work/qa/story/manifest.tsv
-  work/qa/story/verdicts` exits 0. Then phase 7.
+- **Next (phase 6, finish the story pass):** round 3 (re-review of 0001-p16 0003-p02 0004-p09 0005-p05 after the s002
+  fixes) was stopped by Claude Code for low system memory, not by a fault. Run
+  `python -X utf8 tools/story_review.py run --fixed` (it takes the todo list; the previous findings come from
+  reports/<ch>.prev.md), then `story_review.py parse --fixed <the 4>`. Fix any finding with `story_fix.py stage s003`
+  -> `s003.out.tsv` -> `batches.py check/merge s003 --overwrite`, rerun `tools/story.py` + `qa_gate.py init ...`,
+  repeat on the changed chapters. Phase 6 is done when `qa_gate.py check work/qa/story/manifest.tsv
+  work/qa/story/verdicts` exits 0. work/ is gitignored: if work/qa/story is gone, rerun the whole pass. Then phase 7.
+  Known pattern left for the polish pass: Mafuyu's English sometimes calls herself "she" after "Mafuyu"; reviewers
+  flagged it only where it read as a narrator.
 - **Translation notes (phase 6, done):** glossary from the DS game
   `../seitokai-no-ichizon-ds-suru-seitokai-en`. Box budgets in `docs/boxes.tsv`: msg 44 letters x 3 lines a page
   (insert.py wraps and pages; keep messages to one page where the meaning allows, see the backlog bug), choice 44,

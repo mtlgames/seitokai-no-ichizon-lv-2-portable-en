@@ -43,7 +43,18 @@ def todo():
     return names
 
 
-def prompt(ch):
+REREVIEW = """
+===== re-review =====
+This chapter was reviewed before and its Critical/Important findings (listed below) were fixed in the script; the
+chapter file above already has the fixes. Its Minors went to the polish pass. In this pass:
+- Check each fix below reads right in context. Flag a fix only if it is still wrong or broke the lines around it.
+- Report any other Critical/Important problem only if it is clear-cut; borderline taste calls are Minor.
+- Under ### Minor write `- none` (Minors are collected once, in the first pass).
+Previous findings:
+"""
+
+
+def prompt(ch, rereview=False):
     parts = [("docs/story-reviewer-brief.md", ROOT / "docs" / "story-reviewer-brief.md"),
              ("docs/synopsis.md", ROOT / "docs" / "synopsis.md"),
              ("docs/style-reference.md", ROOT / "docs" / "style-reference.md"),
@@ -52,15 +63,25 @@ def prompt(ch):
     out = []
     for title, p in parts:
         out.append(f"\n===== {title} =====\n" + p.read_text(encoding="utf8"))
+    rep = REPORTS / f"{ch}.md"
+    if not rep.exists():  # an interrupted run already moved it aside
+        rep = REPORTS / f"{ch}.prev.md"
+    if rereview and rep.exists():
+        sec = sections(rep.read_text(encoding="utf8"))
+        prev = [f"- [{s}] {b}" for s in ("Critical", "Important") for b in bullets(sec.get(s, []))]
+        out.append(REREVIEW + ("\n".join(prev) or "- none (only other chapters' fixes touched this file)") + "\n")
     out.append("\n===== end of inputs =====\nWrite the report now, in the layout the brief gives.\n")
     return "".join(out)
 
 
-def run_one(ch, spec):
+def run_one(ch, spec, rereview=False):
     REPORTS.mkdir(parents=True, exist_ok=True)
     out = REPORTS / f"{ch}.md"
+    text = prompt(ch, rereview)
+    if out.exists():
+        out.replace(REPORTS / f"{ch}.prev.md")  # prompt() above already read it
     r = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "review_agent.py"), spec,
-                        "--out", str(out)], input=prompt(ch).encode("utf8"), capture_output=True)
+                        "--out", str(out)], input=text.encode("utf8"), capture_output=True)
     ok = r.returncode == 0 and out.exists() and out.stat().st_size > 0
     print(f"{ch}: {'done' if ok else 'FAILED rc=%d' % r.returncode}", flush=True)
     return ch, ok
@@ -145,9 +166,11 @@ def main():
     ap.add_argument("chapters", nargs="*")
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--spec", default="claude")
-    ap.add_argument("--fixed", action="store_true", help="parse: write `fixed` for an ok re-review")
+    ap.add_argument("--fixed", action="store_true",
+                    help="run: re-review with the previous findings; parse: write `fixed` for an ok re-review")
     a = ap.parse_args()
-    chs = a.chapters or (todo() if a.cmd != "parse" else sorted(p.stem for p in REPORTS.glob("*.md")))
+    chs = a.chapters or (todo() if a.cmd != "parse" else
+                         sorted(p.stem for p in REPORTS.glob("*.md") if not p.stem.endswith(".prev")))
     if a.cmd == "todo":
         print(" ".join(chs))
         return 0
@@ -155,7 +178,7 @@ def main():
         parse(chs, a.fixed)
         return 0
     with ThreadPoolExecutor(a.jobs) as ex:
-        res = list(ex.map(lambda c: run_one(c, a.spec), chs))
+        res = list(ex.map(lambda c: run_one(c, a.spec, a.fixed), chs))
     bad = [c for c, ok in res if not ok]
     print(f"{len(res) - len(bad)} done, {len(bad)} failed: {' '.join(bad)}")
     return 1 if bad else 0

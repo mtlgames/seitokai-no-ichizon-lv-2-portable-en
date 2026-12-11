@@ -253,7 +253,7 @@ spellings when a term from that game comes up here.
   芸は身を助く = "T... Talent is a lifesaver"); ボキャブラリー / ホニャララリー = "vocabulary" / "whatchamacallary".
   Toy letters (anagram): JP 18 kana 議題は楽しい世界崩壊 (+た left) / 正解 菓子の方はいただいた 真儀瑠 became 26 letters (26
   games): found order "THE CUTEST RAGNAROK IS NIGH" + I, A, M left over; number order "RIGHT ON. I ATE THE SNACKS.
-  MAGIRU". Per-game letters: jigsaw S, 3D puzzle I, crossword centre U, karuta extra card H. Crossword Q1 = 14 squares,
+  MAGIRU". Per-game letters: jigsaw R (toy no. 1 opens the number order), 3D puzzle I, crossword centre U, karuta extra card H. Crossword Q1 = 14 squares,
   only "Kurimu Sakurano" fits.
 - sc/0005, route 5 (b175-): 恐怖の大王 = "King of Terror" (as sc/0001); ハーレムキング = "Harem King"; 空気を読め = "read
   the room" (Magiru: "A room has no words"); アンパン = "bean-paste bun"; 心頭滅却すれば火もまた涼し = "Clear your mind,
