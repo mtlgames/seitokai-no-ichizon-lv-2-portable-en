@@ -1,8 +1,8 @@
 """enfont.py: the English pair font in lt.bin, and the encoder for English text (docs/re/font.md).
 
 The game draws one 18x18 lt.bin glyph per text word at a fixed 16 px advance (EBOOT 0x4E9A0: byte x = col * 8 in a
-4bpp buffer). English puts two letters in each cell: every letter gets an 8 px half (ink in columns 0-6 of the
-half, the shadow may use column 7). A line of text is cut into aligned pairs from its first character; each
+4bpp buffer; glyph rows read from byte SKEW on, see pack_cell). English puts two letters in each cell: every letter
+gets an 8 px half from display column LEFT (ink in columns 0-6 of the half, the shadow may use column 7). A line of text is cut into aligned pairs from its first character; each
 distinct pair used anywhere gets its own glyph, allocated from FIRST upward (glyphs below FIRST keep the game's
 digits, symbols and the ids the renderer special-cases).
 
@@ -21,7 +21,8 @@ TTF = ROOT / "fonts" / "PT_Sans-Narrow-Web-Bold.ttf"
 SIZE = 17          # px size the TTF is rendered at
 BASELINE = 13      # row of the baseline inside the 18 px cell
 INK = 7            # ink columns per half cell
-LEFT = 3          # the game does not show a glyph's first columns (measured in-game: docs/re/font.md)
+LEFT = 1           # first ink column of the left letter (the JP font leaves display columns 0 and 17 blank)
+SKEW = 2           # the blitter (EBOOT 0x30C30) reads glyph g's display rows from byte g*CELL + SKEW: pack_cell
 FIRST, LAST = 0x0200, 0x0E2B   # glyph ids free for pairs (lt.bin has 0x0E2C cells)
 CELL = 162
 SHADOW = 3         # value of the lower-right shadow (the game's font uses 1-4 there)
@@ -84,11 +85,15 @@ class Font:
 
 
 def pack_cell(px):
-    b = bytearray(CELL)
+    """18x18 display values -> the glyph's CELL bytes. The blitter copies 9 contiguous bytes per display row
+    starting SKEW bytes into the glyph (the JP font is stored that way), so display row y is bytes SKEW + 9y...
+    The last SKEW bytes of row 17 (display columns 14-17) would fall in the next glyph and are dropped; the first
+    SKEW bytes (the previous glyph's row 17 tail) stay blank."""
+    b = bytearray(CELL + SKEW)
     for y in range(18):
         for x in range(0, 18, 2):
-            b[y * 9 + x // 2] = (px[y][x] & 15) | ((px[y][x + 1] & 15) << 4)
-    return bytes(b)
+            b[SKEW + y * 9 + x // 2] = (px[y][x] & 15) | ((px[y][x + 1] & 15) << 4)
+    return bytes(b[:CELL])
 
 
 class PairTable:

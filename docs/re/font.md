@@ -6,10 +6,17 @@
   {u8 col, u8 row, u8 cols (=22 for the message box, set at 0x2D18), u8 rows (=3), u32 0x4800, ...}. The glyph goes
   to byte `col*8 + row*4608` of a 4bpp buffer (stride 0x200) through the blitter 0x30A0C: a fixed **16 px advance**.
   Per-cell attribute grid (row*32+col) at +0x1C of the line buffer.
-- **The first ~3 columns of every glyph are not shown** (the JP glyphs keep that margin). Pair cells put ink at
-  columns 3-9 and 11-17 (`enfont.LEFT = 3`); with LEFT 0 the left letter of each pair lost its left half, with 2 one
-  column. Shot: work/qa/marker/sc01_L004.png (alphabet line, 2026-12-12).
-- **Column mapping** (phase 8, session 27; `tools/debug/colprobe.py`, shot work/qa/colprobe/sc0_L0_005.png,
+- **Glyph rows are read skewed (solved, session 28).** The 18x18 path of the blitter (size 0x12, jump table at
+  0x128698 entry 6 -> 0x30C30) copies 18 rows of 9 *contiguous* bytes starting at `lt + g*162 + 2`, OR-ing nibbles
+  into the line buffer. So display row y = file bytes g*162+2+9y .. +10: file columns 0-3 of a row show as display
+  columns 14-17 of the row above (the JP font is stored that way: file columns 3-4 never inked). `enfont.pack_cell`
+  now writes display pixel (y, x) at byte SKEW(2) + 9y + x/2; row 17 columns 14-17 (would be the next glyph's bytes
+  0-1) are dropped (only shadow there, test). Display columns map 1:1 (colprobe: every column 1 px apart, column 0
+  visible), `enfont.LEFT = 1`. This was both the "first 3 columns hidden" of phase 5 and the marks bug below.
+  Shots: work/qa/colprobe2/sc0_L0_005.png (probe), work/qa/marks2/sc0_L0_005.png (prologue text, no marks).
+- (superseded) **The first ~3 columns of every glyph are not shown**: really the skew above. Pair cells were put at
+  columns 3-9 and 11-17 (`LEFT = 3`). Shot: work/qa/marker/sc01_L004.png (alphabet line, 2026-12-12).
+- (superseded by the skew) **Column mapping** (phase 8, session 27; `tools/debug/colprobe.py`, shot work/qa/colprobe/sc0_L0_005.png,
   prologue box, text starts near x 62, cell k base = 62 + 16k): a single-column probe at cell column c shows at
   base + c for c 1-8 and at base + c - 2 for c 9-17 (columns 9/10 land on 7/8's x: the 18 px row is squeezed into
   the 16 px advance). Normal letters agree: "e#" left letter at c 3 -> base+3, right letter c 11 -> base+9.
