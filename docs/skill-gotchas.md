@@ -21,3 +21,5 @@ One line per gotcha: the reference file it belongs in, then the fact.
 - platform-psp.md (Containers): this game reads its script files by sector through its own EBOOT table (start, count per file) and ignores the CPK ITOC; a resized file with the old table gave a black screen. After any CPK re-layout, grep the EBOOT for the original files' sector starts/counts as u16 pairs.
 - platform-psp.md: the checksum trailer covered lt.bin (a raw font file) too; check every data file with the trailer test before editing it.
 - pipeline.md (Marker): glyph cells showed ~3 hidden left columns in-game; pair glyphs designed for the full cell lost their left letter's left half. Boot an alphabet line before tuning the font.
+- references/emulator-qa.md: PPSSPP WebSocket `gpu.buffer.screenshot` fails with "Neither CPU or GPU is stepping" while the CPU sits at a breakpoint; shoot only after resuming.
+- references/platform-psp.md: a pair-font letter wider than the half cell (m, w, M, W) squeezed with LANCZOS reads badly at 7 px ("w" like "#"); hand-draw those few as 1-px-stroke bitmaps.

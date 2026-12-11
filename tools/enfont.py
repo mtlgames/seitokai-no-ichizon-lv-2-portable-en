@@ -27,6 +27,15 @@ CELL = 162
 SHADOW = 3         # value of the lower-right shadow (the game's font uses 1-4 there)
 PRINTABLE = [chr(c) for c in range(0x20, 0x7F)] + ["…", "—", "’", "“", "”", "‘"]
 
+# Hand-drawn letters too wide to squeeze into INK columns (squeezed, "w" read as "#" in-game, phase 5 torture line).
+# Rows = cell rows from the first key; "@" = 15, "#" = 12, ":" = 6, else 0. Same x-height and cap rows as the TTF.
+_m = ["@@@@@@:", "@@@@@@@"] + ["@@ @ @@"] * 7
+_w = ["@@ @ @@"] * 7 + ["#@@@@@#", " @@ @@ "]
+_M = ["@@   @@", "@@@ @@@", "@@@@@@@", "@@ @ @@", "@@ @ @@", "@@ : @@"] + ["@@   @@"] * 6
+_W = ["@@   @@"] * 5 + ["@@ : @@"] + ["@@ @ @@"] * 4 + ["#@@@@@#", " @@ @@ "]
+PIXEL = {"m": (4, _m), "w": (4, _w), "M": (1, _M), "W": (1, _W)}
+_VAL = {"@": 15, "#": 12, ":": 6}
+
 
 class Font:
     def __init__(self, ttf=TTF, size=SIZE):
@@ -49,6 +58,12 @@ class Font:
                     for x in range(w):
                         v = im.getpixel((x0 + x, y + 4))
                         px[y][left + x] = min(15, (v * 15 + 127) // 255)
+            if ch in PIXEL:
+                top, rows = PIXEL[ch]
+                px = [[0] * 8 for _ in range(18)]
+                for y, row in enumerate(rows):
+                    for x, c in enumerate(row):
+                        px[top + y][x] = _VAL.get(c, 0)
             self.letters[ch] = px
 
     def cell(self, a, b):

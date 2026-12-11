@@ -39,3 +39,18 @@ def test_sign_roundtrip(elf):
     signed = eboot.sign(patched)
     assert signed[:4] == b"~PSP"
     assert eboot.decrypt(signed) == patched
+
+
+def test_strings_identity_and_repack(elf):
+    """patch_strings with each string's own words changes nothing; new words repack the table, pointers follow."""
+    import sctext
+    items = sctext.eboot_glyph_strings(elf)
+    same = {(nm, i): list(sctext.words(elf, o, n)) for nm, i, p, o, n in items}
+    assert eboot.patch_strings(elf, same, {}) == elf
+    new = eboot.patch_strings(elf, {("save", 0): [0x200, 0x201], ("card", 5): [0x202]}, {0x128DF0: b"Game data"})
+    got = {(nm, i): list(sctext.words(new, o, n)) for nm, i, p, o, n in sctext.eboot_glyph_strings(new)}
+    assert got[("save", 0)] == [0x200, 0x201] and got[("card", 5)] == [0x202]
+    assert all(got[k] == v for k, v in same.items() if k not in (("save", 0), ("card", 5)))
+    assert new[0x128DF0:0x128DF0 + 10] == b"Game data\0"
+    with pytest.raises(ValueError):
+        eboot.patch_strings(elf, {("save", 1): [0x200] * 200})

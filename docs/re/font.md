@@ -30,8 +30,25 @@ gave a black screen right at boot). Box: 44 letters x 3 lines.
 - EBOOT: `pyeboot` decrypts the ISO's EBOOT (= PPSSPP dump minus 351 trailing bytes) and re-signs (tag D91605F0);
   the signed file boots in PPSSPP and decrypts back to the patched ELF (tests/test_eboot.py).
 
+## Measured in-game (2026-12-12, `build.py --marker --qa ID=TEXT`; shots docs/screenshots/boxes/, docs/boxes.tsv)
+
+- Page breaks `FFFB FFF0 msgno spk FFFF` work: page 2 shows after OK with the same nameplate (220-letter test on
+  0001:m00000). Voice replay and backlog: not checked yet.
+- Glyph torture line (all ASCII + double spaces): every glyph draws. m/w/M/W squeezed from the TTF read badly ("w"
+  like "#"): they are hand-drawn 7 px bitmaps now (`enfont.PIXEL`).
+- A full page (66 cells) types in ~300 frames, as a full JP box does; START/TRIANGLE are ignored while a page types
+  (scenes.tsv waits 600 frames before START).
+- Choice bar: one line of 22 cells (44 letters); the 23rd cell is not drawn. JP choices are centred.
+- Save list slot label (プロローグ) and the save/overwrite dialogs (上書きしますか?, セーブが完了しました) are
+  graphics (pr 0 / union atlases), not lt.bin text: phase 8.
+
 ## Open (phase 5)
 
-- Page breaks: insert.py joins pages with `FFFB FFF0 msgno spk FFFF` (same msgno). Not yet seen in-game: check the
-  second page shows, the voice is not replayed, the backlog shows both pages. Alternative: `FFFB` then text.
-- Choice box, backlog, save labels, card titles, system dialogs: not measured.
+- Where the EBOOT save labels (`eboot:save.NN`, table 0x140028) draw: readers at 0x3B88, 0x1899C, 0x3DAA8 (slot
+  status text through the glyph copy 0x4DDF8, width 0x16), 0x3DB80. Not the save list's route label (a graphic).
+- Card titles (`eboot:card.NN`, table 0x140110): reader 0x43940 draws the title of the selected card if its id <
+  0x6B, else card.80 (??????); `build.py --debug` forces the title on (eboot.DEBUG). The card list's ?????? are
+  graphics, so the reader belongs to another screen (card detail / event view?). `tools/debug/bphit.py` (bp probe
+  from a state) is the way to find it: its first try reported one bogus hit at frame 1 (base read before the state
+  loaded?): fix that first.
+- Backlog view and the PSP system dialogs (`utf8` strings, drawn by the OS dialog) not shot yet.

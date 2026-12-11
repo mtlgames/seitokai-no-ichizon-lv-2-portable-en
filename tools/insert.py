@@ -22,7 +22,7 @@ import sctext  # noqa: E402
 SC = ROOT / "work" / "cpk" / "sc"
 LT = ROOT / "work" / "iso" / "PSP_GAME" / "USRDIR" / "DATA" / "lt.bin"
 WIDTH, LINES = 44, 3          # message box: 22 cells x 2 letters, 3 lines (measured: docs/boxes.tsv)
-CHOICE_WIDTH = 30             # guess until measured
+CHOICE_WIDTH = 44             # one line, 22 cells; the 23rd is not drawn (measured: docs/boxes.tsv)
 FILLER = ("The quick brown fox jumps over the lazy dog while five wizards box jolly kangaroos and "
           "pack my box with five dozen liquor jugs. ")
 
@@ -70,18 +70,22 @@ def pages(lines, per=LINES):
     return res
 
 
-def marker(eid, room):
+def marker(eid, room, width=WIDTH, lines=LINES):
+    """`<id> The quick brown fox...` filling one box (word-wrapped, so it never spills onto a second page)."""
     text = (eid.split(":", 1)[1] + " " + FILLER * 3)[:room]
-    return text
+    return " ".join(wrap(text, width)[:lines]).strip()
 
 
 class Inserter:
-    def __init__(self, marker_mode=False):
+    def __init__(self, marker_mode=False, qa=None):
         self.marker = marker_mode
+        self.qa = dict(qa or {})      # id -> English that wins over `en` (build.py --qa: test lines in-game)
         self.pairs = enfont.PairTable()
         self.codec = sctext.Codec()
 
     def text_of(self, e, room):
+        if e["id"] in self.qa:
+            return self.qa[e["id"]], True
         if e.get("en"):
             return e["en"], True
         if self.marker:
@@ -114,16 +118,55 @@ class Inserter:
         choices = {(c[1], c[2]): self.choice_words(ents[f"{fid}:c{c[1]:03d}.{c[2]}"]) for c in cruns}
         return sclayout.relayout(data, msgs, choices)
 
+    def system(self):
+        """script/system.json -> self.glyph {(table, index): words} (EBOOT save labels and card titles, one line of
+        pairs) and self.utf8 {EBOOT file offset: bytes} (PSP system dialogs). Run before lt(): it allocates pairs."""
+        self.glyph, self.utf8 = {}, {}
+        for e in json.loads((ROOT / "script" / "system.json").read_text("utf-8"))["entries"]:
+            if e["kind"] == "eboot":
+                cells = len(self.codec.encode(e["jp"]))
+                if not cells:
+                    continue                      # empty card slot: stays FFFF
+                text, english = self.text_of(e, 2 * cells)
+                if english:
+                    name, idx = e["id"].split(":", 1)[1].split(".")
+                    self.glyph[(name, int(idx))] = self.pairs.encode(text)
+            elif e["kind"] == "utf8":
+                text, english = self.text_of(e, e["max"])
+                if english:
+                    data = text.encode("utf-8")
+                    if len(data) > e["max"]:
+                        raise ValueError(f"{e['id']}: {len(data)} bytes, max {e['max']}")
+                    self.utf8[int(e["id"].split(":u", 1)[1], 16)] = data
+
     def lt(self):
         return self.pairs.build(LT.read_bytes())
 
 
-def insert(marker_mode=False):
+TORTURE = "".join(chr(c) for c in range(0x21, 0x7F)) + "  a  b"   # every printable ASCII + double spaces
+
+
+def parse_qa(items):
+    """['ID=text', ...] -> {id: text}; text TORTURE = the glyph torture line, FILL:N = N letters of filler."""
+    out = {}
+    for it in items or ():
+        k, v = it.split("=", 1)
+        if v == "TORTURE":
+            v = TORTURE
+        elif v.startswith("FILL:"):
+            n = int(v[5:])
+            v = (k.split(":", 1)[-1] + " " + FILLER * 20)[:n]
+        out[k] = v
+    return out
+
+
+def insert(marker_mode=False, qa=None):
     """-> ({sc file id str: bytes}, lt.bin bytes)."""
-    ins = Inserter(marker_mode)
+    ins = Inserter(marker_mode, qa)
     files = {}
     for p in sorted(SC.glob("*.bin")):
         files[str(int(p.stem))] = ins.sc_file(p.stem)
+    ins.system()
     return files, ins.lt(), ins
 
 

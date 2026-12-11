@@ -11,10 +11,10 @@ extras_cg	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;1
 extras_sound	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -;10 down;30 -;10 circle;240 -		extras: sound mode
 extras_deck	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -;10 down;20 -;10 down;30 -;10 circle;240 -		extras: card deck
 install	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -		install progress
-system_menu	script	1:4	10 circle;300 -;10 start;120 -	in-story system menu (START): save, load, title, card, s.shot, option
-backlog	script	1:4	10 circle;300 -;10 triangle;120 -	backlog (TRIANGLE)
-sys_save	script	1:4	10 circle;300 -;10 start;120 -;10 up;30 -;10 circle;240 -	system menu -> save screen
-sys_card	script	1:4	10 circle;300 -;10 start;120 -;10 right;30 -;10 right;30 -;10 circle;240 -	system menu -> card screen (the menu is a wheel: RIGHT = one step anticlockwise)
+system_menu	script	1:4	10 circle;600 -;10 start;120 -	in-story system menu (START; ignored while a page types: a full English page takes ~300 frames)
+backlog	script	1:4	10 circle;600 -;10 triangle;120 -	backlog (TRIANGLE)
+sys_save	script	1:4	10 circle;600 -;10 start;120 -;10 up;30 -;10 circle;240 -	system menu -> save screen
+sys_card	script	1:4	10 circle;600 -;10 start;120 -;10 right;30 -;10 right;30 -;10 circle;240 -	system menu -> card screen (the menu is a wheel: RIGHT = one step anticlockwise)
 card_screen	pc	1:0x3df18	10 circle;400 -	route-end card screen (FFF7 0008 after route 1 body)
 card_end_prompt	pc	1:0x3df18	10 circle;400 -;10 cross;120 -	card screen: end? prompt
 save_after_route	pc	1:0x3df18	10 circle;400 -;10 cross;120 -;10 left;30 -;10 circle;300 -	save screen after a route

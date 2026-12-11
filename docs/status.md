@@ -2,9 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build in progress (2026-12-12: insertion, EBOOT re-sign, pair font done;
-  marker build boots and shows English; box measurement and boxes.py not started).
+- **Phase:** 5. Engine spike and marker build in progress (2026-12-12: page breaks, torture line, message box and
+  choice measured; EBOOT strings inserted; save-label / card-title screens, backlog, system dialogs, boxes.py export
+  still to do).
 - **Done:**
+  - Phase 5, session 2 (2026-12-12; notes `docs/re/font.md` §Measured, `docs/boxes.tsv`, shots
+    `docs/screenshots/boxes/`):
+    - `build.py --qa ID=TEXT` (repeatable; TEXT `TORTURE` = all ASCII, `FILL:N` = N letters) overrides any string;
+      `build.py --debug` adds QA-only EBOOT patches (`eboot.DEBUG`: card titles always shown).
+    - Page breaks verified in-game; torture line OK; m/w/M/W hand-drawn (`enfont.PIXEL`); markers now fit one page.
+    - Choice bar measured: 44 letters, one line (`insert.CHOICE_WIDTH`).
+    - `eboot.patch_strings`: save labels + card titles repacked inside each table's string pool, pointers rewritten
+      (pool: save 0x120 bytes, card 0x4FA; markers fill the card pool exactly); UTF-8 dialog strings in place.
+      `insert.Inserter.system()` encodes them before lt.bin is built. Test `test_strings_identity_and_repack`.
+    - scenes.tsv: in-story menu scenes wait 600 frames (START is ignored while a full page types, ~300 frames).
+    - `tools/debug/bphit.py`: breakpoint probe from a state (first run gave a bogus hit; see font.md §Open).
   - Phase 5 so far (2026-12-12; notes `docs/re/font.md`, decision D10):
     - `tools/sclayout.py` re-lays out an sc file with new text (label table, message table, choice records moved;
       resealed); `tests/test_insert.py`: identity on all 32 files, growth keeps every non-text instruction.
@@ -64,14 +76,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 5, rest):** (1) Page breaks: warp to a 2-page marker message, confirm page 2 shows, no voice
-  replay, backlog OK; else switch PAGE form in insert.py. (2) Marker shots of every box: choices (CHOICE_WIDTH is
-  a guess), backlog, nameplates, system menu/save/load lists; measure widths from pixels -> `docs/boxes.tsv`; add
-  `boxes.py` (export id/group/jp/en TSV) to check.py. (3) EBOOT strings (save labels 11 cells, card titles, UTF-8
-  dialogs) into insert/eboot (in place, or relocate their pointer tables). (4) Glyph torture line in-game (done for
-  ASCII via warp sc01_L004 with a temp marker; make it a repeatable `--qa ID=text` option in build.py). (5)
-  `warp.py --all` on the marker build to check heap headroom with the bigger script buffer. Font polish later
-  (letters are tall/narrow; a VWF in 0x4E9A0/0x30A0C is the upgrade path if the user wants it).
+- **Next (phase 5, rest):** (1) Find where `eboot:save.NN` and `eboot:card.NN` draw (font.md §Open: fix
+  `bphit.py`'s base/state issue, bp the readers, or try the card screen's CARD DETAILS / イベントへ views with
+  `build.py --marker --debug`); measure both -> rows `save`, `card` in `docs/boxes.tsv`. (2) Backlog (TRIANGLE
+  with a finished page; scene `backlog`) with a 2-page message: both pages listed? voice replay on page 2? (3) PSP
+  system dialogs (`utf8` group: OS-drawn, byte max; shot one, e.g. a save to a full memstick or the install
+  prompt) and `sfo:TITLE` (XMB; write it into PARAM.SFO in build.py, `$SKILL/scripts/sfo.py`). (4) Add a boxes
+  export (`tools/boxes_export.py`: id/group/jp/en with en pre-wrapped by insert.wrap) and run `boxes.py` in
+  check.py; done-when = it exits 0. (5) `warp.py --all` on the marker build (heap headroom with the bigger script
+  buffer) and `jp_left.py` on it. Font polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).
 - **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story

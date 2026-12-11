@@ -1,0 +1,5 @@
+# group	wrap	line_max	shot	note
+# Box gate (tools: $SKILL/scripts/boxes.py TEXT.tsv docs/boxes.tsv). Cells: a JP glyph = 2, an English letter = 1
+# (pair font: 2 letters a 16 px cell). Shots: marker / --qa builds, measured 2026-12-12.
+msg	stored	44	docs/screenshots/boxes/msg_full_page.png	message box: 22 cells x 3 lines; insert.py wraps at 44 letters and cuts pages (FFFB FFF0 same msgno, verified: page 2 shows, same speaker; msg_page2.png). Torture line msg_torture.png
+choice	none	44	docs/screenshots/boxes/choice_44.png	choice bar: one line, 22 cells drawn (44 letters; the 45th is cut), --qa 0000:c001.0 digits 0-9A..E
