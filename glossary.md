@@ -132,3 +132,8 @@ spellings when a term from that game comes up here.
   "crap game", 神ゲー = "god-tier game"; ハメ技 = "infinite combo"; BL titles "Dance on Top of Me", "If There's a
   Hole, I'll Fill It", "Male Etude". Ken's dating-sim fantasy (b050-b051): Mafuyu = stepsister, お義兄ちゃん "big
   brother"; Chizuru = homeroom teacher "Chizuru-sensei".
+- King of Terror / dirty-words quiz (b055-b058): Kurimu's hypnotised quiz answers adapted to English double
+  entendres (Uranus, sextant, great tit, moist, woodpecker, erection); her robot voice = ALL CAPS; ┌（┌ ＾○＾）┐ホモォ
+  = "/(/ ^o^)\ Homooo...", upside-down = "\(\ .A. )/ Bridge Homooo..."; ブタさん piggy bank = "Mister Piggy".
+- sc/0002 MMO arc (b059-): 魔女っ子に萌えたら俺の負け！オンライン = "Magical-girl Moe Means I Lose! Online" (MMO for
+  short); 職業 = "class"; ＳＤ = "SD" (chibi).
