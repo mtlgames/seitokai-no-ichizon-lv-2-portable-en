@@ -26,8 +26,9 @@ Earlier patches: none found (web search 2026-12-12). Text table: `tbl/jp.tbl` (`
   `alloc(0x120000)` buffer (EBOOT 0x1B3B8). sc/0001 is 0x11D000: 12 KB headroom. English needs that size
   raised in the EBOOT (and free heap checked at runtime) or the big story files split. Decide in phase 5.
 - **CPKs**: files sit uncompressed in ID order, 0x800-aligned; a CPK can be rebuilt with larger files
-  (`cpk.py rebuild` needs ITOC support written first: ITOC DataL holds 16-bit sizes, DataH the rest, so a file
-  that crosses 64 KB moves from L to H). Every changed sc/union file needs its checksum trailer resealed.
+  (`tools/cpk.py rebuild` regenerates the ITOC: DataL holds 16-bit sizes, DataH the rest, so a file that crosses
+  64 KB moves from L to H; the ITOC must still fit below ContentOffset: sc 0x7E0 bytes free for 0x220 now, union
+  0x2800 for 0x20F0. Verified: no-edit rebuild is byte-identical for both, `tests/test_build.py`). Every changed sc/union file needs its checksum trailer resealed.
 - **ISO**: `iso9660.py put` keeps a file in place if it fits its sectors, else appends it at the end of the
   image; sc.cpk sits before union.cpk, so a larger sc.cpk is appended.
 - **EBOOT**: the shipped EBOOT is encrypted; a patched one must be re-signed (AGENTS.md: ship a signed EBOOT).

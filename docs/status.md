@@ -2,8 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build next (phase 2 debug tool done 2026-12-12). No build yet.
+- **Phase:** 4. Extract next (phase 3 identity build done 2026-12-12).
 - **Done:**
+  - Phase 3 (2026-12-12): `tools/build.py` (checks `rom.sha1`, rebuilds changed CPKs, swaps files into a copy of
+    the ISO -> build/seitokai2_en.iso; `collect_edits()` is the hook for insertion). `--identity` rebuilds sc.cpk
+    and union.cpk with no edits and puts them back: byte-identical to the dump (sha1 9ad4fbe5...), smoke ok.
+    `tools/cpk.py` (repo copy of the skill's, + ITOC-only rebuild: regenerates the masked ITOC, moves a file
+    between DataL/DataH when it crosses 64 KB) and `tools/iso9660.py` (copy). Tests `tests/test_build.py`: sc
+    identity, growth (file moves to DataH, other files intact, stable re-rebuild), ISO append; slow: union and
+    ISO identity.
   - Phase 2 (2026-12-12): `tools/debug/warp.py` (+ `pspdbg.py` debugger helpers, `scdis.py` sc disassembler,
     `scenes.tsv`). Cold boot -> any sc file:label by hijacking New Game's set-script call (EBOOT 0x1C40C) and
     poking the VM pc; 107 auto story sections (every route body and ending branch, all 32 files) + title, menus,
@@ -36,10 +43,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 3, identity build):** unpack -> repack the ISO with no edits, byte-identical, as a test. Needs
-  ITOC-only support in `cpk.py rebuild` (skill gotcha: rebuild() assumes a TOC; copy the fixed cpk.py into
-  `tools/`), `iso9660.py` patch/rebuild, and a `tools/build.py` that checks `rom.sha1` first. Then phase 4
-  (extract: scvm walk -> script/ TSVs, roundtrip test).
+- **Next (phase 4, extract):** scvm walk -> `script/` TSVs (one per sc file: id, speaker, JP text, control
+  codes kept as tags, choices as their own rows), roundtrip test (re-encoding every string through `tbl/jp.tbl`
+  gives the original bytes; every message/choice byte range covered). Then plan insertion: rebuilt message
+  table/label table/choice records + checksum reseal (`tools/datasum.py`) feeding `build.collect_edits()`.
 - **Open questions (non-blocking):** pr.bin palette assignment (needed before redrawing pr images); MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
