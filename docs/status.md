@@ -2,9 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (b001-b030 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
-  m03421; next b031).
+- **Phase:** 6. Translate in progress (b001-b039 merged: system strings, CG titles, prologue sc/0000, sc/0001 to
+  m04411; next b040).
 - **Done:**
+  - Phase 6, session 5 (2026-12-12): b031-b039 merged (sc/0001 m03422-m04411, choices c025-c032: Chizuru's safe and
+    Ken's forged will, the council's personal stuff, Mutter/SNS/message board/GuffawTube, the micro-nation). Web and
+    game parody names in glossary.md §Decisions. All batches kept to one page per message.
   - Phase 6, session 4 (2026-12-12): b021-b030 merged (sc/0001 m02106-m03421, choices c017-c024: King's Game maid
     disguise, days-off profiles, android President, impressions, personality quizzes). New gag rulings in
     glossary.md §Decisions (Peeko/Pooko, Usamaro, "Cream", Minatsu's chuuni names).
@@ -25,7 +28,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - In-game pilot shot work/qa/pilot/sc0_L0.png (warp `--script 0:0`): English reads fine. Build sha1 88bd332e.
 - **Translation workflow (this harness):** Orca workers may not start subagents, so one agent translates batches
   in order itself: `batches.py check bNNN` -> `merge bNNN` -> commit. `batches.py stats` shows progress. Next batch:
-  b031 (sc/0001 m03422-, end of the personality-quiz scene: Chizuru's verdict on Key-kun). Batches are read in parts (Read offset/limit ~45 lines: files
+  b040 (sc/0001 m04412-, Kurimu's micro-nation: Ken picks slave or dungeon prisoner). Batches are read in parts (Read offset/limit ~45 lines: files
   over ~4 KB come back as a stub); ~10 batches fit one worker context. Per-batch review / story pass: review_agent.py (D8) once a chapter is done.
   - Phase 5, session 4 (2026-12-12; notes `docs/re/font.md` §Save labels and XMB title):
     - `eboot:save.NN` are never drawn: save/load slot labels are pictures in union 1222 (graphics.md). Proved with a

@@ -116,3 +116,5 @@ spellings when a term from that game comes up here.
 - Web parodies (b035-b036): ゲラゲラ動画/ゲラ動 = "GuffawTube", ニクシィ = "Nixi", ムリー = "Muree", フェーズブック =
   "Phasebook", えすえぬけー (SNK gag) = "S-N-K" / "100 Mega Shock"; くりちゃん (innuendo) = "Cream Pie" (ties to
   "Cream"); プチプチアイドル・マイスター = "Petit-Petit Idol Meister", 狐面の暗音 = "Fox-Mask Anne".
+- Micro-nation (b039): バカチン市国 = "Dumbatican City"; 八十禁 = "Rated 80+" (vs 18+); 王妃 = "queen", 第二王妃 =
+  "second queen"; Mafuyu's いいとも gag = Ken asks "Can I get a 'You bet!'?".
