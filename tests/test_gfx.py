@@ -283,6 +283,19 @@ def test_route_cards():
         assert (left & ~pad).sum() == 0, (fid, int((left & ~pad).sum()))
 
 
+def test_union_sprite_roundtrip():
+    """MA tile sprites: compose -> decompose gives the texture back wherever a tile sits."""
+    import unionatlas
+    import unionsprite
+    for fid in (1187, 1192, 1197, 1205, 1209):
+        d = unionatlas.read(fid)
+        h = unionsprite.header(d)
+        canvas, cover = unionsprite.compose(d, fid)
+        assert cover.sum() == h.tiles * h.tw * h.th, fid   # tiles never overlap
+        tex = unionsprite.texture(d, fid)[2]
+        assert (unionsprite.decompose(d, canvas, fid) == tex).all(), fid
+
+
 def test_boot_notices():
     """union 492 / 493: one English line per Japanese line or more, no Japanese ink left, text on screen."""
     import notice
