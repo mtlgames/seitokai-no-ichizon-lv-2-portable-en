@@ -2,7 +2,7 @@
 
 Each card (docs/re/graphics.md §Cards) carries three Japanese items, redrawn from script/gfx/cards.tsv:
   effect  rows 161-183, x 19-147: up to 3 lines of dark text over the card's light glow (inpainted, then drawn)
-  name    the white plate, x 38-124, rows 197-206 (centred)
+  name    the white plate, x 38-124, rows 197-207 (ink box centred, descenders inside)
   bar     the black stats bar, x 27-137, rows 211-217: "NO.00  ATK/ 0  DEF/ 1" (white)
 
     python -X utf8 tools/cards.py check                 # every row fits (exit 1 if not), prints each fit
@@ -35,7 +35,7 @@ EFFECT_W = EFFECT[2] - EFFECT[0] + 1
 EFFECT_FITS = [(9, 7, 168, 3), (9, 6, 166, 4), (8, 6, 166, 4)]
 INK = (40, 40, 40, 255)
 FRAME = (148, 151)                    # the frame's vertical inner edge beside the effect text (constant per column)
-NAME = (38, 197, 124, 206)            # inside the white plate
+NAME = (38, 197, 124, 207)            # inside the white plate (row 207 is white too: room for descenders)
 NAME_SIZES = (11, 10, 9)
 BAR = (28, 211, 136, 217)
 BAR_SIZE = 9
@@ -197,8 +197,9 @@ def render(pr, idx, r):
     assert size, f"pr {idx}: name doesn't fit"
     f = font(size)
     w, h = x1 - x0 + 1, y1 - y0 + 1
-    m = mask(w, h, lambda d: d.text((w * SCALE / 2, (h / 2 + 0.5) * SCALE), r["name_en"], font=f, fill=255,
-                                    anchor="mm"))
+    _l, top, _r, bottom = f.getbbox(r["name_en"], anchor="ms")    # ink rows about the baseline (descenders too)
+    base = (h * SCALE - (bottom - top)) / 2 - top                  # ink centred in the plate, g / y tails inside
+    m = mask(w, h, lambda d: d.text((w * SCALE / 2, base), r["name_en"], font=f, fill=255, anchor="ms"))
     over(rgba[y0:y1 + 1, x0:x1 + 1], m, INK)
 
     # stats bar: black interior, white text centred

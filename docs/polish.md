@@ -843,3 +843,4 @@ Tick each `[x]`, fixed or `waived: reason`.
 - [x] 0029:m00005 - すぐ調子に乗るぞ - "Carried away right away" repeats itself. - suggested: Minatsu, don't carelessly agree with the President. It'll go straight to her head. - fixed
 - [ ] card pr 34 (しなやかな鞭) - a fragment of the whip art is left after "DEF +1." at the end of line 3 (tools/cards.py inpaints every non-white pixel in the effect box) - restore the whip stroke or clear the fragment
 - [ ] card pr 81 - the grey art behind the effect text was whitened, leaving cut grey pieces under the lines - inpaint only around the old glyphs (mask = ink + 1 px), not every non-white pixel
+- [ ] card No.41 (pr 61, Pulling Rank) - Japanese brush lettering 先輩 left in the card art (visual QA, work/qa/gfxqa round 1) - redraw as "Senpai" in a brush style, or decide to keep it as art (D5)

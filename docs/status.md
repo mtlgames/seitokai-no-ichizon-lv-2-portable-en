@@ -11,7 +11,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `pr0.RANGES`); `pr0.py check` / `sheet`; test_pr0_dialogs_fit. In game (work/qa/pr0, pr0l, pr0s): no data,
     media check, Saving, Save complete, Overwrite yes/no, Return to title (kind 11), Stop checking, Installing.
     Not reached: install question (kind 7) and the free-space kinds 3-8. New scene install_dlg. Visual QA:
-    work/qa/gfxqa/manifest.tsv (11 sheets: cards_r1-5, combos_r1-5, dialogs), verdicts work/qa/gfxqa/verdicts.
+    work/qa/gfxqa/manifest.tsv (11 sheets: cards_r1-5, combos_r1-5, dialogs), verdicts work/qa/gfxqa/verdicts:
+    all ok after the card-name fix (cards.py: the name's ink box, descenders included, centred in plate rows
+    197-207; was clipping g / p / y). Card tour re-run on the fixed build.
   - Phase 8, session 31 (2026-12-12): **card grid thumbnails pr 16-20 in English** (044dee2): LANCZOS of the card
     box (2,2,162,222) to the 40 x 54 cell interior matches the game's (mean error ~7, all 75); `cards.thumb_arrays`
     redraws only changed pixels; `cards.py thumbs`; test in tests/test_gfx.py. **pr 15 card-combo names** (Show
@@ -323,8 +325,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   incl. the save-slot labels in union 1222, pr images, chapter cards, game over, credits movie ed.pmf), each
   reached by warping; `inkbox.py` on choices and centred menus; stress saves (`tools/debug/save.py stress`);
   `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12, pr 6, the 75 cards (pr 21-95), their grid
-  thumbnails (pr 16-20) and the combo names (pr 15) done. Visual-QA verdicts still to get for the card work
-  (work/qa/cardtour, work/qa/list15/r1-r5) via review_agent.py + qa_gate.py; polish lines pr 34 / 81.
+  thumbnails (pr 16-20) and the combo names (pr 15) done. Visual QA of the card work and the dialogs: work/qa/gfxqa
+  (`qa_gate.py check work/qa/gfxqa/manifest.tsv work/qa/gfxqa/verdicts` exits 0; round 1 caught clipped card-name
+  descenders, fixed in cards.py, round 2 ok). Polish lines: cards pr 34 / 81 / No.41 (先輩 art lettering).
   pr 0 system dialogs done (session 32, `tools/pr0.py`); visual-QA manifest work/qa/gfxqa (cards, combos,
   dialogs). Graphics next,
   using prgfx.py/gfx.py (find the palette with palfind.py, add the layout to prgfx.LAYOUT, an item TSV to
