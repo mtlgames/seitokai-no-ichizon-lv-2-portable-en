@@ -93,8 +93,17 @@ STYLE = {
     "combo_hi": dict(size=15, base=14, stroke=1, pad=(1, 1), fill=(235, 98, 117, 255), outline=(255, 255, 255, 255)),
     "combo": dict(size=15, base=14, stroke=2, pad=(1, 1), fill=(255, 255, 255, 255), outline=(105, 105, 105, 255)),
 }
+STYLE.update({
+    # union 1219 title menu (rects 12 rows, ink rows +1..+10, plain anti-aliased): selected white, others pink;
+    # copyright line white, pink outline
+    "menu_sel": dict(size=13, base=10, stroke=0, pad=(0, 0), fill=(255, 255, 255, 255)),
+    "menu": dict(size=13, base=10, stroke=0, pad=(0, 0), fill=(235, 104, 131, 255)),
+    "tcopy": dict(size=12, base=12, stroke=1, pad=(0, 0), fill=(255, 255, 255, 255), outline=(235, 104, 131, 255)),
+})
 # Which TSV redraws which pr resource (palette: prgfx.LAYOUT).
 ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv", 15: "combos.tsv"}
+# union.cpk atlases: {file id: {group: TSV}} (tools/unionatlas.py; palette i colours group i)
+UNION_ITEMS = {1219: {1: "title.tsv"}}
 
 
 def place(text, size, base, stroke, w, h, align):
@@ -158,11 +167,21 @@ def stamp(arr, pal):
 def redraw(pr, idx, tsv):
     """Clear each TSV item's box and draw its English in its style; -> {idx: resource bytes}."""
     arr = prgfx.indices(pr, idx).copy()
-    pal = prgfx.palette(pr, idx)
+    draw_items(arr, prgfx.palette(pr, idx), tsv)
+    if idx == 6:   # after the route labels: their boxes reach into the seal's columns
+        stamp(arr, prgfx.palette(pr, idx))
+    return {idx: prgfx.pack(idx, arr, pr)}
+
+
+def draw_items(arr, pal, tsv):
+    """Draw every item of script/gfx/TSV into the index array (cleared box, English in its style)."""
     for r in read_tsv(os.path.join(GFX, tsv)):
         if not r["en"]:
             continue
         x0, y0, x1, y1 = (int(r[k]) for k in ("x0", "y0", "x1", "y1"))
+        if r["style"] == "clear":   # a leftover piece of a Japanese line the English doesn't need: transparent
+            arr[y0:y1 + 1, x0:x1 + 1] = int(np.argmin(pal[:, 3]))
+            continue
         st = STYLE[r["style"]]
         lp, rp = st["pad"]
         fill, outline = (np.pad(m, ((0, 0), (lp, rp)))
@@ -170,9 +189,7 @@ def redraw(pr, idx, tsv):
                                         y1 - y0 + 1, r["align"]))
         px = styled(st, fill, outline)
         arr[y0:y1 + 1, x0:x1 + 1] = prgfx.quantize(Image.fromarray(px, "RGBA"), pal)
-    if idx == 6:   # after the route labels: their boxes reach into the seal's columns
-        stamp(arr, pal)
-    return {idx: prgfx.pack(idx, arr, pr)}
+    return arr
 
 
 def probe(pr, idx, blocks):
@@ -203,8 +220,54 @@ def pr_edits(pr=None):
     out.update(cards.edits(pr))
     import pr0     # the system dialogs' atlas (script/gfx/dialogs.tsv); build.py patches their EBOOT records too
     out.update(pr0.edits(pr))
-    if os.environ.get("GFX_PROBE"):
+    if os.environ.get("GFX_PROBE") == "1":
         out.update(probe(pr, 12, PROBE_12))
+    elif os.environ.get("GFX_PROBE", "").startswith("stripe"):   # GFX_PROBE=stripe:IDX: every pixel of an atlas
+        idx = int(os.environ["GFX_PROBE"].split(":")[1])         # -> index by x, to see where (if) it is drawn;
+        # IDX needs a prgfx.LAYOUT entry (add one for the run: the palette doesn't matter here)
+        a = prgfx.indices(pr, idx)
+        out[idx] = prgfx.pack(idx, ((np.arange(a.shape[1])[None, :] // 4 * 37 + 1) % 255 + 1).repeat(
+            a.shape[0], 0).astype(np.uint8), pr)
+    return out
+
+
+def code_colours(pal, n):
+    """n palette indices of well-separated opaque colours, in a fixed order (the x code of a column probe)."""
+    ok = [i for i in range(256) if pal[i, 3] == 255]
+    pick = [ok[0]]
+    while len(pick) < min(n, len(ok)):
+        d = ((pal[ok][:, None, :3] - pal[pick][None, :, :3]) ** 2).sum(-1).min(1)
+        pick.append(ok[int(d.argmax())])
+    return pick
+
+
+def column_probe(fid, k, y0, y1):
+    """GFX_PROBE=ucol:FID:K:Y0:Y1 - rows y0..y1 of union FID group K: each column x painted in code colour
+    x % n (n distinct colours), so a shot tells which atlas columns each sprite shows (decode: tools/re/ucol.py)."""
+    import unionatlas
+    d = unionatlas.read(fid)
+    g = unionatlas.groups(d)[k]
+    a = unionatlas.indices(d, g)
+    pick = code_colours(unionatlas.palette(d, g), 64)
+    for x in range(a.shape[1]):
+        a[y0:y1 + 1, x] = pick[x % len(pick)]
+    return {str(fid): unionatlas.pack(d, {k: a})}
+
+
+def union_edits():
+    """{union file id str: bytes} for build.py: the redrawn menu atlases (UNION_ITEMS)."""
+    import unionatlas
+    out = {}
+    for fid, groups in UNION_ITEMS.items():
+        d = unionatlas.read(fid)
+        gs = unionatlas.groups(d)
+        edits = {}
+        for k, tsv in groups.items():
+            edits[k] = draw_items(unionatlas.indices(d, gs[k]), unionatlas.palette(d, gs[k]), tsv)
+        out[str(fid)] = unionatlas.pack(d, edits)
+    p = os.environ.get("GFX_PROBE", "")
+    if p.startswith("ucol:"):
+        out.update(column_probe(*map(int, p.split(":")[1:])))
     return out
 
 
@@ -221,6 +284,15 @@ def main(argv):
             sheet.alpha_composite(im, (x, 0))
             x += im.width + 8
         sheet.resize((sheet.width * z, sheet.height * z), Image.NEAREST).save(argv[1])
+    elif argv[0] == "upreview":   # upreview OUTDIR: each redrawn union group, as OUTDIR/<fid>_g<k>_en.png
+        import unionatlas
+        os.makedirs(argv[1], exist_ok=True)
+        for fid, data in union_edits().items():
+            for k in UNION_ITEMS[int(fid)]:
+                im = unionatlas.rgba(data, unionatlas.groups(data)[k])
+                bg = Image.new("RGBA", im.size, (60, 60, 60, 255))
+                bg.alpha_composite(im)
+                bg.save(os.path.join(argv[1], f"{fid}_g{k}_en.png"))
     return 0
 
 

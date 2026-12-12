@@ -2,7 +2,7 @@
 
     python -X utf8 tools/romcheck.py [build/seitokai2_en.iso] [--debug-ok]
 
-- ISO: the same file set; only CHANGED_OK files may differ (union.cpk joins it with the graphics work).
+- ISO: the same file set; only CHANGED_OK files may differ; in union.cpk only gfx.UNION_ITEMS files (same size, sealed).
 - sc.cpk: the same leaf names in the same order; prints how many leaves changed.
 - EBOOT (both decrypted): same length, and `romdiff.check` finds no changed byte outside the allowed ranges: the
   script-buffer lui, the sc sector table, the glyph string tables' pointer slots and string areas, the UTF-8 string
@@ -32,7 +32,7 @@ import sfo  # noqa: E402
 
 DATA = build.DATA
 CHANGED_OK = {"/PSP_GAME/SYSDIR/EBOOT.BIN", "/PSP_GAME/PARAM.SFO", f"{DATA}/lt.bin", f"{DATA}/sc.cpk",
-              f"{DATA}/pr.bin"}
+              f"{DATA}/pr.bin", f"{DATA}/union.cpk"}
 
 
 def pr_problems(old, new):
@@ -116,22 +116,31 @@ def main():
                 errs.append(f"ISO {p} changed (not in CHANGED_OK)")
     print(f"ISO: {len(fo)} files, changed: {', '.join(p.rsplit('/', 1)[1] for p in changed)}")
 
-    with tempfile.TemporaryDirectory() as d:
-        po, pn = Path(d) / "o.cpk", Path(d) / "n.cpk"
-        po.write_bytes(read(orig, *fo[f"{DATA}/sc.cpk"]))
-        pn.write_bytes(read(new, *fn[f"{DATA}/sc.cpk"]))
-        _, eo = cpk.open_cpk(str(po))
-        _, en = cpk.open_cpk(str(pn))
-        if [e.name for e in eo] != [e.name for e in en]:
-            errs.append("sc.cpk leaf names/order differ")
-        else:
+    import gfx
+    union_ok = {int(k) for k in gfx.UNION_ITEMS}
+    for name in ("sc", "union"):
+        with tempfile.TemporaryDirectory() as d:
+            po, pn = Path(d) / "o.cpk", Path(d) / "n.cpk"
+            po.write_bytes(read(orig, *fo[f"{DATA}/{name}.cpk"]))
+            pn.write_bytes(read(new, *fn[f"{DATA}/{name}.cpk"]))
+            _, eo = cpk.open_cpk(str(po))
+            _, en = cpk.open_cpk(str(pn))
+            if [e.name for e in eo] != [e.name for e in en]:
+                errs.append(f"{name}.cpk leaf names/order differ")
+                continue
             with open(po, "rb") as f1, open(pn, "rb") as f2:
-                n = 0
+                n = []
                 for x, y in zip(eo, en):
                     f1.seek(x.off)
                     f2.seek(y.off)
-                    n += f1.read(x.csize) != f2.read(y.csize)
-            print(f"sc.cpk: {len(eo)} leaves, {n} changed")
+                    ob, nb = f1.read(x.csize), f2.read(y.csize)
+                    if ob != nb:
+                        n.append(int(x.name))
+                        if name == "union" and (int(x.name) not in union_ok or len(ob) != len(nb)
+                                                or not datasum.ok(nb)):
+                            errs.append(f"union.cpk file {x.name} changed (not in gfx.UNION_ITEMS, resized "
+                                        f"or unsealed)")
+            print(f"{name}.cpk: {len(eo)} leaves, {len(n)} changed" + (f" {n}" if name == "union" else ""))
 
     errs += lt_problems(read(orig, *fo[f"{DATA}/lt.bin"]), read(new, *fn[f"{DATA}/lt.bin"]))
     errs += pr_problems(read(orig, *fo[f"{DATA}/pr.bin"]), read(new, *fn[f"{DATA}/pr.bin"]))

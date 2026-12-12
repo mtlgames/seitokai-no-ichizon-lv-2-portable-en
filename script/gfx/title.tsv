@@ -1,0 +1,19 @@
+id	x0	y0	x1	y1	align	style	jp	en
+sel.new	0	144	59	155	c	menu_sel	はじめから	New Game
+menu.new	240	144	299	155	c	menu	はじめから	New Game
+sel.continue	60	144	119	155	c	menu_sel	つづきから	Continue
+menu.continue	300	144	359	155	c	menu	つづきから	Continue
+sel.option	120	144	179	155	c	menu_sel	オプション	Options
+menu.option	360	144	419	155	c	menu	オプション	Options
+sel.extra	180	144	239	155	c	menu_sel	エクストラ	Extras
+menu.extra	420	144	479	155	c	menu	エクストラ	Extras
+sel.cg	0	156	67	167	c	menu_sel	CGアルバム	CG Album
+menu.cg	224	156	291	167	c	menu	CGアルバム	CG Album
+sel.sound	68	156	151	167	c	menu_sel	サウンドモード	Sound Mode
+menu.sound	292	156	375	167	c	menu	サウンドモード	Sound Mode
+sel.deck	152	156	223	167	c	menu_sel	カードデッキ	Card Deck
+menu.deck	376	156	447	167	c	menu	カードデッキ	Card Deck
+sel.install	0	168	71	179	c	menu_sel	インストール	Install
+menu.install	72	168	143	179	c	menu	インストール	Install
+copy	144	0	511	15	j	tcopy	©2012 葵せきな・狗神煌／富士見書房／新・碧陽学園生徒会 ©2013 角川書店	©2012 Sekina Aoi, Kira Inugami / Fujimi Shobo / New Hekiyou Academy Student Council ©2013 Kadokawa Shoten
+copy.tail	504	17	511	30	l	clear	店 (its last 8 columns: the line's second piece)	-

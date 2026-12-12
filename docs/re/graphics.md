@@ -104,6 +104,28 @@ checking. The install question (kind 7) and the free-space kinds 3-8 were not re
 calls with a constant a0 found pr 15 at 0x5AC38 (card screen) and pr 1 at 0x3CF20 / 0x3CF68 (function 0x3CF0C,
 called from 0x410FC when the title's Continue opens the load screen).
 
+**pr 1** (8bpp 256 x 128 swizzled, raw; ◎決定 ✕終了 hint, USER / AUTO / Q.SAVE / DATA tabs, QUICKSAVE LOAD) is
+loaded by the load screen (bphit: 0x3CF0C at frame 2603 of a Continue route) but **never drawn**: a stripe probe
+(`GFX_PROBE=stripe:1`, every pixel recoloured; tools/gfx.py) changed nothing on the load list, its yes / no dialog,
+or after L / R / TRIANGLE / SQUARE / SELECT (work/qa/load3). Leftover quick-save UI: not redrawn.
+**pr 3** (8bpp 128 x 128: LOW ANGLE / CLOSE UP, vertical), **pr 4** (8bpp 256 x 256: text-box / backlog parts,
+BACKLOG, a 3-px pixel font, arrows), **pr 14** (blank panels): no Japanese.
+
+**Union atlases** (`tools/unionatlas.py`; 1219, 1221-1224, 1229-1231): k palettes of 0x400 at the file start
+(palette i colours group i), then k gzip image groups (`prgfx.gz_parse` layout) at 0x400-aligned offsets, each
+8bpp swizzled 512 wide. Re-packed in place at level 9 (zero-padded to the next group), so the file keeps its size
+and offsets; build.py passes `gfx.union_edits()` to the union.cpk rebuild; romcheck lets only `gfx.UNION_ITEMS`
+files change (same size, sealed). Sprite rects aren't in the EBOOT as u16 / float tables; measure them in game:
+`GFX_PROBE=ucol:FID:K:Y0:Y1` paints the rows solid (screen boxes = sprite sizes, decode with `tools/re/ucol.py
+--base` against an unprobed shot), then `tools/re/umatch.py` matches each sprite's ink on an original shot to
+its atlas (x, y).
+**1219** = title: g0 the background, g1 logo + menus. Menu rects 12 rows (ink +1..+10, plain anti-aliased, drawn
+centred on x 240): selected style white, unselected pink (235, 104, 131). Row y 144: はじめから / つづきから /
+オプション / エクストラ, 60 wide, white x 0 / 60 / 120 / 180, pink 240 / 300 / 360 / 420; row y 156 (extras):
+CGアルバム 68, サウンドモード 84, カードデッキ 72, white x 0 / 68 / 152, pink 224 / 292 / 376; row y 168:
+インストール 72, white 0, pink 72. Copyright: x 144-511 rows 0-15 plus its tail, x 504-511 rows 17-30 (cleared).
+Logo kept (D5: no official English logo). Text `script/gfx/title.tsv`; in game work/qa/title_en.
+
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
 ## Japanese graphics text (to redraw; D5: all of it)

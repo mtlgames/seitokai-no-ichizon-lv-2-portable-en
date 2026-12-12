@@ -65,7 +65,11 @@ def collect_edits(marker=False, qa=None, debug=False):
         for key, text in ins.sfo.items():
             param = sfo.set_str(param, key, text)
         iso["/PSP_GAME/PARAM.SFO"] = param
-    return {"sc": sc, "union": {}}, iso
+    union = {}
+    if not marker:   # union.cpk menu atlases (tools/unionatlas.py), re-packed in place
+        import gfx
+        union = gfx.union_edits()
+    return {"sc": sc, "union": union}, iso
 
 
 def build(out, cpk_edits, iso_edits, force_cpks=(), work=ROOT / "build" / "tmp"):
