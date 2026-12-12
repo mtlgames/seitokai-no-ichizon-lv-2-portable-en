@@ -10,6 +10,7 @@ Sequel to the DS game: `../seitokai-no-ichizon-ds-suru-seitokai-en` (glossary, n
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/seitokai2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py SCENE|--all|--list|--script FILE:LABEL` (cold boot -> shot in work/qa/warp, state in work/states; scenes in `tools/debug/scenes.tsv` + every story section; never ask the user to play to a scene)
 - Saves:    `python -X utf8 tools/debug/save.py make NAME --at FILE:LABEL|show|set|test|stress` (plain saves via `--appendconfig` EncryptSave=False; work/saves; layout `tools/debug/save_layout.tsv`)
+- Cover:    `python -X utf8 tools/debug/textsweep.py strings|sc all|album|dialogs` (work/qa/cover), then `$SKILL/scripts/textcover.py work/qa/cover work/qa/cover/strings.tsv --waive docs/text_unshown.tsv`
 - Release:  `python -X utf8 tools/release.py` (xdelta patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)

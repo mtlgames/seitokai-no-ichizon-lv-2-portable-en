@@ -4,6 +4,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 46 (2026-12-12): **text coverage tool, `tools/debug/textsweep.py`** (PPSSPP has no Lua: logs
+    `TEXT <key>` from debugger breakpoints; keys in work/qa/cover/strings.tsv, made by `textsweep.py strings` from
+    build/sc + script/system.json). `sc`: per file, New Game hijacked into it, the VM pc forced to every FFF0 / FF5F
+    in turn (bp on handlers 0x1700 / 0x2B3C), each message typed out in the real box, menus answered (cursor move,
+    then OK), auto-reboot when a forced jump leaves a dead menu or the emulator hangs; big files split in 800-target
+    jobs, `--resume` reruns unfinished ones. `album`: CG titles via an exec bp on the title load 0x4DF60 (70/70; the
+    5 never-unlocked CGs forced through the load's base register, shots work/qa/cover/album/forced_*.png).
+    `dialogs`: sceUtility strings at their copy sites (6/7 on boot / Install / save; delay-slot sites broken on the
+    jal). Waivers with reasons: docs/text_unshown.tsv (save labels never read, SFO title, error dialogs, empty card
+    slots, u128858). Result so far: **23,241/24,595 shown, 40 waived, 1,314 not yet swept** (all in unfinished sc
+    jobs: sc01_04000, sc01_06400, sc03_03200, sc05_00000, sc05_01600, and sc02_00000 partial); every finished job
+    0 misses. The full run was stopped by Claude Code for low system memory (6 emulators + other agents' runs).
+    Gotchas in docs/skill-gotchas.md (delay-slot bp and memory bps kill PPSSPPHeadless). check.py green.
   - Phase 8, session 45 (2026-12-12): **route title cards union 0319-0323 seen in game.** sc 0 shows them itself:
     `FF33 0001 005A`-`005E` just before each route's `FFEF n` (graphics.md §0319-0323; earlier warps started after
     it, and a raw byte search for FF33 missed them). New warp scenes route_card1-5. Visual QA work/qa/rcqa (review
@@ -478,8 +491,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
   done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). op.pmf quote + whiteboard done
   (session 43), union 1225 album thumb done (session 44), route cards 0319-0323 seen in game, inkbox and stress
-  saves done (session 45). Next, in this order: textcover (`$SKILL/scripts/textcover.py`, emulator-qa.md §Text
-  coverage); then re-tour every stale manifest (session 45, build e28487a4: only routecard.py changed, so union
+  saves done (session 45). Next, in this order: finish textcover (session 46): `python -X utf8
+  tools/debug/textsweep.py sc 1,2,3,5 --resume --jobs 3 --out work/qa/cover` (fewer jobs: memory ran out at 6),
+  then `textcover.py work/qa/cover work/qa/cover/strings.tsv --waive docs/text_unshown.tsv` must exit 0 (work/ is
+  gitignored: if work/qa/cover is gone, rerun `strings`, `sc all`, `album`, `dialogs`); then re-tour every stale manifest (session 45, build e28487a4: only routecard.py changed, so union
   319-323 only; all but story, rcqa and stressqa are stale by hash: albumqa, capqa, cgqa, edcred, gfxqa, menuqa,
   minigameqa, noticeqa2, opqa2, rideqa; `qa_gate.py waive` is fair for any that cannot show union 319-323). The
   remaining phase-8 done-when items: textcover, re-tour / waive the STALE manifests. To find where an
