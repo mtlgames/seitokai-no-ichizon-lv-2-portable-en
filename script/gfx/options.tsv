@@ -1,0 +1,55 @@
+id	x0	y0	x1	y1	align	style	jp	en
+val.on	40	0	65	13	c	opt_val	オン	On
+val.off	66	0	91	13	c	opt_val	オフ	Off
+val.custom	92	0	139	13	c	opt_val	個別設定	Custom
+val.slow	140	0	165	13	c	opt_val	遅い	Slow
+val.normal	166	0	191	13	j	opt_val	普通	Normal
+val.fast	192	0	217	13	c	opt_val	速い	Fast
+val.instant	218	0	243	13	j	opt_val	瞬時	Instant
+val.none	244	0	269	13	c	opt_val	なし	Off
+val.read	270	0	317	13	c	opt_val	既読のみ	Read Only
+val.all	318	0	373	13	c	opt_val	既読／強制	All
+sel.on	40	14	65	27	c	opt_val_sel	オン	On
+sel.off	66	14	91	27	c	opt_val_sel	オフ	Off
+sel.custom	92	14	139	27	c	opt_val_sel	個別設定	Custom
+sel.slow	140	14	165	27	c	opt_val_sel	遅い	Slow
+sel.normal	166	14	191	27	j	opt_val_sel	普通	Normal
+sel.fast	192	14	217	27	c	opt_val_sel	速い	Fast
+sel.instant	218	14	243	27	j	opt_val_sel	瞬時	Instant
+sel.none	244	14	269	27	c	opt_val_sel	なし	Off
+sel.read	270	14	317	27	c	opt_val_sel	既読のみ	Read Only
+sel.all	318	14	373	27	c	opt_val_sel	既読／強制	All
+name.kurimu	40	28	101	39	j	opt_name	桜野くりむ	Kurimu Sakurano
+name.chizuru	102	28	151	39	j	opt_name	紅葉知弦	Chizuru Akaba
+name.minatsu	152	28	201	39	j	opt_name	椎名深夏	Minatsu Shiina
+name.mafuyu	202	28	251	39	j	opt_name	椎名真冬	Mafuyu Shiina
+name.magiru	252	28	313	39	j	opt_name	真儀瑠紗鳥	Satori Magiru
+name.lilicia	40	40	111	51	j	opt_name	藤堂リリシア	Lilicia Todo
+name.zenki	112	40	173	51	j	opt_name	中目黒善樹	Zenki Nakameguro
+name.other	174	40	211	51	j	opt_name	その他	Others
+wname.kurimu	40	52	101	63	j	opt_name_w	桜野くりむ	Kurimu Sakurano
+wname.chizuru	102	52	151	63	j	opt_name_w	紅葉知弦	Chizuru Akaba
+wname.minatsu	152	52	201	63	j	opt_name_w	椎名深夏	Minatsu Shiina
+wname.mafuyu	202	52	251	63	j	opt_name_w	椎名真冬	Mafuyu Shiina
+wname.magiru	252	52	313	63	j	opt_name_w	真儀瑠紗鳥	Satori Magiru
+wname.lilicia	40	64	111	75	j	opt_name_w	藤堂リリシア	Lilicia Todo
+wname.zenki	112	64	173	75	j	opt_name_w	中目黒善樹	Zenki Nakameguro
+wname.other	174	64	211	75	j	opt_name_w	その他	Others
+label.bgm	0	116	96	129	l	opt_label	BGMボリューム	BGM Volume
+label.se	96	116	177	129	l	opt_label	SEボリューム	SE Volume
+label.voice	178	116	285	129	l	opt_label	VOICEボリューム	Voice Volume
+label.sysse	0	130	129	143	l	opt_label	システムSEボリューム	System SE Volume
+label.voiceout	130	130	203	143	l	opt_label	ボイスアウト	Voice Output
+label.speed	204	130	313	143	l	opt_label	メッセージスピード	Text Speed
+label.auto	0	144	139	157	l	opt_label	メッセージオートスピード	Auto-Advance Speed
+label.skip	140	144	249	157	l	opt_label	メッセージスキップ	Skip Mode
+label.install	250	144	359	157	l	opt_label	インストールデータ	Install Data
+wlabel.bgm	0	158	96	171	l	opt_label_w	BGMボリューム	BGM Volume
+wlabel.se	96	158	177	171	l	opt_label_w	SEボリューム	SE Volume
+wlabel.voice	178	158	285	171	l	opt_label_w	VOICEボリューム	Voice Volume
+wlabel.sysse	0	172	129	185	l	opt_label_w	システムSEボリューム	System SE Volume
+wlabel.voiceout	130	172	203	185	l	opt_label_w	ボイスアウト	Voice Output
+wlabel.speed	204	172	313	185	l	opt_label_w	メッセージスピード	Text Speed
+wlabel.auto	0	186	139	199	l	opt_label_w	メッセージオートスピード	Auto-Advance Speed
+wlabel.skip	140	186	249	199	l	opt_label_w	メッセージスキップ	Skip Mode
+wlabel.install	250	186	359	199	l	opt_label_w	インストールデータ	Install Data

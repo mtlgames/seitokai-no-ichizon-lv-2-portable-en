@@ -7,6 +7,7 @@ prologue_skip	route	2000 -;10 start;290 -;10 start;200 -;10 circle;600 -		New Ga
 load_empty	route	2000 -;10 start;290 -;10 start;200 -;10 down;30 -;10 circle;240 -		load screen, no data
 install_dlg	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -		title Install: the install screen, system dialog 35 Installing... (no confirm dialog in PPSSPP)
 options	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;30 -;10 circle;240 -		option screen
+options_voice	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;30 -;10 circle;240 -;8 down;40 -;8 down;40 -;8 down;40 -;8 down;40 -;8 right;40 -;8 right;40 -;8 circle;120 -		option screen: Voice Out set to per character (個別設定), its character list
 extras	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -		extras menu (CG album, sound mode, card deck)
 extras_cg	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -;10 circle;240 -		extras: CG album
 extras_sound	route	2000 -;10 start;290 -;10 start;200 -;10 down;20 -;10 down;20 -;10 down;30 -;10 circle;240 -;10 down;30 -;10 circle;240 -		extras: sound mode

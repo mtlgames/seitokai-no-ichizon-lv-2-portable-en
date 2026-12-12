@@ -99,11 +99,20 @@ STYLE.update({
     "menu_sel": dict(size=13, base=10, stroke=0, pad=(0, 0), fill=(255, 255, 255, 255)),
     "menu": dict(size=13, base=10, stroke=0, pad=(0, 0), fill=(235, 104, 131, 255)),
     "tcopy": dict(size=12, base=12, stroke=1, pad=(0, 0), fill=(255, 255, 255, 255), outline=(235, 104, 131, 255)),
+    # union 1221 option screen (plain anti-aliased): values 14-row rects, brown / white (selected, on the pill);
+    # voice-list names 12-row rects, orange / white (selected); setting labels 14-row rects, left (JP ink from +2),
+    # orange / white
+    "opt_val": dict(size=12, base=10, stroke=0, pad=(0, 0), fill=(111, 89, 81, 255)),
+    "opt_val_sel": dict(size=12, base=10, stroke=0, pad=(0, 0), fill=(255, 255, 255, 255)),
+    "opt_name": dict(size=12, base=9, stroke=0, pad=(1, 0), fill=(237, 111, 61, 255)),
+    "opt_name_w": dict(size=12, base=9, stroke=0, pad=(1, 0), fill=(255, 255, 255, 255)),
+    "opt_label": dict(size=13, base=11, stroke=0, pad=(2, 0), fill=(237, 111, 61, 255)),
+    "opt_label_w": dict(size=13, base=11, stroke=0, pad=(2, 0), fill=(255, 255, 255, 255)),
 })
 # Which TSV redraws which pr resource (palette: prgfx.LAYOUT).
 ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv", 15: "combos.tsv"}
 # union.cpk atlases: {file id: {group: TSV}} (tools/unionatlas.py; palette i colours group i)
-UNION_ITEMS = {1219: {1: "title.tsv"}}
+UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}}
 
 
 def place(text, size, base, stroke, w, h, align):

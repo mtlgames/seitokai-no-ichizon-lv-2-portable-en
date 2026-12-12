@@ -4,6 +4,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 34 (2026-12-12): **option screen in English** (union 1221 g1, `script/gfx/options.tsv`):
+    setting labels, values (On / Off / Custom, Slow / Normal / Fast / Instant, Off / Read Only / All) and the
+    Voice Output > Custom character list (full names, squeezed to ~80 %), each in its two styles. Rects in
+    graphics.md §1221 (column probe + new `tools/re/urun.py`). New scene `options_voice`. Visual QA
+    work/qa/menuqa (title_menu, extras, options, options_voice; review agent claude: all ok; `qa_gate.py check
+    work/qa/menuqa/manifest.tsv work/qa/menuqa/verdicts` exits 0). Note: warp.py's default ISO is the original
+    dump: pass `--iso build/seitokai2_en.iso`; route scenes ignore `--keys` (add a scenes.tsv row instead).
   - Phase 8, session 33 (2026-12-12): **title menu in English** (union 1219 g1, bcff39c): `tools/unionatlas.py`
     (union multi-image atlases: palettes at the start, gz groups re-packed in place, same size, resealed;
     `list/show/roundtrip`), build.py passes `gfx.union_edits()` to the union.cpk rebuild, `gfx.draw_items` shared
@@ -342,10 +349,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   pr 3/4/14 no Japanese (nothing to do). Graphics next, with the union pipeline (graphics.md §Union atlases:
   `unionatlas.py show FID DIR` to see groups (palettes are in the file), item TSV per group in
   `gfx.UNION_ITEMS`, rects measured with `GFX_PROBE=ucol:FID:K:Y0:Y1` + `tools/re/ucol.py --base` for sprite
-  sizes and `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR` to preview): **1221 g1 option screen**
-  (value labels オン/オフ/個別設定/遅い/普通/速い/瞬時/なし/既読のみ/既読／強制 in 3 styles, voice character
-  names in 2 styles, setting labels BGMボリューム ... インストールデータ in 2 styles; scene `options`), then
-  1222/1223 (save / load: chapter labels, NODATA; with `save.py shot work/saves/base_sc1` for a filled slot),
+  sizes, `tools/re/urun.py` when the bands merge, `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR`
+  to preview). 1221 option screen done (session 34). Next: 1222/1223 (save / load: chapter labels, NODATA; with `save.py shot work/saves/base_sc1` for a filled slot),
   1224 (extras), 1229-1231 (minigame choice art, 理性/本能, word-game phrases), route cards 0319-0323 (plain
   union images: unionimg.py layout; need their own encoder or the unionatlas group code at 0x1800), the CG
   captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. Any English

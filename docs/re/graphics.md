@@ -125,6 +125,17 @@ centred on x 240): selected style white, unselected pink (235, 104, 131). Row y 
 CGアルバム 68, サウンドモード 84, カードデッキ 72, white x 0 / 68 / 152, pink 224 / 292 / 376; row y 168:
 インストール 72, white 0, pink 72. Copyright: x 144-511 rows 0-15 plus its tail, x 504-511 rows 17-30 (cleared).
 Logo kept (D5: no official English logo). Text `script/gfx/title.tsv`; in game work/qa/title_en.
+**1221** = option screen: g0 the background, g1 text + parts (OPTION / VOICEOUT side art and min..max digits are
+English already). Measured with the column probe; the 20-colour code period merges ucol.py's bands with the
+probed bars, so `tools/re/urun.py` (1:1 runs on one screen row) gave each sprite's atlas x and width. Values
+14-row rects, y 0-13 brown (111, 89, 81) / y 14-27 white (selected, on the pill): オン 40-65, オフ 66-91, 個別設定
+92-139, 遅い 140-165, 普通 166-191, 速い 192-217, 瞬時 218-243, なし 244-269, 既読のみ 270-317, 既読／強制 318-373.
+Voice-list names 12-row rects, y 28-39 / 40-51 orange (237, 111, 61), y 52-63 / 64-75 white (selected): x 40-101,
+102-151, 152-201, 202-251, 252-313; 40-111, 112-173, その他 174-211 (not shown in the list). Setting labels 14-row
+rects (screen x 64, ink from +2), y 116-157 orange / 158-199 white, three per row: BGM 0-96, SE 96-177, VOICE
+178-285; システムSE 0-129, ボイスアウト 130-203, メッセージスピード 204-313; オートスピード 0-139, スキップ
+140-249, インストールデータ 250-359. Text `script/gfx/options.tsv`; scenes `options`, `options_voice`; in game
+work/qa/u1221en, visual QA work/qa/menuqa (title, extras, options, voice list: ok).
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
