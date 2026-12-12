@@ -10,7 +10,7 @@
 - lt.bin: only the pair-font glyphs (enfont.FIRST..LAST) changed, and the checksum trailer seals it.
 - pr.bin: only the redrawn resources (prgfx.LAYOUT) changed, same length, sealed.
 - ed.pmf (credits movie, tools/edmovie.py): same size and header; packs, SCRs and audio packs in place; GOP index
-  frame sizes match the video.
+  frame sizes match the video. op.pmf (opening, tools/opmovie.py): the same, and GOPs 2+ untouched.
 - PARAM.SFO: only the keys the script translates (sfo:KEY in script/system.json) differ.
 Exit 1 on any problem.
 """
@@ -34,7 +34,7 @@ import sfo  # noqa: E402
 
 DATA = build.DATA
 CHANGED_OK = {"/PSP_GAME/SYSDIR/EBOOT.BIN", "/PSP_GAME/PARAM.SFO", f"{DATA}/lt.bin", f"{DATA}/sc.cpk",
-              f"{DATA}/pr.bin", f"{DATA}/union.cpk", f"{DATA}/ed.pmf"}
+              f"{DATA}/pr.bin", f"{DATA}/union.cpk", f"{DATA}/ed.pmf", f"{DATA}/op.pmf"}
 
 
 def pr_problems(old, new):
@@ -151,6 +151,11 @@ def main():
     errs += [f"ed.pmf: {x}" for x in e]
     print("ed.pmf: same size and header, packs / SCR / audio in place, GOP index matches" if not e else
           f"ed.pmf: {len(e)} problems")
+    import opmovie
+    e = opmovie.check(read(orig, *fo[f"{DATA}/op.pmf"]), read(new, *fn[f"{DATA}/op.pmf"]))
+    errs += [f"op.pmf: {x}" for x in e]
+    print("op.pmf: as ed.pmf, and GOPs 2+ byte-identical to the original" if not e else
+          f"op.pmf: {len(e)} problems")
 
     elf_o = eboot.decrypt(read(orig, *fo["/PSP_GAME/SYSDIR/EBOOT.BIN"]))
     elf_n = eboot.decrypt(read(new, *fn["/PSP_GAME/SYSDIR/EBOOT.BIN"]))

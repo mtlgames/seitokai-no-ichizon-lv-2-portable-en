@@ -24,6 +24,7 @@ def test_remux_of_the_original_video_is_byte_identical(orig):
     reproduce the original file exactly from its own access units."""
     aus = edmovie.access_units(edmovie.video_es(orig))
     assert len(aus) == edmovie.NFRAMES
+    assert edmovie.mux(orig, aus, verbatim=False) == orig
     assert edmovie.mux(orig, aus) == orig
     assert edmovie.check(orig, orig) == []
 
@@ -45,7 +46,7 @@ def test_oversized_gop_is_refused(orig):
     aus = edmovie.access_units(edmovie.video_es(orig))
     aus[1] = aus[1] + b"\0" * 60000          # GOP 0 cannot hold this
     with pytest.raises(AssertionError, match="do not fit"):
-        edmovie.mux(orig, aus)
+        edmovie.mux(orig, aus, verbatim=False)
 
 
 def test_timestamp_encoding():

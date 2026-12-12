@@ -4,6 +4,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 43 (2026-12-12): **opening movie op.pmf: Kurimu's quote and the whiteboard in English**
+    (`tools/opmovie.py`, `script/gfx/opening.tsv` = the game's own line 0001:m00000, font fonts/Schoolbell-Regular.ttf,
+    docs/fonts.md; tests/test_opmovie.py). The quote is one static layout under camera moves (fitted per frame:
+    close-ups, blurred zoom, bounce, fades), the whiteboard the same layout under a similarity plus a linear camera
+    move; the English replays both (graphics.md §op.pmf). Only GOPs 0-1 (frames 0-117) are re-encoded;
+    `edmovie.mux(verbatim=True)` keeps untouched GOPs' packs byte for byte (op.pmf's muxer differs: PTS rule
+    generalised in mux, ed.pmf still re-muxes byte-identically). build.py builds it (cached build/op_en_*.pmf),
+    romcheck checks it (GOPs 2+ identical). Seen in game from a cold boot (attract loop, movie from ~frame 840):
+    `tools/debug/optour.py` -> work/qa/opqa2, visual QA (review agent claude, 5 sheets all ok; `qa_gate.py check
+    work/qa/opqa2/manifest.tsv work/qa/opqa2/verdicts` exits 0). Logo kept (D5). Not done, in docs/polish.md: a
+    3D-turning card 05 with Japanese text (~0:34) and the 本掌握 banner edge (~0:30), plus QA Minors. Build sha1
+    345b7a54..., check.py green, romcheck OK, smoke ok.
   - Phase 8, session 42 (2026-12-12): **staff-credits movie ed.pmf in English** (`tools/edmovie.py`,
     `script/gfx/credits.tsv`; tests/test_edmovie.py). Container fully mapped (graphics.md §ed.pmf: GOP-start packs,
     the 0xBF per-GOP index, PTS on frames 16/32/48, stuffing / padding rules): `edmovie.mux` re-muxes the original's
@@ -437,11 +449,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   1231 (session 37): every union menu atlas 1219-1231 is now English. Route cards 0319-0323 redrawn
   (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
   leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
-  done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). Next: op.pmf (handwritten
-  whiteboard quote 己を知りなさい… in the first frames, phone-screen text; the logo at the end follows the union
-  1219 logo ruling): survey it frame by frame like ed.pmf (`tail -c +2049` gives an MPEG-PS ffmpeg reads), and if
-  it needs English, reuse `edmovie.mux` / `encode` (make the module's constants per movie); union 1225 (CG album
-  thumbnails: check for labels). To find where an
+  done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). op.pmf quote + whiteboard done
+  (session 43). Next: union 1225 (CG album thumbnails: check for labels); then the remaining phase-8 done-when
+  items (re-tour the STALE manifests below, inkbox, stress saves, textcover, route cards 0319-0323 in game). To find where an
   image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
   table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
   that owns it (1231 = card screen combos). work/qa/gfxqa

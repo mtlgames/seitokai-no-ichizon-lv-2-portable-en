@@ -61,6 +61,8 @@ def collect_edits(marker=False, qa=None, debug=False):
         iso[f"{DATA}/pr.bin"] = prgfx.replace(pr, gfx.pr_edits(pr))
         import edmovie   # the staff-credits movie in English (ffmpeg + libx264; cached in build/ed_en_*.pmf)
         iso[f"{DATA}/ed.pmf"] = edmovie.english_pmf(read_iso_file(ISO, edmovie.PATH))
+        import opmovie   # the opening movie's handwritten quote in English (cached in build/op_en_*.pmf)
+        iso[f"{DATA}/op.pmf"] = opmovie.english_pmf(read_iso_file(ISO, opmovie.PATH))
     if ins.sfo:
         import sfo
         param = read_iso_file(ISO, "/PSP_GAME/PARAM.SFO")

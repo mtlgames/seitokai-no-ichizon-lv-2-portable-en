@@ -119,8 +119,10 @@ def nav(frame_sizes, ends):
     return b"\x01\xe0" + struct.pack(">4H", *ends) + b"\0\0\0\0" + struct.pack(">H", len(body)) + body
 
 
-def mux(orig, aus):
-    """Original pmf bytes + the new access units -> new pmf bytes of the same size (see the module doc)."""
+def mux(orig, aus, verbatim=True):
+    """Original pmf bytes + the new access units -> new pmf bytes of the same size (see the module doc).
+    With `verbatim`, a GOP whose access units are the original's keeps its packs as they are (op.pmf's muxer
+    also stalls video in static stretches, padding mid-GOP, which this re-mux does not model)."""
     pk = packs(orig)
     gp = gops(pk)
     bounds = gp + [len(pk)]
@@ -129,15 +131,21 @@ def mux(orig, aus):
         navb = [pk[p0][0][pay:o + ln] for s, o, ln, pay in pk[p0][1] if s == 0xBF][0]
         old_counts.append(struct.unpack(">H", navb[16:18])[0])
     assert sum(old_counts) == len(aus), (sum(old_counts), len(aus))
+    orig_aus = access_units(video_es(orig))
     out = bytearray(orig[:HDR])
     fi = 0
     for g, p0 in enumerate(gp):
         g_aus = aus[fi:fi + old_counts[g]]
+        same = verbatim and g_aus == orig_aus[fi:fi + old_counts[g]]
         fi += old_counts[g]
+        if same:                                   # an untouched GOP keeps its packs byte for byte
+            out += b"".join(bytes(pk[p][0]) for p in range(p0, bounds[g + 1]))
+            continue
         assert all(len(a) < 0x10000 for a in g_aus), f"GOP {g}: a frame over 64 KB"
         es = b"".join(g_aus)
         cum = np.cumsum([len(a) for a in g_aus])
         pos = 0
+        last_pts = 0       # the last frame of the GOP given a PTS
         built = []
         vbytes = []        # video bytes carried by each pack of the GOP (for the index)
         for p in range(p0, bounds[g + 1]):
@@ -157,12 +165,17 @@ def mux(orig, aus):
             else:
                 pre = b""
                 pes_head = bytearray(b"\x00\x00\x01\xe0\x00\x00\x81\x00\x00")
-                # frames 16, 32, 48 of a GOP get PTS / DTS on the PES they start in (as the original)
+                # PTS / DTS go on the first PES whose first starting frame is at or past the next of frames
+                # 16, 32, 48 of the GOP (as the originals: ed.pmf always hits them, op.pmf's small white
+                # frames share PES and push some to 18 / 34 / 36 / 50 / 52)
                 full = PACK - len(head) - len(pes_head)
-                k = next((k for k in PTS_FRAMES if k < len(cum) and pos <= cum[k - 1] < pos + full), None)
+                here = [j for j in range(1, len(cum)) if pos <= cum[j - 1] < pos + full]
+                tgt = next((t for t in PTS_FRAMES if t > last_pts), None)
+                k = here[0] if here and tgt is not None and here[0] >= tgt else None
                 if k is not None and cum[k - 1] < pos + full - 10:
                     pts = first_pts + 3003 * k
                     pes_head = bytearray(b"\x00\x00\x01\xe0\x00\x00\x81\xc0\x0a") + ts(3, pts) + ts(1, pts - 3003)
+                    last_pts = k
                 elif k is not None:                # it would start in the 10 bytes the PTS needs: header
                     n = pos + full - cum[k - 1]    # stuffing pushes it to the start of the next PES
                     pes_head = bytearray(b"\x00\x00\x01\xe0\x00\x00\x81\x00") + bytes([n]) + b"\xff" * n
@@ -238,14 +251,15 @@ def strip_x264_sei(au):
 
 # ---------------------------------------------------------------- pictures
 
-def decode(pmf):
-    """All frames, uint8 RGB (N, H, W, 3)."""
-    p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "mpeg", "-i", "-", "-an",
-                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], input=pmf[HDR:], capture_output=True,
+def decode(pmf, nframes=NFRAMES, limit=None):
+    """All frames (or the first `limit`), uint8 RGB (N, H, W, 3)."""
+    lim = ["-frames:v", str(limit)] if limit else []
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "mpeg", "-i", "-", "-an"] + lim +
+                       ["-f", "rawvideo", "-pix_fmt", "rgb24", "-"], input=pmf[HDR:], capture_output=True,
                        check=True)
     fr = np.frombuffer(p.stdout, np.uint8)
     n = len(fr) // (W * H * 3)
-    assert n == NFRAMES, n
+    assert n == (limit or nframes), n
     return fr.reshape(n, H, W, 3)
 
 
@@ -421,9 +435,9 @@ def english_frames(frames):
         yield cards[k].render(i, frames[i])
 
 
-def encode(frame_iter, kbps=BITRATE):
+def encode(frame_iter, kbps=BITRATE, nframes=NFRAMES, params=X264, tag="edmovie"):
     """x264 Annex-B stream of the frames (2-pass ABR), x264's version SEI stripped, split into access units."""
-    tmp = os.path.join(ROOT, "build", "tmp", "edmovie")
+    tmp = os.path.join(ROOT, "build", "tmp", tag)
     os.makedirs(tmp, exist_ok=True)
     raw = os.path.join(tmp, "en.rgb")
     with open(raw, "wb") as f:
@@ -435,12 +449,12 @@ def encode(frame_iter, kbps=BITRATE):
                         "-s", f"{W}x{H}", "-r", FPS, "-i", raw, "-vf", "scale=out_color_matrix=bt601:out_range=tv",
                         "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryslow", "-tune", "animation",
                         "-b:v", f"{kbps}k", "-maxrate", "3000k", "-bufsize", "3000k", "-pass", str(pas),
-                        "-passlogfile", os.path.join(tmp, "x264"), "-x264-params", X264,
+                        "-passlogfile", os.path.join(tmp, "x264"), "-x264-params", params,
                         "-f", "h264", es if pas == 2 else os.devnull if os.name != "nt" else "NUL"],
                        check=True, cwd=tmp)
     with open(es, "rb") as f:
         aus = access_units(f.read())
-    assert len(aus) == NFRAMES, len(aus)
+    assert len(aus) == nframes, len(aus)
     return [strip_x264_sei(a) for a in aus]
 
 
@@ -480,7 +494,7 @@ def english_pmf(orig):
     return out
 
 
-def check(orig, new):
+def check(orig, new, nframes=NFRAMES):
     """Problems (list of str) of a built movie against the original's layout."""
     bad = []
     if len(new) != len(orig) or new[:HDR] != orig[:HDR]:
@@ -496,7 +510,7 @@ def check(orig, new):
             bad.append("audio pack changed")
             break
     aus = access_units(video_es(new))
-    if len(aus) != NFRAMES:
+    if len(aus) != nframes:
         bad.append(f"{len(aus)} frames")
     gp = gops(pn)
     fi = 0

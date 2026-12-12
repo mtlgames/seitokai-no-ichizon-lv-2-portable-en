@@ -255,6 +255,28 @@ visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
   Built once and cached in build/ed_en_<hash>.pmf (needs ffmpeg with libx264). Plays in PPSSPP (warp `ending`,
   work/qa/edqa); visual QA work/qa/edcred ok.
 
+### op.pmf (opening; done, session 43: `tools/opmovie.py`, `script/gfx/opening.tsv`)
+
+- Same PSMF layout as ed.pmf: 5,465 packs, 1,290 frames in 22 GOPs (21 x 59 + 51), same x264-compatible SPS.
+  Its muxer differs in two ways: the mid-GOP PTS goes on the first PES whose first starting frame is at or past
+  frame 16 / 32 / 48 (white frames are tiny, so several start in one PES and the PTS lands on 18, 34, 36, 50, 52;
+  `edmovie.mux` now does this, ed.pmf still re-muxes byte for byte), and it stalls video in static stretches
+  (a short video PES + padding mid-GOP), which mux does not model: `mux(verbatim=True)` keeps a GOP whose access
+  units are unchanged as its original packs. Mixing x264 GOPs with original ones is legal H.264 (new SPS at an IDR).
+- Text: Kurimu's quote 己を知りなさいね / それこそが、世界を知る第一歩となるのよね (the game's line 0001:m00000, "Know
+  thyself! / That is the first step to knowing the world!"), frames 1-47, and the same writing on the whiteboard
+  behind her, frames ~41-90: all in GOPs 0-1, so only those are re-encoded (frames 0-117). The logo (frames
+  ~85-130 and the end) is kept (D5). Not done (docs/polish.md): a 3D-turning card 05 with Japanese text (~frames
+  1010-1040) and the edge of the 本掌握 banner (~900-920).
+- Quote model (measured on the Japanese frames): one static layout (frames 27-40, ink grey 103 on white); shots A
+  (1-5) / B (7-15) are separately drawn close-ups fading in 0.2 a frame; 17-18 the static layout zoomed 5.7 / 2.0
+  about the screen centre with horizontal motion blur; 19-26 a settling bounce (similarities, ECC); 41-47 a block
+  transition (pixels still equal to frame 40 are the quote layer). Whiteboard: the static layout under a
+  similarity onto the board (scale 0.90, 24 deg, correlation 0.95), camera move linear in the frame number
+  (fitted on frames 49-70 to 0.11 px). Japanese removed on grey pixels darker than the local board colour
+  (estimated from bright grey pixels only, so Kurimu's hair is untouched), English drawn on strict whiteboard
+  pixels only. `opmovie.py sheet DIR` writes JP | EN sheets; font Schoolbell (docs/fonts.md).
+
 ## Japanese graphics text (to redraw; D5: all of it)
 
 | Where | Content | Notes |
@@ -289,7 +311,7 @@ visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
 | pr 20-96 | **77 collectible cards** (256 x 256 8bpp): each has a name and a 3-line description in Japanese | biggest graphics job |
 | pr 7 | 私立碧陽学園生徒会 公認 seal | art; Latin text already on it |
 | ed.pmf | staff credits (原作 葵せきな, キャラクター原案 狗神煌, ... 富士見書房, copyright) | done (session 42, `tools/edmovie.py`): re-encoded with English cards, same size; company logos kept |
-| op.pmf | handwritten whiteboard quote 己を知りなさい… (first frames), game logo at the end, phone screen text | names already English |
+| op.pmf | handwritten whiteboard quote 己を知りなさい… (first frames), game logo at the end, a turning card's text (~0:34), 本掌握 banner edge (~0:30) | quote and whiteboard done (session 43, `tools/opmovie.py`); logo kept (D5); card / banner edge in docs/polish.md; names already English |
 | PARAM.SFO / ICON0 / PIC1 | XMB title 生徒会の一存 Lv.2 PORTABLE and logo images (two copies: PSP_GAME and USRDIR/DATA) | |
 
 Not text: backgrounds 0336-0486, event CGs 0229-0318 (except rows above), character sprites 0494-1183,
