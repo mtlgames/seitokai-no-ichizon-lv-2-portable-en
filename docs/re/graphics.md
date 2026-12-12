@@ -189,13 +189,26 @@ rows, white with a black outline. Title order = pr 15's names (combos.tsv). Engl
 already uses and masks cut to 8 alpha steps (free-form anti-aliasing overflowed the g2 / g5 gzip slots). In game:
 `tools/debug/combotour.py` (Extras -> Card Deck, cards owned, holds each combo), work/qa/combotour.
 
+**0319-0323** = the route title cards (session 38, `tools/routecard.py`, `script/gfx/routecard.tsv`): plain union
+images (one gzip group at 0x1800, `unionatlas` reads and re-packs them; slot slack only 560-1776 bytes), screen x
+0-479. Title one line, ink rows ~119-154 centred on x ~240: kanji in the route colour, kana grey (96, 96, 96), white
+outline. Seal and "Nth route" watermark are identical on all five, only recoloured: the module rebuilds each card's
+background under its title from the other cards (palette-index mapping learned on pixels bare in both), Telea
+inpaint for the rest, then draws the English (cardscreen.tsv's names; {braced} = route colour). All five fit their
+slots. **Where the game shows them is not found yet**: not at FFEF (go to route n: warps of sc 0 0x6da8 / 0x95a6,
+with and without `--own-cards`, go straight into sc n), not at sc n's L0-L4, not FFEC 0002 (= op.pmf). Leads: the
+visual starter EBOOT 0x54C98 (a0 = visual id, union = id + 229 if the boot call's 0x108 is 0493; callers 0x4E08,
+0x13984, 0x15A8C = op FF49 a b c (no script uses FF49), 0x191C8 (constant 0x59, a state machine at 0x19130 whose
+state byte is static -0x2688(s0)), 0x4BCDC (0x108)); break on 0x54C98 with a0 in 0x5A-0x5E while playing a real
+New Game through the prologue's route choice (the debugger probe pattern: tools/re/bp_tail.py).
+
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
 ## Japanese graphics text (to redraw; D5: all of it)
 
 | Where | Content | Notes |
 |---|---|---|
-| union 0319-0323 | route title cards: 1st-5th route 自己紹介する生徒会 / RPGする生徒会 / 上を目指す生徒会 / 張り込みする生徒会 / 生徒会最後の一日 | over art |
+| union 0319-0323 | route title cards: 1st-5th route 自己紹介する生徒会 / RPGする生徒会 / 上を目指す生徒会 / 張り込みする生徒会 / 生徒会最後の一日 | over art (redrawn, §0319-0323; not yet seen in game) |
 | union 0250, 0251 | CG text: 日本掌握, 通貨統一 (banners in event CGs) | art lettering |
 | union 0307 | CG with a red stamp-like caption | check in game |
 | union 0492, 0493 | boot notices (fiction disclaimer; rental / online notice) | plain text on white |

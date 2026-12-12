@@ -122,8 +122,9 @@ UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "save
                1224: {1: "sound.tsv", 2: "cgmode.tsv"}}   # 1224 g1 is 256 wide (unionatlas.WIDTHS)
 # union.cpk files redrawn by their own module ({file id: module}; module.edits() -> {fid str: bytes},
 # module.rects() -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice art,
-# 1230 = the 杉崎EYE timed choice, 1231 = the card-combo reveal banner
-UNION_CUSTOM = {1229: "ride", 1230: "eye", 1231: "combo"}
+# 1230 = the 杉崎EYE timed choice, 1231 = the card-combo reveal banner, 319-323 = the route title cards (one module
+# for all five: it rebuilds each card's background from the others)
+UNION_CUSTOM = {1229: "ride", 1230: "eye", 1231: "combo", **{f: "routecard" for f in range(319, 324)}}
 
 
 def union_fids():
@@ -291,7 +292,7 @@ def union_edits():
             edits[k] = draw_items(unionatlas.indices(d, gs[k]), unionatlas.palette(d, gs[k]), tsv)
         out[str(fid)] = unionatlas.pack(d, edits, fid)
     import importlib
-    for name in UNION_CUSTOM.values():
+    for name in dict.fromkeys(UNION_CUSTOM.values()):   # once per module (routecard covers five files)
         out.update(importlib.import_module(name).edits())
     p = os.environ.get("GFX_PROBE", "")
     if p.startswith("ucol:"):

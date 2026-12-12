@@ -255,3 +255,29 @@ def test_eye_art():
         else:
             assert ink.any() and not ink[:2].any() and not ink[-2:].any() and not ink[:, :2].any() \
                 and not ink[:, -2:].any(), r
+
+
+def test_route_cards():
+    """union 319-323: titles = the card screen's route names; the English stays on screen (x < 480) and no
+    old-title ink (route colour or grey kana) is left outside the new text."""
+    import routecard
+    import unionatlas
+    names = {r["id"]: r["en"] for r in gfx.read_tsv(os.path.join(gfx.GFX, "cardscreen.tsv"))}
+    bgs = routecard.backgrounds()
+    for n, fid in enumerate(routecard.FIDS, 1):
+        r = routecard.rows()[fid]
+        assert r["en"].replace("{", "").replace("}", "") == names[f"title.{n}"], r
+        d = unionatlas.read(fid)
+        g = unionatlas.groups(d, fid)[0]
+        pal = unionatlas.palette(d, g)
+        new = routecard.redraw(fid, bgs[fid])
+        hi, lo = routecard.text_masks(r["en"], 512, 272)
+        text = routecard.down(gfx.Image.fromarray(np.maximum(np.asarray(hi), np.asarray(lo)))) > 0
+        xs = np.where(text.any(0))[0]
+        assert xs.min() >= 8 and xs.max() < routecard.SCREEN_W - 8, (fid, xs.min(), xs.max())
+        import cv2
+        old_rgb = pal[unionatlas.indices(d, g)][..., :3]
+        colour = routecard.theme(old_rgb)
+        left = routecard.title_mask(pal[new][..., :3], colour)          # title-coloured ink in the new card
+        pad = cv2.dilate(text.astype(np.uint8), np.ones((15, 15), np.uint8)) > 0
+        assert (left & ~pad).sum() == 0, (fid, int((left & ~pad).sum()))

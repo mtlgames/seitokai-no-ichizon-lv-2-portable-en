@@ -118,6 +118,11 @@ offset fixed (message table, record table, 0x8000 table, jump operands).
   - The load list's chapter label (プロローグ / route titles from pr 6) is not +0x10, +0x14.. or directory +0x28:
     probably a story variable a warp never sets (every warp-made save shows プロローグ). Find it before phase 8's
     load-list stress saves (play a route in from sc/0000's choices, save, diff).
+- **FFEF n m** (handler 0x18BC; session 38): unless ctx+0xC is set, stores n at ctx+0x1486, m at +0x1488 and
+  n (clamped to 6) at static **0x187F8B** (0x187F78 + 0x13), then the game moves to sc n. 0x187F8B is the
+  route / chapter number the save code reads (0x40990: 0 / 1-5 / 7-10 = the load list's chapter label, guess:
+  likely the unmapped label variable above; it is also the route the random card picker 0xEE20 uses). sc 0 uses
+  FFEF 1-5 at the ends of its route branches, sc 5 FFEF 0006 after the true end.
 - The VM opcode **FFEC n** shows visual n through the player at 0x5278C (n < 4: movie table entries op/ed.pmf at
   static 0x12A9A0; else an image id). Jump table at static 0x113FA8, indexed by opcode - 0xFEFF. `FFEC 0001`
   (ed.pmf, the staff credits) occurs once: sc/0005 0x4D6FA, route 5's true end, before `FFEF 0006` (the route-6
