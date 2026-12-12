@@ -4,6 +4,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 30 (2026-12-12): **all 75 collectible cards (pr 21-95) in English**. Palette = pr N + 103
+    (`prgfx.LAYOUT`); `tools/cards.py` (inpaint the effect text, redraw effect / name plate / stats bar; `check`,
+    `show`, `crops`, `qa`), text in `script/gfx/cards.tsv` transcribed + translated by the review agent
+    (`tools/cards_tl.py run/merge`, 5 groups), card terms in glossary.md §Collectible cards. Visual + translation
+    review (review agent claude, work/qa/cards_qa/verdicts.txt): 0 Critical/Important, 9 wording Minors applied, 2
+    art Minors (pr 34, 81) in docs/polish.md. Card owned flags found (static 0x18CDF8, u8[75]); `warp.py
+    --own-cards`, `tools/debug/cardtour.py` (route-1 grid in game, work/qa/cardtour: 15 cards checked at 1:1).
+    tests/test_gfx.py covers fit, coverage, redraw-only-in-boxes. build/seitokai2_en.iso sha1 6c1673897af0..., smoke
+    ok, check.py green.
   - Phase 8, session 29 (2026-12-12): **gz pr resources** re-pack (`prgfx.is_gz/gz_parse/gz_pack`, layout in
     graphics.md). **pr 12 system menu** in English (d0d8b68): help lines, S.SHOT bar (Shoot / Window Off|On /
     Exit, 4 sprite pieces), copyright (palette pr 102); in game work/qa/sm12. **pr 6 card screen** (3155f2b): 5
@@ -295,11 +304,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `qa_gate.py check` exits 0); every graphics-text row English in a zoomed cold-boot shot (union atlases 1221-1224
   incl. the save-slot labels in union 1222, pr images, chapter cards, game over, credits movie ed.pmf), each
   reached by warping; `inkbox.py` on choices and centred menus; stress saves (`tools/debug/save.py stress`);
-  `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12 and pr 6 done. Graphics next, using
+  `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12, pr 6 and the 75 cards (pr 21-95) done. Card
+  follow-ups: the grid thumbnails pr 16-20 (5 atlases of 15 cards, 44 x 58 each, 8bpp 256 x 176 swizzled, palette
+  pr N + 103; a plain LANCZOS downscale of the card matched at mean error 43, so find the real scaling first), then
+  downscale the English cards into them; cardtour for routes 2-5 (the route a warped card screen shows is not
+  mapped: not VM ctx +0x1486, not screen state +0xB2); polish lines pr 34 / 81. Graphics next, using
   prgfx.py/gfx.py (find the palette with palfind.py, add the layout to prgfx.LAYOUT, an item TSV to gfx.ITEMS;
   probe rects with gfx.probe when a sprite rect is unclear): pr 1 (only ◎決定 ✕終了 at x ~40-125 y 3-15 is JP;
   not on the save screen: find the dialog that shows it, maybe card_save's confirm), pr 0 dialog atlas, pr 4,
-  pr 3/14, pr 15 card names, pr 16-19, pr 20-96 cards, then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
+  pr 3/14, pr 15 card names, then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
   needs an encoder + union.cpk rebuild, cpk.py supports it), ed.pmf credits. For each palette, match the in-game
   shot (palettes pr 97-199; see graphics.md §pr.bin layouts). Any English
   line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
@@ -321,4 +334,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:**
   - (closed, session 28) Pair-font marks: glyph rows are read skewed by 2 bytes (docs/re/font.md §Renderer).
   - (closed) Pair budget: 1,692 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing blocking. Note: the `claude` CLI sign-in used by review_agent.py expires
+  between 2026-12-14 and 2026-12-17; run `claude auth login` (or `claude setup-token`) before then.

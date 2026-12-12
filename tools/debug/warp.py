@@ -31,6 +31,9 @@ NEWGAME_RA = 0x18FAC         # return address of the New Game path's call
 TITLE_NEWGAME = [(2000, 'start'), (2300, 'start'), (2510, 'circle')]   # cold boot -> title menu -> New Game
 SC_DIR = os.path.join(ROOT, 'work', 'cpk', 'sc')
 DEFAULT_KEYS = '10 circle;600 -'     # past FF69 waits and long fades (sc02 L84/L329 were black at 300) to the text
+CARD_OWNED_S = 0x18CDF8      # u8[75] card owned flags (static; card screen 0x5AF44: 0 -> draws card 0x4B = pr 96 "?")
+N_CARDS = 75
+OWN_CARDS = False            # --own-cards: set every flag after the warp (script / pc kinds)
 
 
 def scenes(extra=None):
@@ -150,6 +153,8 @@ def warp(sc, iso, out, save_state=True, every=0):
             ctx = boot_script(d, fid)
             lt = d.u32(ctx)
             if target is not None: d.w32(ctx + 4, lt + target)
+            if OWN_CARDS:
+                for c in range(N_CARDS): d.w8(d.base + DATA + CARD_OWNED_S + c, 1)
             run_keys(d, sc['keys'] or DEFAULT_KEYS, every, roll)
             pc = d.u32(ctx + 4) - d.u32(ctx); cur = d.u16(ctx + 0x14E4)
             note = f'sc {cur} pc {pc:#x}'
@@ -180,8 +185,11 @@ def main(argv=None):
     ap.add_argument('--match', help='with --all: only scenes whose name starts with this')
     ap.add_argument('--shot-every', type=int, default=0, metavar='N',
                     help='also shoot OUT/<scene>_<n>.png every N frames while the keys run (credits roll: ending)')
+    ap.add_argument('--own-cards', action='store_true',
+                    help='script / pc scenes: mark all 75 cards owned (card screen shows them, not "?")')
     a = ap.parse_args(argv)
-    global SC_DIR
+    global SC_DIR, OWN_CARDS
+    OWN_CARDS = a.own_cards
     if os.path.abspath(a.iso) != os.path.abspath(ISO):
         SC_DIR = BUILT_SC          # a built ISO: labels and offsets come from its own sc files
     sc = scenes(a.scenes)

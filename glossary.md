@@ -181,6 +181,15 @@ Rulings first made in §Decisions below, for terms that come back. The prose kee
 | ご主人様 | Master | | | |
 | 仕様です | working as intended | | | It's a feature |
 
+## Collectible cards (pr 21-95, script/gfx/cards.tsv)
+
+Tags: 配置 [Deploy], 防御 [Defense], 攻撃 [Attack], 戦闘 [Battle], 交戦 [Engage], 自動 [Auto], エンド [End], ドロー
+[Draw]; 手札N / 手札X / 手札全て = Hand N / Hand X / Hand All ("[Deploy: Hand 1]", alone "[Hand 2]"). 攻撃力 ATK,
+防御力 DEF; G属性 / N属性 / E属性 = G / N / E cards (labels GOOD / NEUTRAL / EVIL); 手札 hand; 山札 deck; 捨て山
+discard pile; 場 field; 交戦エリア battle area; 撃破 destroy(ed); 行動不能 can't act; ドローフェイズ Draw Phase,
+バトルフェイズ Battle Phase; レア度 rarity, R3以上 "R3 or higher"; card names in effects in quotes ("Kurimu Sakurano");
+生徒会役員 = Council Members.
+
 ## Decisions from earlier batches
 - (added as batches merge)
 - 廃人 (Mafuyu's online-game habit) = "game addict" / "internet addict"; ホモォ = "Homooo."; カップリング = "shipping".

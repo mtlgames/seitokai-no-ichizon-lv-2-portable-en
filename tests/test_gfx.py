@@ -73,3 +73,29 @@ def test_nameplates_fit():
         cols = np.where(slot.any(0))[0]
         assert len(cols), r
         assert cols.max() - cols.min() <= gfx.NP_MAXW + 1, r   # +1: shadow column
+
+
+def test_cards_fit_and_cover():
+    """Every card row fits its boxes (tools/cards.py check), and every card no. 0-74 has a translated row."""
+    import cards
+    assert cards.check() == 0
+    rows = cards.rows()
+    assert sorted(int(r["pr"]) for r in rows) == list(cards.CARDS)
+    for r in rows:
+        assert int(r["pr"]) - 21 == int(r["no"]), r["pr"]
+
+
+def test_card_redraw_only_touches_text():
+    """The redraw changes card pixels only inside the effect / name / bar boxes."""
+    import cards
+    p = pr()
+    for r in cards.rows()[:6]:   # pr 21-26: 26 has the tall effect box
+        idx = int(r["pr"])
+        old = prgfx.palette(p, idx)[prgfx.indices(p, idx)]
+        new = cards.render(p, idx, r)
+        diff = np.any(old != new, -1)
+        eb = cards.effect_box(idx)
+        fx = (cards.FRAME[0], eb[1], cards.FRAME[1], eb[3])
+        for x0, y0, x1, y1 in (eb, cards.NAME, cards.BAR, fx):
+            diff[y0:y1 + 1, x0:x1 + 1] = False
+        assert not diff.any(), idx

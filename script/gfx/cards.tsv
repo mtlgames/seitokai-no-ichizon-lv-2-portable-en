@@ -1,0 +1,76 @@
+pr	no	atk	def	name_jp	name_en	effect_jp	effect_en
+21	0	0	1	無垢な衣	Garment of Innocence	【配置】手札にあるこのカードを捨てる。その場合、相手のN属性のカード1枚は、攻撃力－1を得る。	[Deploy] Discard this card from your hand. If you do, one of your opponent's N cards gets ATK -1.
+22	1	0	1	大きなYシャツ	Oversized Dress Shirt	【防御】手札にあるこのカードを捨てる。その場合、場のN属性のカード1枚は攻撃力＋2、防御力－1を得る。	[Defense] Discard this card from your hand. If you do, one N card on the field gets ATK +2, DEF -1.
+23	2	1	1	乗馬	Horseback Riding	【攻撃】場に出ているこのカードを捨てる。このターン中、N属性のカード1枚は攻撃力＋1、防御力＋1を得る。	[Attack] Discard this card from the field. This turn, one N card gets ATK +1, DEF +1.
+24	3	0	2	体育館	Gymnasium	【攻撃】場に出ているこのカードを捨てる。その場合、相手プレイヤーの場のカード1枚を、戦闘エリアに移す。	[Attack] Discard this card from the field. If you do, move an opponent's field card to the battle area.
+25	4	0	1	清楚なメイド服	Demure Maid Outfit	【防御】手札にあるこのカードを捨てる。その場合、場のN属性のカード1枚は防御力＋1を得る。	[Defense] Discard this card from your hand. If you do, one N card on the field gets DEF +1.
+26	5	3	3	桜野 くりむ	Kurimu Sakurano	【防御・手札1】このカードが攻撃に参加している場合、G属性／E属性のカード1枚のプレイを無効化することができる。	[Defense: Hand 1] While this card is part of an attack, you may negate the play of one G or E card.
+27	6	4	4	紅葉 知弦	Chizuru Akaba	【自動】このカードは「桜野くりむ」と戦闘になった場合、攻撃力が－2、防御力が－2される。	[Auto] If this card battles "Kurimu Sakurano", it gets ATK -2, DEF -2.
+28	7	4	2	椎名 深夏	Minatsu Shiina	【交戦】このカードが攻撃に参加している場合、このカードの攻撃は相手カードよりも先に解決する。	[Engage] While this card is part of an attack, its attack resolves before the opposing card's.
+29	8	1	3	椎名 真冬	Mafuyu Shiina	【配置】手札を1枚捨てることができる。その場合、新たに手札を1枚引く。	[Deploy] You may discard 1 card from your hand. If you do, draw 1 card.
+30	9	1	1	生徒会役員	Council Members	【自動】このカードは、場に出ている自分のN属性のカードの枚数分、攻撃力＋1、防御力＋1を得る。	[Auto] This card gets ATK +1, DEF +1 for each of your N cards on the field.
+31	10	0	1	主従関係	Master and Servant	【攻撃・手札2】このカードを捨てる。場のカード1枚は、ターン中、自身のレア度以下のカードの影響を受けない。	[Attack: Hand 2] Discard this card. This turn, one field card ignores cards of its rarity or lower.
+32	11	1	0	古の体操服	Old-School Gym Uniform	【攻撃】手札にあるこのカードを捨てる。その場合、場のN属性のカード1枚は攻撃力＋2、防御力－1を得る。	[Attack] Discard this card from your hand. If you do, one N card on the field gets ATK +2, DEF -1.
+33	12	1	0	偽りの姿	False Guise	【戦闘】手札にあるこのカードを捨てる。その場合、場のN属性のカード1枚の攻撃力と防御力の値を逆にする。	[Battle] Discard this card from your hand. If you do, swap the ATK and DEF of one N card on the field.
+34	13	1	0	しなやかな鞭	Supple Whip	【防御】手札にあるこのカードを捨てる。その場合、場のN属性のカード1枚は攻撃力＋1を得る。	[Defense] Discard this card from your hand. If you do, one N card on the field gets ATK +1.
+35	14	0	2	欲望の城	Castle of Desire	【配置】このカードが場に出たターン、すべてのN属性カードは攻撃力－1、防御力－1を得る。	[Deploy] The turn this card enters the field, all N cards get ATK -1, DEF -1.
+36	15	1	0	ベストショット	Best Shot	【戦闘】手札にあるこのカードを捨てる。その場合、ターン終了までに撃破した敵カードの枚数分、カードを引く。	[Battle] Discard this card from your hand. If you do, draw 1 card per enemy card destroyed by turn end.
+37	16	0	2	動物園	Zoo	【エンド・手札X】相手カード1枚を行動不能にする。この効果は、捨てた手札の枚数分のターン持続する。	[End: Hand X] One of your opponent's cards can't act for X turns (X = cards discarded from your hand).
+38	17	0	1	ひざ枕	Lap Pillow	【配置】手札にあるこのカードを捨てる。その場合、相手のカード1枚を、このターンの間行動不能にする。	[Deploy] Discard this card from your hand. If you do, one of your opponent's cards can't act this turn.
+39	18	0	1	藍色の魔女服	Indigo Witch Outfit	【交戦】手札にあるこのカードを捨てる。その場合、場のN属性のカード1枚は防御力－2を得る。	[Engage] Discard this card from your hand. If you do, one N card on the field gets DEF -2.
+40	19	0	1	論理的思考	Logical Thinking	【手札・1】手札にあるこのカードを捨てる。その場合、場のカード1枚のスキルをコストを支払い使用出来る。	[Hand 1] Discard this card from your hand. If you do, you may pay the cost to use one field card's skill.
+41	20	3	3	桜野 くりむ	Kurimu Sakurano	【戦闘・手札1】相手がスキルを使用した際、任意の自分のカードを、そのスキルの対象に指定する事が出来る。	[Battle: Hand 1] When your opponent uses a skill, you may make any of your cards its target.
+42	21	4	4	紅葉 知弦	Chizuru Akaba	【交戦】このカードが撃破された場合、このカード以外場のカード全てを捨てる。その場合、撃破を無効にする。	[Engage] If this card is destroyed, discard all other cards on the field. If you do, negate the destruction.
+43	22	4	2	椎名 深夏	Minatsu Shiina	【自動】このカードは、R3以上のカードに対して攻撃力＋1を得る。	[Auto] This card gets ATK +1 against cards of R3 or higher.
+44	23	1	3	椎名 真冬	Mafuyu Shiina	【自動】自分の場に出ているカードがこのカードのみの場合、このカードは全てのスキルの効果の対象にならない。	[Auto] While this is your only card on the field, it can't be targeted by any skill effect.
+45	24	3	3	生徒会役員	Council Members	【配置】手札のN属性カード1枚を捨てる。その場合、山札からR2までのカード1枚を手札に加える。	[Deploy] Discard 1 N card from your hand. If you do, add 1 card of R2 or lower from your deck to your hand.
+46	25	0	2	艶やかな浴衣	Alluring Yukata	【交戦】手札にあるこのカードを捨てる。その場合、場のN属性のカード1枚は防御力＋2を得る。	[Engage] Discard this card from your hand. If you do, one N card on the field gets DEF +2.
+47	26	1	0	妖艶	Bewitching Allure	【手札2】手札にあるこのカードを捨てる。その場合、相手の場のカード1枚を自分の場に移す。	[Hand 2] Discard this card from your hand. If you do, move one card from your opponent's field to yours.
+48	27	1	0	セクシーポーズ	Sexy Pose	【配置】手札にあるこのカードを捨てる。その場合、「桜野くりむ」以外のN属性のカードは攻撃力＋2を得る。	[Deploy] Discard this card from your hand. If you do, N cards other than "Kurimu Sakurano" get ATK +2.
+49	28	1	0	変身	Transformation	【配置】手札にあるこのカードを捨てる。その場合、場のカード1枚を手札のカードと置き換える。	[Deploy] Discard this card from your hand. If you do, swap one field card with a card from your hand.
+50	29	0	2	冒険者の宿屋	Adventurers' Inn	【自動】ターン終了時、カードを1枚引く。ターン開始時、カードを1枚捨てない場合、このカードを捨てる。	[Auto] At turn end, draw 1 card. At turn start, discard this card unless you discard 1 card.
+51	30	0	1	良妻のエプロン	Good Wife's Apron	【配置】このカードを含む全ての手札を捨てる。その場合、捨てた枚数と同じ枚数だけ、山札からカードを引く。	[Deploy] Discard your whole hand, including this card. If you do, draw that many cards from your deck.
+52	31	0	1	金庫の番人	Keeper of the Vault	【自動】相手プレイヤーによる手札を対象にしたスキルを受けた場合、このカードを捨て、カードを2枚引く。	[Auto] When an opponent's skill targets your hand, discard this card and draw 2 cards.
+53	32	2	0	根性	Guts	【交戦】このカードを含む、全ての手札を捨てる。その場合、カード1枚の撃破を無効にする。	[Engage] Discard your whole hand, including this card. If you do, negate the destruction of 1 card.
+54	33	0	1	ビジネススーツ	Business Suit	【配置・手札1】手札にあるこのカードを捨てる。その場合、無作為に相手の手札1枚を自分の手札に加える。	[Deploy: Hand 1] Discard this card from your hand. If you do, take 1 random card from your opponent's hand.
+55	34	0	1	天使の白衣	Angel's White Coat	【配置】手札にあるこのカードを捨てる。その場合、捨て山のカード1枚を手札に加えることが出来る。	[Deploy] Discard this card from your hand. If you do, you may add 1 card from the discard pile to your hand.
+56	35	3	3	桜野　くりむ	Kurimu Sakurano	【配置】手札の枚数を相手が上回っている場合、山札から1枚、手札に加える。	[Deploy] If your opponent has more cards in hand than you, draw 1 card from your deck.
+57	36	4	4	紅葉　知弦	Chizuru Akaba	【自動】このカードが与えたダメージの分、カードを捨て山から山札に戻す。	[Auto] For each point of damage this card deals, return 1 card from the discard pile to your deck.
+58	37	3	2	椎名　深夏	Minatsu Shiina	【戦闘】山札の一番上のカードを捨て山に送る。そのカードがN属性以外だった場合、攻撃力＋2を得る。	[Battle] Discard the top card of your deck. If it isn't an N card, this card gets ATK +2.
+59	38	1	3	椎名　真冬	Mafuyu Shiina	【エンド】場のカード2枚を捨てる。その場合、このカードを手札にあるR4以上の「椎名真冬」と置き換える。	[End] Discard 2 cards from the field. If you do, replace this card with an R4+ "Mafuyu Shiina" from your hand.
+60	39	3	3	くりむ&知弦	Kurimu & Chizuru	【自動】このカードは「桜野くりむ」または「紅葉知弦」として扱うことができる。	[Auto] This card can be treated as "Kurimu Sakurano" or "Chizuru Akaba".
+61	40	1	0	特訓	Special Training	【配置・手札1】N属性のカード1枚は攻撃力＋1、もしくは防御力＋1を得る。	[Deploy: Hand 1] One N card gets ATK +1 or DEF +1.
+62	41	0	0	先輩風	Pulling Rank	【自動】場にカードが出るごとに、このカードの上にコイン1枚を乗せる。コイン1枚につき、攻撃力＋1を得る。	[Auto] Each time a card enters the field, put 1 coin on this card. This card gets ATK +1 per coin.
+63	42	1	0	デンタリスト	Dentalist	【配置・手札1】山札からカードを1枚引く。	[Deploy: Hand 1] Draw 1 card from your deck.
+64	43	1	0	略奪者	Plunderer	【ドロー】自分のドローフェイズを飛ばす。その場合、無作為に相手の手札1枚を自分の手札に加える。	[Draw] Skip your Draw Phase. If you do, take 1 random card from your opponent's hand.
+65	44	0	1	旧時代の水着	Old-School Swimsuit	【攻撃・手札X】このカードを捨てる。その場合、支払ったコストの枚数分のN属性カードは、攻撃力＋1を得る。	[Attack: Hand X] Discard this card. If you do, a number of N cards equal to the cost paid get ATK +1.
+66	45	0	1	魔法少女の闘衣	Magical Battle Garb	【エンド・手札全て】このカードを捨てる。その場合、全ての場のカードを山札に戻す。	[End: Hand All] Discard this card. If you do, return all cards on the field to the deck.
+67	46	0	1	一途な愛情	Devoted Love	【配置・手札1】このカードを捨てる。その場合、カード１枚は、このターン中交戦エリア外のカードに攻撃出来る。	[Deploy: Hand 1] Discard this card. If you do, 1 card may attack cards outside the battle area this turn.
+68	47	0	1	看護	Nursing Care	【自動】このカードが場に出ている場合、相手のスキルによって捨てられたカード１枚を手札に加える。	[Auto] While this card is on the field, add 1 card discarded by your opponent's skill to your hand.
+69	48	0	1	華やかなドレス	Glamorous Dress	【自動】このカードがダメージを与えた場合、相手プレイヤーの山札から１枚を手札に加える。	[Auto] When this card deals damage, add 1 card from your opponent's deck to your hand.
+70	49	1	0	法の執行者	Enforcer of the Law	【配置・手札2】このカードを捨てる。このターン、全てのプレイヤーはスキルを使用することが出来ない。	[Deploy: Hand 2] Discard this card. This turn, no player can use skills.
+71	50	3	3	桜野　くりむ	Kurimu Sakurano	【自動】このカードは戦闘では撃破されない。	[Auto] This card can't be destroyed in battle.
+72	51	4	4	紅葉　知弦	Chizuru Akaba	【防御・手札2】このターン中、戦闘によるダメージは全てのプレイヤーに与えられる。	[Defense: Hand 2] This turn, battle damage is dealt to all players.
+73	52	5	2	椎名　深夏	Minatsu Shiina	【エンド】ターン中、このカードが相手カードを撃破した場合、もう一度戦闘フェイズを開始する。	[End] If this card destroyed an opponent's card this turn, start another Battle Phase.
+74	53	3	4	椎名　真冬	Mafuyu Shiina	【配置・手札1】このカードの攻撃力を－Ｘする。その場合、このカードの防御力を＋Ｘする。	[Deploy: Hand 1] This card gets ATK -X. If you do, it gets DEF +X.
+75	54	3	3	生徒会役員	Council Members	【配置】手札のＮ属性カード１枚を捨てる。その場合、山札からＲ２までのカード１枚を手札に加える。	[Deploy] Discard 1 N card from your hand. If you do, add 1 card of R2 or lower from your deck to your hand.
+76	55	2	0	迫る病魔	Creeping Plague Demon	【自動】ドローフェイズ時、全てのプレイヤーは、カードを１枚捨てる。	[Auto] In the Draw Phase, every player discards 1 card.
+77	56	4	0	モンスター	Monster	【自動】場にこのカード以外のＲ４以上のカードがない場合、このカードは相手の場に移る。	[Auto] If there's no other card of R4 or higher on the field, this card moves to your opponent's field.
+78	57	0	2	深淵	The Abyss	【自動】このカードが場に出ている間Ｇ属性のカードは攻撃力－２、防御力－２を得る。	[Auto] While this card is on the field, G cards get ATK -2 and DEF -2.
+79	58	2	0	チャイナドレス	China Dress	【防御・手札1】手札にあるこのカードを捨てる。その場合、カード１枚を持ち主の山札の一番上に戻す。	[Defense: Hand 1] Discard this card from your hand. If you do, put 1 card on top of its owner's deck.
+80	59	1	0	誘惑	Temptation	【配置】手札にあるこのカードを捨てる。その場合、相手の場に出ているカード１枚のスキルを使用出来る。	[Deploy] Discard this card from your hand. If you do, use the skill of 1 card on your opponent's field.
+81	60	0	0	忠実な執事	Faithful Butler	【配置】プレイヤーは、カードを２枚引き、１枚捨てる。	[Deploy] Draw 2 cards, then discard 1.
+82	61	0	0	聖夜	Holy Night	【自動】このカードが場に出ている間、Ｇ属性の全てのカードは攻撃力＋２、防御力＋２を得る。	[Auto] While this card is on the field, all G cards get ATK +2 and DEF +2.
+83	62	0	2	絶海の孤島	Remote Desert Island	【自動】このカードが場に出ている間、全てのプレイヤーは場にカードを２枚以上プレイすることが出来ない。	[Auto] While this card is on the field, no player can play 2 or more cards to the field.
+84	63	0	2	聖なる修道服	Holy Nun's Habit	【配置】手札にあるこのカードを捨てる。その場合、Ｅ属性のカード１枚のプレイを無効にする。	[Deploy] Discard this card from your hand. If you do, negate the play of one E card.
+85	64	3	0	ブリザード	Blizzard	【配置】手札にあるこのカードを捨てる。その場合、このターンの戦闘フェイズを飛ばす。	[Deploy] Discard this card from your hand. If you do, skip this turn's Battle Phase.
+86	65	4	4	桜野　くりむ	Kurimu Sakurano	【自動】このカードが場に出ており、山札が０枚になった場合、全ての手札を山札に移し、ゲームを続行できる。	[Auto] If this card is on the field when the deck hits 0, move all hands to the deck. The game can go on.
+87	66	4	4	紅葉　知弦	Chizuru Akaba	【自動】このカードが場に出ている間、手札を持たない全てのプレイヤーはゲームに敗北する。	[Auto] While this card is on the field, any player with no cards in hand loses the game.
+88	67	5	3	椎名　深夏	Minatsu Shiina	【戦闘・手札３】このカードが攻撃に参加している場合、相手の全てのカードは防御力－３を得る。	[Battle: Hand 3] If this card is attacking, all your opponent's cards get DEF -3.
+89	68	3	5	椎名　真冬	Mafuyu Shiina	【自動】このカードは、全てのカードを対象とするスキルの効果の対象にならない。	[Auto] This card is not affected by skills that target all cards.
+90	69	9	9	生徒会役員	Council Members	【自動】このカードが撃破された場合、プレイヤーは敗北する。	[Auto] If this card is destroyed, you lose the game.
+91	70	0	0	プレゼント	Present	【配置】手札にあるこのカードを捨てる。その場合、カードを３枚引き、相手プレイヤーに１枚渡す。	[Deploy] Discard this card from your hand. If you do, draw 3 cards and give 1 to your opponent.
+92	71	5	5	マッサージ	Massage	【配置】手札にあるこのカードを捨てる。その場合、Ｅ属性のカード１枚のプレイを無効にする。	[Deploy] Discard this card from your hand. If you do, negate the play of one E card.
+93	72	0	3	洞窟	Cave	【交戦・手札１】このカードを捨てる。その場合、このカードと交戦しているカードを捨てる。	[Engage: Hand 1] Discard this card. If you do, discard the card engaged with it.
+94	73	1	0	夢魔	Incubus	【配置・手札１】このカードを捨てる。その場合、相手の手札から無作為にカードを１枚、場に出す事が出来る。	[Deploy: Hand 1] Discard this card. If you do, you may play a random card from your opponent's hand.
+95	74	0	1	野生の衣	Garment of the Wild	【配置】手札にあるこのカードを捨てる。その場合、このターン中、全てのカードは本来の攻撃力、防御力で戦闘を行う。	[Deploy] Discard this card from your hand. If you do, all cards battle at base ATK/DEF this turn.

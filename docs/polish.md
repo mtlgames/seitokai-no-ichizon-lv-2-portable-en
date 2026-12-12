@@ -841,3 +841,5 @@ Tick each `[x]`, fixed or `waived: reason`.
 - [x] 0031:m00029 - また訳の分からないことを - "More nonsense again" is redundant. - suggested: Huh? There you go with the nonsense again. What would you even do with a camera? - fixed
 - [x] 0031:m00032 - 深夏にお熱だよ - The お熱 pun on her "fever" line is flat as "feverish for". - suggested: Yeah, I've got a bad case of Minatsu fever. - fixed
 - [x] 0029:m00005 - すぐ調子に乗るぞ - "Carried away right away" repeats itself. - suggested: Minatsu, don't carelessly agree with the President. It'll go straight to her head. - fixed
+- [ ] card pr 34 (しなやかな鞭) - a fragment of the whip art is left after "DEF +1." at the end of line 3 (tools/cards.py inpaints every non-white pixel in the effect box) - restore the whip stroke or clear the fragment
+- [ ] card pr 81 - the grey art behind the effect text was whitened, leaving cut grey pieces under the lines - inpaint only around the old glyphs (mask = ink + 1 px), not every non-white pixel

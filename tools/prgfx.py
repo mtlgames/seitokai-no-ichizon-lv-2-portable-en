@@ -33,6 +33,8 @@ LAYOUT = {
     12: (8, 512, 272, True, 102),  # system menu atlas (gz): SAVE..TITLE, help lines, S.SHOT button bar, copyright
     13: (4, 128, 512, True, 97),   # speaker nameplates: 28 slots of 128 x 18, text centred on x ~50, <= 100 px
 }
+# the 75 collectible cards (gz x2): card pr N is coloured by palette pr N + 103 (tools/cards.py)
+LAYOUT.update({i: (8, 256, 256, True, i + 103) for i in range(21, 96)})
 
 
 def is_gz(res):

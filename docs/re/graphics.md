@@ -51,6 +51,18 @@ x 385-429 rows 125-174 (redrawn as a red DONE hanko, `gfx.stamp`, drawn after th
 into its columns). Text in `script/gfx/cardscreen.tsv`; in game work/qa/cs6 (route 1 title, Hold / Show List /
 Exit). Not yet seen in game: titles 2-5, the other hints, the seal.
 
+**Cards** (pr 21-95 = card no. 0-74; pr 96 = the "?" back, palette 199): 8bpp 256 x 256 swizzled (gz x2), card at
+x 1-162 y 1-222, palette **pr N + 103** (found by palette smoothness, `prgfx.LAYOUT`). Japanese: effect text rows
+161-183 x 19-147 (3 lines, pitch 7, dark over the card's light glow), name plate interior x 38-124 rows 197-206,
+stats bar x 28-136 rows 211-217 (`NO.xx 攻撃力/ a 防御力/ d`, layout shifts per card: redrawn whole). Redraw:
+`tools/cards.py` (inpaint the dark lettering, PT Sans Narrow 9 px effect / <= 11 px name / 9 px bar), text in
+`script/gfx/cards.tsv` (transcribed and translated by the review agent, `tools/cards_tl.py`). Card no. = 15 *
+(route - 1) + 5 * row + col on the card screen (G/N/E rows). Owned flags: u8[75] at static 0x18CDF8 (card screen
+state 0x18CD30 + 0xC8, +0xB0 = its state machine; re-read on entry, so poke after the screen is up). In game:
+`tools/debug/cardtour.py` (route-1 grid only: the route a warped card screen shows is not mapped; L/R/SELECT/SQUARE
+don't switch it), shots work/qa/cardtour. The grid thumbnails are pr 16-20 (15 small cards each, their text a
+2 px blur): to redo by downscaling the English cards.
+
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
 ## Japanese graphics text (to redraw; D5: all of it)

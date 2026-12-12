@@ -27,7 +27,7 @@ SHADOW_ALPHA = 0.73              # the JP nameplate shadow: black, ~0xBB alpha, 
 
 def read_tsv(path):
     with open(path, encoding="utf-8", newline="") as f:
-        rows = list(csv.DictReader(f, delimiter="\t"))
+        rows = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
     for r in rows:
         assert None not in r.values(), f"{path}: short row {r}"
     return rows
@@ -195,6 +195,8 @@ def pr_edits(pr=None):
     out = nameplates(pr)
     for idx, tsv in ITEMS.items():
         out.update(redraw(pr, idx, tsv))
+    import cards   # the 75 collectible cards (script/gfx/cards.tsv); imports this module
+    out.update(cards.edits(pr))
     if os.environ.get("GFX_PROBE"):
         out.update(probe(pr, 12, PROBE_12))
     return out
