@@ -844,3 +844,6 @@ Tick each `[x]`, fixed or `waived: reason`.
 - [ ] card pr 34 (しなやかな鞭) - a fragment of the whip art is left after "DEF +1." at the end of line 3 (tools/cards.py inpaints every non-white pixel in the effect box) - restore the whip stroke or clear the fragment
 - [ ] card pr 81 - the grey art behind the effect text was whitened, leaving cut grey pieces under the lines - inpaint only around the old glyphs (mask = ink + 1 px), not every non-white pixel
 - [ ] card No.41 (pr 61, Pulling Rank) - Japanese brush lettering 先輩 left in the card art (visual QA, work/qa/gfxqa round 1) - redraw as "Senpai" in a brush style, or decide to keep it as art (D5)
+- [ ] caption union 1205 (RPG bar "Sugisaki used Lame Joke!") - faint grey soft patch left of "Sugisaki" where the old text was inpainted (visual QA work/qa/capqa) - centre the line further left or inpaint from the other bars' bare pixels
+- [ ] caption union 1187 ("Dragon Pretty Girl") - thin small pink pixel lettering, readable but near the 1:1 limit (visual QA work/qa/capqa) - a bolder pixel font if one fits
+- [ ] caption union 1192 ("Got it.") - faint soft patches on the shirt and jacket around the caption where both sibling images had text (no clean source; visual QA work/qa/capqa round 1-2) - rebuild from the room background + Ken sprite if they can be matched

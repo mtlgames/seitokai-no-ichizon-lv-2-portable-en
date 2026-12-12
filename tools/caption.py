@@ -35,7 +35,7 @@ SCREEN = unionsprite.SCREEN          # (272, 480)
 
 STAMPS = (1216, 1217, 1218)
 BARS = (1205, 1206, 1207, 1208)
-FIDS = STAMPS + BARS + (1197, 1198)
+FIDS = STAMPS + BARS + (1197, 1198, 1187, 1192, 1193, 1194, 1195, 1196, 1209)
 
 # stamp: tiles cover x 416-479 on rows 176-223 and 256-271, x 384-479 on rows 224-255; two tiles are added at
 # x 384 rows 192-223 (the texture row has 16 slots, 14 used), so rows 192-255 are full width and rows 176-191 are
@@ -134,7 +134,11 @@ def quantise(pal, rgba, old, mask):
 
 
 def paint(base_rgba, layers):
-    """Layers [(colour, mask)] bottom first over an opaque RGBA base -> RGBA float."""
+    """Layers [(colour, mask)] bottom first over an opaque RGBA base -> RGBA float. Ink on a transparent base pixel
+    would be lost (the sprite area is wider than what it shows): refused."""
+    clear = base_rgba[..., 3] == 0
+    for _, m in layers:
+        assert not ((m > 0.1) & clear).any(), "text runs off the opaque image"
     top = combo.over(layers, SCREEN).astype(float)
     a = top[..., 3:4] / 255
     out = base_rgba.astype(float).copy()
@@ -238,7 +242,212 @@ def shiritori(fid, pal, canvas, cover):
     return quantise(pal, new, canvas, changed & cover)
 
 
-RECIPE = {**{f: stamp for f in STAMPS}, **{f: bar for f in BARS}, 1197: web, 1198: shiritori}
+# ---- captions over CG art -------------------------------------------------------------------------------------------
+# The old caption is found by its outline / fill colour (each file has its own 256-colour palette, so the siblings that
+# share a CG differ by palette noise and can't be diffed), grown over its white edge, holes filled; under it the CG is
+# taken from a sibling where that sibling is bare there, else inpainted (Telea). The English goes in the same place.
+
+def fill_holes(m):
+    import cv2
+    ff = (~m).astype(np.uint8)
+    flood = np.zeros((m.shape[0] + 2, m.shape[1] + 2), np.uint8)
+    cv2.floodFill(ff, flood, (0, 0), 2)
+    return m | (ff == 1)
+
+
+def colour_mask(rgba, target, tol, rect):
+    x0, y0, x1, y1 = rect
+    m = np.zeros(SCREEN, bool)
+    sub = rgba[y0:y1 + 1, x0:x1 + 1]
+    m[y0:y1 + 1, x0:x1 + 1] = (np.abs(sub[..., :3] - np.array(target)).sum(-1) < tol) & (sub[..., 3] == 255)
+    return m
+
+
+def caption_mask(rgba, c):
+    m = colour_mask(rgba, c["colour"], c["tol"], c["rect"])
+    return grow(fill_holes(grow(m, c["grow"])), 1)
+
+
+def rect_mask(rect):
+    m = np.zeros(SCREEN, bool)
+    if rect:
+        m[rect[1]:rect[3] + 1, rect[0]:rect[2] + 1] = True
+    return m
+
+
+def rgba_of(fid):
+    _, pal, canvas, _ = load(fid)
+    return pal[canvas].astype(float)
+
+
+BLUE, RED, PURPLE = (24, 16, 168, 255), (208, 8, 8, 255), (140, 18, 128, 255)
+STYLE = {"blue": [(WHITE, 3), (BLUE, 0)],
+         "red": [(WHITE, 4), (RED, 2.5), (WHITE, 0)],
+         "purple": [(WHITE, 4), (PURPLE, 2.5), (WHITE, 0)]}
+# rect = where the old caption's colour is looked for; lines = [(size, baseline)]; x = ("c", centre) / ("l", left)
+CG = {1192: dict(colour=(20, 10, 165), tol=120, rect=(196, 118, 360, 156), grow=3, sibling=1193,
+                 exclude=(128, 80, 196, 155), style="blue", size=32, lines=[152], x=("l", 207)),
+      1193: dict(colour=(208, 4, 4), tol=150, rect=(150, 108, 340, 157), grow=2, sibling=1192,
+                 exclude=(128, 80, 196, 155), style="red", size=17, lines=[132, 151], x=("l", 156)),
+      1195: dict(colour=(144, 16, 128), tol=75, rect=(120, 108, 350, 157), grow=2, sibling=None,   # tol 75: not
+                 # the dark-red bow (150, 30, 45) under it
+                 exclude=None, style="purple", size=16, lines=[132, 151], x=("l", 131))}
+CG[1194] = CG[1193]
+INSET_X1 = 356                       # right limit for ink: the insets show x 119-360 (white frame 2 px), the rest of
+                                     # the 288-wide tile area is transparent
+BADGE = (128, 28, 184, 61)          # 1194's gold (笑) badge, inside its black border; per-row gradient (col 128)
+BADGE_TEXT = (16, 52)                # size, baseline (black, Rounded Black)
+BLACK = (2, 2, 2, 255)
+
+
+def text_layers(lines, style, size, x, maxw):
+    """Style layers for all lines: every line's outer stroke first, its fill last."""
+    out = []
+    for colour, s in STYLE[style]:
+        for t, base in zip(*lines):
+            if x[0] == "c":
+                out.append((colour, line(t, ROUNDED, size, x[1], base, maxw, stroke=s)))
+            else:
+                out.append((colour, line(t, ROUNDED, size, None, base, maxw, stroke=s, left=x[1])))
+    return out
+
+
+def cg_clean(fid, rgba, c):
+    """-> (background with the old caption removed, its mask)."""
+    m = caption_mask(rgba, c)
+    bg = rgba.copy()
+    if c["sibling"]:
+        sib = rgba_of(c["sibling"])
+        # the sibling's own caption, grown past its white edge: copying that edge in left pale smears
+        ok = m & ~grow(caption_mask(sib, CG[c["sibling"]]), 3) & ~rect_mask(c["exclude"])
+        bg[ok] = sib[ok]
+        m_left = m & ~ok
+    else:
+        m_left = m
+    return inpaint(bg, m_left, 5), m
+
+
+def cg_caption(fid, pal, canvas, cover):
+    c = CG[fid]
+    old = pal[canvas].astype(float)
+    bg, m = cg_clean(fid, old, c)
+    (lines,) = text(fid)[:1]
+    maxw = INSET_X1 - c["x"][1] if c["x"][0] == "l" else 2 * (INSET_X1 - c["x"][1])
+    layers = text_layers((lines, c["lines"]), c["style"], c["size"], c["x"], maxw)
+    changed = m.copy()
+    if fid == 1194:
+        x0, y0, x1, y1 = BADGE
+        fill_rows(bg, BADGE, x0)
+        (badge,) = text(fid)[1]
+        layers.append((BLACK, line(badge, ROUNDED, BADGE_TEXT[0], (x0 + x1 + 1) / 2, BADGE_TEXT[1], x1 - x0 - 4)))
+        changed |= rect_mask(BADGE)
+    new = paint(bg, layers)
+    for _, mk in layers:
+        changed |= mk > 0
+    return quantise(pal, new, canvas, changed & cover)
+
+
+# 1196: 1195 faded to sepia under a big red brush caption. Rebuilt as the faded English 1195 (a linear RGB map fitted on
+# the pixels both files show bare) under red English.
+INSET_INNER = (121, 26, 358, 157)    # the 242 x 136 insets (x 119-360, y 24-159) inside their white frame
+RED_BIG = dict(size=30, lines=[66, 106], cx=239.5, maxw=228)
+RED_FILL, RED_EDGE = (222, 26, 26, 255), (255, 255, 255, 255)
+
+
+def sepia_fit(src, dst, ok):
+    a = np.concatenate([src[ok][:, :3], np.ones((ok.sum(), 1))], 1)
+    m, *_ = np.linalg.lstsq(a, dst[ok][:, :3], rcond=None)
+    return m
+
+
+def red_mask(rgba):
+    r, g, b = rgba[..., 0], rgba[..., 1], rgba[..., 2]
+    return grow(fill_holes(grow((r - np.maximum(g, b) > 90) & (rgba[..., 3] == 255), 3)), 1)
+
+
+def faded(fid, pal, canvas, cover):
+    old = pal[canvas].astype(float)
+    _, p95, c95, cov95 = load(1195)
+    src_old = p95[c95].astype(float)
+    new95 = redraw(1195)[1]
+    src_new = p95[new95].astype(float)
+    red = red_mask(old)
+    bare = cover & cov95 & ~red & ~grow(caption_mask(src_old, CG[1195]), 2) & (old[..., 3] == 255)
+    inner = rect_mask(INSET_INNER)                                           # inside the 2 px white frame
+    bare &= inner
+    m = sepia_fit(src_old, old, bare)
+    rgb = np.concatenate([src_new[..., :3], np.ones(SCREEN + (1,))], -1) @ m
+    bg = old.copy()
+    redo = (red | grow(caption_mask(src_old, CG[1195]) | (new95 != c95), 3)) & cover & inner
+    bg[redo, :3] = rgb[redo].clip(0, 255)
+    (lines,) = text(1196)
+    rb = RED_BIG
+    layers = [(RED_EDGE, line(t, ROUNDED, rb["size"], rb["cx"], base, rb["maxw"], stroke=3))
+              for t, base in zip(lines, rb["lines"])]
+    layers += [(RED_FILL, line(t, ROUNDED, rb["size"], rb["cx"], base, rb["maxw"]))
+               for t, base in zip(lines, rb["lines"])]
+    new = paint(bg, layers)
+    changed = redo.copy()
+    for _, mk in layers:
+        changed |= mk > 0
+    return quantise(pal, new, canvas, changed & cover)
+
+
+# 1187: ドラゴン美少女, the name over a pixel-art RPG monster: crisp (unsmoothed) pink with a dark edge.
+PIXEL = dict(colour=(224, 96, 112), tol=140, rect=(186, 44, 294, 72), grow=1, size=12, base=65, cx=240)
+PINK, PINK_EDGE = (232, 98, 116, 255), (64, 26, 34, 255)
+
+
+def pixel_name(fid, pal, canvas, cover):
+    old = pal[canvas].astype(float)
+    c = PIXEL
+    m = grow(colour_mask(old, c["colour"], c["tol"], c["rect"]), c["grow"])
+    bg = inpaint(old, m, 3)
+    (t,), = text(fid)
+    fill = line(t, NARROW, c["size"], c["cx"], c["base"], 100) > 0.45
+    edge = grow(fill, 1)
+    new = paint(bg, [(PINK_EDGE, edge.astype(float)), (PINK, fill.astype(float))])
+    return quantise(pal, new, canvas, (m | edge) & cover)
+
+
+# 1209: the show's logo 笑っちゃいけない (white, black edge) over a big red 生徒会 (yellow, then black edge) with a
+# furigana badge, on sky. Logo pixels (dark or saturated red / yellow, holes filled) are inpainted; the English logo
+# goes on top: a small white line over a big red one.
+LOGO_RECT = (120, 40, 360, 150)
+LOGO_SMALL = dict(size=16, base=76, cx=232, maxw=200)
+LOGO_BIG = dict(size=32, base=114, cx=239.5, maxw=226)
+YELLOW = (250, 206, 40, 255)
+
+
+def logo_mask(rgba):
+    x0, y0, x1, y1 = LOGO_RECT
+    r, g, b = rgba[..., 0], rgba[..., 1], rgba[..., 2]
+    m = (rgba[..., :3].max(-1) < 90) | ((r > 150) & (b < 100) & (r - b > 90))
+    m &= rect_mask(LOGO_RECT) & (rgba[..., 3] == 255)
+    return grow(fill_holes(grow(m, 2)), 2)
+
+
+def logo(fid, pal, canvas, cover):
+    old = pal[canvas].astype(float)
+    m = logo_mask(old)
+    bg = inpaint(old, m, 7)
+    (small,), (big,) = text(fid)
+    s, b = LOGO_SMALL, LOGO_BIG
+    layers = [(BLACK, line(small, ROUNDED, s["size"], s["cx"], s["base"], s["maxw"], stroke=3)),
+              (WHITE, line(small, ROUNDED, s["size"], s["cx"], s["base"], s["maxw"])),
+              (BLACK, line(big, ROUNDED, b["size"], b["cx"], b["base"], b["maxw"], stroke=5)),
+              (YELLOW, line(big, ROUNDED, b["size"], b["cx"], b["base"], b["maxw"], stroke=2.5)),
+              (RED_FILL, line(big, ROUNDED, b["size"], b["cx"], b["base"], b["maxw"]))]
+    new = paint(bg, layers)
+    changed = m.copy()
+    for _, mk in layers:
+        changed |= mk > 0
+    return quantise(pal, new, canvas, changed & cover)
+
+
+RECIPE = {**{f: stamp for f in STAMPS}, **{f: bar for f in BARS}, 1197: web, 1198: shiritori,
+          1192: cg_caption, 1193: cg_caption, 1194: cg_caption, 1195: cg_caption, 1196: faded,
+          1187: pixel_name, 1209: logo}
 
 
 def redraw(fid):

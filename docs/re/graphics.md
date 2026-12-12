@@ -217,8 +217,14 @@ scenes cap_* in tools/debug/scenes.tsv (pc = the FF33 in the ORIGINAL sc file, w
 only x 416-479 on rows 176-223: `unionsprite.add_tiles` appends two tiles (x 384, rows 192-223; table count and size
 at 0x404 / 0x406 grow, the engine draws them). **Gzip chunk split**: a texture over 0x8000 bytes is stored in chunks
 of 0x8000 + the rest (1197: 0x8000 + 0x4000); re-packing as equal halves drew 1197 / 1198 as scattered blocks, so
-`prgfx.gz_pack` keeps the original chunk sizes. Redrawn by `tools/caption.py` (script/gfx/caption.tsv): 1197, 1198,
-1205-1208, 1216-1218.
+`prgfx.gz_pack` keeps the original chunk sizes. Redrawn by `tools/caption.py` (script/gfx/caption.tsv), all 16 text
+sprites: 1187, 1192-1198, 1205-1209, 1216-1218. The insets show only x 119-360, y 24-159 (2 px white frame); the rest
+of their 288 x 144 tile area is transparent (caption.paint refuses ink there). Over-CG captions: the old text is found
+by its edge colour (each file has its own palette, so siblings with the same CG differ by palette noise), grown past
+its white edge, holes filled; the CG under it comes from a sibling where that one is bare (1192 <-> 1193, the
+sibling's caption grown by 3 more px), else Telea inpaint. 1196 = 1195's English through a linear RGB map fitted
+on the pixels both show bare (the sepia fade) + red English. Tour + sheets: `tools/debug/captour.py [--orig]`;
+visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
@@ -231,12 +237,12 @@ of 0x8000 + the rest (1197: 0x8000 + 0x4000); re-packing as equal halves drew 11
 | union 0307 | CG with a red stamp-like caption | check in game |
 | union 0492, 0493 | boot notices (fiction disclaimer; piracy notice) | done (session 39): `tools/notice.py`, `script/gfx/notice.tsv`; plain union images, 16 greys; English centred, PT Sans Narrow Bold 16 px, pitch 18 |
 | union 0490 | 角川書店 company logo | logo: keep (D5 exception) |
-| union 1187 | ドラゴン美少女 (pixel RPG screen caption) | |
-| union 1192-1196 | variety-show style captions: 分かりました。/ じゃあ…リンゴで、次は会長の番です / (笑) / リンゴ？う〜ん、何にしようかな？えっと… / 勝負の行方はどうなってしまうのか!? | over CG |
+| union 1187 | ドラゴン美少女 (pixel RPG screen caption) | done (session 40): Dragon Pretty Girl |
+| union 1192-1196 | variety-show style captions: 分かりました。/ じゃあ…リンゴで、次は会長の番です / (笑) / リンゴ？う〜ん、何にしようかな？えっと… / 勝負の行方はどうなってしまうのか!? | done (session 40), over CG; shiritori words as the dialogue's (igloo) |
 | union 1197, 1198 | 続きはWEBで! (+ search box しりとりする生徒会 / 検索), しりとりする生徒会 | done (session 40, caption.py); in game work/qa/capqa |
 | union 1205-1208 | RPG message bars: 杉崎は寒いギャグを飛ばした / ドラゴンはあまりの寒さに凍りついた / しかしすぐに回復した / 小骨が喉につまっていた | done (session 40, caption.py); in game work/qa/capqa |
 | union 1216-1218 | end-of-episode stamps 終 / 続 / 完 + 碧陽学園 生徒会 | done (session 40, caption.py): END / TO BE CONTINUED / THE END + Hekiyou Academy Student Council |
-| union 1209 | 笑っちゃいけない生徒会 logo | |
+| union 1209 | 笑っちゃいけない生徒会 logo | done (session 40): The No-Laughing / Student Council (the show inside the story, not a product logo; furigana badge dropped) |
 | union 1219 | title atlas: logo 生徒会の一存 Lv.2 PORTABLE, はじめから / つづきから / オプション / エクストラ / インストール, CGアルバム / サウンドモード / カードデッキ, copyright line, Press START button | logo: decide in phase 8 (no official English logo) |
 | union 1221-1224 | option / save / load / extra menu atlases: オン / オフ, 既読のみ / 既読 / 強制, BGM・SE・VOICEボリューム, メッセージスピード, オートスピード, システム SE, 個別設定, character names for per-voice volume, インストールデータ, LOAD / SAVE labels (English), NO DATA; **save/load slot labels** (1222: 第1ルート .. 第5ルート, エピローグ, デッキ作成中, クリアデータ, 妄想中, プロローグ; the EBOOT save-label strings are never drawn, docs/re/font.md) | many small labels |
 | union 1225 | CG album thumbnails atlas | check for labels |
