@@ -4,6 +4,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 41 (2026-12-12): **event-CG banner union 0250 / 0251 in English** (`tools/banner.py`,
+    `script/gfx/banner.tsv`, in `gfx.UNION_CUSTOM`; test_banner). Mafuyu's hand-lettered paper banner in sc 3
+    (`FF33 0001 0015` / `0016`, slot 1 = background CG, union = visual + 229): 日本掌握 -> SEIZE / CONTROL / OF /
+    JAPAN, 通貨統一 -> ONE / WORLD / CURRENCY (the dialogue's "Seize control of Japan!?" / "A single world
+    currency!?"). The two files differ only in the lettering, so their pixel difference is the ink: sibling copy +
+    Telea for the overlap; doodles (dots, cat) kept. New font fonts/PermanentMarker-Regular.ttf (Apache 2.0,
+    docs/fonts.md). Union 0307 (sc 23 `FF33 0001 004E`) checked: no legible text, no red stamp (survey row closed).
+    New warp scenes cg_banner1 / cg_banner2 / cg_paper. Visual QA work/qa/cgqa (review agent claude; round 1 asked
+    for the paper unobscured, round 2 all ok; `qa_gate.py check work/qa/cgqa/manifest.tsv work/qa/cgqa/verdicts`
+    exits 0). 1 Minor in docs/polish.md. Note: warp.py's default `--iso` is the ORIGINAL ISO; pass
+    `--iso build/seitokai2_en.iso` for the English build.
   - Phase 8, session 40 (2026-12-12): **the caption layer in English** (`tools/caption.py`, `script/gfx/caption.tsv`,
     in `gfx.UNION_CUSTOM`; test_captions). Found: script op `FF33 0000 n` shows union 1184 + n; 1184-1218 are all MA
     sprites, text in 16: 1187, 1192-1198, 1205-1209 and the **end-of-episode stamps 1216 終 / 1217 続 / 1218 完**
@@ -414,9 +425,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   every label, then add the load list to work/qa/menuqa). 1224 done (session 35), 1229 (session 36), 1230 and
   1231 (session 37): every union menu atlas 1219-1231 is now English. Route cards 0319-0323 redrawn
   (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
-  leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40). Next: the event-CG lettering
-  0250 / 0251 (日本掌握, 通貨統一) and 0307 (red stamp) (plain union images: unionatlas.py; find their FF33 slot-1/63
-  use for a warp), ed.pmf credits. To find where an
+  leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
+  done and 0307 ruled no text (session 41). Next: ed.pmf credits (D3: English); union 1225 (CG album thumbnails:
+  check for labels). ed.pmf recon (session 41): `PSMF0015`, data at 0x800, data size u32 BE at 0x0C (0x00FD2000);
+  two streams in the header at 0x80 / 0x90: video E0 (H.264 Main, 480 x 272, 29.97 fps, 61.6 s, ~2.15 Mb/s) and
+  private BD (ATRAC3plus audio, which ffprobe doesn't list). Plan: frames out with ffmpeg (`tail -c +2049` gives an
+  MPEG-PS ffmpeg reads), find each credit card's frames and rect, redraw them in English (PT Sans Narrow, D2 name
+  order; names in glossary.md), re-encode with x264 at Main / level <= 2.1 / same fps and GOP as the original,
+  then a small muxer of our own: the new video PES packets interleaved with the ORIGINAL audio PES packets by
+  timestamp, and the PSMF header's size fields (and EP map, if any) rewritten; test that it plays in PPSSPP via
+  the FFEC 0001 use (sc 5 0x4D6FA; a warp scene) and that the audio stays in sync. To find where an
   image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
   table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
   that owns it (1231 = card screen combos). work/qa/gfxqa

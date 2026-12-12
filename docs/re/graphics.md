@@ -233,8 +233,8 @@ visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
 | Where | Content | Notes |
 |---|---|---|
 | union 0319-0323 | route title cards: 1st-5th route 自己紹介する生徒会 / RPGする生徒会 / 上を目指す生徒会 / 張り込みする生徒会 / 生徒会最後の一日 | over art (redrawn, §0319-0323; not yet seen in game) |
-| union 0250, 0251 | CG text: 日本掌握, 通貨統一 (banners in event CGs) | art lettering |
-| union 0307 | CG with a red stamp-like caption | check in game |
+| union 0250, 0251 | CG text: 日本掌握, 通貨統一 (Mafuyu's paper banner, sc 3 `FF33 0001 0015` / `0016`) | done (session 41): `tools/banner.py`, `script/gfx/banner.tsv`; the two files differ only in the lettering, so their difference is the ink (sibling copy + Telea for the overlap); SEIZE / CONTROL / OF / JAPAN and ONE / WORLD / CURRENCY in Permanent Marker along the slant; warps cg_banner1 / cg_banner2; visual QA work/qa/cgqa ok |
+| union 0307 | CG (sc 23 `FF33 0001 004E`): Ken signing a paper | no text: the paper holds only illegible grey scribbles and a signature, no red stamp; under the dialogue box in game (warp cg_paper; visual QA work/qa/cgqa ok) |
 | union 0492, 0493 | boot notices (fiction disclaimer; piracy notice) | done (session 39): `tools/notice.py`, `script/gfx/notice.tsv`; plain union images, 16 greys; English centred, PT Sans Narrow Bold 16 px, pitch 18 |
 | union 0490 | 角川書店 company logo | logo: keep (D5 exception) |
 | union 1187 | ドラゴン美少女 (pixel RPG screen caption) | done (session 40): Dragon Pretty Girl |

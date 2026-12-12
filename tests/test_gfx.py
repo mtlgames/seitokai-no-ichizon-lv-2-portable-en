@@ -326,6 +326,28 @@ def test_captions():
             assert (canvas[192:224, 384:416] != 0).any(), fid          # the big word uses the new tiles
 
 
+def test_banner():
+    """union 250 / 251: no kanji ink left (every dark pixel where the kanji were is English), changes only inside
+    the banner box, the doodles kept, the file size kept."""
+    import banner
+    import unionatlas
+    for fid in banner.FIDS:
+        _, pal, old = banner.load(fid)
+        new = banner.redraw(fid)
+        own, both = banner.inks(fid)
+        text = banner.text_alpha(fid, new.shape) > 0.02
+        dark = pal[new][..., :3].mean(-1) < banner.DARK
+        assert not ((own | both) & dark & ~text).any(), fid
+        assert (dark & text).sum() > 500, fid                  # the English is there
+        x0, y0, x1, y1 = banner.RECT
+        out = np.ones(new.shape, bool)
+        out[y0:y1 + 1, x0:x1 + 1] = False
+        assert (new[out] == old[out]).all(), fid
+        kx0, ky0, kx1, ky1 = banner.KEEP[fid]
+        assert (new[ky0:ky1 + 1, kx0:kx1 + 1] == old[ky0:ky1 + 1, kx0:kx1 + 1]).mean() > 0.6, fid
+        assert len(banner.edits()[str(fid)]) == len(unionatlas.read(fid))
+
+
 def test_boot_notices():
     """union 492 / 493: one English line per Japanese line or more, no Japanese ink left, text on screen."""
     import notice

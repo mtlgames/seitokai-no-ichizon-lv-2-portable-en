@@ -41,3 +41,6 @@ cap_lol	pc	5:0x1341e	10 -;60 -	caption layer: じゃあ…リンゴで。 + (笑
 cap_hmm	pc	5:0x136ec	10 -;60 -	caption layer: リンゴ？う〜ん…, union 1195 (FF33 0000 000B)
 cap_showdown	pc	5:0x1379e	10 -;60 -	caption layer: 勝負の行方は… red over sepia, union 1196 (FF33 0000 000C)
 cap_logo	pc	5:0x699c	10 -;60 -	caption layer: 笑っちゃいけない生徒会 logo, union 1209 (FF33 0000 0019)
+cg_banner1	pc	3:0x14a96	10 -;120 -	event CG: Mafuyu's banner 日本掌握 -> SEIZE CONTROL OF JAPAN, union 0250 (FF33 0001 0015, background slot)
+cg_banner2	pc	3:0x14db4	10 -;120 -	event CG: Mafuyu's banner 通貨統一 -> ONE WORLD CURRENCY, union 0251 (FF33 0001 0016)
+cg_paper	pc	23:0x1f8	10 -;120 -	event CG: Ken signing a paper at the desk, union 0307 (FF33 0001 004E): survey row "red stamp", checked in game

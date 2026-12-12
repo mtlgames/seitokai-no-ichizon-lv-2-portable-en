@@ -124,9 +124,10 @@ UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "save
 # module.rects() or rects(fid) -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice
 # art, 1230 = the 杉崎EYE timed choice, 1231 = the card-combo reveal banner, 319-323 = the route title cards (one
 # module for all five: it rebuilds each card's background from the others), 492 / 493 = the boot notices,
+# 250 / 251 = the hand-lettered banner in sc 3's event CG (tools/banner.py),
 # 1184 + n = the caption layer (script FF33 0000 n; "MA" tile sprites, tools/caption.py)
 UNION_CUSTOM = {1229: "ride", 1230: "eye", 1231: "combo", **{f: "routecard" for f in range(319, 324)},
-                492: "notice", 493: "notice",
+                492: "notice", 493: "notice", 250: "banner", 251: "banner",
                 **{f: "caption" for f in (1187, 1192, 1193, 1194, 1195, 1196, 1197, 1198, 1205, 1206, 1207, 1208,
                                           1209, 1216, 1217, 1218)}}
 
