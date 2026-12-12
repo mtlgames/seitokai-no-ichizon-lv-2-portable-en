@@ -90,11 +90,15 @@ def test_union_atlases_roundtrip_and_edits_in_place():
                     inside[int(r["y0"]):int(r["y1"]) + 1, int(r["x0"]):int(r["x1"]) + 1] = True
             if fid in gfx.UNION_CUSTOM:
                 import importlib
-                for kk, x0, y0, x1, y1 in importlib.import_module(gfx.UNION_CUSTOM[fid]).rects():
+                import inspect
+                mod = importlib.import_module(gfx.UNION_CUSTOM[fid])
+                per_file = "fid" in inspect.signature(mod.rects).parameters
+                for kk, x0, y0, x1, y1 in (mod.rects(fid) if per_file else mod.rects()):
                     if kk == k:
                         assert x1 < g.w and y1 < g.size // g.w
                         inside[y0:y1 + 1, x0:x1 + 1] = True
-            assert not (unionatlas.indices(d, g) != unionatlas.indices(new, g))[~inside].any(), (fid, k)
+            g_new = unionatlas.groups(new, fid)[k]     # same offset; its stream may end elsewhere
+            assert not (unionatlas.indices(d, g) != unionatlas.indices(new, g_new))[~inside].any(), (fid, k)
 
 
 def test_union_text_not_squeezed_much():
@@ -294,6 +298,32 @@ def test_union_sprite_roundtrip():
         assert cover.sum() == h.tiles * h.tw * h.th, fid   # tiles never overlap
         tex = unionsprite.texture(d, fid)[2]
         assert (unionsprite.decompose(d, canvas, fid) == tex).all(), fid
+
+
+def test_captions():
+    """caption layer (tools/caption.py): same size, sealed, the gzip chunk split kept (1197 drew garbled when it
+    moved), every TSV fid redrawn, stamps' extra tiles placed and inked, nothing drawn off the tiles."""
+    import caption
+    import datasum
+    import prgfx
+    import unionatlas
+    import unionsprite
+    assert {int(r["fid"]) for r in caption.rows()} == set(caption.FIDS)
+    assert all(gfx.UNION_CUSTOM.get(f) == "caption" for f in caption.FIDS)
+    for fid in caption.FIDS:
+        d = unionatlas.read(fid)
+        new, canvas = caption.redraw(fid)
+        assert len(new) == len(d) and datasum.ok(new), fid
+        g, g2 = unionatlas.groups(d, fid)[0], unionatlas.groups(new, fid)[0]
+        assert [len(c) for c in prgfx.gz_parse(d[g.off:g.end])[1]] == \
+               [len(c) for c in prgfx.gz_parse(new[g2.off:g2.end])[1]], fid
+        assert (unionsprite.compose(new, fid)[0] == canvas).all(), fid
+        old = unionsprite.compose(d, fid)[0]
+        assert (canvas != old).sum() > 200, fid                       # something was redrawn
+        if fid in caption.STAMPS:
+            h = unionsprite.header(new)
+            assert h.tiles == 16 and h.pos[-2:] == caption.STAMP_TILES
+            assert (canvas[192:224, 384:416] != 0).any(), fid          # the big word uses the new tiles
 
 
 def test_boot_notices():

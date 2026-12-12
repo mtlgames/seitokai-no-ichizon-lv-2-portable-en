@@ -65,16 +65,22 @@ def gz_parse(res):
     return hdr, out
 
 
-def gz_pack(raw, n, hdr, slot):
-    """raw -> a gzip resource of n equal chunks, padded with zeros to `slot` bytes (ValueError if it doesn't fit)."""
-    size = len(raw) // n
-    assert size * n == len(raw)
+def gz_pack(raw, n, hdr, slot, sizes=None):
+    """raw -> a gzip resource of n chunks, padded with zeros to `slot` bytes (ValueError if it doesn't fit).
+    sizes: each chunk's raw size; pass the original's (gz_parse): many split 0x8000 + the rest, and the game draws a
+    texture garbled when the split moves (union 1197). Default: n equal chunks."""
+    if sizes is None:
+        assert len(raw) % n == 0
+        sizes = [len(raw) // n] * n
+    assert len(sizes) == n and sum(sizes) == len(raw), (sizes, len(raw))
     head = bytearray(hdr)
     struct.pack_into("<II", head, 0, n, hdr)
     body, ends = bytearray(), []
-    for k in range(n):
+    pos = 0
+    for size in sizes:
         c = zlib.compressobj(9, zlib.DEFLATED, 31)
-        z = c.compress(raw[k * size:(k + 1) * size]) + c.flush()
+        z = c.compress(raw[pos:pos + size]) + c.flush()
+        pos += size
         body += struct.pack("<4I", size, 0, 0, 0) + z
         body += bytes(-len(body) % 16)
         ends.append(hdr + len(body))
@@ -141,7 +147,7 @@ def pack(idx, arr, pr=None):
     if is_gz(old):
         hdr, chunks = gz_parse(old)
         full = b"".join(chunks)
-        return gz_pack(raw + full[len(raw):], len(chunks), hdr, len(old))
+        return gz_pack(raw + full[len(raw):], len(chunks), hdr, len(old), [len(c) for c in chunks])
     return raw + old[len(raw):]   # keep any bytes after the image (padding) as they were
 
 

@@ -121,11 +121,13 @@ UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "save
                1223: {1: "saveload.tsv"},   # 1222 save / 1223 load: the same image, other palettes
                1224: {1: "sound.tsv", 2: "cgmode.tsv"}}   # 1224 g1 is 256 wide (unionatlas.WIDTHS)
 # union.cpk files redrawn by their own module ({file id: module}; module.edits() -> {fid str: bytes},
-# module.rects() -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice art,
-# 1230 = the 杉崎EYE timed choice, 1231 = the card-combo reveal banner, 319-323 = the route title cards (one module
-# for all five: it rebuilds each card's background from the others), 492 / 493 = the boot notices
+# module.rects() or rects(fid) -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice
+# art, 1230 = the 杉崎EYE timed choice, 1231 = the card-combo reveal banner, 319-323 = the route title cards (one
+# module for all five: it rebuilds each card's background from the others), 492 / 493 = the boot notices,
+# 1184 + n = the caption layer (script FF33 0000 n; "MA" tile sprites, tools/caption.py)
 UNION_CUSTOM = {1229: "ride", 1230: "eye", 1231: "combo", **{f: "routecard" for f in range(319, 324)},
-                492: "notice", 493: "notice"}
+                492: "notice", 493: "notice",
+                **{f: "caption" for f in (1197, 1198, 1205, 1206, 1207, 1208, 1216, 1217, 1218)}}
 
 
 def union_fids():

@@ -83,9 +83,9 @@ def pack(d, edits, fid=None):
         g = gs[k]
         arr = np.asarray(arr, np.uint8)
         assert arr.shape == (g.size // g.w, g.w), (arr.shape, g)
-        hdr, _ = prgfx.gz_parse(d[g.off:g.end])
+        hdr, chunks = prgfx.gz_parse(d[g.off:g.end])
         raw = prgfx._swz(arr.tobytes(), g.w, arr.shape[0], False)
-        out[g.off:g.off + g.slot] = prgfx.gz_pack(raw, g.n, hdr, g.slot)
+        out[g.off:g.off + g.slot] = prgfx.gz_pack(raw, g.n, hdr, g.slot, [len(c) for c in chunks])
     return datasum.seal(bytes(out))
 
 

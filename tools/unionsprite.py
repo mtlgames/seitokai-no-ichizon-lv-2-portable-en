@@ -42,6 +42,21 @@ def header(d):
     return Header(tiles, tw, th, rows, per_row, w[6], w[7], pos)
 
 
+def add_tiles(d, positions):
+    """-> d with tiles appended at screen positions [(x, y)] (each takes the next free texture slot; the table's
+    tile count and byte size grow). Only the table changes: the texture keeps its size."""
+    h = header(d)
+    n = h.tiles + len(positions)
+    assert n <= h.rows * h.per_row, (n, h.rows, h.per_row)
+    assert TABLE + 0x30 + 4 * n <= 0x1800
+    out = bytearray(d)
+    struct.pack_into("<hh", out, TABLE + 4, 0x30 + 4 * n, n)
+    for i, (x, y) in enumerate(positions):
+        assert (x, y) not in h.pos, (x, y)
+        struct.pack_into("<hh", out, TABLE + 0x30 + 4 * (h.tiles + i), x, y)
+    return bytes(out)
+
+
 def texture(d, fid=None):
     g = unionatlas.groups(d, fid)[0]
     return g, unionatlas.palette(d, g), unionatlas.indices(d, g)
@@ -57,6 +72,8 @@ def compose(d, fid=None):
     canvas = np.full(SCREEN, transparent(pal), np.uint8)
     cover = np.zeros(SCREEN, bool)
     for i, (x, y) in enumerate(h.pos):
+        if x + h.tw > SCREEN[1] or y + h.th > SCREEN[0]:
+            continue                  # off screen (1184 / 1199: one dummy tile at x 480)
         tx, ty = i % h.per_row * h.tw, i // h.per_row * h.th
         canvas[y:y + h.th, x:x + h.tw] = tex[ty:ty + h.th, tx:tx + h.tw]
         cover[y:y + h.th, x:x + h.tw] = True
@@ -68,6 +85,8 @@ def decompose(d, canvas, fid=None):
     _, _, tex = texture(d, fid)
     tex = tex.copy()
     for i, (x, y) in enumerate(h.pos):
+        if x + h.tw > SCREEN[1] or y + h.th > SCREEN[0]:
+            continue
         tx, ty = i % h.per_row * h.tw, i // h.per_row * h.th
         tex[ty:ty + h.th, tx:tx + h.tw] = canvas[y:y + h.th, x:x + h.tw]
     return tex

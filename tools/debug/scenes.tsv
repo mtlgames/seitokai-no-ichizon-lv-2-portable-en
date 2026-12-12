@@ -25,3 +25,12 @@ end_mark	pc	6:0x5a4c	10 circle;900 -	finale end mark (sc 6 L0 end, before its ca
 ride_choice	pc	1:0x328da	10 circle;60 -;10 circle;600 -	乗る / 乗らない choice screen (union 1229; FF0D after msg 0001:m01242)
 ending	pc	5:0x4d6fa	10 circle;3600 -	ED movie ed.pmf with the burned-in staff credits (FFEC 0001 in route 5 true end, before the route-6 card screen); last frame = copyright. --shot-every 120 for the whole roll
 eye_choice	pc	1:0x543c	10 -;60 -;60 -;60 -;60 -;60 -	杉崎EYE 発動 timed choice (union 1230; FF0B + FF0A after msg 0001 at 0x543c): banner, then the countdown between REA . SON / CLOSE UP and INST . INCT / LOW ANGLE
+cap_end	pc	1:0x3dd16	10 -;90 -	caption layer: 終 end-of-episode stamp, union 1216 (FF33 0000 0020; ~44 uses)
+cap_cont	pc	1:0x1138e6	10 -;90 -	caption layer: 続 to-be-continued stamp, union 1217 (FF33 0000 0021; ~39 uses)
+cap_fin	pc	6:0x82fe	10 -;90 -	caption layer: 完 final stamp, union 1218 (FF33 0000 0022, sc 6 only)
+cap_joke	pc	2:0x9c060	10 -;60 -	caption layer: RPG bar 杉崎は寒いギャグを飛ばした, union 1205 (FF33 0000 0015; dragon fight)
+cap_froze	pc	2:0xab398	10 -;60 -	caption layer: RPG bar ドラゴンはあまりの寒さに凍りついた, union 1206 (FF33 0000 0016)
+cap_recover	pc	2:0xab3c2	10 -;60 -	caption layer: RPG bar しかしすぐに回復した, union 1207 (FF33 0000 0017)
+cap_bone	pc	2:0x63df8	10 -;60 -	caption layer: RPG bar 小骨が喉につまっていた, union 1208 (FF33 0000 0018; before msg 0002:m02460)
+cap_shiritori	pc	5:0x12942	10 -;60 -	caption layer: しりとりする生徒会 title card, union 1198 (FF33 0000 000E)
+cap_web	pc	5:0x13836	10 -;60 -	caption layer: 続きはWEBで! + search box, union 1197 (FF33 0000 000D; before msg 0005:m00557)

@@ -208,6 +208,17 @@ tiles, tile w 32, tile h 16, texture tile rows, 16 (tiles per texture row); 0x41
 tiles x (s16, s16) = each tile's screen position (1192: 81 tiles, x 96-352, y 16-144). Tile i is texture
 (i % 16 * 32, i // 16 * 16). Compose the tiles onto a 480 x 272 canvas to see the caption; a redraw must keep to
 the covered tiles or add tiles (texture room: 16 x rows, table room up to 0x1800).
+**The caption layer** (session 40): every union 1184-1218 is an MA sprite, shown by script op `FF33 0000 n` = union
+1184 + n (`FF33 0000 FFFF` hides it; slot 0 of FF33, the slots 5-9 hold character sprites). Text in: 1187, 1192-1198,
+1205-1209 and the end stamps **1216 終 / 1217 続 / 1218 完** (+ 碧陽学園 / 生徒会; white, 16 alpha levels = palette
+240 + k; ~44 + ~39 uses, the most-seen graphics text after the nameplates). 1184 / 1199 are one off-screen dummy
+tile; the rest (1185-1191 item / roulette / card art, 1200-1204, 1210-1215 CG insets) hold no text. Warp offsets:
+scenes cap_* in tools/debug/scenes.tsv (pc = the FF33 in the ORIGINAL sc file, warp.py maps it). The stamps cover
+only x 416-479 on rows 176-223: `unionsprite.add_tiles` appends two tiles (x 384, rows 192-223; table count and size
+at 0x404 / 0x406 grow, the engine draws them). **Gzip chunk split**: a texture over 0x8000 bytes is stored in chunks
+of 0x8000 + the rest (1197: 0x8000 + 0x4000); re-packing as equal halves drew 1197 / 1198 as scattered blocks, so
+`prgfx.gz_pack` keeps the original chunk sizes. Redrawn by `tools/caption.py` (script/gfx/caption.tsv): 1197, 1198,
+1205-1208, 1216-1218.
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
@@ -222,8 +233,9 @@ the covered tiles or add tiles (texture room: 16 x rows, table room up to 0x1800
 | union 0490 | 角川書店 company logo | logo: keep (D5 exception) |
 | union 1187 | ドラゴン美少女 (pixel RPG screen caption) | |
 | union 1192-1196 | variety-show style captions: 分かりました。/ じゃあ…リンゴで、次は会長の番です / (笑) / リンゴ？う〜ん、何にしようかな？えっと… / 勝負の行方はどうなってしまうのか!? | over CG |
-| union 1197, 1198 | 続きはWEBで! (+ search box しりとりする生徒会 / 検索), しりとりする生徒会 | |
-| union 1205-1208 | RPG message bars: 杉崎は寒いギャグを飛ばした / ドラゴンはあまりの寒さに凍りついた / しかしすぐに回復した / 小骨が喉につまっていた | |
+| union 1197, 1198 | 続きはWEBで! (+ search box しりとりする生徒会 / 検索), しりとりする生徒会 | done (session 40, caption.py); in game work/qa/capqa |
+| union 1205-1208 | RPG message bars: 杉崎は寒いギャグを飛ばした / ドラゴンはあまりの寒さに凍りついた / しかしすぐに回復した / 小骨が喉につまっていた | done (session 40, caption.py); in game work/qa/capqa |
+| union 1216-1218 | end-of-episode stamps 終 / 続 / 完 + 碧陽学園 生徒会 | done (session 40, caption.py): END / TO BE CONTINUED / THE END + Hekiyou Academy Student Council |
 | union 1209 | 笑っちゃいけない生徒会 logo | |
 | union 1219 | title atlas: logo 生徒会の一存 Lv.2 PORTABLE, はじめから / つづきから / オプション / エクストラ / インストール, CGアルバム / サウンドモード / カードデッキ, copyright line, Press START button | logo: decide in phase 8 (no official English logo) |
 | union 1221-1224 | option / save / load / extra menu atlases: オン / オフ, 既読のみ / 既読 / 強制, BGM・SE・VOICEボリューム, メッセージスピード, オートスピード, システム SE, 個別設定, character names for per-voice volume, インストールデータ, LOAD / SAVE labels (English), NO DATA; **save/load slot labels** (1222: 第1ルート .. 第5ルート, エピローグ, デッキ作成中, クリアデータ, 妄想中, プロローグ; the EBOOT save-label strings are never drawn, docs/re/font.md) | many small labels |
