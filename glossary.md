@@ -190,6 +190,10 @@ discard pile; 場 field; 交戦エリア battle area; 撃破 destroy(ed); 行動
 バトルフェイズ Battle Phase; レア度 rarity, R3以上 "R3 or higher"; card names in effects in quotes ("Kurimu Sakurano");
 生徒会役員 = Council Members.
 
+Card combos (union 1231 banner, script/gfx/combo_banner.tsv): the titles are the CG album / pr 15 names; the
+reading line under each is its Hepburn romaji (D12). 杉崎EYE 発動 (union 1230) = SUGISAKI EYE / ENGAGED!; 理性 =
+reason, 本能 = instinct (split over the flanks: REA . SON, INST . INCT).
+
 ## Decisions from earlier batches
 - (added as batches merge)
 - 廃人 (Mafuyu's online-game habit) = "game addict" / "internet addict"; ホモォ = "Homooo."; カップリング = "shipping".

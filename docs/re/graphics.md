@@ -112,7 +112,8 @@ or after L / R / TRIANGLE / SQUARE / SELECT (work/qa/load3). Leftover quick-save
 BACKLOG, a 3-px pixel font, arrows), **pr 14** (blank panels): no Japanese.
 
 **Union atlases** (`tools/unionatlas.py`; 1219, 1221-1224, 1229-1231): k palettes of 0x400 at the file start
-(palette i colours group i), then k gzip image groups (`prgfx.gz_parse` layout) at 0x400-aligned offsets, each
+(palette i colours group i), then k gzip image groups (`prgfx.gz_parse` layout; header 8 + 4n bytes rounded up to
+16: 0x10 / 0x20 / 0x30 / 0x40, 1230 g0 is n 8, hdr 0x30) at 0x400-aligned offsets, each
 8bpp swizzled 512 wide. Re-packed in place at level 9 (zero-padded to the next group), so the file keeps its size
 and offsets; build.py passes `gfx.union_edits()` to the union.cpk rebuild; romcheck lets only `gfx.UNION_ITEMS`
 files change (same size, sealed). Sprite rects aren't in the EBOOT as u16 / float tables; measure them in game:
@@ -165,6 +166,28 @@ round the outer edge (ink r 89.5-139, clockwise, tops outward; g5 -31.7..30.1 de
 I'M OUT; font M PLUS Rounded 1c Black; ring band under the old label restored from its mirror side; quantised only
 to entries the piece used). Scene `ride_choice` (sc 1 0x328da); the first one is at sc 1 0x2fa0 (pc 0x2f42 +
 "10 circle;150 -;10 circle;80 -;10 left|right;300 -;600 -"). In game work/qa/u1229en, visual QA work/qa/rideqa.
+**1230** = the 杉崎EYE 発動 timed choice: script ops FF0B + FF0A (46 times in sc 1, also sc 0 0x37ce; no operands)
+after a lecherous line of Ken's, then FFDE on var 0x1D (the pick). A "杉崎EYE / 発動" banner slides in, then a
+5-second countdown (0:05:00) between two faint bands: 理 . 性 around CLOSE UP (top, cyan) and 本 . 能 around LOW
+ANGLE (bottom, magenta), WHICH DO YOU CHOOSE? lines (English already). g0 (512 x 512, n 8, hdr 0x30): noise
+textures, the four flank kanji at rows 169-233 (理 x 2-65, 性 181-245, 本 250-313, 能 433-491; fill translucent,
+alpha 77, faint halo; drawn over CLOSE UP / LOW ANGLE, whose first / last letters they hide in the original too),
+CLOSE UP / LOW ANGLE (rows 236-270), digits; its gzip slot is nearly full (0xF7E0 of 0xF800). g1: 杉崎EYE x 0-293
+rows 0-72, 発動 x 0-159 rows 73-154 (sprite ~160 wide: wider ink is clipped on screen; the dash at x 160-191 rows
+73-80 is kept), white with a soft black shadow ~4 px down-right. g2 noise, g3 Ken's eyes. English (`tools/eye.py`,
+`script/gfx/eye.tsv`): the word split over the flanks as in Japanese, REA . SON / INST . INCT (PT Sans Narrow, the
+piece's colour and halo); SUGISAKI EYE / ENGAGED! (M PLUS Rounded Black). Scene `eye_choice` (sc 1 0x543c); in game
+work/qa/eye_en.
+**1231** = the card-combo reveal: holding the three cards of a combo (one per G / N / E row; table EBOOT 0x12B3F0,
+25 x u16[4] = card ids G, N, E, then the event) in a card screen and confirming the これでよろしいですか？ prompt
+plays CHECKING... (g0, English) -> CHECK OK!! -> the combo's title on a white stripe and its katakana reading on a
+thin black-edged stripe below -> the combo's daydream (sc 7-31: they start with FFEE, a wait). g1-g5 = routes 1-5's
+5 titles each, 320 x 40 rows (ink centred on x 160), chunky lettering, black outline + drop shadow, some characters
+red (two tones (255, 94, 120) / (255, 155, 175), split mid-height), the rest white; g6-g10 = their readings, 320 x 22
+rows, white with a black outline. Title order = pr 15's names (combos.tsv). English (`tools/combo.py`,
+`script/gfx/combo_banner.tsv`: {braced} = red; readings in Hepburn romaji, D12), quantised to the entries each group
+already uses and masks cut to 8 alpha steps (free-form anti-aliasing overflowed the g2 / g5 gzip slots). In game:
+`tools/debug/combotour.py` (Extras -> Card Deck, cards owned, holds each combo), work/qa/combotour.
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
@@ -187,8 +210,8 @@ to entries the piece used). Scene `ride_choice` (sc 1 0x328da); the first one is
 | union 1225 | CG album thumbnails atlas | check for labels |
 | union 1227 | menu background with 公認 seal art | art |
 | union 1229 | 乗る / 乗らない choice art (big and on a ring), numerals | choice graphics |
-| union 1230 | 理性 / 本能 labels, 杉崎EYE 発動, CLOSE UP / LOW ANGLE (English) | minigame UI |
-| union 1231 | 24 word-game phrases with katakana readings (最後のひと押し, ご主人様としもべ, メイドのお仕事 ... 無人島にて), CHECK OK!! (English) | card-combo names |
+| union 1230 | 理性 / 本能 labels, 杉崎EYE 発動, CLOSE UP / LOW ANGLE (English) | 杉崎EYE timed choice (done, §1230) |
+| union 1231 | the 25 card-combo titles with katakana readings (最後のひと押し ... 無人島にて), CHECK OK!! (English) | combo reveal banner (done, §1231) |
 | pr 0 | system dialog text atlas: セーブ / ロード / オプション / スクリーンショット / タイトル / おまけ, はい / いいえ, save/load/install messages (データが存在します, 上書きしますか?, 空き容量が不足しています, ...), PSP™ / メモリースティック™ / UMD™ | text pieces composed at runtime: list each phrase in phase 8 |
 | pr 1 | 決定 / 終了 button hints; USER / AUTO / Q.SAVE / DATA / NO DATA, QUICKSAVE / LOAD (English) | |
 | pr 13 | **speaker nameplates**: 桜野くりむ, 紅葉知弦, 椎名深夏, 椎名真冬, 杉崎鍵, 真儀瑠紗鳥, 藤堂リリシア, 中目黒善樹, 杉崎達, くりむ達, みんな, アナウンサー, 魔物, ???, 校内放送, pairs (リリシア・紗鳥 ...), 知弦達, ナレーション, 杉崎鍵(偽) | shown on every line: high priority |

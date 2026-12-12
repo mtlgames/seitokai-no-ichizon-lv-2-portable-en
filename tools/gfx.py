@@ -121,8 +121,9 @@ UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "save
                1223: {1: "saveload.tsv"},   # 1222 save / 1223 load: the same image, other palettes
                1224: {1: "sound.tsv", 2: "cgmode.tsv"}}   # 1224 g1 is 256 wide (unionatlas.WIDTHS)
 # union.cpk files redrawn by their own module ({file id: module}; module.edits() -> {fid str: bytes},
-# module.rects() -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice art
-UNION_CUSTOM = {1229: "ride"}
+# module.rects() -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice art,
+# 1230 = the 杉崎EYE timed choice, 1231 = the card-combo reveal banner
+UNION_CUSTOM = {1229: "ride", 1230: "eye", 1231: "combo"}
 
 
 def union_fids():

@@ -45,7 +45,9 @@ def groups(d, fid=None):
     found = []
     for s in range(0, len(d) - 32, 16):
         n, hdr = struct.unpack_from("<II", d, s)
-        if 0 < n <= 16 and hdr in (0x10, 0x20, 0x40) and d[s + hdr + 16:s + hdr + 19] == b"\x1f\x8b\x08":
+        # hdr = 8 + 4n rounded up to 16 (1230 g0: n 8, hdr 0x30); 0x40 also seen with fewer chunks
+        if 0 < n <= 16 and hdr in (0x10, 0x20, 0x30, 0x40) and hdr >= 8 + 4 * n and \
+                d[s + hdr + 16:s + hdr + 19] == b"\x1f\x8b\x08":
             ends = struct.unpack_from("<%dI" % n, d, s + 8)
             found.append((s, n, hdr, s + ends[-1]))
     out = []

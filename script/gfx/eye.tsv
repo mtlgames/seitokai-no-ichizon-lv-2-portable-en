@@ -1,0 +1,8 @@
+id	group	x0	y0	x1	y1	style	jp	en
+reason.l	0	2	169	65	233	flank	理	REA
+reason.r	0	181	169	245	233	flank	性	SON
+instinct.l	0	250	169	313	233	flank	本	INST
+instinct.r	0	433	169	491	233	flank	能	INCT
+eye	1	0	0	293	72	banner	杉崎EYE	SUGISAKI EYE
+on	1	0	81	159	154	banner	発動	ENGAGED!
+on.top	1	0	73	150	80	clear	発動	-

@@ -4,6 +4,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 37 (2026-12-12): **union 1230 (杉崎EYE timed choice) and 1231 (card-combo reveal) in English**.
+    `unionatlas.groups` missed 1230's first group (gzip header 0x30 for n 8): fixed; 1230 now has 4 groups (the
+    other atlases' indices unchanged). 1230 (`tools/eye.py`, `script/gfx/eye.tsv`): SUGISAKI EYE / ENGAGED! banner,
+    flanks REA . SON / INST . INCT split as 理 . 性 / 本 . 能 are; script ops FF0B + FF0A, new scene `eye_choice`
+    (sc 1 0x543c). 1231 (`tools/combo.py`, `script/gfx/combo_banner.tsv`): 25 combo titles ({braced} words red)
+    and their readings as Hepburn romaji (D12); quantised to the entries each group uses with 8-step alpha masks
+    (free anti-aliasing overflowed two gzip slots). Combos: EBOOT table 0x12B3F0 (G, N, E card ids + event); new
+    `tools/debug/combotour.py` reaches all 25 reveals from a cold boot (Extras -> Card Deck), work/qa/combotour.
+    Both in `gfx.UNION_CUSTOM`; test_combo_banner, test_eye_art. Visual QA work/qa/minigameqa (8 sheets: banner,
+    countdown, one full combo reveal, 5 route sheets of 5 banners; review agent claude, all ok, one Minor noted:
+    romaji without long vowels, by D2; `qa_gate.py check work/qa/minigameqa/manifest.tsv
+    work/qa/minigameqa/verdicts` exits 0) on build 20c8e7d3. check.py green, smoke ok, romcheck OK.
   - Phase 8, session 36 (2026-12-12): **乗る / 乗らない countdown choice art (union 1229) in English**: rings "I'M IN"
     / "I'M OUT" bent round the ring edge, result art "I'M | IN!" and "NO / WAY / I'M / OUT" (one word per kanji
     sprite). `tools/ride.py` (+ `script/gfx/ride.tsv`; `gfx.UNION_CUSTOM` / `gfx.union_fids()` for union files
@@ -371,14 +383,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `gfx.UNION_ITEMS`, rects measured with `GFX_PROBE=ucol:FID:K:Y0:Y1` + `tools/re/ucol.py --base` for sprite
   sizes, `tools/re/urun.py` when the bands merge, `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR`
   to preview). 1221 option screen and 1222/1223 slot labels done (session 34; map the save's label field to shoot
-  every label, then add the load list to work/qa/menuqa). 1224 done (session 35), 1229 (session 36). Next (the rest of 1222/1223 is
-  English already): 1230-1231 (理性/本能 minigame UI, word-game phrases; check each group's width at 256 and
-  512 first, graphics.md §1224; find where each shows with `grep FF0D` style op hunts in a scdis listing, and
-  `tools/ride.py` is the model for art that isn't a plain text row), route cards 0319-0323 (plain
+  every label, then add the load list to work/qa/menuqa). 1224 done (session 35), 1229 (session 36), 1230 and
+  1231 (session 37): every union menu atlas 1219-1231 is now English. Next: route cards 0319-0323 (plain
   union images: unionimg.py layout; need their own encoder or the unionatlas group code at 0x1800), the CG
-  captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. work/qa/gfxqa
-  (cards, combos, dialogs) is STALE by build hash (sessions 33-35 rebuilt for the union.cpk atlases): re-run
-  its tour and `init --build` before release, don't waive. Any English
+  captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. To find where an
+  image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
+  table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
+  that owns it (1231 = card screen combos). work/qa/gfxqa
+  (cards, combos, dialogs), work/qa/menuqa and work/qa/rideqa are STALE by build hash (rebuilt since): re-run
+  their tours and `init --build` before release, don't waive. Any English
   line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
   work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `story_review.py run --fixed CH` and
   `parse --fixed CH` (work/ is gitignored: if work/qa/story is gone, rerun the whole pass). New Minors go to

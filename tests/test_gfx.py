@@ -215,3 +215,43 @@ def test_ride_choice_art():
         else:
             assert ink.any() and not ink[:2].any() and not ink[-2:].any() and not ink[:, :2].any() \
                 and not ink[:, -2:].any(), r
+
+
+def _ink(arr, pal, x0, y0, x1, y1):
+    return pal[arr[y0:y1 + 1, x0:x1 + 1]][..., 3] > 0
+
+
+def test_combo_banner():
+    """union 1231: 25 titles + readings, the same combos and order as pr 15's names (combos.tsv), each piece has
+    ink clear of its sprite's sides (2 px), and the titles' braces pair up."""
+    import combo
+    import unionatlas
+    rows = combo.rows()
+    plain = [r for r in gfx.read_tsv(os.path.join(gfx.GFX, "combos.tsv")) if r["id"].endswith(".plain")]
+    assert [r["id"] for r in rows] == [r["id"].rsplit(".", 1)[0] for r in plain]
+    for r, p in zip(rows, plain):
+        assert r["jp"] == p["jp"] and r["en"].replace("{", "").replace("}", "") == p["en"], r
+        assert r["en"].count("{") == r["en"].count("}") and r["reading_en"], r
+    d = unionatlas.read(combo.FID)
+    gs = unionatlas.groups(d, combo.FID)
+    arrs = combo.group_edits(d)
+    for k, x0, y0, x1, y1, text, kind in combo.items():
+        ink = _ink(arrs[k], unionatlas.palette(d, gs[k]), x0, y0, x1, y1)
+        assert ink.any() and not ink[:, :2].any() and not ink[:, -2:].any(), (k, text)
+
+
+def test_eye_art():
+    """union 1230: every piece has English ink clear of its sprite edges (2 px); 'clear' pieces are blank."""
+    import eye
+    import unionatlas
+    d = unionatlas.read(eye.FID)
+    gs = unionatlas.groups(d, eye.FID)
+    arrs = eye.group_edits(d)
+    for r in eye.rows():
+        k = int(r["group"])
+        ink = _ink(arrs[k], unionatlas.palette(d, gs[k]), *(int(r[c]) for c in ("x0", "y0", "x1", "y1")))
+        if r["style"] == "clear":
+            assert not ink.any(), r
+        else:
+            assert ink.any() and not ink[:2].any() and not ink[-2:].any() and not ink[:, :2].any() \
+                and not ink[:, -2:].any(), r
