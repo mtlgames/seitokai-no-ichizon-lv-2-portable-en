@@ -1,0 +1,51 @@
+id	x0	y0	x1	y1	align	style	jp	en
+combo.11.hi	0	0	133	19	c	combo_hi	最後のひと押し	One Last Push
+combo.27.hi	134	0	267	19	c	combo_hi	ご主人様としもべ	Master and Servant
+combo.38.hi	268	0	401	19	c	combo_hi	メイドのお仕事	Maid Duty
+combo.50.hi	0	20	133	39	c	combo_hi	通称・彼シャツ	AKA: Boyfriend Shirt
+combo.65.hi	134	20	267	39	c	combo_hi	違和感失踪	Nothing Odd Here
+combo.14.hi	268	20	401	39	c	combo_hi	真・生徒会長降臨	True President Descends
+combo.25.hi	0	40	133	59	c	combo_hi	癒しの空間	A Healing Space
+combo.40.hi	134	40	267	59	c	combo_hi	グラビアクイーン	Gravure Queen
+combo.51.hi	268	40	401	59	c	combo_hi	めくるめく一夜	A Dizzying Night
+combo.67.hi	0	60	133	79	c	combo_hi	メタモルフォーゼ	Metamorphosis
+combo.13.hi	134	60	267	79	c	combo_hi	あるオフィスラブ	An Office Romance
+combo.26.hi	268	60	401	79	c	combo_hi	ビッグ・サクセス	Big Success
+combo.37.hi	0	80	133	99	c	combo_hi	燃える闘志	Burning Spirit
+combo.49.hi	134	80	267	99	c	combo_hi	最強装備	Ultimate Gear
+combo.66.hi	268	80	401	99	c	combo_hi	お口を開けて	Say "Ahh"
+combo.12.hi	0	100	133	119	c	combo_hi	熱に浮かされて	Feverish
+combo.28.hi	134	100	267	119	c	combo_hi	夜の社交場	Evening Soiree
+combo.39.hi	268	100	401	119	c	combo_hi	悪・即・蹴	Evil. Swift. Kick.
+combo.53.hi	0	120	133	139	c	combo_hi	深淵を覗くとき	Gazing into the Abyss
+combo.64.hi	134	120	267	139	c	combo_hi	戦うヒロイン	Fighting Heroine
+combo.10.hi	268	120	401	139	c	combo_hi	メリークリスマス	Merry Christmas
+combo.29.hi	0	140	133	159	c	combo_hi	ご奉仕します	At Your Service
+combo.36.hi	134	140	267	159	c	combo_hi	人肌のぬくもり	Body Warmth
+combo.52.hi	268	140	401	159	c	combo_hi	エクソシスト	Exorcist
+combo.63.hi	0	160	133	179	c	combo_hi	無人島にて	On a Desert Island
+combo.11.plain	0	180	133	199	c	combo	最後のひと押し	One Last Push
+combo.27.plain	134	180	267	199	c	combo	ご主人様としもべ	Master and Servant
+combo.38.plain	268	180	401	199	c	combo	メイドのお仕事	Maid Duty
+combo.50.plain	0	200	133	219	c	combo	通称・彼シャツ	AKA: Boyfriend Shirt
+combo.65.plain	134	200	267	219	c	combo	違和感失踪	Nothing Odd Here
+combo.14.plain	268	200	401	219	c	combo	真・生徒会長降臨	True President Descends
+combo.25.plain	0	220	133	239	c	combo	癒しの空間	A Healing Space
+combo.40.plain	134	220	267	239	c	combo	グラビアクイーン	Gravure Queen
+combo.51.plain	268	220	401	239	c	combo	めくるめく一夜	A Dizzying Night
+combo.67.plain	0	240	133	259	c	combo	メタモルフォーゼ	Metamorphosis
+combo.13.plain	134	240	267	259	c	combo	あるオフィスラブ	An Office Romance
+combo.26.plain	268	240	401	259	c	combo	ビッグ・サクセス	Big Success
+combo.37.plain	0	260	133	279	c	combo	燃える闘志	Burning Spirit
+combo.49.plain	134	260	267	279	c	combo	最強装備	Ultimate Gear
+combo.66.plain	268	260	401	279	c	combo	お口を開けて	Say "Ahh"
+combo.12.plain	0	280	133	299	c	combo	熱に浮かされて	Feverish
+combo.28.plain	134	280	267	299	c	combo	夜の社交場	Evening Soiree
+combo.39.plain	268	280	401	299	c	combo	悪・即・蹴	Evil. Swift. Kick.
+combo.53.plain	0	300	133	319	c	combo	深淵を覗くとき	Gazing into the Abyss
+combo.64.plain	134	300	267	319	c	combo	戦うヒロイン	Fighting Heroine
+combo.10.plain	268	300	401	319	c	combo	メリークリスマス	Merry Christmas
+combo.29.plain	0	320	133	339	c	combo	ご奉仕します	At Your Service
+combo.36.plain	134	320	267	339	c	combo	人肌のぬくもり	Body Warmth
+combo.52.plain	268	320	401	339	c	combo	エクソシスト	Exorcist
+combo.63.plain	0	340	133	359	c	combo	無人島にて	On a Desert Island

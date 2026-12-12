@@ -59,9 +59,24 @@ stats bar x 28-136 rows 211-217 (`NO.xx 攻撃力/ a 防御力/ d`, layout shift
 `script/gfx/cards.tsv` (transcribed and translated by the review agent, `tools/cards_tl.py`). Card no. = 15 *
 (route - 1) + 5 * row + col on the card screen (G/N/E rows). Owned flags: u8[75] at static 0x18CDF8 (card screen
 state 0x18CD30 + 0xC8, +0xB0 = its state machine; re-read on entry, so poke after the screen is up). In game:
-`tools/debug/cardtour.py` (route-1 grid only: the route a warped card screen shows is not mapped; L/R/SELECT/SQUARE
-don't switch it), shots work/qa/cardtour. The grid thumbnails are pr 16-20 (15 small cards each, their text a
-2 px blur): to redo by downscaling the English cards.
+`tools/debug/cardtour.py` (route poked at card screen state 0x18CD30 + 0x11D = static 0x18CE4D, u8 0-4: title,
+grid and list page follow it), shots work/qa/cardtour (all 5 routes).
+
+**Grid thumbnails** pr 16-20 (gz x2, 8bpp 256 x 176 swizzled, palette pr N + 103): atlas N holds cards
+15 * (N - 16) .. +14 in a 5 x 3 grid of 44 x 58 cells (a 42 x 56 card with a 1 px white border, then a fixed
+2 px shadow). The 40 x 54 interior = the card's box (2, 2, 162, 222) downscaled with LANCZOS (mean error ~7 over
+all 75, palette noise). `cards.thumb_arrays` redraws only the pixels whose English and Japanese downscales differ.
+
+**pr 15** card-combo names (Show List, TRIANGLE on the card screen): gz x4, 8bpp 512 x 360 swizzled, palette
+pr 118. 25 names + ?????? (cell 25) in 3 columns of 134 x 9 rows of 20 px; rows 0-179 the highlighted style (pink
+fill, white outline), 180-359 the plain one (white fill, grey (105,105,105) outline). The list shows route r's 5
+combos; unseen ones draw ??????. Seen bits: u8[5] at static 0x18CE44 (state + 0x114 + route, bit = row; draw loop
+EBOOT 0x5B590). The names are the CG album titles (eboot:card.NN, script/gfx/combos.tsv). In game
+work/qa/list15/r1-r5.
+
+**Which code loads a pr resource:** accessors at EBOOT 0x5443C-0x547C0 take the index in a0 (u8); a scan of the
+calls with a constant a0 found pr 15 at 0x5AC38 (card screen) and pr 1 at 0x3CF20 / 0x3CF68 (function 0x3CF0C,
+called from 0x410FC when the title's Continue opens the load screen).
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 

@@ -88,9 +88,13 @@ STYLE = {
     "title": dict(size=19, base=19, stroke=2, pad=(0, 0), fill=(255, 255, 255, 255), outline=(235, 98, 117, 255)),
     "hint": dict(size=11, base=9, stroke=0, pad=(0, 2), fill=(0, 0, 0, 255)),
     "route": dict(size=13, base=10, stroke=0, pad=(6, 10), fill=(255, 255, 255, 255)),   # hints to ~340, 済 from 385
+    # pr 15 card-combo names (Show List): highlighted pink, white outline (JP 2 px; 1 px here, 2 px merges the
+    # Latin letters); plain white, 2 px grey outline. Cells 134 x 20 touch (row 3's ink runs x 1-401): 1 px pads.
+    "combo_hi": dict(size=15, base=14, stroke=1, pad=(1, 1), fill=(235, 98, 117, 255), outline=(255, 255, 255, 255)),
+    "combo": dict(size=15, base=14, stroke=2, pad=(1, 1), fill=(255, 255, 255, 255), outline=(105, 105, 105, 255)),
 }
 # Which TSV redraws which pr resource (palette: prgfx.LAYOUT).
-ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv"}
+ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv", 15: "combos.tsv"}
 
 
 def place(text, size, base, stroke, w, h, align):

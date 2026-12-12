@@ -31,6 +31,8 @@ TABLE = 0x12AAD0
 LAYOUT = {
     6: (8, 512, 256, True, 116),   # card screen atlas (gz): route titles, button hints, route labels, 済 stamp
     12: (8, 512, 272, True, 102),  # system menu atlas (gz): SAVE..TITLE, help lines, S.SHOT button bar, copyright
+    15: (8, 512, 360, True, 118),  # card-combo names (gz x4): 24 + ?????? in 3 columns x 9 rows of 20; rows 0-179
+                                   # the highlighted style, 180-359 the plain one (Show List on the card screen)
     13: (4, 128, 512, True, 97),   # speaker nameplates: 28 slots of 128 x 18, text centred on x ~50, <= 100 px
 }
 # the 75 collectible cards (gz x2): card pr N is coloured by palette pr N + 103 (tools/cards.py)
