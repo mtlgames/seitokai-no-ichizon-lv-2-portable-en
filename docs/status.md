@@ -4,6 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 32 (2026-12-12): **system dialogs (pr 0) in English** (ab767e0): dialog kinds decoded
+    (graphics.md §pr 0: yes/no buttons, fixed helper lines, digits strip, sprite set 3 shares the atlas);
+    `tools/pr0.py` packs one piece per dialog line (text `script/gfx/dialogs.tsv`, `~` = an edge space) into the
+    atlas, rewrites the 43 EBOOT records (box re-centred on x 240, indent [10]) and set 4's rects (romcheck ranges
+    `pr0.RANGES`); `pr0.py check` / `sheet`; test_pr0_dialogs_fit. In game (work/qa/pr0, pr0l, pr0s): no data,
+    media check, Saving, Save complete, Overwrite yes/no, Return to title (kind 11), Stop checking, Installing.
+    Not reached: install question (kind 7) and the free-space kinds 3-8. New scene install_dlg. Visual QA:
+    work/qa/gfxqa/manifest.tsv (11 sheets: cards_r1-5, combos_r1-5, dialogs), verdicts work/qa/gfxqa/verdicts.
   - Phase 8, session 31 (2026-12-12): **card grid thumbnails pr 16-20 in English** (044dee2): LANCZOS of the card
     box (2,2,162,222) to the 40 x 54 cell interior matches the game's (mean error ~7, all 75); `cards.thumb_arrays`
     redraws only changed pixels; `cards.py thumbs`; test in tests/test_gfx.py. **pr 15 card-combo names** (Show
@@ -317,12 +325,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12, pr 6, the 75 cards (pr 21-95), their grid
   thumbnails (pr 16-20) and the combo names (pr 15) done. Visual-QA verdicts still to get for the card work
   (work/qa/cardtour, work/qa/list15/r1-r5) via review_agent.py + qa_gate.py; polish lines pr 34 / 81.
-  **pr 0 dialogs next** (graphics.md §pr 0; `tools/re/pr0dlg.py sheet` shows the 72 pieces): read the layout
-  kinds ([11], dispatch table 0x14049C near 0x50440) and [10] to learn what extra lines each kind draws; then
-  translate the 43 messages as whole lines (script/gfx TSV, per message), pack new pieces into the 512 x 256 4bpp
-  atlas (palette pr 103; add pr 0 to prgfx.LAYOUT), rewrite piece rects (0x125648 sizes, 0x1258C8 positions) and
-  each record's piece list / box width through eboot.put (romcheck ranges), and check in game: load with no data
-  (scene load_empty on build/seitokai2_en.iso), save / overwrite / quit-to-title dialogs. Graphics after that,
+  pr 0 system dialogs done (session 32, `tools/pr0.py`); visual-QA manifest work/qa/gfxqa (cards, combos,
+  dialogs). Graphics next,
   using prgfx.py/gfx.py (find the palette with palfind.py, add the layout to prgfx.LAYOUT, an item TSV to
   gfx.ITEMS; probe rects with gfx.probe when a sprite rect is unclear): pr 1 (◎決定 ✕終了 at x ~40-125 y 3-15;
   loaded by the load screen, 0x3CF0C: look there with a save present), pr 4,

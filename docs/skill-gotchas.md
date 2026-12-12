@@ -2,6 +2,9 @@
 
 One line per gotcha: the reference file it belongs in, then the fact.
 
+- SKILL.md (ground rules, TSV): the Write/Edit tools drop trailing whitespace at line ends, and an Edit whose old/new string ends in a tab or space loses it: an empty last TSV column vanished (short row) and "Saving requires " lost its space. Keep the possibly-empty column away from the end (id, en, jp, notes) and spell edge spaces with a marker (`~`, decoded by the reader).
+- references/graphics.md (Lettering): Japanese UI built from shared grammar fragments (pr 0 dialogs: を / しますか? / データの) needs one piece per whole English line; fixed code-drawn lines keep their piece ids with the whole text in the first piece and the rest 0 wide (a 0-wide sprite draws nothing and adds 0 to the pen).
+
 - references/platform-psp.md (graphics): with no in-game shot of an image (locked collectibles), rank every 256-colour palette by image smoothness (mean neighbour RGB difference); a generic grey palette can win, but the runner-up pattern (card pr N -> palette N + 103) gave the whole family.
 - references/graphics.md (Parallel redraws): in an Orca worker (no subagents), transcription + translation of text-in-image cards ran as review_agent.py calls with the zoomed crops as --image, 15 cards a call; an agent mislabelled one row's id, so key rows by a number printed on the image (the card's NO.) and check coverage.
 - references/graphics.md (Lettering): dark lettering over a light glow: a JP glyph can overlap a frame line beside the text box; after inpainting, repaint those frame columns from a clean row, and size the clear box per item (2 of 75 cards had a 4th line).
