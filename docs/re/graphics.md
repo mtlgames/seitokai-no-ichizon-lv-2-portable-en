@@ -74,6 +74,22 @@ combos; unseen ones draw ??????. Seen bits: u8[5] at static 0x18CE44 (state + 0x
 EBOOT 0x5B590). The names are the CG album titles (eboot:card.NN, script/gfx/combos.tsv). In game
 work/qa/list15/r1-r5.
 
+**pr 0** system dialogs (save / load / install / memory stick): 4bpp 512 x 256 (raw 0x10000), palette pr 103
+(0x67). Dialog function EBOOT 0x4EED8(msg < 43, ...): record table 0x12A294, 43 x 40 bytes = u16[20]: type 2, 0,
+box x, y, w, h, 0 x4, [10] ?, [11] ? (0-6: buttons / lines?), [12..19] piece ids, 0x48 = end. Draw loop 0x504C0:
+each piece via the generic sprite call 0x26B18 (sprite set 4), x advancing by the piece width (0x28284), the run
+centred in the box (total width at state +0x68). Sprite sets: table 0x127700, 16 bytes a set {?, u32 sizes, u32
+positions, u32 count}; set 4 = 72 pieces: sizes u16 (w, h, w, h) at 0x125648, positions u16 (x, y) at 0x1258C8
+(all h 16, rows of 16 px). Load with no saves: msg 6 (memory-stick check) then msg 15 (piece 0x1C
+ロードできるデータがありません). Static addresses read at run time without the +0x146CA8 data relocation here
+(bphit --read on base + 0x12A504 hit 0x504C0). Dump / piece sheet: `tools/re/pr0dlg.py records|pieces|sheet`.
+Pieces are Japanese grammar fragments (を / しますか? / データの ...) shared between messages, so English needs
+whole lines per message (rewrite the records' piece lists and the piece rects, draw new pieces into the atlas).
+Open: [11] looks like a layout kind (0 no buttons, box h 0x30; 1 yes/no, h 0x4C; 2 h 0x56; 3-12 taller boxes,
+probably fixed extra lines such as メモリースティック の抜き差しを行ったり / 電源を切ったりしないでください); the
+dispatch through the function table at 0x14049C (0x50440) is the place to read; [10] unknown (0x3, 0x14, 0x25,
+0x3C...: an x offset or an extra piece?). Which pieces the kinds draw beyond the record's list is not known yet.
+
 **Which code loads a pr resource:** accessors at EBOOT 0x5443C-0x547C0 take the index in a0 (u8); a scan of the
 calls with a constant a0 found pr 15 at 0x5AC38 (card screen) and pr 1 at 0x3CF20 / 0x3CF68 (function 0x3CF0C,
 called from 0x410FC when the title's Continue opens the load screen).

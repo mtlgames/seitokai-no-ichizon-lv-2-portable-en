@@ -4,6 +4,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 31 (2026-12-12): **card grid thumbnails pr 16-20 in English** (044dee2): LANCZOS of the card
+    box (2,2,162,222) to the 40 x 54 cell interior matches the game's (mean error ~7, all 75); `cards.thumb_arrays`
+    redraws only changed pixels; `cards.py thumbs`; test in tests/test_gfx.py. **pr 15 card-combo names** (Show
+    List) in English (65a2a1f): palette pr 118, `script/gfx/combos.tsv` (names = the CG album titles), styles
+    combo_hi / combo in gfx.STYLE. Mapped: card screen route = static 0x18CE4D (cardtour now tours all 5 routes:
+    work/qa/cardtour, 75 shots), combo seen bits u8[5] at 0x18CE44; `cardtour.py --keys` (shots at ";shot").
+    `tools/re/prcalls.py N`: EBOOT call sites loading pr N. pr 1 is loaded by the load screen (0x3CF0C from
+    0x410FC). **pr 0 dialogs mapped** (graphics.md §pr 0, `tools/re/pr0dlg.py`): 43 records at 0x12A294, 72 piece
+    rects (sprite set 4: sizes 0x125648, positions 0x1258C8). Seen on the English build: the load screen's
+    ロードできるデータがありません dialog is still Japanese (pr 0, msg 15).
   - Phase 8, session 30 (2026-12-12): **all 75 collectible cards (pr 21-95) in English**. Palette = pr N + 103
     (`prgfx.LAYOUT`); `tools/cards.py` (inpaint the effect text, redraw effect / name plate / stats bar; `check`,
     `show`, `crops`, `qa`), text in `script/gfx/cards.tsv` transcribed + translated by the review agent
@@ -304,15 +314,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `qa_gate.py check` exits 0); every graphics-text row English in a zoomed cold-boot shot (union atlases 1221-1224
   incl. the save-slot labels in union 1222, pr images, chapter cards, game over, credits movie ed.pmf), each
   reached by warping; `inkbox.py` on choices and centred menus; stress saves (`tools/debug/save.py stress`);
-  `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12, pr 6 and the 75 cards (pr 21-95) done. Card
-  follow-ups: the grid thumbnails pr 16-20 (5 atlases of 15 cards, 44 x 58 each, 8bpp 256 x 176 swizzled, palette
-  pr N + 103; a plain LANCZOS downscale of the card matched at mean error 43, so find the real scaling first), then
-  downscale the English cards into them; cardtour for routes 2-5 (the route a warped card screen shows is not
-  mapped: not VM ctx +0x1486, not screen state +0xB2); polish lines pr 34 / 81. Graphics next, using
-  prgfx.py/gfx.py (find the palette with palfind.py, add the layout to prgfx.LAYOUT, an item TSV to gfx.ITEMS;
-  probe rects with gfx.probe when a sprite rect is unclear): pr 1 (only ◎決定 ✕終了 at x ~40-125 y 3-15 is JP;
-  not on the save screen: find the dialog that shows it, maybe card_save's confirm), pr 0 dialog atlas, pr 4,
-  pr 3/14, pr 15 card names, then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
+  `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12, pr 6, the 75 cards (pr 21-95), their grid
+  thumbnails (pr 16-20) and the combo names (pr 15) done. Visual-QA verdicts still to get for the card work
+  (work/qa/cardtour, work/qa/list15/r1-r5) via review_agent.py + qa_gate.py; polish lines pr 34 / 81.
+  **pr 0 dialogs next** (graphics.md §pr 0; `tools/re/pr0dlg.py sheet` shows the 72 pieces): read the layout
+  kinds ([11], dispatch table 0x14049C near 0x50440) and [10] to learn what extra lines each kind draws; then
+  translate the 43 messages as whole lines (script/gfx TSV, per message), pack new pieces into the 512 x 256 4bpp
+  atlas (palette pr 103; add pr 0 to prgfx.LAYOUT), rewrite piece rects (0x125648 sizes, 0x1258C8 positions) and
+  each record's piece list / box width through eboot.put (romcheck ranges), and check in game: load with no data
+  (scene load_empty on build/seitokai2_en.iso), save / overwrite / quit-to-title dialogs. Graphics after that,
+  using prgfx.py/gfx.py (find the palette with palfind.py, add the layout to prgfx.LAYOUT, an item TSV to
+  gfx.ITEMS; probe rects with gfx.probe when a sprite rect is unclear): pr 1 (◎決定 ✕終了 at x ~40-125 y 3-15;
+  loaded by the load screen, 0x3CF0C: look there with a save present), pr 4,
+  pr 3/14, then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
   needs an encoder + union.cpk rebuild, cpk.py supports it), ed.pmf credits. For each palette, match the in-game
   shot (palettes pr 97-199; see graphics.md §pr.bin layouts). Any English
   line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
