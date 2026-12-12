@@ -2,9 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release in progress (session 49: playtest wording closed, build 033a641e; re-tour, story
-  re-review of 11 parts and the sc 0000-0005 textsweep re-run in progress, then release.py).
+- **Phase:** 9. Release done: `tools/release.py --version 1.0` exits 0 on build 58a100d3; verified zip in
+  release/ (not published: the owner runs `gh release create`).
 - **Done:**
+  - Phase 9, session 49 (2026-12-12), end: **release.py --version 1.0 --force exits 0** (every step: build, tests,
+    smoke, markercheck, all 13 manifests, textcover 24,555/24,595 + 40 waived, boxes, polish, readme, debug_off,
+    xdelta, re-apply, patchaudit "no original data", zip). First run failed patchaudit: carry 20.6 MB > 16 (ed.pmf
+    14.4 MB) -> **D14**: edmovie keeps untouched GOPs as original packs, padding bodies = disc bytes, 1300 kbps;
+    carry now **14.7 MB**. Build **58a100d3** (sha1 58a100d374efd9ae9e749404e55fe66f73a9b601): retour SAME except
+    opening (op.pmf re-muxed through edmovie.mux) and credits: both re-reviewed ok (verdicts round_s49), the rest
+    touched + `init --build`; `qa_gate.py scope` 0 scenes on every manifest. release/
+    Seitokai_no_Ichizon_Lv2_Portable_EN_v1.0.zip (xdelta 14,900,661 bytes + release-readme.txt).
   - Phase 9, session 49 (2026-12-12): **docs/bugs.md all closed**: 14 wording lines fixed in script/sc 0000-0006,
     2 ruled (m01837 renders whole; the "But" break is insert.wrap's balance). Build **033a641e** (sha1
     033a641e1618ffaa530ad5ebcefb9175331a354c). Text edits shift message offsets, so textcover keys for sc 0000-0005
@@ -519,21 +527,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 9, release):** per the skill's phase-9 done-when (`references/pipeline.md` §Release):
-  1. **Re-tour build dc8bed52** (EBOOT nameplate rects + the cardscreen "Back" hint changed): `retour.py`; expect
-     gfxqa cards/combos (hint bar) CHANGED, rebuild those sheets (recipes in session 48 above), re-review. Add a
-     backlog sheet to a manifest (warp `backlog`, `work/qa/bl_en2/backlog.png`; JP `work/qa/bl_jp/backlog.png`)
-     and review it.
-  2. **docs/bugs.md: 16 open wording lines** from the playtests (prologue 0072, ch1 0035/0039, ch2 0003/0025/0026/
-     0037/0061/0065, ch3 0041, ch4 0022+0029/0049, ch5 0010/0064, finale 0021, events 0025): fix in script/sc/*.json
-     where the line really reads wrong (check the JP and the context first), else rule it in the line. Text edits
-     cost those chapters their story verdict (rerun tools/story.py, qa_gate init, story_review.py run/parse --fixed
-     CH) and textcover for the changed sc files.
-  3. `python -X utf8 tools/release.py --version 1.0` must exit 0 (never run end to end yet; it rebuilds, runs
-     check.py --slow, smoke, markercheck, every manifest, textcover, boxes, polish, readme, debug_off, xdelta,
-     re-apply, patchaudit, zip). Then `qa_gate.py scope` clean, and re-check a few playtest steps on the RC.
-  4. Never `gh release create`; the run ends at the verified zip in release/.
-  5. **Re-tour after every build change:** `python -X utf8 tools/debug/retour.py` re-shoots every visual-QA
+- **Next:** the owner publishes v1.0 (`gh release create`, never by an agent) from release/, or reports bugs
+  (GitHub issues, AGENTS.md). Before any later release:
+  1. Hardware: ed.pmf / op.pmf re-encodes (and now padding packets with non-0xFF bodies, D14) are verified in
+     PPSSPP only; a real-PSP check is welcome if anyone has one.
+  2. A new version: `release.py --version 1.x` (`--force` only to redo an unpublished one).
+  3. **Re-tour after every build change:** `python -X utf8 tools/debug/retour.py` re-shoots every visual-QA
      manifest's source frames (raw copies in work/qa/<manifest>/src or its sheets) and diffs them; for SAME tours
      `touch` the manifest's sheets and `qa_gate.py init MANIFEST SHEETS --build build/seitokai2_en.iso` (keeps the
      verdicts), for CHANGED ones rebuild the sheets from the tour output and re-review (review_agent.py claude <
