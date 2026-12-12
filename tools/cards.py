@@ -44,6 +44,11 @@ SCALE = 4                             # supersampling for the small text
 
 
 TALL = {26, 95}                       # their Japanese effect has a 4th line (rows 184-189)
+# pr 34: the whip's tip (rows 185-187) was left as a fragment under the cleared box: clear it with the box
+TALL |= {34}
+# Grey art runs behind the lettering: clear only the dark neutral ink (+1 px), not every non-white pixel, so the art
+# stays whole instead of being whitened into cut pieces (polish: card pr 81)
+INK_ONLY = {81}
 
 
 def effect_box(idx):
@@ -142,11 +147,16 @@ def over(rgba, m, colour):
     rgba[..., 3:] = rgba[..., 3:] * (1 - a) + 255 * a
 
 
-def inpaint_dark(rgba, box, lum_max=238, iters=80):
-    """Remove dark lettering inside box (inclusive) by diffusing the surrounding light colours into it."""
+def inpaint_dark(rgba, box, lum_max=238, iters=80, ink_only=False):
+    """Remove dark lettering inside box (inclusive) by diffusing the surrounding light colours into it.
+    ink_only: only the dark grey ink (lum < 140, neutral), so light art behind the text is kept."""
     x0, y0, x1, y1 = box
     reg = rgba[y0:y1 + 1, x0:x1 + 1]
-    m = reg[..., :3].mean(-1) < lum_max
+    if ink_only:
+        rgb = reg[..., :3]
+        m = (rgb.mean(-1) < 165) & (rgb.max(-1) - rgb.min(-1) < 40)
+    else:
+        m = reg[..., :3].mean(-1) < lum_max
     for _ in range(1):
         g = m.copy()
         g[1:] |= m[:-1]
@@ -171,13 +181,68 @@ def inpaint_dark(rgba, box, lum_max=238, iters=80):
     rgba[y0:y1 + 1, x0:x1 + 1] = cur
 
 
+MARKER = os.path.join(gfx.ROOT, "fonts", "PermanentMarker-Regular.ttf")
+# pr 62 (No.41 Pulling Rank, 先輩風 "senpai wind"): the brush lettering 先輩 rides the wind beam in the art.
+# Cleared inside a quad along the beam, then "Senpai" drawn on the same slant: white, cyan outline, soft cyan glow.
+SENPAI = dict(quad=[(23, 108), (76, 84), (98, 113), (62, 152), (23, 152)], centre=(58, 121), angle=37, size=24,
+              text="Senpai", fill=(250, 254, 255, 255), line=(40, 200, 240, 255), glow=(120, 225, 255, 255))
+
+
+def inpaint_mask(rgba, m, iters=200):
+    """Fill the pixels under bool mask m (full-size) by diffusing their known neighbours in."""
+    known = ~m
+    cur = rgba.copy()
+    for _ in range(iters):
+        if known.all():
+            break
+        acc = np.zeros(rgba.shape)
+        ws = np.zeros(m.shape)
+        for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            k = np.roll(known, (dy, dx), (0, 1))
+            acc += np.roll(cur, (dy, dx), (0, 1)) * k[..., None]
+            ws += k
+        fill = ~known & (ws > 0)
+        cur[fill] = acc[fill] / ws[fill][:, None]
+        known |= fill
+    rgba[m] = cur[m]
+
+
+def art_senpai(rgba, a=SENPAI):
+    h, w = rgba.shape[:2]
+    q = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(q).polygon(a["quad"], fill=255)
+    inpaint_mask(rgba, np.asarray(q) > 0)
+    f = ImageFont.truetype(MARKER, a["size"] * SCALE)
+    big = (w * SCALE, h * SCALE)
+
+    def layer(stroke):
+        im = Image.new("L", big, 0)
+        d = ImageDraw.Draw(im)
+        cx, cy = a["centre"]
+        d.text((cx * SCALE, cy * SCALE), a["text"], font=f, fill=255, anchor="mm",
+               stroke_width=stroke * SCALE, stroke_fill=255)
+        im = im.rotate(a["angle"], resample=Image.BICUBIC, center=(cx * SCALE, cy * SCALE))
+        return np.asarray(im.resize((w, h), Image.LANCZOS), float) / 255
+
+    from PIL import ImageFilter
+    glow = Image.fromarray((layer(3) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.5))
+    over(rgba, np.asarray(glow, float) / 255 * 0.8, a["glow"])
+    over(rgba, layer(1), a["line"])
+    over(rgba, layer(0), a["fill"])
+
+
+ART = {62: art_senpai}
+
+
 def render(pr, idx, r):
     """-> RGBA uint8 array of card idx with its English drawn in."""
     rgba = (prgfx.palette(pr, idx)[prgfx.indices(pr, idx)]).astype(float)
+    if idx in ART:     # Japanese lettering inside the card art
+        ART[idx](rgba)
 
     # effect: clear the old lettering, then draw the lines left-aligned
     box = effect_box(idx)
-    inpaint_dark(rgba, box)
+    inpaint_dark(rgba, box, ink_only=idx in INK_ONLY)
     x0, y0, x1, y1 = box      # some lines run into the frame's inner edge (x 148-149): repaint it from row y0
     rgba[y0:y1 + 1, FRAME[0]:FRAME[1] + 1] = rgba[y0, FRAME[0]:FRAME[1] + 1]
     fit = fit_effect(r["effect_en"])

@@ -48,6 +48,9 @@ SS = 4                     # the English layout is drawn at 4x
 
 INK = 103.0                # the quote's ink grey (frames 27-40)
 LAYOUT = {"line1": (40, 120, 24), "line2": (40, 161, 24)}     # left x, baseline y, size (static, 1x)
+# Extra px (1x) before a closing "!": in Schoolbell the f of "thyself!" touches the ! (read "thyselfl"); the font has
+# no thin space, so the ! is drawn on its own (polish: op.pmf frames 1-90)
+BANG_GAP = {"line1": 2}
 LINE2_W = 401              # line 2 is squeezed to the Japanese line's width
 SHOTS = {"shotA": (235, 160, 424, 60), "shotB": (240, 155, 429, 60)}  # centre x, baseline y, max width, size
 STROKE = {"layout": 1, "shot": 2}   # extra stroke (at 4x) to match the Japanese pen weight
@@ -107,8 +110,14 @@ def layout_ink():
         if key == "line2":
             sq = LINE2_W * SS / d.textlength(txt, font=f)
             f = _font(int(size * SS * min(sq, 1.15)))
-        d.text((x * SS, base * SS), txt, font=f, fill=255, anchor="ls", stroke_width=STROKE["layout"],
-               stroke_fill=255)
+        gap = BANG_GAP.get(key, 0)
+        parts = [txt[:-1], txt[-1]] if gap and txt.endswith("!") else [txt]
+        px = x * SS
+        for k, part in enumerate(parts):
+            px += gap * SS if k else 0
+            d.text((px, base * SS), part, font=f, fill=255, anchor="ls", stroke_width=STROKE["layout"],
+                   stroke_fill=255)
+            px += d.textlength(part, font=f)
     return np.asarray(im, np.float32) / 255.0
 
 
