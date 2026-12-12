@@ -226,7 +226,8 @@ MAX_TIME = (99 * 3600 + 59 * 60 + 59) * 60       # shows 99:59 in the load list
 
 def stress():
     """work/saves/stress_*: the base save (made in game if missing) edited into the worst cases for the save/load
-    lists. Each is load-tested. Cases: every slot full at max play time; one slot at 0 play time."""
+    lists. Each is load-tested. Cases: every slot full at max play time (and every sound-mode track heard); one slot
+    at 0 play time."""
     base = os.path.join(SAVES, 'base_sc1')
     if not os.path.exists(os.path.join(base, GAME_DIR, 'SAVE.BIN')):
         make('base_sc1', '1:4')
@@ -238,6 +239,7 @@ def stress():
         save[so + i * SLOT_SIZE:so + (i + 1) * SLOT_SIZE] = save[so:so + SLOT_SIZE]
         save[DIR_AT + i * DIR_SIZE:DIR_AT + (i + 1) * DIR_SIZE] = save[DIR_AT:DIR_AT + DIR_SIZE]
     for s in range(1, SLOTS + 1): put(save, system, f['playtime'], s, MAX_TIME)
+    put(save, system, f['bgm'], 1, 0xFFFFFFFF)       # every sound-mode title shown
     store(base, full, save, system)
     zero = os.path.join(SAVES, 'stress_zero_time')
     save, system = load(base); put(save, system, f['playtime'], 1, 0); store(base, zero, save, system)

@@ -27,7 +27,7 @@ def main(argv):
     x, y, w, h = map(int, argv[3].split(","))
     ink = argv[argv.index("--ink") + 1] if "--ink" in argv else "pink"
     d = unionatlas.read(fid)
-    g = unionatlas.groups(d)[k]
+    g = unionatlas.groups(d, fid)[k]
     A = unionatlas.palette(d, g)[unionatlas.indices(d, g)]
     y0, y1 = (map(int, argv[argv.index("--rows") + 1].split(":")) if "--rows" in argv else (0, A.shape[0] - 1))
     scr = np.asarray(Image.open(shot).convert("RGB"), int)[y:y + h, x:x + w]

@@ -73,19 +73,20 @@ def test_union_atlases_roundtrip_and_edits_in_place():
     assert set(edits) == {str(f) for f in gfx.UNION_ITEMS}
     for fid in gfx.UNION_ITEMS:
         d = unionatlas.read(fid)
-        gs = unionatlas.groups(d)
-        same = unionatlas.pack(d, {k: unionatlas.indices(d, g) for k, g in enumerate(gs)})
+        gs = unionatlas.groups(d, fid)
+        same = unionatlas.pack(d, {k: unionatlas.indices(d, g) for k, g in enumerate(gs)}, fid)
         assert len(same) == len(d) and datasum.ok(same)
         new = edits[str(fid)]
         assert len(new) == len(d) and datasum.ok(new)
-        assert [g.off for g in unionatlas.groups(new)] == [g.off for g in gs]   # every group stays put
-        assert new[:0x400 * len(gs)] == d[:0x400 * len(gs)]                     # palettes untouched
+        assert [g.off for g in unionatlas.groups(new, fid)] == [g.off for g in gs]   # every group stays put
+        assert new[:0x400 * len(gs)] == d[:0x400 * len(gs)]                          # palettes untouched
         for k, g in enumerate(gs):
-            inside = np.zeros((g.size // unionatlas.W, unionatlas.W), bool)
+            inside = np.zeros((g.size // g.w, g.w), bool)
             for f, kk, r in union_items():
                 if (f, kk) == (fid, k):
                     assert r["style"] in gfx.STYLE or r["style"] == "clear", r
                     assert r["align"] in "lrjc", r
+                    assert int(r["x1"]) < g.w and int(r["y1"]) < g.size // g.w, r   # inside the group image
                     inside[int(r["y0"]):int(r["y1"]) + 1, int(r["x0"]):int(r["x1"]) + 1] = True
             assert not (unionatlas.indices(d, g) != unionatlas.indices(new, g))[~inside].any(), (fid, k)
 

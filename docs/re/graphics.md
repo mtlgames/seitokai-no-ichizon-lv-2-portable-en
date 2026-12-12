@@ -141,6 +141,16 @@ CLEAR (English), page tabs, digits, NODATA, LOADSAVE side art, and the slot's ch
 w 70, screen x 46 in slot 1), 14-row rects from y 132: 第1-第5ルート, エピローグ, デッキ作成中, クリアデータ,
 妄想中, プロローグ (y 258), dark grey (79, 66, 66). Text `script/gfx/saveload.tsv` (both fids); in game only
 プロローグ seen (work/qa/u1222e: the label variable is unmapped), the rest in the atlas preview.
+**1224** = extras (sound mode, CG album): g0 the background (公認 crest art, kept), g1 sound mode, **256 wide** (the
+group header has no width; decoded at 512 the title rows land on top of each other: `unionatlas.WIDTHS`), g2 CG
+mode (CG MODE, gauge, digits, logo art kept). g1: SOUND MODE / MUSIC LIST / MUSIC side art English already; 17
+track titles in 248 x 14 rects x 0-247 from y 90 (pitch 14, ink centred on x 124; single-row probes: y 89 not
+sampled, y 90 is the top row), white, the game tints unselected rows black and scrolls the selected one as a marquee
+clipped to the list window. Only 15 tracks are listed even with every bit set: 穏やかな時間 (row 15, redrawn anyway)
+never shows, ？？？ (row 16, locked tracks) kept. Unlocks: SYSTEM.BIN 0x1400 u32 bits (`save.py set ... bgm=0xffffffff`;
+stress_full has them). g2: CG収集率 at x 254-313 y 126-139 (sprite 60 x 14, screen x 188 on the bottom bar; the
+probe colours are tinted, so the x came from the Japanese ink on screen vs the atlas). Text `script/gfx/sound.tsv`,
+`cgmode.tsv`; visual QA work/qa/menuqa (sound_top / sound_long / sound_end, extras_cg, extras_deck: ok).
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 

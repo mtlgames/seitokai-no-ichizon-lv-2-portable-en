@@ -4,6 +4,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 35 (2026-12-12): **extras atlas union 1224 in English**: g1 sound-mode track list (15 titles,
+    `script/gfx/sound.tsv`; g1 is 256 wide: `unionatlas.WIDTHS`, groups / pack take the file id), g2 CG album label
+    CG収集率 -> "CGs Found" (`script/gfx/cgmode.tsv`). Rects and probes in graphics.md §1224. Sound-mode unlocks
+    mapped: SYSTEM.BIN 0x1400 u32 (`save_layout.tsv` bgm; `save.py set base_sc1 OUT bgm=0xffffffff`, stress_full
+    sets it). Visual QA work/qa/menuqa re-run on build 3feda121 (9 sheets: title, extras, options, voice list, CG
+    album, card deck, sound mode top / long title / end; review agent claude, all ok; `qa_gate.py check` exits 0).
+    tests/test_gfx.py checks rects lie inside their group image. check.py green.
   - Phase 8, session 34 (2026-12-12): **option screen in English** (union 1221 g1, `script/gfx/options.tsv`):
     setting labels, values (On / Off / Custom, Slow / Normal / Fast / Instant, Off / Read Only / All) and the
     Voice Output > Custom character list (full names, squeezed to ~80 %), each in its two styles. Rects in
@@ -356,10 +363,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `gfx.UNION_ITEMS`, rects measured with `GFX_PROBE=ucol:FID:K:Y0:Y1` + `tools/re/ucol.py --base` for sprite
   sizes, `tools/re/urun.py` when the bands merge, `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR`
   to preview). 1221 option screen and 1222/1223 slot labels done (session 34; map the save's label field to shoot
-  every label, then add the load list to work/qa/menuqa). Next (the rest of 1222/1223 is English already):
-  1224 (extras), 1229-1231 (minigame choice art, 理性/本能, word-game phrases), route cards 0319-0323 (plain
+  every label, then add the load list to work/qa/menuqa). 1224 done (session 35). Next (the rest of 1222/1223 is
+  English already): 1229-1231 (minigame choice art, 理性/本能, word-game phrases; check each group's width at 256 and
+  512 first, graphics.md §1224), route cards 0319-0323 (plain
   union images: unionimg.py layout; need their own encoder or the unionatlas group code at 0x1800), the CG
-  captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. Any English
+  captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. work/qa/gfxqa
+  (cards, combos, dialogs) is STALE by build hash (sessions 33-35 rebuilt for the union.cpk atlases): re-run
+  its tour and `init --build` before release, don't waive. Any English
   line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
   work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `story_review.py run --fixed CH` and
   `parse --fixed CH` (work/ is gitignored: if work/qa/story is gone, rerun the whole pass). New Minors go to
@@ -375,7 +385,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
   variable warps never set; needed for phase 8's load-list stress save (`docs/re/script.md` §Saves). SYSTEM.BIN
   unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
-  clear. Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
+  clear (sound-mode tracks are mapped: 0x1400; candidates seen in an sc3 save: 0x80 = 8, 0x74A = 0x0C, 0x121B = 2). Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
 - **Open bugs:**
   - (closed, session 28) Pair-font marks: glyph rows are read skewed by 2 bytes (docs/re/font.md §Renderer).
   - (closed) Pair budget: 1,692 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).

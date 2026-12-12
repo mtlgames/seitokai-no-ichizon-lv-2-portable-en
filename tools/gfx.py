@@ -110,12 +110,16 @@ STYLE.update({
     "opt_label_w": dict(size=13, base=11, stroke=0, pad=(2, 0), fill=(255, 255, 255, 255)),
     # union 1222 / 1223 save / load list: the slot's chapter label, dark grey, 14-row rects, left
     "slot": dict(size=13, base=11, stroke=0, pad=(0, 0), fill=(79, 66, 66, 255)),
+    # union 1224 g1 sound-mode music list: white (the game tints unselected rows black), 248 x 14 rects centred;
+    # also g2's CG album label (60 x 14, tinted dark on the bottom bar)
+    "song": dict(size=13, base=11, stroke=0, pad=(0, 0), fill=(255, 255, 255, 255)),
 })
 # Which TSV redraws which pr resource (palette: prgfx.LAYOUT).
 ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv", 15: "combos.tsv"}
 # union.cpk atlases: {file id: {group: TSV}} (tools/unionatlas.py; palette i colours group i)
 UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "saveload.tsv"},
-               1223: {1: "saveload.tsv"}}   # 1222 save / 1223 load: the same image, other palettes
+               1223: {1: "saveload.tsv"},   # 1222 save / 1223 load: the same image, other palettes
+               1224: {1: "sound.tsv", 2: "cgmode.tsv"}}   # 1224 g1 is 256 wide (unionatlas.WIDTHS)
 
 
 def place(text, size, base, stroke, w, h, align):
@@ -258,12 +262,12 @@ def column_probe(fid, k, y0, y1):
     x % n (n distinct colours), so a shot tells which atlas columns each sprite shows (decode: tools/re/ucol.py)."""
     import unionatlas
     d = unionatlas.read(fid)
-    g = unionatlas.groups(d)[k]
+    g = unionatlas.groups(d, fid)[k]
     a = unionatlas.indices(d, g)
     pick = code_colours(unionatlas.palette(d, g), 64)
     for x in range(a.shape[1]):
         a[y0:y1 + 1, x] = pick[x % len(pick)]
-    return {str(fid): unionatlas.pack(d, {k: a})}
+    return {str(fid): unionatlas.pack(d, {k: a}, fid)}
 
 
 def union_edits():
@@ -272,11 +276,11 @@ def union_edits():
     out = {}
     for fid, groups in UNION_ITEMS.items():
         d = unionatlas.read(fid)
-        gs = unionatlas.groups(d)
+        gs = unionatlas.groups(d, fid)
         edits = {}
         for k, tsv in groups.items():
             edits[k] = draw_items(unionatlas.indices(d, gs[k]), unionatlas.palette(d, gs[k]), tsv)
-        out[str(fid)] = unionatlas.pack(d, edits)
+        out[str(fid)] = unionatlas.pack(d, edits, fid)
     p = os.environ.get("GFX_PROBE", "")
     if p.startswith("ucol:"):
         out.update(column_probe(*map(int, p.split(":")[1:])))
@@ -301,7 +305,7 @@ def main(argv):
         os.makedirs(argv[1], exist_ok=True)
         for fid, data in union_edits().items():
             for k in UNION_ITEMS[int(fid)]:
-                im = unionatlas.rgba(data, unionatlas.groups(data)[k])
+                im = unionatlas.rgba(data, unionatlas.groups(data, int(fid))[k])
                 bg = Image.new("RGBA", im.size, (60, 60, 60, 255))
                 bg.alpha_composite(im)
                 bg.save(os.path.join(argv[1], f"{fid}_g{k}_en.png"))
