@@ -11,7 +11,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     that spot; Telea smeared it); fixed in routecard.py (paired-card palette mapping + `stem_fill` down the watermark
     slant); round 2 all ok, `qa_gate.py check work/qa/rcqa/manifest.tsv work/qa/rcqa/verdicts` exits 0. Loader
     tracing recipe in graphics.md (sceIoLseek stub 0x1138B8, union.cpk = fd 5). Build sha1 e28487a4..., check.py
-    green, smoke ok.
+    green, smoke ok. **inkbox done:** choices are left-aligned in the original (text starts 30 px into the bar in
+    both builds); the three widest English options (warps choice_wide1-3, 44 cells) keep >= 16 px spare; centred
+    text passes `inkbox.py` (title menu items + selected bar, card screen Quit? and its No pill; rects in this
+    session's commit message). **Stress saves done:** load-list label field mapped (script.md §Saves: slot/dir
+    +0x0C state, +0x13 chapter; save.py mirrors both), work/saves/e_chapters shows every label; new
+    `tools/debug/stresstour.py` (stress_full 100 slots / 99:59 paged to 91-100, e_chapters on the load list, its
+    confirm dialog and the pink save screen) -> work/qa/stressqa, review agent claude all ok, `qa_gate.py check
+    work/qa/stressqa/manifest.tsv work/qa/stressqa/verdicts` exits 0. CG album / sound / deck stress are the
+    albumqa / menuqa / gfxqa tours (re-tour below).
   - Phase 8, session 44 (2026-12-12): **union 1225 (CG album thumbnails) checked: no labels; 0250's banner thumbnail
     in English** (`tools/banner.py` `thumb`, union 1225 in `gfx.UNION_CUSTOM`; the thumb = the CG's 480 x 272
     frame scaled bicubic, so the English one is the redrawn CG rescaled where it changed, quantised to the group's
@@ -469,13 +477,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
   leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
   done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). op.pmf quote + whiteboard done
-  (session 43), union 1225 album thumb done (session 44), route cards 0319-0323 seen in game (session 45). Next, in
-  this order (build-changing work first, re-tours last so they run once): inkbox, stress saves (CG album:
-  work/saves/cg_all), textcover; then re-tour every stale manifest (session 45, build e28487a4: only routecard.py
-  changed, so union 319-323 only; all but story and rcqa are stale by hash: albumqa, capqa, cgqa, edcred, gfxqa,
-  menuqa, minigameqa, noticeqa2, opqa2, rideqa; `qa_gate.py waive` is fair for any that cannot show union
-  319-323). The remaining phase-8 done-when items (re-tour the STALE manifests below, inkbox, stress saves,
-  textcover). To find where an
+  (session 43), union 1225 album thumb done (session 44), route cards 0319-0323 seen in game, inkbox and stress
+  saves done (session 45). Next, in this order: textcover (`$SKILL/scripts/textcover.py`, emulator-qa.md §Text
+  coverage); then re-tour every stale manifest (session 45, build e28487a4: only routecard.py changed, so union
+  319-323 only; all but story, rcqa and stressqa are stale by hash: albumqa, capqa, cgqa, edcred, gfxqa, menuqa,
+  minigameqa, noticeqa2, opqa2, rideqa; `qa_gate.py waive` is fair for any that cannot show union 319-323). The
+  remaining phase-8 done-when items: textcover, re-tour / waive the STALE manifests. To find where an
   image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
   table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
   that owns it (1231 = card screen combos). work/qa/gfxqa
@@ -493,8 +500,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   polish later (VWF in 0x4E9A0/0x30A0C is the upgrade path).
 - **Open questions (non-blocking):** pr.bin palette assignment: found for pr 13 (pr 97), others open; MAP sprites
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
-  version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
-  variable warps never set; needed for phase 8's load-list stress save (`docs/re/script.md` §Saves). SYSTEM.BIN
+  version: decide in phase 8 under D5. SYSTEM.BIN
   unlock flags: CG album mapped (0x00 bitfield, session 44; 5 of 85 still locked with all bits set); card deck
   full list not mapped yet: only +0x11C2 changed after a route
   clear (sound-mode tracks are mapped: 0x1400; candidates seen in an sc3 save: 0x80 = 8, 0x74A = 0x0C, 0x121B = 2). ed.pmf re-encode: verified in PPSSPP only; real-PSP playback of an x264 stream (x264's version SEI dropped,

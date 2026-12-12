@@ -4,6 +4,8 @@
 kind	slot	0x00	u32	4 = story save, 0 = clear data (save screen after a route end; load list shows クリアデータ)
 msg	slot	0x04	u32	resume point: message id (FFF0 operand) in sc FILE; the loader finds it by id, not by pc
 playtime	slot	0x08	u32	play time in frames (60/s) since New Game; load list shows hh:mm
+state	slot	0x0C	u8	load-list label kind (EBOOT 0x40970): <0 NODATA, 0 クリアデータ, 1 = the chapter label below, 2 デッキ作成中, 3 妄想中
+chapter	slot	0x13	u8	load-list chapter label when state = 1 (= static 0x187F8B, set by FFEF): 0 プロローグ, 1-5 第Nルート, 6 エピローグ
 route	slot	0x10	u16	sc file of the current route as shown in lists? (1 in an sc1 save, 3 in sc3, 0xFFFF clear data); the loader ignores it
 file	slot	0x112	u16	sc file the save resumes in (verified: set to 5 with msg 0x40, the load lands on sc5 message 0x40)
 msg2	slot	0x78	u16	message id again (same as msg in every save seen)

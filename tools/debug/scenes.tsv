@@ -49,3 +49,6 @@ route_card2	pc	0:0x6d4c	10 -;120 -	route title card 2 RPGする生徒会, union 
 route_card3	pc	0:0x8202	10 -;120 -	route title card 3 上を目指す生徒会, union 0321 (FF33 0001 005C, before FFEF 0003)
 route_card4	pc	0:0x7e42	10 -;120 -	route title card 4 張り込みする生徒会, union 0322 (FF33 0001 005D, before FFEF 0004)
 route_card5	pc	0:0x862e	10 -;120 -	route title card 5 生徒会最後の一日, union 0323 (FF33 0001 005E, before FFEF 0005)
+choice_wide1	pc	2:0x7196	10 -;90 -	choice bars: 0002:c005, widest English option (44 cells), inkbox
+choice_wide2	pc	3:0x301bc	10 -;90 -	choice bars: 0003:c011, a 44-cell option, inkbox
+choice_wide3	pc	3:0x9c78c	10 -;90 -	choice bars: 0003:c037, a 44-cell option, inkbox

@@ -96,7 +96,7 @@ def put(save, system, f, slot, v):
         struct.pack_into(FMT[f['type']], save, DIR_AT + (slot - 1) * DIR_SIZE + f['off'], v)
 
 
-MIRRORED = {'kind', 'msg', 'playtime', 'route'}    # seen equal in slot and directory entry in every game save
+MIRRORED = {'kind', 'msg', 'playtime', 'route', 'state', 'chapter'}   # equal in slot and directory entry in every game save; the load list reads the entry
 
 
 def where(save, system, f, slot):

@@ -115,9 +115,11 @@ offset fixed (message table, record table, 0x8000 table, jump operands).
     0x3FA1C). The save builder is the loop at 0x3FAD4.
   - Slot: +0x04 resume **message id** (FFF0 operand, not a pc: saves survive bytecode re-layout), +0x08 play time
     in frames, +0x112 resume sc file. Verified by editing both and loading (`save.py test`).
-  - The load list's chapter label (プロローグ / route titles from pr 6) is not +0x10, +0x14.. or directory +0x28:
-    probably a story variable a warp never sets (every warp-made save shows プロローグ). Find it before phase 8's
-    load-list stress saves (play a route in from sc/0000's choices, save, diff).
+  - The load list's label (session 45, from its drawer EBOOT 0x40970): directory entry byte +0x0C = kind (<0
+    NODATA, 0 クリアデータ, 1 chapter, 2 デッキ作成中, 3 妄想中) and +0x13 = chapter when +0x0C is 1 (0 プロローグ,
+    1-5 第Nルート, 6 エピローグ; = static 0x187F8B, which FFEF sets: warps skip FFEF, so their saves say プロローグ).
+    Both mirrored in the slot (`save_layout.tsv` state / chapter; `save.py set` writes both). Verified in game:
+    work/saves/e_chapters (`tools/debug/stresstour.py`, work/qa/stressqa).
 - **FFEF n m** (handler 0x18BC; session 38): unless ctx+0xC is set, stores n at ctx+0x1486, m at +0x1488 and
   n (clamped to 6) at static **0x187F8B** (0x187F78 + 0x13), then the game moves to sc n. 0x187F8B is the
   route / chapter number the save code reads (0x40990: 0 / 1-5 / 7-10 = the load list's chapter label, guess:
