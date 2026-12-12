@@ -4,6 +4,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 33 (2026-12-12): **title menu in English** (union 1219 g1, bcff39c): `tools/unionatlas.py`
+    (union multi-image atlases: palettes at the start, gz groups re-packed in place, same size, resealed;
+    `list/show/roundtrip`), build.py passes `gfx.union_edits()` to the union.cpk rebuild, `gfx.draw_items` shared
+    by pr and union redraws (`clear` style blanks a leftover piece), romcheck checks union.cpk (only
+    gfx.UNION_ITEMS files change). Rects: `GFX_PROBE=ucol:...` column probe + `tools/re/ucol.py` (sprite boxes)
+    + `tools/re/umatch.py` (atlas positions by ink IoU). New Game / Continue / Options / Extras / Install, CG
+    Album / Sound Mode / Card Deck, copyright (12 px, squeezed to 73 %); in game work/qa/title_en (title_menu,
+    extras). pr 1 is loaded by the load screen but never drawn (stripe probe `GFX_PROBE=stripe:1`); pr 3/4/14
+    hold no Japanese. Tests: test_union_* in tests/test_gfx.py. check.py green, romcheck OK.
   - Phase 8, session 32 (2026-12-12): **system dialogs (pr 0) in English** (ab767e0): dialog kinds decoded
     (graphics.md §pr 0: yes/no buttons, fixed helper lines, digits strip, sprite set 3 shares the atlas);
     `tools/pr0.py` packs one piece per dialog line (text `script/gfx/dialogs.tsv`, `~` = an edge space) into the
@@ -329,13 +338,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`qa_gate.py check work/qa/gfxqa/manifest.tsv work/qa/gfxqa/verdicts` exits 0; round 1 caught clipped card-name
   descenders, fixed in cards.py, round 2 ok). Polish lines: cards pr 34 / 81 / No.41 (先輩 art lettering).
   pr 0 system dialogs done (session 32, `tools/pr0.py`); visual-QA manifest work/qa/gfxqa (cards, combos,
-  dialogs). Graphics next,
-  using prgfx.py/gfx.py (find the palette with palfind.py, add the layout to prgfx.LAYOUT, an item TSV to
-  gfx.ITEMS; probe rects with gfx.probe when a sprite rect is unclear): pr 1 (◎決定 ✕終了 at x ~40-125 y 3-15;
-  loaded by the load screen, 0x3CF0C: look there with a save present), pr 4,
-  pr 3/14, then union atlases 1219-1231 and cards 0319-0323 (union: unionimg.py decodes;
-  needs an encoder + union.cpk rebuild, cpk.py supports it), ed.pmf credits. For each palette, match the in-game
-  shot (palettes pr 97-199; see graphics.md §pr.bin layouts). Any English
+  dialogs). Title atlas union 1219 done (session 33; add its shots to a visual-QA manifest). pr 1 never drawn,
+  pr 3/4/14 no Japanese (nothing to do). Graphics next, with the union pipeline (graphics.md §Union atlases:
+  `unionatlas.py show FID DIR` to see groups (palettes are in the file), item TSV per group in
+  `gfx.UNION_ITEMS`, rects measured with `GFX_PROBE=ucol:FID:K:Y0:Y1` + `tools/re/ucol.py --base` for sprite
+  sizes and `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR` to preview): **1221 g1 option screen**
+  (value labels オン/オフ/個別設定/遅い/普通/速い/瞬時/なし/既読のみ/既読／強制 in 3 styles, voice character
+  names in 2 styles, setting labels BGMボリューム ... インストールデータ in 2 styles; scene `options`), then
+  1222/1223 (save / load: chapter labels, NODATA; with `save.py shot work/saves/base_sc1` for a filled slot),
+  1224 (extras), 1229-1231 (minigame choice art, 理性/本能, word-game phrases), route cards 0319-0323 (plain
+  union images: unionimg.py layout; need their own encoder or the unionatlas group code at 0x1800), the CG
+  captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. Any English
   line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
   work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `story_review.py run --fixed CH` and
   `parse --fixed CH` (work/ is gitignored: if work/qa/story is gone, rerun the whole pass). New Minors go to
