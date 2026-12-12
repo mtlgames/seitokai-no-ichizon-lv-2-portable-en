@@ -141,7 +141,7 @@
    "kind": "choice",
    "jp": "どこかの大統領の予言かな。",
    "after": "0005:m00012",
-   "en": "Some president's prophecy, maybe.",
+   "en": "Some world leader's prophecy, maybe.",
    "status": "done"
   },
   {
@@ -309,7 +309,7 @@
    "kind": "msg",
    "speaker": "杉崎鍵",
    "jp": "どこかの大統領の予言かな。[n]",
-   "en": "Some president's prophecy, maybe.",
+   "en": "Some world leader's prophecy, maybe.",
    "status": "done"
   },
   {
@@ -1606,7 +1606,7 @@
    "kind": "msg",
    "speaker": "真儀瑠紗鳥",
    "jp": "どのように振れば力が最も伝わるか、[n]今や日本で一番熟知していると言っても[n]過言ではないぞ。[n]",
-   "en": "It's no exaggeration to say that nobody in Japan knows better than me how to swing one to get the most force across.",
+   "en": "It's no exaggeration to say that nobody in Japan knows better than me how to swing one for maximum force.",
    "status": "done"
   },
   {

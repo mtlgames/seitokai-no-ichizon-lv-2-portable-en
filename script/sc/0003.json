@@ -5186,7 +5186,7 @@
    "kind": "msg",
    "speaker": "紅葉知弦",
    "jp": "そういう人が欲しがってるアイテムを[n]見つけて交換を持ちかけるの。[n]",
-   "en": "We find out what items people like that want, and offer them a trade.",
+   "en": "We find people in that spot, see what items they want, and offer them a trade.",
    "status": "done"
   },
   {
