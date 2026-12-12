@@ -4,6 +4,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 44 (2026-12-12): **union 1225 (CG album thumbnails) checked: no labels; 0250's banner thumbnail
+    in English** (`tools/banner.py` `thumb`, union 1225 in `gfx.UNION_CUSTOM`; the thumb = the CG's 480 x 272
+    frame scaled bicubic, so the English one is the redrawn CG rescaled where it changed, quantised to the group's
+    palette). **CG album unlocks mapped:** SYSTEM.BIN 0x00 bitfield, bit i = visual i (save_layout `cgseen`);
+    work/saves/cg_all = all bits (80/85 shown; 5 CGs not covered by bits 0-87, unexplained). Shot in game:
+    `save.py shot work/saves/cg_all "<extras_cg route with a save: 2 downs to Extras, not 3> + 11 downs" --iso
+    build/seitokai2_en.iso` (work/qa/thumb/cg_all/38.png). Visual QA work/qa/albumqa (review agent claude; round 1
+    caught kanji residue from adding a difference to the original thumb, fixed; round 2 ok; `qa_gate.py check
+    work/qa/albumqa/manifest.tsv work/qa/albumqa/verdicts` exits 0). 1 Minor in docs/polish.md. Note: `save.py shot`
+    boots the original ISO unless `--iso build/seitokai2_en.iso`. Build sha1 7a689241..., check.py green, romcheck
+    OK, smoke ok.
   - Phase 8, session 43 (2026-12-12): **opening movie op.pmf: Kurimu's quote and the whiteboard in English**
     (`tools/opmovie.py`, `script/gfx/opening.tsv` = the game's own line 0001:m00000, font fonts/Schoolbell-Regular.ttf,
     docs/fonts.md; tests/test_opmovie.py). The quote is one static layout under camera moves (fitted per frame:
@@ -450,7 +461,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
   leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
   done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). op.pmf quote + whiteboard done
-  (session 43). Next: union 1225 (CG album thumbnails: check for labels); then the remaining phase-8 done-when
+  (session 43), union 1225 album thumb done (session 44). Next: the remaining phase-8 done-when
   items (re-tour the STALE manifests below, inkbox, stress saves, textcover, route cards 0319-0323 in game). To find where an
   image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
   table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
@@ -471,7 +482,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   with extra layers don't compose yet (character art only); logo (union 1219 / op.pmf) has no official English
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
   variable warps never set; needed for phase 8's load-list stress save (`docs/re/script.md` §Saves). SYSTEM.BIN
-  unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
+  unlock flags: CG album mapped (0x00 bitfield, session 44; 5 of 85 still locked with all bits set); card deck
+  full list not mapped yet: only +0x11C2 changed after a route
   clear (sound-mode tracks are mapped: 0x1400; candidates seen in an sc3 save: 0x80 = 8, 0x74A = 0x0C, 0x121B = 2). ed.pmf re-encode: verified in PPSSPP only; real-PSP playback of an x264 stream (x264's version SEI dropped,
   AUD / HRD / pic-timing SEI as the original) is untested (no hardware here).
 - **Open bugs:**

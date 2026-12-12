@@ -294,7 +294,7 @@ visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
 | union 1209 | 笑っちゃいけない生徒会 logo | done (session 40): The No-Laughing / Student Council (the show inside the story, not a product logo; furigana badge dropped) |
 | union 1219 | title atlas: logo 生徒会の一存 Lv.2 PORTABLE, はじめから / つづきから / オプション / エクストラ / インストール, CGアルバム / サウンドモード / カードデッキ, copyright line, Press START button | logo: decide in phase 8 (no official English logo) |
 | union 1221-1224 | option / save / load / extra menu atlases: オン / オフ, 既読のみ / 既読 / 強制, BGM・SE・VOICEボリューム, メッセージスピード, オートスピード, システム SE, 個別設定, character names for per-voice volume, インストールデータ, LOAD / SAVE labels (English), NO DATA; **save/load slot labels** (1222: 第1ルート .. 第5ルート, エピローグ, デッキ作成中, クリアデータ, 妄想中, プロローグ; the EBOOT save-label strings are never drawn, docs/re/font.md) | many small labels |
-| union 1225 | CG album thumbnails atlas | check for labels |
+| union 1225 | CG album thumbnails atlas (5 groups of 66 x 38 thumbs, 7 a row; each = the CG's 480 x 272 frame scaled bicubic) | no labels; the only text is 0250's banner thumb (g2 row 1 col 5): redrawn from the English CG (tools/banner.py `thumb`, session 44). Album unlocks: SYSTEM.BIN 0x00 bitfield (save_layout `cgseen`) |
 | union 1227 | menu background with 公認 seal art | art |
 | union 1229 | 乗る / 乗らない choice art (big and on a ring), numerals | choice graphics |
 | union 1230 | 理性 / 本能 labels, 杉崎EYE 発動, CLOSE UP / LOW ANGLE (English) | 杉崎EYE timed choice (done, §1230) |

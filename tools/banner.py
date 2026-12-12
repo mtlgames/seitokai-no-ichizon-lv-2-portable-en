@@ -1,6 +1,6 @@
 """banner.py: union 0250 / 0251, the hand-lettered paper banner in sc 3's event CG (日本掌握 / 通貨統一), in English.
 
-    python -X utf8 tools/banner.py show OUTDIR [--zoom N]   # OUTDIR/<fid>_jp.png / _en.png
+    python -X utf8 tools/banner.py show OUTDIR [--zoom N]   # OUTDIR/<fid>_jp.png / _en.png, 1225_thumb_*.png
 
 Both files are the same CG (512 x 272, 8bpp, own 256-colour palette, one gzip group) with different brush lettering
 down a slanted paper banner, so their difference is exactly the two inks: a pixel is this file's ink where it is
@@ -45,6 +45,13 @@ MAX_SIZE = 40                   # font size cap, px
 MIN_SQUEEZE = 0.55
 SMALL = 0.7                     # size of a line written `-word` (a small connecting word), x MAX_SIZE
 MAX_GAP = 14                    # px between lines; more spare rows -> the block is centred in SPAN
+# The CG album (union 1225: 5 groups of 66 x 38 thumbnails, 7 a row) shows 0250 at group 2, row 1, column 5. The
+# thumbnail is the CG's 480 x 272 frame scaled bicubic (mean error 6 rgb against the original, the palette's rounding).
+# 0251 has no thumbnail.
+THUMB_FID, THUMB_OF = 1225, 250
+THUMB = (2, 330, 38, 395, 75)   # group x0 y0 x1 y1
+THUMB_SRC_W = 480
+THUMB_EPS = 6                   # rgb change below which a thumbnail pixel keeps its original index
 
 
 def angle():
@@ -200,13 +207,42 @@ def redraw(fid):
     return caption.quantise(pal, bg, idx, mask)
 
 
+def scaled(fid, idx):
+    """The CG's visible 480 x 272 frame from index canvas `idx`, scaled as the album thumbnails are (bicubic)."""
+    _, pal, _ = load(fid)
+    im = Image.fromarray(pal[idx][:, :THUMB_SRC_W, :3].astype(np.uint8))
+    return np.asarray(im.resize((THUMB[3] - THUMB[1] + 1, THUMB[4] - THUMB[2] + 1), Image.BICUBIC), float)
+
+
+def thumb():
+    """Union 1225 (CG album thumbnails) group THUMB[0] with 0250's thumbnail in English: where the redraw changes the
+    scaled CG (grown by a pixel), the scaled English CG itself, quantised to the group's own palette (shared by 16
+    thumbs); elsewhere the original pixels. (Adding the difference to the original thumbnail instead left grey kanji
+    residue: the original is not exactly this rescale.)"""
+    import cv2
+    d = unionatlas.read(THUMB_FID)
+    g = unionatlas.groups(d, THUMB_FID)[THUMB[0]]
+    idx, pal = unionatlas.indices(d, g), unionatlas.palette(d, g)
+    _, x0, y0, x1, y1 = THUMB
+    en = scaled(THUMB_OF, redraw(THUMB_OF))
+    changed = np.abs(en - scaled(THUMB_OF, load(THUMB_OF)[2])).max(-1) > THUMB_EPS
+    changed = cv2.dilate(changed.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
+    rgba = pal[idx].astype(float)
+    rgba[y0:y1 + 1, x0:x1 + 1, :3] = en
+    mask = np.zeros(idx.shape, bool)
+    mask[y0:y1 + 1, x0:x1 + 1] = changed
+    return caption.quantise(pal, rgba, idx, mask)
+
+
 def rects(fid=None):
     """[(group, x0, y0, x1, y1)]: the only pixels this module may change."""
-    return [(0, *RECT)]
+    return [THUMB] if fid == THUMB_FID else [(0, *RECT)]
 
 
 def edits():
-    return {str(fid): unionatlas.pack(load(fid)[0], {0: redraw(fid)}, fid) for fid in FIDS}
+    out = {str(fid): unionatlas.pack(load(fid)[0], {0: redraw(fid)}, fid) for fid in FIDS}
+    out[str(THUMB_FID)] = unionatlas.pack(unionatlas.read(THUMB_FID), {THUMB[0]: thumb()}, THUMB_FID)
+    return out
 
 
 def main(argv):
@@ -219,6 +255,12 @@ def main(argv):
             for tag, data in (("jp", unionatlas.read(fid)), ("en", new[str(fid)])):
                 im = unionatlas.rgba(data, unionatlas.groups(data, fid)[0])
                 im.resize((im.width * z, im.height * z), Image.NEAREST).save(os.path.join(out, f"{fid}_{tag}.png"))
+        for tag, data in (("jp", unionatlas.read(THUMB_FID)), ("en", new[str(THUMB_FID)])):
+            k, x0, y0, x1, y1 = THUMB
+            im = unionatlas.rgba(data, unionatlas.groups(data, THUMB_FID)[k]).crop((x0, y0, x1 + 1, y1 + 1))
+            zz = max(z, 4)
+            im.resize((im.width * zz, im.height * zz), Image.NEAREST).save(
+                os.path.join(out, f"{THUMB_FID}_thumb_{tag}.png"))
         return 0
     print(__doc__)
     return 1

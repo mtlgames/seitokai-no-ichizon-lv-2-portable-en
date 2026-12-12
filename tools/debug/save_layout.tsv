@@ -7,5 +7,6 @@ playtime	slot	0x08	u32	play time in frames (60/s) since New Game; load list show
 route	slot	0x10	u16	sc file of the current route as shown in lists? (1 in an sc1 save, 3 in sc3, 0xFFFF clear data); the loader ignores it
 file	slot	0x112	u16	sc file the save resumes in (verified: set to 5 with msg 0x40, the load lands on sc5 message 0x40)
 msg2	slot	0x78	u16	message id again (same as msg in every save seen)
+cgseen	system	0x00	u32	CG album: CG-seen bits, bit i = visual i (union 229 + i; 0250 = bit 21, set by a save made after cg_banner1); the field runs 11 bytes (0x00-0x0A, 85 CGs): set the rest raw (@system:N=0xff); all 0xFF + 0x0A=0x1F shows 80/85 (work/saves/cg_all)
 clear	system	0x11C2	u8	route-clear bits? 0x11 after route 1's card screen (0x00 or 0x01 before)
 bgm	system	0x1400	u32	sound-mode tracks heard, bit i = track i (1 on a new save, 5 later); 0xFFFFFFFF shows all 15 titles (verified, work/qa/snd_en)
