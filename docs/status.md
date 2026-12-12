@@ -8,7 +8,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 9, session 49 (2026-12-12): **docs/bugs.md all closed**: 14 wording lines fixed in script/sc 0000-0006,
     2 ruled (m01837 renders whole; the "But" break is insert.wrap's balance). Build **033a641e** (sha1
     033a641e1618ffaa530ad5ebcefb9175331a354c). Text edits shift message offsets, so textcover keys for sc 0000-0005
-    all moved (21,899 failing until `textsweep.py sc 0,1,2,3,4,5 --jobs 3` re-runs; ~30 jobs).
+    all moved (21,899 failing until `textsweep.py sc 0,1,2,3,4,5 --jobs 3` re-runs; ~30 jobs; old run dirs moved
+    to work/qa/cover_old). Story pass: 11 parts re-reviewed `fixed`, 64/64 current. **Re-tour on 033a641e**: only
+    combolist CHANGED ("Back" hint) -> gfxqa combos_r1..r5 rebuilt, new **backlog** sheet (warp backlog -> work/qa/
+    bl_en3, `sheet.py ... --compare work/qa/bl_jp/backlog.png --zoom 2`, added with `init --glob backlog.png`),
+    reviewed ok (verdicts round_s49; prompts prompt_s49/_s49b.md); SAME tours touched + `init --build`: all 12
+    manifests pass. review_agent.py needs `--out FILE` (not a stdout redirect).
   - Phase 9, session 48 (2026-12-12): **`tools/release.py`** (skill template; GAME Seitokai_no_Ichizon_Lv2_Portable_EN,
     xdelta from tools/xdelta3 (fetch_emu.py, gitignored), tests = `check.py --slow`, jp_left = `markercheck.py
     --built build/sc` (jp_left.py is noise on the pair font), textcover/boxes as phase 8, debug_off = new
