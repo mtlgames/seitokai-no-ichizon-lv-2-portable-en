@@ -1,0 +1,11 @@
+id	x0	y0	x1	y1	align	style	jp	en
+label.r1	84	132	153	145	l	slot	第1ルート	Route 1
+label.r2	84	146	153	159	l	slot	第2ルート	Route 2
+label.r3	84	160	153	173	l	slot	第3ルート	Route 3
+label.r4	84	174	153	187	l	slot	第4ルート	Route 4
+label.r5	84	188	153	201	l	slot	第5ルート	Route 5
+label.epilogue	84	202	153	215	l	slot	エピローグ	Epilogue
+label.deck	84	216	153	229	l	slot	デッキ作成中	Deck Building
+label.clear	84	230	153	243	l	slot	クリアデータ	Cleared
+label.daydream	84	244	153	257	l	slot	妄想中	Daydreaming
+label.prologue	84	258	153	271	l	slot	プロローグ	Prologue

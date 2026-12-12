@@ -108,11 +108,14 @@ STYLE.update({
     "opt_name_w": dict(size=12, base=9, stroke=0, pad=(1, 0), fill=(255, 255, 255, 255)),
     "opt_label": dict(size=13, base=11, stroke=0, pad=(2, 0), fill=(237, 111, 61, 255)),
     "opt_label_w": dict(size=13, base=11, stroke=0, pad=(2, 0), fill=(255, 255, 255, 255)),
+    # union 1222 / 1223 save / load list: the slot's chapter label, dark grey, 14-row rects, left
+    "slot": dict(size=13, base=11, stroke=0, pad=(0, 0), fill=(79, 66, 66, 255)),
 })
 # Which TSV redraws which pr resource (palette: prgfx.LAYOUT).
 ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv", 15: "combos.tsv"}
 # union.cpk atlases: {file id: {group: TSV}} (tools/unionatlas.py; palette i colours group i)
-UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}}
+UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "saveload.tsv"},
+               1223: {1: "saveload.tsv"}}   # 1222 save / 1223 load: the same image, other palettes
 
 
 def place(text, size, base, stroke, w, h, align):

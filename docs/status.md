@@ -11,6 +11,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     work/qa/menuqa (title_menu, extras, options, options_voice; review agent claude: all ok; `qa_gate.py check
     work/qa/menuqa/manifest.tsv work/qa/menuqa/verdicts` exits 0). Note: warp.py's default ISO is the original
     dump: pass `--iso build/seitokai2_en.iso`; route scenes ignore `--keys` (add a scenes.tsv row instead).
+    **Save / load list labels** (union 1222 + 1223 g1, `script/gfx/saveload.tsv`): Route 1-5, Epilogue, Deck
+    Building, Cleared, Daydreaming, Prologue (terms as script/system.json); Prologue seen in game
+    (work/qa/u1222e, `save.py shot work/saves/e_labels "2000 -;10 start;290 -;10 start;200 -;10 circle;240 -"
+    --iso build/seitokai2_en.iso`: with a save the title cursor starts on Continue); the other labels need the
+    unmapped label variable (open question below) for an in-game shot and a visual-QA verdict.
   - Phase 8, session 33 (2026-12-12): **title menu in English** (union 1219 g1, bcff39c): `tools/unionatlas.py`
     (union multi-image atlases: palettes at the start, gz groups re-packed in place, same size, resealed;
     `list/show/roundtrip`), build.py passes `gfx.union_edits()` to the union.cpk rebuild, `gfx.draw_items` shared
@@ -350,7 +355,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `unionatlas.py show FID DIR` to see groups (palettes are in the file), item TSV per group in
   `gfx.UNION_ITEMS`, rects measured with `GFX_PROBE=ucol:FID:K:Y0:Y1` + `tools/re/ucol.py --base` for sprite
   sizes, `tools/re/urun.py` when the bands merge, `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR`
-  to preview). 1221 option screen done (session 34). Next: 1222/1223 (save / load: chapter labels, NODATA; with `save.py shot work/saves/base_sc1` for a filled slot),
+  to preview). 1221 option screen and 1222/1223 slot labels done (session 34; map the save's label field to shoot
+  every label, then add the load list to work/qa/menuqa). Next (the rest of 1222/1223 is English already):
   1224 (extras), 1229-1231 (minigame choice art, 理性/本能, word-game phrases), route cards 0319-0323 (plain
   union images: unionimg.py layout; need their own encoder or the unionatlas group code at 0x1800), the CG
   captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. Any English

@@ -136,6 +136,11 @@ rects (screen x 64, ink from +2), y 116-157 orange / 158-199 white, three per ro
 178-285; システムSE 0-129, ボイスアウト 130-203, メッセージスピード 204-313; オートスピード 0-139, スキップ
 140-249, インストールデータ 250-359. Text `script/gfx/options.tsv`; scenes `options`, `options_voice`; in game
 work/qa/u1221en, visual QA work/qa/menuqa (title, extras, options, voice list: ok).
+**1222 / 1223** = save / load list: g1 is the same image in both (other palettes): slot pills, ROUTE / PLAYTIME /
+CLEAR (English), page tabs, digits, NODATA, LOADSAVE side art, and the slot's chapter label at x 84-153 (sprite
+w 70, screen x 46 in slot 1), 14-row rects from y 132: 第1-第5ルート, エピローグ, デッキ作成中, クリアデータ,
+妄想中, プロローグ (y 258), dark grey (79, 66, 66). Text `script/gfx/saveload.tsv` (both fids); in game only
+プロローグ seen (work/qa/u1222e: the label variable is unmapped), the rest in the atlas preview.
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
