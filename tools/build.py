@@ -47,6 +47,7 @@ def collect_edits(marker=False, qa=None, debug=False):
     eboot.LOG.clear()
     elf = eboot.patch(elf, [len(sc[str(i)]) for i in range(32)])
     elf = eboot.patch_strings(elf, ins.glyph, ins.utf8)
+    elf = eboot.patch_nameplates(elf)   # backlog: whole English speaker names
     if not marker:   # the system dialogs: records + piece rects that go with gfx.pr_edits' pr 0 atlas
         import pr0
         elf = pr0.patch(elf)

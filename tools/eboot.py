@@ -78,6 +78,35 @@ DEBUG = [
 ]
 
 
+# Backlog speaker names: the backlog draws each pr 13 nameplate slot through its own source rect, sized to the
+# Japanese name (the text box's plate does not), so English names were cut at both ends (playtest, session 48).
+# NP_SIZE: 28 x {u16 w, u16 h, u16 w, u16 h} (source and screen size, h 16); NP_POS: 28 x {u16 x, u16 y = 18 * slot}
+# (source origin in the 128 x 512 plate image). Slots 15 and 26 already use x 0, w 100: every slot gets that rect.
+NP_SIZE = 0x125D00
+NP_POS = 0x125DE4
+NP_SLOTS, NP_W = 28, 100
+NP_RANGES_VADDR = ((NP_SIZE, NP_SIZE + 8 * NP_SLOTS), (NP_POS, NP_POS + 4 * NP_SLOTS))
+
+
+def patch_nameplates(elf):
+    elf = bytearray(elf)
+    for s in range(NP_SLOTS):
+        for k in (0, 4):
+            va = NP_SIZE + 8 * s + k
+            old = word(elf, va)
+            if old >> 16 != 16:
+                raise ValueError(f"nameplate size slot {s}: {old:08x}")
+            if old != NP_W | 16 << 16:
+                put_word(elf, va, old, NP_W | 16 << 16, "np_size")
+        va = NP_POS + 4 * s
+        old = word(elf, va)
+        if old >> 16 != 18 * s:
+            raise ValueError(f"nameplate pos slot {s}: {old:08x}")
+        if old & 0xFFFF:
+            put_word(elf, va, old, (18 * s) << 16, "np_pos")
+    return bytes(elf)
+
+
 def patch_debug(elf):
     elf = bytearray(elf)
     for vaddr, old, new, _ in DEBUG:

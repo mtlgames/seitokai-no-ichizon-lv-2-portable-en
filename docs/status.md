@@ -2,8 +2,28 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (phase 8 done in session 47: textcover exits 0, every visual-QA manifest passes on build 71e4c332).
+- **Phase:** 9. Release in progress (session 48: release.py, READMEs, polish closed, playtests run; backlog fix
+  needs its re-tour, 16 playtest wording lines open).
 - **Done:**
+  - Phase 9, session 48 (2026-12-12): **`tools/release.py`** (skill template; GAME Seitokai_no_Ichizon_Lv2_Portable_EN,
+    xdelta from tools/xdelta3 (fetch_emu.py, gitignored), tests = `check.py --slow`, jp_left = `markercheck.py
+    --built build/sc` (jp_left.py is noise on the pair font), textcover/boxes as phase 8, debug_off = new
+    `tools/debug_off.py` (decrypts the ISO's EBOOT, checks eboot.DEBUG words), story parts regenerated with
+    tools/story.py instead of the template's `batches.py chapters`). Not run end to end yet. **README.md** filled
+    (no placeholders) and the zip's **docs/release-readme.txt** ({VERSION}/{BASE}/{PATCHED}; known issues).
+    **docs/polish.md all ticked** (D13): fixed cards pr 34 (box to row 190), pr 81 (`cards.INK_ONLY`), pr 62
+    (先輩 -> "SENPAI", `cards.art_senpai`), op.pmf "thyself!" (`opmovie.BANG_GAP`); the rest waived with reasons.
+    Build 154491ec: retour.py -> changed sheets rebuilt (gfxqa cards/combos r1/r3/r5: `sheet.py
+    "src/cardtour/rN_*.png" --cols 4 --div 1`, combos `--cols 2 --div 1 --zoom 2`; minigameqa combos_rN = `sheet.py
+    c<5(N-1)..>.png --crop 0,92,480,80 --cols 1`; opqa2 = optour sheets), re-reviewed ok (round_s48), all 12
+    manifests pass. **Agent playtest**: `tools/playtest.py NAME --goal .. --state ..` runs `claude -p` limited to
+    play.py + Read/Write (brief docs/playtester-brief.md); 9 sessions on 154491ec (work/playtest/prologue, ch1-ch5,
+    finale, events, cards; states from `warp.py ... --iso build/seitokai2_en.iso`: **warp.py defaults to the
+    Japanese ISO**). Reports filed in docs/bugs.md. Fixed: **backlog speaker names clipped** (every tester): the
+    backlog draws each pr 13 slot through a per-slot source rect sized to the JP name (ELF 0x125DC0 {w,16,w,16},
+    0x125EA4 {x,18*slot}); `eboot.patch_nameplates` sets x 0 w 100 for all 28 (romcheck range added; verified
+    work/qa/bl_en2/backlog.png). Card-screen hint 選択画面へ "Selection" -> "Back". Ruled: Sugisaki Eye option over
+    the REASON/INSTINCT watermark is the original's own English art. Build **dc8bed52** (smoke ok, romcheck OK).
   - Phase 8, session 47 (2026-12-12): **text coverage finished:** `textsweep.py sc 1,2,3,5 --resume --jobs 3` ran the
     6 unfinished jobs (0 misses, some auto-reboots); `textcover.py work/qa/cover work/qa/cover/strings.tsv --waive
     docs/text_unshown.tsv` exits 0: **24,555/24,595 shown, 40 waived, 0 failing**. **Every stale manifest re-toured
@@ -491,16 +511,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
 - **Next (phase 9, release):** per the skill's phase-9 done-when (`references/pipeline.md` §Release):
-  1. `tools/release.py` does not exist yet: copy `$SKILL/assets/release.py` into tools/, fill its project
-     settings (build command, smoke route, every QA manifest incl. work/qa/story, textcover args with
-     `--waive docs/text_unshown.tsv`, boxes, jp_left, patch format xdelta), and make `--version X.Y` exit 0.
-  2. docs/polish.md has 10+ open `- [ ]` lines (cards pr 34 / 81 / No.41 先輩, captions 1205 / 1187 / 1192, banner
-     0251, ed.pmf copyright line + staff readings, op.pmf card 05 at 0:34, album thumb 0250, ...): fix or rule each
-     (rulings in docs/decisions.md), then tick it; release.py fails while any is open.
-  3. Agent playtest of every chapter on the release candidate (`references/emulator-qa.md` §Agent playtest,
-     playtester brief docs/playtester-brief.md; no subagents in an Orca worker: run them with review_agent.py or
-     play.py yourself); every report line fixed or ruled in docs/bugs.md.
-  4. README: base ISO hashes (rom.sha1), placeholders filled.
+  1. **Re-tour build dc8bed52** (EBOOT nameplate rects + the cardscreen "Back" hint changed): `retour.py`; expect
+     gfxqa cards/combos (hint bar) CHANGED, rebuild those sheets (recipes in session 48 above), re-review. Add a
+     backlog sheet to a manifest (warp `backlog`, `work/qa/bl_en2/backlog.png`; JP `work/qa/bl_jp/backlog.png`)
+     and review it.
+  2. **docs/bugs.md: 16 open wording lines** from the playtests (prologue 0072, ch1 0035/0039, ch2 0003/0025/0026/
+     0037/0061/0065, ch3 0041, ch4 0022+0029/0049, ch5 0010/0064, finale 0021, events 0025): fix in script/sc/*.json
+     where the line really reads wrong (check the JP and the context first), else rule it in the line. Text edits
+     cost those chapters their story verdict (rerun tools/story.py, qa_gate init, story_review.py run/parse --fixed
+     CH) and textcover for the changed sc files.
+  3. `python -X utf8 tools/release.py --version 1.0` must exit 0 (never run end to end yet; it rebuilds, runs
+     check.py --slow, smoke, markercheck, every manifest, textcover, boxes, polish, readme, debug_off, xdelta,
+     re-apply, patchaudit, zip). Then `qa_gate.py scope` clean, and re-check a few playtest steps on the RC.
+  4. Never `gh release create`; the run ends at the verified zip in release/.
   5. **Re-tour after every build change:** `python -X utf8 tools/debug/retour.py` re-shoots every visual-QA
      manifest's source frames (raw copies in work/qa/<manifest>/src or its sheets) and diffs them; for SAME tours
      `touch` the manifest's sheets and `qa_gate.py init MANIFEST SHEETS --build build/seitokai2_en.iso` (keeps the

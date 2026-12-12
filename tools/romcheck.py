@@ -69,6 +69,7 @@ def eboot_ranges(elf):
     """Allowed ranges (file offsets) for the patched ELF, from the original ELF."""
     s = eboot.SEG0
     out = [range(s + eboot.SCRIPT_BUF, s + eboot.SCRIPT_BUF + 4), range(s + eboot.SC_TABLE, s + eboot.SC_TABLE + 128)]
+    out += [range(s + a, s + b) for a, b in eboot.NP_RANGES_VADDR]   # backlog nameplate rects
     items = sctext.eboot_glyph_strings(elf)
     for name, *_ in sctext.GLYPH_TABLES:
         tab = [(o, p, n) for nm, _i, p, o, n in items if nm == name]

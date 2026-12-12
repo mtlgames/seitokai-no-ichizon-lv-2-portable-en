@@ -8,7 +8,7 @@ hint.hold	293	130	337	141	l	hint	HOLDする	Hold
 hint.release	293	142	331	153	l	hint	解除する	Release
 hint.event	293	154	337	165	l	hint	イベントへ	Event
 hint.list	293	166	337	177	l	hint	リスト表示	Show List
-hint.select	293	178	337	189	l	hint	選択画面へ	Selection
+hint.select	293	178	337	189	l	hint	選択画面へ	Back
 hint.back	293	190	337	201	l	hint	前の画面へ	Back
 hint.back.tail	338	190	341	201	l	clear	へ (its last columns, past the box: a dot after "Back" in game)	-
 hint.exit	293	202	331	213	l	hint	終了する	Exit
