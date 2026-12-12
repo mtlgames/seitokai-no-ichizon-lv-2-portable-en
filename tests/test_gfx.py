@@ -99,3 +99,24 @@ def test_card_redraw_only_touches_text():
         for x0, y0, x1, y1 in (eb, cards.NAME, cards.BAR, fx):
             diff[y0:y1 + 1, x0:x1 + 1] = False
         assert not diff.any(), idx
+
+
+def test_thumbs_match_cards_and_change_only_text_rows():
+    """Each grid thumbnail is its card downscaled (cell mapping and scaling right for all 75), and the English redraw
+    touches only the interior's lower part (the text), never the border, shadow or art."""
+    import cards
+    from PIL import Image
+    p = pr()
+    for idx in cards.CARDS:
+        t, x, y = cards.thumb_cell(idx)
+        th = prgfx.palette(p, t)[prgfx.indices(p, t)][y:y + 54, x:x + 40, :3]
+        jp = cards.downscale(prgfx.palette(p, idx)[prgfx.indices(p, idx)].astype(np.uint8))
+        assert np.abs(jp - th).mean() < 12, idx
+    en = {int(r["pr"]): cards.render(p, int(r["pr"]), r) for r in cards.rows()[:15]}
+    new = cards.thumb_arrays(p, en)[16]
+    diff = new != prgfx.indices(p, 16)
+    assert diff.any()
+    for k in range(15):
+        x, y = 44 * (k % 5) + 1, 58 * (k // 5) + 1
+        diff[y + 37:y + 54, x:x + 40] = False   # text rows: the effect starts at card row ~159 -> thumb row ~39
+    assert not diff.any()

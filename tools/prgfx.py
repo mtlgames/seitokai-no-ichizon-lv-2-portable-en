@@ -35,6 +35,9 @@ LAYOUT = {
 }
 # the 75 collectible cards (gz x2): card pr N is coloured by palette pr N + 103 (tools/cards.py)
 LAYOUT.update({i: (8, 256, 256, True, i + 103) for i in range(21, 96)})
+# the card-screen grid thumbnails (gz x2): pr 16-20 = 15 cards each (card 15 * (N - 16) + cell), cells 44 x 58 in
+# a 5 x 3 grid, palette pr N + 103 (tools/cards.py thumbs)
+LAYOUT.update({i: (8, 256, 176, True, i + 103) for i in range(16, 21)})
 
 
 def is_gz(res):

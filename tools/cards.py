@@ -9,6 +9,7 @@ Each card (docs/re/graphics.md §Cards) carries three Japanese items, redrawn fr
     python -X utf8 tools/cards.py show PR... --out DIR  # original | English, zoom 3, one PNG per card
     python -X utf8 tools/cards.py crops --out DIR       # zoomed Japanese crops for transcription (card art + text)
     python -X utf8 tools/cards.py qa --out DIR          # JP | EN text strips, 8 cards a sheet, for visual QA
+    python -X utf8 tools/cards.py thumbs --out DIR      # grid thumbnail atlases pr 16-20, original over English
 
 TSV columns: pr, no, atk, def, name_jp, name_en, effect_jp, effect_en (`name_en` empty = card left Japanese).
 In effect_en, `|` forces a line break; otherwise lines are wrapped and balanced.
@@ -214,13 +215,56 @@ def render(pr, idx, r):
 
 
 def edits(pr):
-    out = {}
+    out, en = {}, {}
     for r in rows():
         idx = int(r["pr"])
-        px = render(pr, idx, r)
-        arr = prgfx.quantize(Image.fromarray(px, "RGBA"), prgfx.palette(pr, idx))
+        en[idx] = render(pr, idx, r)
+        arr = prgfx.quantize(Image.fromarray(en[idx], "RGBA"), prgfx.palette(pr, idx))
         out[idx] = prgfx.pack(idx, arr, pr)
+    out.update(thumb_edits(pr, en))
     return out
+
+
+# Grid thumbnails (pr 16-20, docs/re/graphics.md §Cards): card pr 21 + c sits in atlas pr 16 + c // 15, cell c % 15
+# (5 x 3 grid of 44 x 58: a 42 x 56 card with a 1 px white border, then a fixed 2 px shadow). The 40 x 54 interior
+# is the card's box THUMB_BOX downscaled with LANCZOS (matches the game's at mean error ~7, palette noise).
+THUMBS = range(16, 21)
+THUMB_BOX = (2, 2, 162, 222)
+THUMB_IN = (40, 54)
+THUMB_DIFF = 12          # a thumbnail pixel is redrawn where English and Japanese downscales differ by more (sum RGB)
+
+
+def thumb_cell(card):
+    """card pr -> (atlas pr, x, y) of its thumbnail interior's top-left."""
+    c = card - 21
+    k = c % 15
+    return 16 + c // 15, 44 * (k % 5) + 1, 58 * (k // 5) + 1
+
+
+def downscale(px):
+    return np.asarray(Image.fromarray(px, "RGBA").convert("RGB").resize(THUMB_IN, Image.LANCZOS, box=THUMB_BOX),
+                      float)
+
+
+def thumb_arrays(pr, en):
+    """{atlas pr: palette indices} with each English card's thumbnail redrawn where its text changed."""
+    out = {}
+    for idx in sorted(en):
+        t, x, y = thumb_cell(idx)
+        if t not in out:
+            out[t] = prgfx.indices(pr, t)
+        jp = downscale((prgfx.palette(pr, idx)[prgfx.indices(pr, idx)]).astype(np.uint8))
+        new = downscale(en[idx])
+        changed = np.abs(new - jp).sum(-1) > THUMB_DIFF
+        rgb = np.concatenate([new.clip(0, 255), np.full(new.shape[:2] + (1,), 255.0)], -1).astype(np.uint8)
+        q = prgfx.quantize(Image.fromarray(rgb, "RGBA"), prgfx.palette(pr, t))
+        cell = out[t][y:y + THUMB_IN[1], x:x + THUMB_IN[0]]
+        cell[changed] = q[changed]
+    return out
+
+
+def thumb_edits(pr, en):
+    return {t: prgfx.pack(t, arr, pr) for t, arr in thumb_arrays(pr, en).items()}
 
 
 def check():
@@ -238,7 +282,7 @@ def check():
 
 def main(argv):
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=("check", "show", "crops", "qa"))
+    ap.add_argument("cmd", choices=("check", "show", "crops", "qa", "thumbs"))
     ap.add_argument("pr", nargs="*", type=int)
     ap.add_argument("--out", default=os.path.join(gfx.ROOT, "work", "gfx", "cards"))
     a = ap.parse_args(argv)
@@ -254,6 +298,18 @@ def main(argv):
                 os.path.join(a.out, f"jp_{idx}_text.png"))
         return 0
     byid = {int(r["pr"]): r for r in rows()}
+    if a.cmd == "thumbs":   # each grid atlas, original over English, zoom 3
+        en = {idx: render(pr, idx, byid[idx]) for idx in byid}
+        arrs = thumb_arrays(pr, en)
+        for t in THUMBS:
+            pal = prgfx.palette(pr, t).astype(np.uint8)
+            jp, new = prgfx.rgba(pr, t), Image.fromarray(pal[arrs.get(t, prgfx.indices(pr, t))], "RGBA")
+            sheet = Image.new("RGBA", (jp.width, jp.height * 2 + 4), (200, 80, 110, 255))
+            sheet.alpha_composite(jp, (0, 0))
+            sheet.alpha_composite(new, (0, jp.height + 4))
+            sheet.resize((sheet.width * 3, sheet.height * 3), Image.NEAREST).save(
+                os.path.join(a.out, f"thumbs_{t}.png"))
+        return 0
     if a.cmd == "qa":   # text strips, original | English, 8 cards a sheet (x3), for the visual reviewer
         ids = a.pr or sorted(byid)
         for s in range(0, len(ids), 8):
