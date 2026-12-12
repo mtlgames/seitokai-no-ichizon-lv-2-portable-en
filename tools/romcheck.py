@@ -73,6 +73,8 @@ def eboot_ranges(elf):
         out += [range(p, p + 4) for _o, p, _n in tab]
         out.append(range(min(o for o, _p, _n in tab), max(o + 2 * n + 2 for o, _p, n in tab)))
     out += [range(o, o + room) for o, _t, room in sctext.eboot_utf8_strings(elf)]
+    import pr0       # system dialog records and sprite set 4's rects
+    out += pr0.RANGES
     return out
 
 

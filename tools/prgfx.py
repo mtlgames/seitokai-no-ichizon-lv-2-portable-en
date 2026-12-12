@@ -29,6 +29,7 @@ TABLE = 0x12AAD0
 # Measured layouts (raw resources only). Palette: the resource the game colours it with (white text, black alpha
 # shadow ramp; 99-101 are the same ramp in magenta / cyan / green).
 LAYOUT = {
+    0: (4, 512, 256, True, 103),   # system dialog pieces (tools/pr0.py): sprite sets 3 and 4, digits at (248, 80)
     6: (8, 512, 256, True, 116),   # card screen atlas (gz): route titles, button hints, route labels, 済 stamp
     12: (8, 512, 272, True, 102),  # system menu atlas (gz): SAVE..TITLE, help lines, S.SHOT button bar, copyright
     15: (8, 512, 360, True, 118),  # card-combo names (gz x4): 24 + ?????? in 3 columns x 9 rows of 20; rows 0-179

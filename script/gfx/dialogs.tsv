@@ -1,0 +1,71 @@
+id	en	jp	use
+rec:0,1,26	Return to the title screen?	タイトルに戻りますか?	main line (0, 26: + kind 11 lines)
+rec:2	Return to the Extras menu?	おまけに戻りますか?	main line
+rec:3	Please enter a name.	名前を入力してください	main line
+rec:4	Is this name OK?	この名前でよろしいですか?	main line
+rec:5	Is this OK?	これでよろしいですか?	main line
+rec:6	Checking the storage media...	記録メディアをチェックしています	main line + kind 2 lines
+rec:7	Saving...	セーブしています	main line + kind 2 lines
+rec:8	Save the game?	セーブしますか?	main line
+rec:9	Data already exists. Overwrite it?	既にデータが存在します　上書きしますか?	main line
+rec:10	Save complete.	セーブが完了しました	main line
+rec:11	Loading...	ロードしています	main line + kind 2 lines
+rec:12	Load the selected data?	指定のデータをロードしますか?	main line
+rec:13	Load this data?	データをロードしますか?	main line
+rec:14	Load complete.	ロードが完了しました	main line
+rec:15	There is no data to load.	ロードできるデータがありません	main line
+rec:16	The data is corrupted and could not be loaded.	データが壊れているためロードできませんでした	main line
+rec:17,18,23,37	There is not enough free space.	空き容量が不足しています	main line (+ kind 3/5/6/8 lines)
+rec:19,20=0x1f	Start the game anyway?	このままゲームを始めますか?	main line (piece 0x1f, also kind 5's line)
+rec:21,22=0x30	Stop checking the data?	データのチェックを中止しますか?	main line (piece 0x30, also kind 6's line)
+rec:24	Save your progress so far?	ここまでのプレイをセーブしますか?	main line
+rec:25	Save your play results?	プレイ結果をセーブしますか?	main line
+rec:27,28	Create new data?	新規データを作成しますか?	main line (28: + kind 12 lines)
+rec:29	Delete the current data and create new data?	現在のデータを削除し新規に作成しますか?	main line
+rec:30	Checking the data...	データをチェックしています	main line + kind 2 lines
+rec:31	Deleting...	削除しています	main line + kind 2 lines
+rec:32	Delete the selected data?	指定のデータを削除しますか?	main line
+rec:33	Delete complete.	削除が完了しました	main line
+rec:34	Install the game data?	ゲームデータをインストールしますか?	main line + kind 7 lines
+rec:35	Installing...	インストールしています	main line + kind 10 lines
+rec:36	Installation complete.	インストールが完了しました	main line
+rec:38	The game data is already installed.	既にインストール済みです	main line + kind 9 lines
+rec:39	Stop the installation?	インストールを中止しますか?	main line
+rec:40	Quick save complete.	クイックセーブしました	main line
+rec:41	Quick load now?	クイックロードを行いますか?	main line
+rec:42	Quit?	終了しますか?	main line
+piece:0x12	Yes	はい	yes button
+piece:0x13	No	いいえ	no button
+piece:0x33	Any unsaved progress	セーブされていないデータは	kind 11 line 1
+piece:0x35	will be lost.	失われます	kind 11 line 2
+piece:0x38	Any existing data	既にデータが存在 / する場合は	kind 12 line 1 (+ 0x39)
+piece:0x39		する場合は	kind 12 line 1 tail
+piece:0x3a	will be overwritten.	上書き / されます	kind 12 line 2 (+ 0x3b)
+piece:0x3b		されます	kind 12 line 2 tail
+piece:0x10		記録メディア	kinds 2/3/7 (記録メディア, every line it starts or sits in)
+piece:0x25	Do not remove the storage media	の抜き差しを行ったり	kind 2/10 line 1 (after 0x10)
+piece:0x26	or turn off the power.	電源を切ったりしないでください	kind 2/10 line 2
+piece:0x27	Saving requires~	データのセーブには	kind 3-6 line 1 (+ 0x10 0x2a)
+piece:0x2a	at least~	に	kind 3-6 line 1 tail; kind 7/8 line 2 head (before the MB number)
+piece:0x2c	~KB	KB	kind 3-6 line 2, after the KB number
+piece:0x2b	~of free space.	以上の空き容量	kind 3-6 line 2 (+ 0x28)
+piece:0x28		が必要です	kind 3-8 line ends
+piece:0x40	Installing the game data requires	ゲームデータのインストールには	kind 7/8 line 1
+piece:0x2d	~MB	MB	kind 7/8 line 2, after the MB number
+piece:0x2e	~of free space.	以上の	kind 7/8 line 2 tail
+piece:0x2f		空き容量	kind 7/8 line 3 (+ 0x28)
+piece:0x43	Delete the current game data	現在の	kind 9 line 1 (+ 0x3e 0x44)
+piece:0x3e		ゲームデータ	kind 9 line 1
+piece:0x44		を削除し	kind 9 line 1 tail
+piece:0x45	and install it again?	再度	kind 9 line 2 (+ 0x3f 0x16)
+piece:0x3f		インストール	kind 9 line 2
+piece:0x16		しますか?	kind 9 line 2 tail; kind 6 line tail
+piece:0x31		チェックを	kind 6 line (after 0x30)
+piece:0x32		中止	kind 6 line
+set3:0	Save	セーブ	sprite set 3 label (kept in place)
+set3:1	Load	ロード	sprite set 3 label (kept in place)
+set3:2	Options	オプション	sprite set 3 label (kept in place)
+set3:3	Screenshot	スクリーンショット	sprite set 3 label (kept in place)
+set3:4	Title	タイトル	sprite set 3 label (kept in place)
+set3:5	Extras	おまけ	sprite set 3 label (kept in place)
+set3:10	Back	に戻る	sprite set 3 piece (kept in place)

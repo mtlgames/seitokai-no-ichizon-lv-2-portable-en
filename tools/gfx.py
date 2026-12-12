@@ -201,6 +201,8 @@ def pr_edits(pr=None):
         out.update(redraw(pr, idx, tsv))
     import cards   # the 75 collectible cards (script/gfx/cards.tsv); imports this module
     out.update(cards.edits(pr))
+    import pr0     # the system dialogs' atlas (script/gfx/dialogs.tsv); build.py patches their EBOOT records too
+    out.update(pr0.edits(pr))
     if os.environ.get("GFX_PROBE"):
         out.update(probe(pr, 12, PROBE_12))
     return out

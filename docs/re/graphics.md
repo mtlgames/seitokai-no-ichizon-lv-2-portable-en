@@ -85,10 +85,20 @@ positions, u32 count}; set 4 = 72 pieces: sizes u16 (w, h, w, h) at 0x125648, po
 (bphit --read on base + 0x12A504 hit 0x504C0). Dump / piece sheet: `tools/re/pr0dlg.py records|pieces|sheet`.
 Pieces are Japanese grammar fragments (を / しますか? / データの ...) shared between messages, so English needs
 whole lines per message (rewrite the records' piece lists and the piece rects, draw new pieces into the atlas).
-Open: [11] looks like a layout kind (0 no buttons, box h 0x30; 1 yes/no, h 0x4C; 2 h 0x56; 3-12 taller boxes,
-probably fixed extra lines such as メモリースティック の抜き差しを行ったり / 電源を切ったりしないでください); the
-dispatch through the function table at 0x14049C (0x50440) is the place to read; [10] unknown (0x3, 0x14, 0x25,
-0x3C...: an x offset or an extra piece?). Which pieces the kinds draw beyond the record's list is not known yet.
+Main line x = box x + 16 + [10] (+0x68, 0 at open), y = box y + 16: [10] is the line's indent, so JP boxes are
+sized to their text. [11] = kind, handler table 0x14049C (0x50440, kinds 1-12): yes / no buttons = pieces 0x12 /
+0x13 at (0xA6, y) via 0x4FD58; fixed lines of pieces at fixed x via helpers: 0x4FA20 (x+5: 0x27 0x10 0x2A / number
+0x2C 0x2B 0x28: save needs 768 KB), 0x4FB08 (0x10 0x25 / 0x26: don't remove the media), 0x4FB90 (0x40 / 0x10 0x2A
+number 0x2D 0x2E / 0x2F 0x28: install needs 88 MB), 0x4FC90 (0x43 0x3E 0x44 / 0x45 0x3F 0x16: reinstall). Kinds:
+1 buttons; 2, 10 0x4FB08; 3 0x4FA20; 4 + buttons; 5 + 0x1F; 6 + 0x30 0x31 0x32 0x16; 7 0x4FB90 + buttons; 8
+0x4FB90; 9 0x4FC90 + buttons; 11 0x33 / 0x35 + buttons; 12 0x38 0x39 / 0x3A 0x3B + buttons. Numbers (0x4F640):
+digits 0-9 from piece 0x11's strip, fixed at atlas (248, 80), 10 px each. pr 0 is also bound to sprite set 3
+(0x51720: sizes 0x1255C8, positions 0x125888: セーブ ロード オプション スクリーンショット タイトル おまけ in row 0,
+に戻る at (376, 32)); no caller of set 3 found. **English** (`tools/pr0.py`, text `script/gfx/dialogs.tsv`): each
+record's main line is one piece of its own (ids no helper uses), boxes re-centred on x 240 and widened to fit; a
+helper line's whole text sits in its first piece, the rest 0 wide; set 3's rects stay, redrawn in English. In game
+(work/qa/pr0*): no data, media check, Saving / Save complete, Overwrite yes / no, Return to title (kind 11), Stop
+checking. The install question (kind 7) and the free-space kinds 3-8 were not reached in PPSSPP.
 
 **Which code loads a pr resource:** accessors at EBOOT 0x5443C-0x547C0 take the index in a0 (u8); a scan of the
 calls with a constant a0 found pr 15 at 0x5AC38 (card screen) and pr 1 at 0x3CF20 / 0x3CF68 (function 0x3CF0C,

@@ -120,3 +120,24 @@ def test_thumbs_match_cards_and_change_only_text_rows():
         x, y = 44 * (k % 5) + 1, 58 * (k // 5) + 1
         diff[y + 37:y + 54, x:x + 40] = False   # text rows: the effect starts at card row ~159 -> thumb row ~39
     assert not diff.any()
+
+
+def test_pr0_dialogs_fit():
+    """System dialogs: every record has one English piece, boxes stay on screen and hold their lines, the atlas
+    keeps the digits and set 3's rects, and no two drawn pieces overlap."""
+    import pr0
+    e = open(prgfx.EBOOT, "rb").read()
+    lay = pr0.layout(e)
+    assert not lay["problems"]
+    for v in lay["records"]:
+        assert v[12] < pr0.N_PIECES and v[13:20] == [pr0.END] * 7
+        assert lay["show"][v[12]], v
+        assert 8 <= v[2] and v[2] + v[4] <= 472 and v[2] + 16 + v[10] + lay["rects"][v[12]][2] <= v[2] + v[4] - 16
+    assert lay["rects"][0x11][:2] == pr0.DIGITS[:2]
+    spans = sorted({(x, y, w) for x, y, w, _h in lay["rects"].values() if w} | set(lay["set3"]), key=lambda s: s[1::-1])
+    for (x0, y0, w0), (x1, y1, _w1) in zip(spans, spans[1:]):
+        assert y0 != y1 or x0 + w0 <= x1, (x0, y0, w0, x1)
+    p = pr()
+    arr = pr0.atlas(p, lay)
+    x, y, w, h = pr0.DIGITS
+    assert (arr[y:y + h, x:x + w] == prgfx.indices(p, 0)[y:y + h, x:x + w]).all()

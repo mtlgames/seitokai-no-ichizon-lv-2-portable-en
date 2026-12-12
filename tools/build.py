@@ -47,6 +47,9 @@ def collect_edits(marker=False, qa=None, debug=False):
     eboot.LOG.clear()
     elf = eboot.patch(elf, [len(sc[str(i)]) for i in range(32)])
     elf = eboot.patch_strings(elf, ins.glyph, ins.utf8)
+    if not marker:   # the system dialogs: records + piece rects that go with gfx.pr_edits' pr 0 atlas
+        import pr0
+        elf = pr0.patch(elf)
     if debug:
         elf = eboot.patch_debug(elf)
     print(f"{len(sc)} sc files (largest {max(len(v) for v in sc.values()):#x}), {len(ins.pairs.ids)} letter pairs")
