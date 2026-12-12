@@ -151,6 +151,20 @@ never shows, ？？？ (row 16, locked tracks) kept. Unlocks: SYSTEM.BIN 0x1400 
 stress_full has them). g2: CG収集率 at x 254-313 y 126-139 (sprite 60 x 14, screen x 188 on the bottom bar; the
 probe colours are tinted, so the x came from the Japanese ink on screen vs the atlas). Text `script/gfx/sound.tsv`,
 `cgmode.tsv`; visual QA work/qa/menuqa (sound_top / sound_long / sound_end, extras_cg, extras_deck: ok).
+**1229** = the 乗る / 乗らない countdown choice: script ops FF0D (start, EBOOT 0xFEE8 -> 0x192FC) + FF0C L1 L2
+(poll 0x1A438, a 7-state machine; jumps to L1 / L2), after a Ken thought ending ...乗るか乗らないか―― (FFFD). Two
+rings at the screen sides, a 5..0 countdown; LEFT picks 乗る (pink), RIGHT 乗らない (blue); then the result art
+slides in around Ken's portrait. g0: digits 0-5 (rows 8-75, kept), 乗らない = four 104 x 103 sprites (x 0 / 104 /
+208 / 312, rows 77-179; shown top-left, top-right, bottom-left, bottom-right), 乗る = two sprites (x 0-155 /
+156-295, rows 180-330; left / right of Ken); fill translucent (alpha 150) inside an opaque black outline; the game
+draws g0 with other palettes too (乗らない blue). Rects from a column probe (`GFX_PROBE=ucol:1229:0:77:330`: the
+probe colours came out black, each sprite a solid block; measured with a block finder). g1-g4: speed-line
+backgrounds and Ken's portraits (no text). g5 / g6: the rings (centre 137.5, 137.5, band r 94-104), labels bent
+round the outer edge (ink r 89.5-139, clockwise, tops outward; g5 -31.7..30.1 deg, g6 123..237 deg). Redrawn by
+`tools/ride.py` (`gfx.UNION_CUSTOM`; text `script/gfx/ride.tsv`: I'M | IN!, NO / WAY / I'M / OUT, rings I'M IN /
+I'M OUT; font M PLUS Rounded 1c Black; ring band under the old label restored from its mirror side; quantised only
+to entries the piece used). Scene `ride_choice` (sc 1 0x328da); the first one is at sc 1 0x2fa0 (pc 0x2f42 +
+"10 circle;150 -;10 circle;80 -;10 left|right;300 -;600 -"). In game work/qa/u1229en, visual QA work/qa/rideqa.
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 

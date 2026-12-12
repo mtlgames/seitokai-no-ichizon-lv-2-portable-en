@@ -1,0 +1,9 @@
+id	group	x0	y0	x1	y1	jp	en
+big.no.0	0	0	77	103	179	乗	NO
+big.no.1	0	104	77	207	179	ら	WAY
+big.no.2	0	208	77	311	179	な	I'M
+big.no.3	0	312	77	415	179	い	OUT
+big.yes.0	0	0	180	155	330	乗	I'M
+big.yes.1	0	156	180	295	330	る	IN!
+ring.yes	5	200	50	279	225	乗る	I'M IN
+ring.no	6	0	30	92	250	乗らない	I'M OUT

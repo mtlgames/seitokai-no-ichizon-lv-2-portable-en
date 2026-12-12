@@ -120,6 +120,14 @@ ITEMS = {12: "sysmenu.tsv", 6: "cardscreen.tsv", 15: "combos.tsv"}
 UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "saveload.tsv"},
                1223: {1: "saveload.tsv"},   # 1222 save / 1223 load: the same image, other palettes
                1224: {1: "sound.tsv", 2: "cgmode.tsv"}}   # 1224 g1 is 256 wide (unionatlas.WIDTHS)
+# union.cpk files redrawn by their own module ({file id: module}; module.edits() -> {fid str: bytes},
+# module.rects() -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice art
+UNION_CUSTOM = {1229: "ride"}
+
+
+def union_fids():
+    """Every union.cpk file id the build may change."""
+    return set(UNION_ITEMS) | set(UNION_CUSTOM)
 
 
 def place(text, size, base, stroke, w, h, align):
@@ -281,6 +289,9 @@ def union_edits():
         for k, tsv in groups.items():
             edits[k] = draw_items(unionatlas.indices(d, gs[k]), unionatlas.palette(d, gs[k]), tsv)
         out[str(fid)] = unionatlas.pack(d, edits, fid)
+    import importlib
+    for name in UNION_CUSTOM.values():
+        out.update(importlib.import_module(name).edits())
     p = os.environ.get("GFX_PROBE", "")
     if p.startswith("ucol:"):
         out.update(column_probe(*map(int, p.split(":")[1:])))
@@ -304,7 +315,7 @@ def main(argv):
         import unionatlas
         os.makedirs(argv[1], exist_ok=True)
         for fid, data in union_edits().items():
-            for k in UNION_ITEMS[int(fid)]:
+            for k in UNION_ITEMS.get(int(fid), {}):   # UNION_CUSTOM modules have their own `show`
                 im = unionatlas.rgba(data, unionatlas.groups(data, int(fid))[k])
                 bg = Image.new("RGBA", im.size, (60, 60, 60, 255))
                 bg.alpha_composite(im)

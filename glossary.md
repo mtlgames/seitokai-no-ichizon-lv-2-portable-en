@@ -197,7 +197,8 @@ discard pile; 場 field; 交戦エリア battle area; 撃破 destroy(ed); 行動
 - sc/0001 四字熟語 gag (Chizuru's profile): "fair and lovely / Cool and collected / Prim and proper / Surf and turf",
   Kurimu explains it as "this and that" phrases (b009); keep if the gag returns.
 - 0001:c000 乗る/乗らない = "Go along with it" / "Don't go along with it"; Ken's lead-in thought matches ("go along with
-  it or not") (b014-b015).
+  it or not") (b014-b015). The countdown choice art (union 1229, script/gfx/ride.tsv): rings "I'M IN" / "I'M OUT",
+  result "I'M IN!" / "NO WAY, I'M OUT" (one word per kanji sprite).
 - King's Game: アカにゃん = "Aka-nyan", ちづにゃん = "Chizu-nyan", にゃんにゃん = "nyan-nyan", すぎしゃき = "Shugishaki"
   (b018). ツブヤイター (Twitter parody) = "Mutter" (b017). Wedding priest おまえ/あなた = "Honey"/"darling" (b014).
 - RPG-narrator lines (＊...＊ in hiragana) = one line starting "* ", Dragon Quest English style (b016-b017).

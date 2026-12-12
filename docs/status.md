@@ -4,6 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 36 (2026-12-12): **乗る / 乗らない countdown choice art (union 1229) in English**: rings "I'M IN"
+    / "I'M OUT" bent round the ring edge, result art "I'M | IN!" and "NO / WAY / I'M / OUT" (one word per kanji
+    sprite). `tools/ride.py` (+ `script/gfx/ride.tsv`; `gfx.UNION_CUSTOM` / `gfx.union_fids()` for union files
+    redrawn by their own module; romcheck uses union_fids), new font fonts/MPLUSRounded1c-Black-latin.ttf (OFL,
+    docs/fonts.md). Mechanics, rects and ring geometry in graphics.md §1229. Scene `ride_choice`; the first one in
+    sc 1 is at 0x2fa0 (FF0D/FF0C). Visual QA work/qa/rideqa (4 shots, review agent claude, all ok; `qa_gate.py check
+    work/qa/rideqa/manifest.tsv work/qa/rideqa/verdicts` exits 0). test_ride_choice_art. check.py green, smoke ok,
+    romcheck OK. NB: menuqa and gfxqa manifests are now stale by build hash (re-run their tours before release).
   - Phase 8, session 35 (2026-12-12): **extras atlas union 1224 in English**: g1 sound-mode track list (15 titles,
     `script/gfx/sound.tsv`; g1 is 256 wide: `unionatlas.WIDTHS`, groups / pack take the file id), g2 CG album label
     CG収集率 -> "CGs Found" (`script/gfx/cgmode.tsv`). Rects and probes in graphics.md §1224. Sound-mode unlocks
@@ -363,9 +371,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `gfx.UNION_ITEMS`, rects measured with `GFX_PROBE=ucol:FID:K:Y0:Y1` + `tools/re/ucol.py --base` for sprite
   sizes, `tools/re/urun.py` when the bands merge, `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR`
   to preview). 1221 option screen and 1222/1223 slot labels done (session 34; map the save's label field to shoot
-  every label, then add the load list to work/qa/menuqa). 1224 done (session 35). Next (the rest of 1222/1223 is
-  English already): 1229-1231 (minigame choice art, 理性/本能, word-game phrases; check each group's width at 256 and
-  512 first, graphics.md §1224), route cards 0319-0323 (plain
+  every label, then add the load list to work/qa/menuqa). 1224 done (session 35), 1229 (session 36). Next (the rest of 1222/1223 is
+  English already): 1230-1231 (理性/本能 minigame UI, word-game phrases; check each group's width at 256 and
+  512 first, graphics.md §1224; find where each shows with `grep FF0D` style op hunts in a scdis listing, and
+  `tools/ride.py` is the model for art that isn't a plain text row), route cards 0319-0323 (plain
   union images: unionimg.py layout; need their own encoder or the unionatlas group code at 0x1800), the CG
   captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. work/qa/gfxqa
   (cards, combos, dialogs) is STALE by build hash (sessions 33-35 rebuilt for the union.cpk atlases): re-run

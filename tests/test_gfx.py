@@ -70,8 +70,8 @@ def union_items():
 def test_union_atlases_roundtrip_and_edits_in_place():
     import unionatlas
     edits = gfx.union_edits()
-    assert set(edits) == {str(f) for f in gfx.UNION_ITEMS}
-    for fid in gfx.UNION_ITEMS:
+    assert set(edits) == {str(f) for f in gfx.union_fids()}
+    for fid in gfx.union_fids():
         d = unionatlas.read(fid)
         gs = unionatlas.groups(d, fid)
         same = unionatlas.pack(d, {k: unionatlas.indices(d, g) for k, g in enumerate(gs)}, fid)
@@ -88,6 +88,12 @@ def test_union_atlases_roundtrip_and_edits_in_place():
                     assert r["align"] in "lrjc", r
                     assert int(r["x1"]) < g.w and int(r["y1"]) < g.size // g.w, r   # inside the group image
                     inside[int(r["y0"]):int(r["y1"]) + 1, int(r["x0"]):int(r["x1"]) + 1] = True
+            if fid in gfx.UNION_CUSTOM:
+                import importlib
+                for kk, x0, y0, x1, y1 in importlib.import_module(gfx.UNION_CUSTOM[fid]).rects():
+                    if kk == k:
+                        assert x1 < g.w and y1 < g.size // g.w
+                        inside[y0:y1 + 1, x0:x1 + 1] = True
             assert not (unionatlas.indices(d, g) != unionatlas.indices(new, g))[~inside].any(), (fid, k)
 
 
@@ -180,3 +186,32 @@ def test_pr0_dialogs_fit():
     arr = pr0.atlas(p, lay)
     x, y, w, h = pr0.DIGITS
     assert (arr[y:y + h, x:x + w] == prgfx.indices(p, 0)[y:y + h, x:x + w]).all()
+
+
+def test_ride_choice_art():
+    """union 1229: every piece has English ink clear of its sprite edges (2 px), drawn only with palette entries
+    the Japanese piece used; ring labels stay inside the old label's radius, and the ring band is whole."""
+    import ride
+    import unionatlas
+    d = unionatlas.read(ride.FID)
+    gs = unionatlas.groups(d, ride.FID)
+    arrs = ride.group_edits(d)
+    for r in ride.rows():
+        assert r["en"], r
+        k = int(r["group"])
+        x0, y0, x1, y1 = (int(r[c]) for c in ("x0", "y0", "x1", "y1"))
+        pal = unionatlas.palette(d, gs[k])
+        old, new = unionatlas.indices(d, gs[k])[y0:y1 + 1, x0:x1 + 1], arrs[k][y0:y1 + 1, x0:x1 + 1]
+        src = unionatlas.indices(d, gs[k]) if k in ride.RING_C else old   # rings: + the mirrored band's entries
+        assert set(np.unique(new)) <= set(np.unique(src)) | {int(np.argmin(pal[:, 3]))}, r
+        ink = pal[new][..., 3] > 0
+        if k in ride.RING_C:
+            cx, cy, _ = ride.RING_C[k]
+            yy, xx = np.mgrid[y0:y1 + 1, x0:x1 + 1]
+            rr = np.hypot(xx - cx, yy - cy)
+            assert rr[ink].max() <= 139.5, r                       # the old label's ink reached r 139.4
+            band = (rr >= 95) & (rr <= 103)
+            assert ink[band].mean() > 0.99, r                      # the white band is drawn all round
+        else:
+            assert ink.any() and not ink[:2].any() and not ink[-2:].any() and not ink[:, :2].any() \
+                and not ink[:, -2:].any(), r
