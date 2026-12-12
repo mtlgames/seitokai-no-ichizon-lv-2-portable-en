@@ -228,6 +228,33 @@ visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
 
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
+### ed.pmf (staff credits; done, session 42: `tools/edmovie.py`, `script/gfx/credits.tsv`)
+
+- Header: `PSMF0015`, data at 0x800, data size u32 BE at 0x0C; presentation start 90000 / end at 0x50 / 0x5A;
+  stream table at 0x80 (video E0: EP-map count 0, 0x1E x 0x11 macroblocks) and 0x90 (private BD audio). No EP map,
+  so a re-mux of the same size needs no header change.
+- Data: 8,100 packs of 2,048 bytes, one PES each (14-byte pack header with SCR, mux rate 0x61A8). Video:
+  H.264 Main@2.1 480 x 272, 29.97 fps, 1,858 frames, no B frames, 1 ref, POC type 2; every AU = AUD + (at a GOP
+  start SPS, PPS, SEI buffering period, pic timing, recovery point + IDR) or SEI pic timing + P slice. 32 GOPs
+  (31 x 59 frames + 29). Audio: ATRAC3plus in stream BD (2,028-byte PES), never touched.
+- A GOP opens a pack: system header (0xBB) + 0xBF index + video PES with PTS / DTS and 3 extension bytes
+  (`81 c1 0d`). The 0xBF index: `01 e0`, four u16 = the GOP-relative pack numbers holding the last byte of
+  frames 0-3, 4 zero bytes, u16 length (2 + 4 n), u16 n frames, n x (u16 0x0080, u16 frame bytes). Frames 16, 32
+  and 48 of a GOP start in a video PES with PTS / DTS (`81 c0 0a`; PTS = 90000 + 3003 k, DTS = PTS - 3003); if
+  such a frame would start in the last 10 bytes, PES-header stuffing (0xFF) pushes it to the next PES. A GOP's
+  last video PES is followed by a padding packet (0xBE), or by header stuffing when the gap is under 6 bytes.
+  `edmovie.mux` re-muxes the original's own access units byte for byte (tests/test_edmovie.py).
+- Picture: a maroon seal turning clockwise 0.19461 deg a frame about (431.63, 188.56) (off screen right; ECC fixed
+  point), on black; 25 cards on a 60-frame cycle (card k = frames 31 + 60 k .. + 58, fading in and out), the
+  KADOKAWA GAMES / 富士見書房 / 角川書店 logos (1539-1709, kept: logos, D5), the copyright line 1712-1827.
+- Redraw: background = the seal texture averaged in its own turning frame with the text masked out, turned to
+  each frame; the pixels under each card's text (union over its frames, feathered) replaced by it; English on the
+  Japanese rows (PT Sans Narrow Bold, roles in the card's pink, names white, cast as two columns) with the card's
+  own fade. libx264 2-pass ~1750 kbps at the original's settings (zone b=0.45 on the short last GOP), x264's
+  version SEI dropped; each GOP must fit the original GOP's video packs (spare packs become padding packs).
+  Built once and cached in build/ed_en_<hash>.pmf (needs ffmpeg with libx264). Plays in PPSSPP (warp `ending`,
+  work/qa/edqa); visual QA work/qa/edcred ok.
+
 ## Japanese graphics text (to redraw; D5: all of it)
 
 | Where | Content | Notes |
@@ -261,7 +288,7 @@ visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
 | pr 16-19 | card thumbnail atlases | check for text |
 | pr 20-96 | **77 collectible cards** (256 x 256 8bpp): each has a name and a 3-line description in Japanese | biggest graphics job |
 | pr 7 | 私立碧陽学園生徒会 公認 seal | art; Latin text already on it |
-| ed.pmf | staff credits (原作 葵せきな, キャラクター原案 狗神煌, ... 富士見書房, copyright) | D3: English credits; needs re-encoding or a subtitle overlay |
+| ed.pmf | staff credits (原作 葵せきな, キャラクター原案 狗神煌, ... 富士見書房, copyright) | done (session 42, `tools/edmovie.py`): re-encoded with English cards, same size; company logos kept |
 | op.pmf | handwritten whiteboard quote 己を知りなさい… (first frames), game logo at the end, phone screen text | names already English |
 | PARAM.SFO / ICON0 / PIC1 | XMB title 生徒会の一存 Lv.2 PORTABLE and logo images (two copies: PSP_GAME and USRDIR/DATA) | |
 

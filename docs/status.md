@@ -4,6 +4,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 42 (2026-12-12): **staff-credits movie ed.pmf in English** (`tools/edmovie.py`,
+    `script/gfx/credits.tsv`; tests/test_edmovie.py). Container fully mapped (graphics.md §ed.pmf: GOP-start packs,
+    the 0xBF per-GOP index, PTS on frames 16/32/48, stuffing / padding rules): `edmovie.mux` re-muxes the original's
+    own video byte for byte. The 26 text cards (roles, cast, staff, companies, copyright) redrawn over a rebuilt
+    turning seal with each card's own fade; x264 at the original's settings, re-muxed into the original pack layout
+    (same size, audio packs untouched, so in sync by construction). build.py builds it once (cached
+    build/ed_en_<hash>.pmf, needs ffmpeg + libx264); romcheck checks it. Plays in PPSSPP start to end (warp
+    `ending --shot-every 60`, work/qa/edqa: 60 shots, all English, no decode damage). Visual QA work/qa/edcred (7
+    sheets, JP frame | in-game EN, review agent claude, all ok; `qa_gate.py check work/qa/edcred/manifest.tsv
+    work/qa/edcred/verdicts` exits 0). 2 Minors in docs/polish.md (copyright line small; staff-name readings are
+    best guesses). Build sha1 fd398632..., romcheck OK.
   - Phase 8, session 41 (2026-12-12): **event-CG banner union 0250 / 0251 in English** (`tools/banner.py`,
     `script/gfx/banner.tsv`, in `gfx.UNION_CUSTOM`; test_banner). Mafuyu's hand-lettered paper banner in sc 3
     (`FF33 0001 0015` / `0016`, slot 1 = background CG, union = visual + 229): 日本掌握 -> SEIZE / CONTROL / OF /
@@ -426,15 +437,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   1231 (session 37): every union menu atlas 1219-1231 is now English. Route cards 0319-0323 redrawn
   (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
   leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
-  done and 0307 ruled no text (session 41). Next: ed.pmf credits (D3: English); union 1225 (CG album thumbnails:
-  check for labels). ed.pmf recon (session 41): `PSMF0015`, data at 0x800, data size u32 BE at 0x0C (0x00FD2000);
-  two streams in the header at 0x80 / 0x90: video E0 (H.264 Main, 480 x 272, 29.97 fps, 61.6 s, ~2.15 Mb/s) and
-  private BD (ATRAC3plus audio, which ffprobe doesn't list). Plan: frames out with ffmpeg (`tail -c +2049` gives an
-  MPEG-PS ffmpeg reads), find each credit card's frames and rect, redraw them in English (PT Sans Narrow, D2 name
-  order; names in glossary.md), re-encode with x264 at Main / level <= 2.1 / same fps and GOP as the original,
-  then a small muxer of our own: the new video PES packets interleaved with the ORIGINAL audio PES packets by
-  timestamp, and the PSMF header's size fields (and EP map, if any) rewritten; test that it plays in PPSSPP via
-  the FFEC 0001 use (sc 5 0x4D6FA; a warp scene) and that the audio stays in sync. To find where an
+  done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). Next: op.pmf (handwritten
+  whiteboard quote 己を知りなさい… in the first frames, phone-screen text; the logo at the end follows the union
+  1219 logo ruling): survey it frame by frame like ed.pmf (`tail -c +2049` gives an MPEG-PS ffmpeg reads), and if
+  it needs English, reuse `edmovie.mux` / `encode` (make the module's constants per movie); union 1225 (CG album
+  thumbnails: check for labels). To find where an
   image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
   table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
   that owns it (1231 = card screen combos). work/qa/gfxqa
@@ -455,7 +462,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   version: decide in phase 8 under D5. Save list chapter label (プロローグ / route titles) not mapped: a story
   variable warps never set; needed for phase 8's load-list stress save (`docs/re/script.md` §Saves). SYSTEM.BIN
   unlock flags (CG album / card deck full lists for stress) not mapped yet: only +0x11C2 changed after a route
-  clear (sound-mode tracks are mapped: 0x1400; candidates seen in an sc3 save: 0x80 = 8, 0x74A = 0x0C, 0x121B = 2). Also: ed.pmf credits are a movie (re-encoding a PMF with English credits is a phase-8 graphics job).
+  clear (sound-mode tracks are mapped: 0x1400; candidates seen in an sc3 save: 0x80 = 8, 0x74A = 0x0C, 0x121B = 2). ed.pmf re-encode: verified in PPSSPP only; real-PSP playback of an x264 stream (x264's version SEI dropped,
+  AUD / HRD / pic-timing SEI as the original) is untested (no hardware here).
 - **Open bugs:**
   - (closed, session 28) Pair-font marks: glyph rows are read skewed by 2 bytes (docs/re/font.md §Renderer).
   - (closed) Pair budget: 1,692 of 3,116 for the full script. Backlog page-1 repeat: closed by D11 (one page each).

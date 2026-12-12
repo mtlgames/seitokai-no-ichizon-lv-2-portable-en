@@ -9,6 +9,8 @@
   rooms. The QA-only debug words (eboot.DEBUG) fail unless --debug-ok.
 - lt.bin: only the pair-font glyphs (enfont.FIRST..LAST) changed, and the checksum trailer seals it.
 - pr.bin: only the redrawn resources (prgfx.LAYOUT) changed, same length, sealed.
+- ed.pmf (credits movie, tools/edmovie.py): same size and header; packs, SCRs and audio packs in place; GOP index
+  frame sizes match the video.
 - PARAM.SFO: only the keys the script translates (sfo:KEY in script/system.json) differ.
 Exit 1 on any problem.
 """
@@ -32,7 +34,7 @@ import sfo  # noqa: E402
 
 DATA = build.DATA
 CHANGED_OK = {"/PSP_GAME/SYSDIR/EBOOT.BIN", "/PSP_GAME/PARAM.SFO", f"{DATA}/lt.bin", f"{DATA}/sc.cpk",
-              f"{DATA}/pr.bin", f"{DATA}/union.cpk"}
+              f"{DATA}/pr.bin", f"{DATA}/union.cpk", f"{DATA}/ed.pmf"}
 
 
 def pr_problems(old, new):
@@ -144,6 +146,11 @@ def main():
 
     errs += lt_problems(read(orig, *fo[f"{DATA}/lt.bin"]), read(new, *fn[f"{DATA}/lt.bin"]))
     errs += pr_problems(read(orig, *fo[f"{DATA}/pr.bin"]), read(new, *fn[f"{DATA}/pr.bin"]))
+    import edmovie
+    e = edmovie.check(read(orig, *fo[f"{DATA}/ed.pmf"]), read(new, *fn[f"{DATA}/ed.pmf"]))
+    errs += [f"ed.pmf: {x}" for x in e]
+    print("ed.pmf: same size and header, packs / SCR / audio in place, GOP index matches" if not e else
+          f"ed.pmf: {len(e)} problems")
 
     elf_o = eboot.decrypt(read(orig, *fo["/PSP_GAME/SYSDIR/EBOOT.BIN"]))
     elf_n = eboot.decrypt(read(new, *fn["/PSP_GAME/SYSDIR/EBOOT.BIN"]))

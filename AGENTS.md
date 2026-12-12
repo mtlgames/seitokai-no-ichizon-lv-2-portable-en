@@ -5,7 +5,7 @@ Sequel to the DS game: `../seitokai-no-ichizon-ds-suru-seitokai-en` (glossary, n
 
 ## Commands (run from repo root)
 - Extract:  `python -X utf8 tools/extract.py [--check]` -> script/sc/NNNN.json + script/system.json (merges, never clobbers `en`; needs `tools/unpack.py` output and the EBOOT dump)
-- Build:    `python -X utf8 tools/build.py [--marker]` -> build/seitokai2_en.iso + build/sc (checks `rom.sha1` first; needs `pip install pyeboot` to re-sign the EBOOT)
+- Build:    `python -X utf8 tools/build.py [--marker]` -> build/seitokai2_en.iso + build/sc (checks `rom.sha1` first; needs `pip install pyeboot` to re-sign the EBOOT, and ffmpeg with libx264 for the English credits movie, `tools/edmovie.py`, cached in build/ed_en_*.pmf)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds ISO hashing and rebuilds)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/seitokai2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py SCENE|--all|--list|--script FILE:LABEL` (cold boot -> shot in work/qa/warp, state in work/states; scenes in `tools/debug/scenes.tsv` + every story section; never ask the user to play to a scene)
