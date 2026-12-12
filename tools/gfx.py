@@ -123,8 +123,9 @@ UNION_ITEMS = {1219: {1: "title.tsv"}, 1221: {1: "options.tsv"}, 1222: {1: "save
 # union.cpk files redrawn by their own module ({file id: module}; module.edits() -> {fid str: bytes},
 # module.rects() -> [(group, x0, y0, x1, y1)] that may change): 1229 = the 乗る / 乗らない choice art,
 # 1230 = the 杉崎EYE timed choice, 1231 = the card-combo reveal banner, 319-323 = the route title cards (one module
-# for all five: it rebuilds each card's background from the others)
-UNION_CUSTOM = {1229: "ride", 1230: "eye", 1231: "combo", **{f: "routecard" for f in range(319, 324)}}
+# for all five: it rebuilds each card's background from the others), 492 / 493 = the boot notices
+UNION_CUSTOM = {1229: "ride", 1230: "eye", 1231: "combo", **{f: "routecard" for f in range(319, 324)},
+                492: "notice", 493: "notice"}
 
 
 def union_fids():

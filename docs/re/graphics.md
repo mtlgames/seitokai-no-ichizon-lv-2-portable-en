@@ -202,6 +202,13 @@ visual starter EBOOT 0x54C98 (a0 = visual id, union = id + 229 if the boot call'
 state byte is static -0x2688(s0)), 0x4BCDC (0x108)); break on 0x54C98 with a0 in 0x5A-0x5E while playing a real
 New Game through the prologue's route choice (the debugger probe pattern: tools/re/bp_tail.py).
 
+**"MA" tile sprites** (union 1187, 1192-1198, 1205-1209 at least; session 39): not plain 512-wide images, so
+`unionatlas show` decodes them as noise. 0x400: header `<h` 0x414D "MA", 80, table bytes (0x30 + 4 x tiles),
+tiles, tile w 32, tile h 16, texture tile rows, 16 (tiles per texture row); 0x410: ..., texture w 512, h; 0x430:
+tiles x (s16, s16) = each tile's screen position (1192: 81 tiles, x 96-352, y 16-144). Tile i is texture
+(i % 16 * 32, i // 16 * 16). Compose the tiles onto a 480 x 272 canvas to see the caption; a redraw must keep to
+the covered tiles or add tiles (texture room: 16 x rows, table room up to 0x1800).
+
 **Movies**: `op.pmf`, `ed.pmf` = PSMF (MPEG-PS after a 0x800 header); ffmpeg reads them after the header.
 
 ## Japanese graphics text (to redraw; D5: all of it)
@@ -211,7 +218,7 @@ New Game through the prologue's route choice (the debugger probe pattern: tools/
 | union 0319-0323 | route title cards: 1st-5th route 自己紹介する生徒会 / RPGする生徒会 / 上を目指す生徒会 / 張り込みする生徒会 / 生徒会最後の一日 | over art (redrawn, §0319-0323; not yet seen in game) |
 | union 0250, 0251 | CG text: 日本掌握, 通貨統一 (banners in event CGs) | art lettering |
 | union 0307 | CG with a red stamp-like caption | check in game |
-| union 0492, 0493 | boot notices (fiction disclaimer; rental / online notice) | plain text on white |
+| union 0492, 0493 | boot notices (fiction disclaimer; piracy notice) | done (session 39): `tools/notice.py`, `script/gfx/notice.tsv`; plain union images, 16 greys; English centred, PT Sans Narrow Bold 16 px, pitch 18 |
 | union 0490 | 角川書店 company logo | logo: keep (D5 exception) |
 | union 1187 | ドラゴン美少女 (pixel RPG screen caption) | |
 | union 1192-1196 | variety-show style captions: 分かりました。/ じゃあ…リンゴで、次は会長の番です / (笑) / リンゴ？う〜ん、何にしようかな？えっと… / 勝負の行方はどうなってしまうのか!? | over CG |

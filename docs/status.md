@@ -4,6 +4,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 39 (2026-12-12): **boot notices union 0492 / 0493 in English** (`tools/notice.py`,
+    `script/gfx/notice.tsv`, in `gfx.UNION_CUSTOM`; test_boot_notices). Seen in game on a cold boot (boot route,
+    frames 120 / 780); visual QA work/qa/noticeqa2 (review agent claude, ok; `qa_gate.py check
+    work/qa/noticeqa2/manifest.tsv work/qa/noticeqa2/verdicts` exits 0). Found: the CG captions 1187 / 1192-1198 /
+    1205-1209 are "MA" tile sprites (32 x 16 tiles + a screen-position table; graphics.md §"MA" tile sprites), not
+    plain images: they need a tile compose / decompose tool before any redraw. check.py green.
   - Phase 8, session 38 (2026-12-12): **route title cards union 0319-0323 redrawn in English** (`tools/routecard.py`,
     `script/gfx/routecard.tsv`, names = cardscreen.tsv title.1-5; in `gfx.UNION_CUSTOM`, union_edits now calls each
     module once; test_route_cards). Background under each title rebuilt from the other four cards + inpaint
@@ -393,7 +399,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   every label, then add the load list to work/qa/menuqa). 1224 done (session 35), 1229 (session 36), 1230 and
   1231 (session 37): every union menu atlas 1219-1231 is now English. Route cards 0319-0323 redrawn
   (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
-  leads; unionatlas.py handles plain union images too). Next: the CG captions (0250/0251/0307/1187/1192-1198/1205-1209), boot notices 0492/0493, ed.pmf credits. To find where an
+  leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39). Next: the CG captions (0250/0251/0307 plain images; 1187/1192-1198/1205-1209 "MA" tile sprites: write a `tools/unionsprite.py` compose / re-tile tool first, graphics.md), ed.pmf credits. To find where an
   image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
   table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
   that owns it (1231 = card screen combos). work/qa/gfxqa

@@ -281,3 +281,20 @@ def test_route_cards():
         left = routecard.title_mask(pal[new][..., :3], colour)          # title-coloured ink in the new card
         pad = cv2.dilate(text.astype(np.uint8), np.ones((15, 15), np.uint8)) > 0
         assert (left & ~pad).sum() == 0, (fid, int((left & ~pad).sum()))
+
+
+def test_boot_notices():
+    """union 492 / 493: one English line per Japanese line or more, no Japanese ink left, text on screen."""
+    import notice
+    import unionatlas
+    for fid in notice.FIDS:
+        _, pal, old = notice.load(fid)
+        new = notice.redraw(fid)
+        ink = pal[new][..., :3].min(-1) < 250
+        ink[:, notice.SCREEN_W:] = False
+        m = notice.mask(fid, *new.shape) > 0
+        assert ink.any() and not (ink & ~m).any(), fid      # every dark pixel is English ink
+        xs = np.where(ink.any(0))[0]
+        assert xs.min() >= 20 and xs.max() < notice.SCREEN_W - 20, (fid, xs.min(), xs.max())
+        assert (new[:, notice.SCREEN_W:] == old[:, notice.SCREEN_W:]).all()
+        assert len(notice.edits()[str(fid)]) == len(unionatlas.read(fid))
