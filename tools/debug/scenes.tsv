@@ -44,3 +44,8 @@ cap_logo	pc	5:0x699c	10 -;60 -	caption layer: 笑っちゃいけない生徒会 
 cg_banner1	pc	3:0x14a96	10 -;120 -	event CG: Mafuyu's banner 日本掌握 -> SEIZE CONTROL OF JAPAN, union 0250 (FF33 0001 0015, background slot)
 cg_banner2	pc	3:0x14db4	10 -;120 -	event CG: Mafuyu's banner 通貨統一 -> ONE WORLD CURRENCY, union 0251 (FF33 0001 0016)
 cg_paper	pc	23:0x1f8	10 -;120 -	event CG: Ken signing a paper at the desk, union 0307 (FF33 0001 004E): survey row "red stamp", checked in game
+route_card1	pc	0:0x954a	10 -;120 -	route title card 1 自己紹介する生徒会, union 0319 (FF33 0001 005A, sc 0 before FFEF 0001)
+route_card2	pc	0:0x6d4c	10 -;120 -	route title card 2 RPGする生徒会, union 0320 (FF33 0001 005B, before FFEF 0002)
+route_card3	pc	0:0x8202	10 -;120 -	route title card 3 上を目指す生徒会, union 0321 (FF33 0001 005C, before FFEF 0003)
+route_card4	pc	0:0x7e42	10 -;120 -	route title card 4 張り込みする生徒会, union 0322 (FF33 0001 005D, before FFEF 0004)
+route_card5	pc	0:0x862e	10 -;120 -	route title card 5 生徒会最後の一日, union 0323 (FF33 0001 005E, before FFEF 0005)

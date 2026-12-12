@@ -4,6 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
 - **Done:**
+  - Phase 8, session 45 (2026-12-12): **route title cards union 0319-0323 seen in game.** sc 0 shows them itself:
+    `FF33 0001 005A`-`005E` just before each route's `FFEF n` (graphics.md §0319-0323; earlier warps started after
+    it, and a raw byte search for FF33 missed them). New warp scenes route_card1-5. Visual QA work/qa/rcqa (review
+    agent claude): round 1 caught card 3's watermark "r" left a broken stub under the old title (no card shows
+    that spot; Telea smeared it); fixed in routecard.py (paired-card palette mapping + `stem_fill` down the watermark
+    slant); round 2 all ok, `qa_gate.py check work/qa/rcqa/manifest.tsv work/qa/rcqa/verdicts` exits 0. Loader
+    tracing recipe in graphics.md (sceIoLseek stub 0x1138B8, union.cpk = fd 5). Build sha1 e28487a4..., check.py
+    green, smoke ok.
   - Phase 8, session 44 (2026-12-12): **union 1225 (CG album thumbnails) checked: no labels; 0250's banner thumbnail
     in English** (`tools/banner.py` `thumb`, union 1225 in `gfx.UNION_CUSTOM`; the thumb = the CG's 480 x 272
     frame scaled bicubic, so the English one is the redrawn CG rescaled where it changed, quantised to the group's
@@ -461,11 +469,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
   leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
   done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). op.pmf quote + whiteboard done
-  (session 43), union 1225 album thumb done (session 44). Next, in this order (build-changing work first, re-tours
-  last so they run once): route cards 0319-0323 in game, inkbox, stress saves (CG album: work/saves/cg_all),
-  textcover; then re-tour every stale manifest (session 44: all but story, albumqa and opqa2 (waived for
-  7a689241) are stale: capqa, cgqa, edcred, gfxqa, menuqa, minigameqa, noticeqa2, rideqa). The remaining phase-8
-  done-when items (re-tour the STALE manifests below, inkbox, stress saves, textcover, route cards 0319-0323 in game). To find where an
+  (session 43), union 1225 album thumb done (session 44), route cards 0319-0323 seen in game (session 45). Next, in
+  this order (build-changing work first, re-tours last so they run once): inkbox, stress saves (CG album:
+  work/saves/cg_all), textcover; then re-tour every stale manifest (session 45, build e28487a4: only routecard.py
+  changed, so union 319-323 only; all but story and rcqa are stale by hash: albumqa, capqa, cgqa, edcred, gfxqa,
+  menuqa, minigameqa, noticeqa2, opqa2, rideqa; `qa_gate.py waive` is fair for any that cannot show union
+  319-323). The remaining phase-8 done-when items (re-tour the STALE manifests below, inkbox, stress saves,
+  textcover). To find where an
   image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
   table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
   that owns it (1231 = card screen combos). work/qa/gfxqa

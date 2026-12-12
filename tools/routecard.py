@@ -38,6 +38,9 @@ STROKE = 2.5                   # white outline px
 MAX_W = 450                    # widest line (centred on CENTRE_X)
 SQUEEZE = 0.8                  # narrowest horizontal squeeze before the letters shrink
 CENTRE_X, CENTRE_Y = 240, 136  # the old title's ink is centred about here
+STEM_SLANT = 0.55              # the watermark letters' stems: dx per row going up (they lean right)
+STEM_REACH = 40                # rows a hole pixel may look up for a known one
+STEM_DARK = 40                 # carried only if its R+G+B is this much below the page tint (not outline / page)
 
 
 def rows():
@@ -87,24 +90,63 @@ def backgrounds():
         pal, idx, rgb, mk = cards[k]
         res = rgb.copy()
         filled = np.zeros((h, w), bool)
-        for j in FIDS:
-            if j == k:
-                continue
-            _, idx_j, _, mj = cards[j]
-            both = ~mk & ~mj & ~keep_out
-            cnt = np.bincount(idx_j[both].astype(int) * 256 + idx[both], minlength=65536).reshape(256, 256)
-            best, tot = cnt.argmax(1), cnt.sum(1)
-            conf = cnt.max(1) / np.maximum(tot, 1)
-            tgt = mk & ~mj & ~filled & ~keep_out
-            ys, xs = np.where(tgt)
-            src = idx_j[ys, xs]
-            ok = (tot[src] >= 3) & (conf[src] > 0.6)
-            ys, xs = ys[ok], xs[ok]
-            res[ys, xs] = pal[best[idx_j[ys, xs]]][:, :3]
-            filled[ys, xs] = True
-        left = (mk & ~filled).astype(np.uint8) * 255
-        out[k] = cv2.inpaint(res, left, 4, cv2.INPAINT_TELEA)
+        others = [j for j in FIDS if j != k]
+        # Two source cards' indices together first: one card's index alone can be ambiguous where the watermark
+        # crosses the seal (card 321's grey "r" over the seal came back half missing), the pair rarely is.
+        srcs = [(a, b) for i, a in enumerate(others) for b in others[i + 1:]] + [(j,) for j in others]
+        for src_cards in srcs:
+            bare = ~mk & ~keep_out
+            key = np.zeros((h, w), np.int64)
+            free = ~keep_out
+            for j in src_cards:
+                _, idx_j, _, mj = cards[j]
+                bare &= ~mj
+                free &= ~mj
+                key = key * 256 + idx_j
+            keys, inv, cnt_all = np.unique(key[bare] * 256 + idx[bare], return_inverse=True, return_counts=True)
+            src_key, tgt_idx = keys // 256, keys % 256
+            # per source key: the commonest target index, its count and the key's total
+            tot = {}
+            best = {}
+            for sk, ti, c in zip(src_key.tolist(), tgt_idx.tolist(), cnt_all.tolist()):
+                tot[sk] = tot.get(sk, 0) + c
+                if c > best.get(sk, (0, 0))[0]:
+                    best[sk] = (c, ti)
+            ys, xs = np.where(mk & free & ~filled)
+            for y, x in zip(ys.tolist(), xs.tolist()):
+                sk = int(key[y, x])
+                t = tot.get(sk, 0)
+                if t >= 3 and best[sk][0] / t > 0.6:
+                    res[y, x] = pal[best[sk][1]][:3]
+                    filled[y, x] = True
+        left = mk & ~filled
+        res, left = stem_fill(res, left, keep_out)
+        out[k] = cv2.inpaint(res, left.astype(np.uint8) * 255, 4, cv2.INPAINT_TELEA)
     return out
+
+
+def stem_fill(res, left, keep_out):
+    """Fill what no card shows by carrying the nearest known pixel above down the watermark's slant: the "route"
+    letters' stems run under every title, and Telea alone left them as broken stubs. Only within STEM_REACH px of
+    the known edge (deeper holes are under the new text anyway; Telea blends what's left)."""
+    res = res.copy()
+    left = left.copy()
+    h, w = left.shape
+    cs, n = np.unique(res[~left].reshape(-1, 3), axis=0, return_counts=True)
+    dark = int(cs[n.argmax()].astype(int).sum()) - STEM_DARK   # page tint: the commonest colour; ink is darker
+    ys, xs = np.where(left)
+    order = np.argsort(ys, kind="stable")       # top rows first, so a filled pixel can feed the one below it
+    for y, x in zip(ys[order].tolist(), xs[order].tolist()):
+        for d in range(1, STEM_REACH + 1):
+            yy, xx = y - d, int(round(x + d * STEM_SLANT))
+            if yy < 0 or not (0 <= xx < w) or keep_out[yy, xx]:
+                break
+            if not left[yy, xx]:
+                if int(res[yy, xx].astype(int).sum()) < dark:   # watermark (or seal) ink: carry it down
+                    res[y, x] = res[yy, xx]
+                    left[y, x] = False
+                break
+    return res, left
 
 
 def text_masks(text, w, h):

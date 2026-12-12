@@ -193,14 +193,17 @@ already uses and masks cut to 8 alpha steps (free-form anti-aliasing overflowed 
 images (one gzip group at 0x1800, `unionatlas` reads and re-packs them; slot slack only 560-1776 bytes), screen x
 0-479. Title one line, ink rows ~119-154 centred on x ~240: kanji in the route colour, kana grey (96, 96, 96), white
 outline. Seal and "Nth route" watermark are identical on all five, only recoloured: the module rebuilds each card's
-background under its title from the other cards (palette-index mapping learned on pixels bare in both), Telea
-inpaint for the rest, then draws the English (cardscreen.tsv's names; {braced} = route colour). All five fit their
-slots. **Where the game shows them is not found yet**: not at FFEF (go to route n: warps of sc 0 0x6da8 / 0x95a6,
-with and without `--own-cards`, go straight into sc n), not at sc n's L0-L4, not FFEC 0002 (= op.pmf). Leads: the
-visual starter EBOOT 0x54C98 (a0 = visual id, union = id + 229 if the boot call's 0x108 is 0493; callers 0x4E08,
-0x13984, 0x15A8C = op FF49 a b c (no script uses FF49), 0x191C8 (constant 0x59, a state machine at 0x19130 whose
-state byte is static -0x2688(s0)), 0x4BCDC (0x108)); break on 0x54C98 with a0 in 0x5A-0x5E while playing a real
-New Game through the prologue's route choice (the debugger probe pattern: tools/re/bp_tail.py).
+background under its title from the other cards (palette-index mapping learned on pixels bare in both; pairs of
+source cards first, then single cards, since one card's index alone is ambiguous where the watermark crosses the
+seal), then `stem_fill` carries watermark-dark pixels down the letters' slant (0.55 px right per row up) into what no
+card shows (the "r" of "route" runs under every title: Telea alone left it a broken stub, session 45 visual QA), Telea
+for the rest, then draws the English (cardscreen.tsv's names; {braced} = route colour). All five fit their slots.
+**Shown by sc 0 itself** (session 45): `FF33 0001 005A`-`005E` (background slot, visual 0x5A + n - 1 = union 319 +
+n - 1) just before each route's `FFEF n` at 0x954a / 0x6d4c / 0x8202 / 0x7e42 / 0x862e (scdis offsets); earlier
+warps started after it. Warp scenes `route_card1`-`5`; visual QA work/qa/rcqa. The search: a byte search for FF33
+missed them (scdis lists every op: `scdis.py FILE --ops FF33`). How to find any union's loader: break on the
+sceIoLseek stub (EBOOT 0x1138B8; union.cpk is fd 5, a2 = offset, `tools/cpk.py` gives each file's offset); the
+background slot loads through 0x1FD6C (a0 1 = category base 229, a2 = index), not 0x54C98.
 
 **"MA" tile sprites** (union 1187, 1192-1198, 1205-1209 at least; session 39): not plain 512-wide images, so
 `unionatlas show` decodes them as noise. 0x400: header `<h` 0x414D "MA", 80, table bytes (0x30 + 4 x tiles),
@@ -281,7 +284,7 @@ visual QA work/qa/capqa (7 sheets, review agent claude, all ok in round 3).
 
 | Where | Content | Notes |
 |---|---|---|
-| union 0319-0323 | route title cards: 1st-5th route 自己紹介する生徒会 / RPGする生徒会 / 上を目指す生徒会 / 張り込みする生徒会 / 生徒会最後の一日 | over art (redrawn, §0319-0323; not yet seen in game) |
+| union 0319-0323 | route title cards: 1st-5th route 自己紹介する生徒会 / RPGする生徒会 / 上を目指す生徒会 / 張り込みする生徒会 / 生徒会最後の一日 | over art (redrawn, §0319-0323; in game: warps route_card1-5, work/qa/rcqa ok) |
 | union 0250, 0251 | CG text: 日本掌握, 通貨統一 (Mafuyu's paper banner, sc 3 `FF33 0001 0015` / `0016`) | done (session 41): `tools/banner.py`, `script/gfx/banner.tsv`; the two files differ only in the lettering, so their difference is the ink (sibling copy + Telea for the overlap); SEIZE / CONTROL / OF / JAPAN and ONE / WORLD / CURRENCY in Permanent Marker along the slant; warps cg_banner1 / cg_banner2; visual QA work/qa/cgqa ok |
 | union 0307 | CG (sc 23 `FF33 0001 004E`): Ken signing a paper | no text: the paper holds only illegible grey scribbles and a signature, no red stamp; under the dialogue box in game (warp cg_paper; visual QA work/qa/cgqa ok) |
 | union 0492, 0493 | boot notices (fiction disclaimer; piracy notice) | done (session 39): `tools/notice.py`, `script/gfx/notice.tsv`; plain union images, 16 greys; English centred, PT Sans Narrow Bold 16 px, pitch 18 |
