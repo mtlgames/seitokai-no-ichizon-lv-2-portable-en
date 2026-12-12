@@ -1,0 +1,5 @@
+# name	kind	args	keys after	what it shows
+# System dialogs (pr 0, tools/pr0.py) for visual QA: warp.py --scenes tools/debug/dialog_scenes.tsv NAME --shot-every 10
+dlg_save	script	1:4	10 circle;600 -;10 start;120 -;10 up;30 -;10 circle;240 -;10 circle;400 -	save screen -> slot 001 (empty): Checking the storage media... -> Saving... -> Save complete.
+dlg_overwrite	script	1:4	10 circle;600 -;10 start;120 -;10 up;30 -;10 circle;240 -;10 circle;400 -;10 circle;30 -;10 circle;120 -	save into slot 001 twice: Data already exists. Overwrite?
+dlg_title	script	1:4	10 circle;600 -;10 start;120 -;10 left;30 -;10 circle;120 -	system menu -> TITLE (one LEFT on the wheel): Return to the title screen?

@@ -2,8 +2,29 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (phase 7 done: build green, `check.py --slow` runs build + `romcheck.py`).
+- **Phase:** 9. Release (phase 8 done in session 47: textcover exits 0, every visual-QA manifest passes on build 71e4c332).
 - **Done:**
+  - Phase 8, session 47 (2026-12-12): **text coverage finished:** `textsweep.py sc 1,2,3,5 --resume --jobs 3` ran the
+    6 unfinished jobs (0 misses, some auto-reboots); `textcover.py work/qa/cover work/qa/cover/strings.tsv --waive
+    docs/text_unshown.tsv` exits 0: **24,555/24,595 shown, 40 waived, 0 failing**. **Every stale manifest re-toured
+    on build e28487a4** (sha1 e28487a433dab71a8624dd060cb9c3c3ee1430e0): new `tools/debug/shotdiff.py OLD NEW` diffs
+    a tour's raw shots; byte-identical re-tours (menu scenes, cardtour 75/75, combotour, captour 16/16 + sheets,
+    cg_banner1/2 + cg_paper, optour 124/124 + sheets, ride rideL/rideR (`--scenes work/qa/u1229e/sc.tsv
+    --shot-every 10`), eye_choice (`--shot-every 60`), boot notices f120/f780) kept their verdicts (sheet files
+    touched so `init --build` retags them). Re-reviewed (review agent claude, all ok): **edcred** (ed.pmf was
+    re-encoded in session 43 when edmovie.py changed: decoded frames differ from the reviewed movie; new
+    `tools/debug/edtour.py` = warp ending + per-card JP | in-game rows, `--every 30`), **gfxqa** combos_r1-5 (card
+    screen combo list, `cardtour.py --routes N --keys ...`) and dialogs (new `tools/debug/dialog_scenes.tsv`:
+    dlg_save / dlg_overwrite / dlg_title, plus load_empty / install_dlg; the old sheet predated the English slot
+    labels), **menuqa** sound_long / sound_end (fresh EN + JP shots: save snd_all2, extras_sound route + 16 x "10
+    down;30 -", shots 26 / 42), **albumqa** (fresh shot; only the selection frame's pulse differed).
+    **Two pr 6 (card screen) fixes found by that review:** the DONE seal's ring reached x 385 and the route-label
+    sprites show atlas columns up to ~390, so a red "(" / "'" showed after "Route 2" / "Route 3" (`gfx.stamp` now
+    keeps ink at x >= 391 and rows >= 130, `STAMP_MINX` / `STAMP_MINY` asserted; graphics.md §pr 6); a dot after
+    "Back" on the deck screen's hint bar was the tail of 前の画面へ past the hint box (cardscreen.tsv
+    `hint.back.tail` clear). **`tools/debug/retour.py`** now re-runs every tour (14 + routecards + stress) and
+    diffs against the raw source shots kept in work/qa/<manifest>/src (or the sheets a tour writes); recipes in
+    its source. Build 71e4c332..., smoke ok, check.py green.
   - Phase 8, session 46 (2026-12-12): **text coverage tool, `tools/debug/textsweep.py`** (PPSSPP has no Lua: logs
     `TEXT <key>` from debugger breakpoints; keys in work/qa/cover/strings.tsv, made by `textsweep.py strings` from
     build/sc + script/system.json). `sc`: per file, New Game hijacked into it, the VM pc forced to every FFF0 / FF5F
@@ -469,45 +490,29 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next (phase 8, QA in the emulator):** per the skill's phase-8 done-when: smoke; routes through changed scenes
-  via `tools/debug/warp.py` with contact sheets and visual-QA verdicts (review agent `claude` via review_agent.py,
-  `qa_gate.py check` exits 0); every graphics-text row English in a zoomed cold-boot shot (union atlases 1221-1224
-  incl. the save-slot labels in union 1222, pr images, chapter cards, game over, credits movie ed.pmf), each
-  reached by warping; `inkbox.py` on choices and centred menus; stress saves (`tools/debug/save.py stress`);
-  `textcover.py` exits 0. Marks bug, nameplates (pr 13), pr 12, pr 6, the 75 cards (pr 21-95), their grid
-  thumbnails (pr 16-20) and the combo names (pr 15) done. Visual QA of the card work and the dialogs: work/qa/gfxqa
-  (`qa_gate.py check work/qa/gfxqa/manifest.tsv work/qa/gfxqa/verdicts` exits 0; round 1 caught clipped card-name
-  descenders, fixed in cards.py, round 2 ok). Polish lines: cards pr 34 / 81 / No.41 (先輩 art lettering).
-  pr 0 system dialogs done (session 32, `tools/pr0.py`); visual-QA manifest work/qa/gfxqa (cards, combos,
-  dialogs). Title atlas union 1219 done (session 33; add its shots to a visual-QA manifest). pr 1 never drawn,
-  pr 3/4/14 no Japanese (nothing to do). Graphics next, with the union pipeline (graphics.md §Union atlases:
-  `unionatlas.py show FID DIR` to see groups (palettes are in the file), item TSV per group in
-  `gfx.UNION_ITEMS`, rects measured with `GFX_PROBE=ucol:FID:K:Y0:Y1` + `tools/re/ucol.py --base` for sprite
-  sizes, `tools/re/urun.py` when the bands merge, `tools/re/umatch.py` for atlas positions, `gfx.py upreview DIR`
-  to preview). 1221 option screen and 1222/1223 slot labels done (session 34; map the save's label field to shoot
-  every label, then add the load list to work/qa/menuqa). 1224 done (session 35), 1229 (session 36), 1230 and
-  1231 (session 37): every union menu atlas 1219-1231 is now English. Route cards 0319-0323 redrawn
-  (session 38): find where the game shows them, add a warp scene and a visual-QA sheet (graphics.md §0319-0323
-  leads; unionatlas.py handles plain union images too). Boot notices 0492/0493 done (session 39), the caption layer 1184-1218 done (session 40), event-CG banner 0250 / 0251
-  done and 0307 ruled no text (session 41), ed.pmf credits movie done (session 42). op.pmf quote + whiteboard done
-  (session 43), union 1225 album thumb done (session 44), route cards 0319-0323 seen in game, inkbox and stress
-  saves done (session 45). Next, in this order: finish textcover (session 46): `python -X utf8
-  tools/debug/textsweep.py sc 1,2,3,5 --resume --jobs 3 --out work/qa/cover` (fewer jobs: memory ran out at 6),
-  then `textcover.py work/qa/cover work/qa/cover/strings.tsv --waive docs/text_unshown.tsv` must exit 0 (work/ is
-  gitignored: if work/qa/cover is gone, rerun `strings`, `sc all`, `album`, `dialogs`); then re-tour every stale manifest (session 45, build e28487a4: only routecard.py changed, so union
-  319-323 only; all but story, rcqa and stressqa are stale by hash: albumqa, capqa, cgqa, edcred, gfxqa, menuqa,
-  minigameqa, noticeqa2, opqa2, rideqa; `qa_gate.py waive` is fair for any that cannot show union 319-323). The
-  remaining phase-8 done-when items: textcover, re-tour / waive the STALE manifests. To find where an
-  image shows: rare ops in a scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (the resource range
-  table at 0x13E8B0: name, count, base per CPK category; category 6 = union 1219-1231), or the engine screen
-  that owns it (1231 = card screen combos). work/qa/gfxqa
-  (cards, combos, dialogs), work/qa/menuqa and work/qa/rideqa are STALE by build hash (rebuilt since): re-run
-  their tours and `init --build` before release, don't waive. Any English
-  line changed from here on costs its chapter its story verdict: rerun `tools/story.py` + `qa_gate.py init
-  work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `story_review.py run --fixed CH` and
-  `parse --fixed CH` (work/ is gitignored: if work/qa/story is gone, rerun the whole pass). New Minors go to
-  docs/polish.md (`tools/polish.py run/apply`; 0 open now). Messages must stay one page (D11, lint). Card-title
-  Minors not applied for EBOOT pool room (card.20/24/30/35/43/45/54/58 kept short; work/qa/system/report.md).
+- **Next (phase 9, release):** per the skill's phase-9 done-when (`references/pipeline.md` §Release):
+  1. `tools/release.py` does not exist yet: copy `$SKILL/assets/release.py` into tools/, fill its project
+     settings (build command, smoke route, every QA manifest incl. work/qa/story, textcover args with
+     `--waive docs/text_unshown.tsv`, boxes, jp_left, patch format xdelta), and make `--version X.Y` exit 0.
+  2. docs/polish.md has 10+ open `- [ ]` lines (cards pr 34 / 81 / No.41 先輩, captions 1205 / 1187 / 1192, banner
+     0251, ed.pmf copyright line + staff readings, op.pmf card 05 at 0:34, album thumb 0250, ...): fix or rule each
+     (rulings in docs/decisions.md), then tick it; release.py fails while any is open.
+  3. Agent playtest of every chapter on the release candidate (`references/emulator-qa.md` §Agent playtest,
+     playtester brief docs/playtester-brief.md; no subagents in an Orca worker: run them with review_agent.py or
+     play.py yourself); every report line fixed or ruled in docs/bugs.md.
+  4. README: base ISO hashes (rom.sha1), placeholders filled.
+  5. **Re-tour after every build change:** `python -X utf8 tools/debug/retour.py` re-shoots every visual-QA
+     manifest's source frames (raw copies in work/qa/<manifest>/src or its sheets) and diffs them; for SAME tours
+     `touch` the manifest's sheets and `qa_gate.py init MANIFEST SHEETS --build build/seitokai2_en.iso` (keeps the
+     verdicts), for CHANGED ones rebuild the sheets from the tour output and re-review (review_agent.py claude <
+     work/qa/<m>/prompt.md). Text changes also cost the chapter its story verdict: rerun `tools/story.py` +
+     `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `story_review.py
+     run --fixed CH` and `parse --fixed CH` (work/ is gitignored: if work/qa/story is gone, rerun the whole pass),
+     and textcover (`textsweep.py strings`, `sc all --jobs 3`, `album`, `dialogs`) for the changed files.
+  Messages must stay one page (D11, lint). Card-title Minors not applied for EBOOT pool room
+  (card.20/24/30/35/43/45/54/58 kept short; work/qa/system/report.md). Finding where an image shows: rare ops in a
+  scdis listing (FF0D = 1229, FF0B/FF0A = 1230), EBOOT tables (resource range table 0x13E8B0), the sceIoLseek
+  trace (graphics.md), or the engine screen that owns it.
 - **Translation notes (phase 6, done):** glossary from the DS game
   `../seitokai-no-ichizon-ds-suru-seitokai-en`. Box budgets in `docs/boxes.tsv`: msg 44 letters x 3 lines a page
   (insert.py wraps and pages; keep messages to one page where the meaning allows, see the backlog bug), choice 44,

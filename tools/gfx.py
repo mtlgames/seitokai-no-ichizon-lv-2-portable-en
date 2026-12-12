@@ -176,23 +176,35 @@ def styled(st, fill, outline):
 
 
 STAMP_BOX, STAMP_RED, STAMP_TEXT = (385, 125, 429, 174), (207, 5, 5, 255), "DONE"
+# The route-label sprites (第Nルート, rows 130-190) show atlas columns up to ~390: the Japanese seal keeps its ink at
+# x >= 391, and a ring reaching x 385 showed as a red "(" after "Route 2" / "Route 3" (visual QA work/qa/gfxqa).
+STAMP_MINX = 391
+STAMP_MINY = 130     # rows 125-129 of the seal box are the bottom of route title 5 (cardscreen.tsv title.5)
 
 
 def stamp(arr, pal):
-    """pr 6 済 seal (x 385-429, y 125-174): a red hanko ring with DONE, white 1 px edge, slightly tilted."""
+    """pr 6 済 seal (x 385-429, y 125-174, ink kept at x >= STAMP_MINX): a red hanko ring with DONE, white 1 px
+    edge, slightly tilted."""
     x0, y0, x1, y1 = STAMP_BOX
     w, h, s = x1 - x0 + 1, y1 - y0 + 1, 4
     im = Image.new("L", (w * s, h * s), 0)
     d = ImageDraw.Draw(im)
-    cx, cy, r = w * s / 2, h * s / 2, 19 * s
+    r = 17 * s                                        # outer edge + white rim end at x 392 .. 428
+    cx, cy = (x1 + 1 - x0) * s - r - 2.5 * s, h * s / 2
     d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=255, width=3 * s)
-    f = ImageFont.truetype(FONT, 12 * s)
+    f = ImageFont.truetype(FONT, 11 * s)
     d.text((cx, cy), STAMP_TEXT, font=f, fill=255, anchor="mm")
-    im = im.rotate(12, resample=Image.BICUBIC).resize((w, h), Image.LANCZOS)
+    im = im.rotate(12, center=(cx, cy), resample=Image.BICUBIC).resize((w, h), Image.LANCZOS)
     ink = np.asarray(im, float) / 255
     edge = np.asarray(im.filter(ImageFilter.MaxFilter(3)), float) / 255
     px = styled(dict(fill=STAMP_RED, outline=(255, 255, 255, 255)), ink, edge)
-    arr[y0:y1 + 1, x0:x1 + 1] = prgfx.quantize(Image.fromarray(px, "RGBA"), pal)
+    px[px[..., 3] < 16] = 0                           # resampling fringe (alpha ~4) would reach x 390
+    q = prgfx.quantize(Image.fromarray(px, "RGBA"), pal)
+    left = pal[q[:, :STAMP_MINX - x0]][..., 3]
+    assert not left.any(), f"DONE seal ink left of STAMP_MINX: alpha max {left.max()} at cols {np.nonzero(left)[1]}"
+    top = pal[q[:STAMP_MINY - y0]][..., 3]
+    assert not top.any(), "DONE seal ink above STAMP_MINY"
+    arr[STAMP_MINY:y1 + 1, x0:x1 + 1] = q[STAMP_MINY - y0:]   # rows 125-129 are route title 5's (drawn already)
 
 
 def redraw(pr, idx, tsv):

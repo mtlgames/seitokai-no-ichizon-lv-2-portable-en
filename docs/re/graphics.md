@@ -47,7 +47,9 @@ every palette (pick an untinted element: the route title gave pr 6 -> pr 116 at 
 **pr 6** = 8bpp 512 x 256 swizzled (gz x4), palette pr 116: the card screen. Route titles x ~298-484 at rows
 26k..26k+25 (white, 2 px pink outline, centred); bottom-bar hints x 293-337 at rows 130 + 12k (black; their rects
 reach x ~340, so route-label ink starts at 342); 第Nルート labels x 336-394 rows 130 + 12k (white); 済 seal
-x 385-429 rows 125-174 (redrawn as a red DONE hanko, `gfx.stamp`, drawn after the route labels, whose boxes reach
+x 385-429 rows 125-174, ink only at x >= 391 (the route-label sprites show atlas columns up to ~390: a ring
+reaching x 385 showed as a red "(" after "Route 2" / "Route 3", session 47; `gfx.STAMP_MINX` asserts it)
+(redrawn as a red DONE hanko, `gfx.stamp`, drawn after the route labels, whose boxes reach
 into its columns). Text in `script/gfx/cardscreen.tsv`; in game work/qa/cs6 (route 1 title, Hold / Show List /
 Exit). Not yet seen in game: titles 2-5, the other hints, the seal.
 

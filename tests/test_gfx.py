@@ -49,13 +49,15 @@ def test_redraws_change_only_inside_item_boxes():
             inside[y0:y1 + 1, x0:x1 + 1] = True
         for i, r in items():
             if i == idx:
-                assert r["style"] in gfx.STYLE and r["align"] in "lrjc", r
+                assert (r["style"] in gfx.STYLE or r["style"] == "clear") and r["align"] in "lrjc", r
                 inside[int(r["y0"]):int(r["y1"]) + 1, int(r["x0"]):int(r["x1"]) + 1] = True
         assert not (old != prgfx.indices(new, idx))[~inside].any(), idx
 
 
 def test_redraw_text_not_squeezed_much():
     for _, r in items():
+        if r["style"] == "clear":
+            continue
         st = gfx.STYLE[r["style"]]
         f = gfx.ImageFont.truetype(gfx.FONT, st["size"])
         room = int(r["x1"]) - int(r["x0"]) + 1 - sum(st["pad"])

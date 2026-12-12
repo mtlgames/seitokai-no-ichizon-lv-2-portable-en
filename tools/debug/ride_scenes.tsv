@@ -1,0 +1,4 @@
+# name	kind	args	keys after	what it shows
+# Ride choice (union 1229) from its first use in sc 1, for visual QA work/qa/rideqa: warp.py --scenes tools/debug/ride_scenes.tsv rideL rideR --shot-every 10
+rideL	pc	1:0x2f42	10 circle;150 -;10 circle;80 -;10 left;300 -;600 -	ring with I'M IN chosen (shot 036), then the result art (064)
+rideR	pc	1:0x2f42	10 circle;150 -;10 circle;80 -;10 right;300 -;10 circle;600 -	ring with I'M OUT chosen (036), then the result art (062)
