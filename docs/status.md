@@ -2,9 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release in progress (session 48: release.py, READMEs, polish closed, playtests run; backlog fix
-  needs its re-tour, 16 playtest wording lines open).
+- **Phase:** 9. Release in progress (session 49: playtest wording closed, build 033a641e; re-tour, story
+  re-review of 11 parts and the sc 0000-0005 textsweep re-run in progress, then release.py).
 - **Done:**
+  - Phase 9, session 49 (2026-12-12): **docs/bugs.md all closed**: 14 wording lines fixed in script/sc 0000-0006,
+    2 ruled (m01837 renders whole; the "But" break is insert.wrap's balance). Build **033a641e** (sha1
+    033a641e1618ffaa530ad5ebcefb9175331a354c). Text edits shift message offsets, so textcover keys for sc 0000-0005
+    all moved (21,899 failing until `textsweep.py sc 0,1,2,3,4,5 --jobs 3` re-runs; ~30 jobs).
   - Phase 9, session 48 (2026-12-12): **`tools/release.py`** (skill template; GAME Seitokai_no_Ichizon_Lv2_Portable_EN,
     xdelta from tools/xdelta3 (fetch_emu.py, gitignored), tests = `check.py --slow`, jp_left = `markercheck.py
     --built build/sc` (jp_left.py is noise on the pair font), textcover/boxes as phase 8, debug_off = new
