@@ -64,8 +64,9 @@ SHADOW = 0.55                     # black, 1 px down-right, under every letter (
 X264 = ("profile=main:level=2.1:ref=1:bframes=0:keyint=59:min-keyint=59:scenecut=0:aud=1:nal-hrd=vbr"
         ":pic-struct=1:no-8x8dct=1:weightp=0:colorprim=smpte170m:transfer=smpte170m:colormatrix=smpte170m"
         ":zones=1829,1857,b=0.45")   # the last GOP's packs are few (59 video packs for 29 frames): fewer bits
-BITRATE = 1750                 # kbps target; every GOP must fit its original packs (mux checks, else lower);
-#                                at 1400 the 59-frame GOPs filled ~70 % of their packs
+BITRATE = 1300                 # kbps target; every GOP must fit its original packs (mux checks, else lower);
+#                                at 1400 the 59-frame GOPs filled ~70 % of their packs. 1750 made the release
+#                                patch carry 20.6 MB (patchaudit cap 16): the movie is most of what it carries
 
 
 # ---------------------------------------------------------------- container
@@ -186,7 +187,7 @@ def mux(orig, aus, verbatim=True):
                 pes_head[8] += n
                 pes_head += b"\xff" * n
             if take <= 0:                          # GOP done: the rest of its video packs are padding
-                built.append(bytes(head) + pad(PACK - len(head)))
+                built.append(bytes(head) + pad(PACK - len(head), raw))
                 vbytes.append(0)
                 continue
             chunk = es[pos:pos + take]
@@ -194,7 +195,7 @@ def mux(orig, aus, verbatim=True):
             struct.pack_into(">H", pes_head, 4, len(pes_head) - 6 + take)
             pkt = bytes(head) + pre + bytes(pes_head) + chunk
             if len(pkt) < PACK:
-                pkt += pad(PACK - len(pkt))
+                pkt += pad(PACK - len(pkt), raw)
             built.append(pkt)
             vbytes.append(take)
         assert pos == len(es), f"GOP {g}: {len(es) - pos} bytes of video do not fit its packs"
@@ -220,9 +221,14 @@ def ts(prefix, v):
                   (v >> 7) & 0xFF, (v & 0x7F) << 1 | 1])
 
 
-def pad(n):
+def pad(n, raw=None):
+    """A padding packet of n bytes. Given the original pack `raw` it fills the n bytes that end the pack, and its
+    body keeps the original's bytes at those places: demuxers skip a padding packet by its length (ffmpeg's
+    mpegps, PPSSPP), and the release patch then copies them from the player's own disc instead of carrying 0xFF
+    (patchaudit counts every non-zero byte a patch writes itself)."""
     assert n >= 6, n
-    return b"\x00\x00\x01\xbe" + struct.pack(">H", n - 6) + b"\xff" * (n - 6)
+    body = bytes(raw[len(raw) - n + 6:]) if raw is not None else b"\xff" * (n - 6)
+    return b"\x00\x00\x01\xbe" + struct.pack(">H", n - 6) + body
 
 
 def nal_types(au):
@@ -458,10 +464,29 @@ def encode(frame_iter, kbps=BITRATE, nframes=NFRAMES, params=X264, tag="edmovie"
     return [strip_x264_sei(a) for a in aus]
 
 
+def unchanged_gops(orig):
+    """[(first frame, frame count)] of the GOPs no card touches (logos): they keep the original's access units, so
+    mux copies their packs byte for byte (every GOP opens with its own SPS, PPS and IDR, in both streams)."""
+    pk = packs(orig)
+    touched = {i for k in range(NCARDS + 1) for i in card_frames(k)}
+    out, fi = [], 0
+    for p0 in gops(pk):
+        navb = [pk[p0][0][pay:o + ln] for s, o, ln, pay in pk[p0][1] if s == 0xBF][0]
+        n = struct.unpack(">H", navb[16:18])[0]
+        if not touched & set(range(fi, fi + n)):
+            out.append((fi, n))
+        fi += n
+    return out
+
+
 def make(orig, kbps=BITRATE):
     frames = decode(orig)
+    orig_aus = access_units(video_es(orig))
+    keep = unchanged_gops(orig)
     while True:
         aus = encode(english_frames(frames), kbps)
+        for fi, n in keep:
+            aus[fi:fi + n] = orig_aus[fi:fi + n]
         try:
             return mux(orig, aus)
         except AssertionError as e:
