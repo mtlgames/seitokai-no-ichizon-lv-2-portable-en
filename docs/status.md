@@ -8,8 +8,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Session 50 (2026-12-14): **dialog font -> Spleen 8x16 (D15)**, the owner found PT Sans squeezed to 7 px blurry.
     `tools/enfont.py`: native 16 px, no anti-aliasing, `T * …` and em dash hand-drawn; docs/fonts.md and
     release-readme.txt carry Spleen's BSD notice. Rebuilt (1692 pairs), check.py passes, warp shots of sc 1/2/3
-    dialog + backlog look clean. **Not yet:** QA re-tour (every text sheet changes) and the v1.0 release zip
-    (built before D15, so a re-release is needed, as v1.1 or replacing 1.0: ask the owner).
+    dialog + backlog look clean. Owner: ship it as v1.0 (unpublished, so replaced). retour.py: 11 tours SAME,
+    5 CHANGED (only game-drawn text: menuqa extras_cg, albumqa album_screen, gfxqa dialogs dlg_title, rideqa
+    ring_yes/ring_no/result_no, cgqa banners); new shots copied into each src/, sheets rebuilt (dialogs =
+    `sheet.py load_empty dlg_save_087 dlg_save_103 dlg_save_111 dlg_overwrite_145 dlg_title --cols 2 --zoom 2`;
+    banners = `sheet.py cg_banner1 cg_banner2 --crop 150,0,180,272 --zoom 2 --cols 2`; album_screen = EN shot 2x
+    pasted over the left half; ride/extras_cg = raw shots); backlog re-shot (work/qa/bl_en4, `--compare
+    work/qa/bl_jp/backlog.png --zoom 2`). Visual QA round_s50: 8/8 ok. gfxqa init now `--exclude dialogs_2.png`
+    (never in the manifest). **`release.py --version 1.0 --force` exits 0** on build **139e2e57**
+    (sha1 139e2e57248074312732ed0a37defd229788a171): xdelta 14,874,231 bytes, carry 14.7 MB, no original data;
+    zip in release/ (not published). The PSP system dialogs (save/load) keep their own font (sceUtility / art).
   - Phase 9, session 49 (2026-12-12), end: **release.py --version 1.0 --force exits 0** (every step: build, tests,
     smoke, markercheck, all 13 manifests, textcover 24,555/24,595 + 40 waived, boxes, polish, readme, debug_off,
     xdelta, re-apply, patchaudit "no original data", zip). First run failed patchaudit: carry 20.6 MB > 16 (ed.pmf
