@@ -31,8 +31,8 @@
 
 ## Pair font (decision D10)
 
-`tools/enfont.py`: two letters per 16 px cell (PT Sans Narrow Bold, OFL, rendered at 17 px, letters squeezed to
-7 px), one glyph per distinct aligned pair actually used, allocated from 0x0200 (room: 0x0200-0x0E2B = 3,116
+`tools/enfont.py`: two letters per 16 px cell (Spleen 8x16, BSD-2-Clause, rendered at its native 16 px without
+anti-aliasing, decision D15; until D15 PT Sans Narrow Bold squeezed to 7 px), one glyph per distinct aligned pair actually used, allocated from 0x0200 (room: 0x0200-0x0E2B = 3,116
 pairs). lt.bin ends in the checksum trailer like sc/union files: rebuilt lt.bin must be resealed (an unsealed one
 gave a black screen right at boot). Box: 44 letters x 3 lines.
 

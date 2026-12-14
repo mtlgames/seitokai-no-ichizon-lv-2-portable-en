@@ -5,6 +5,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 9. Release done: `tools/release.py --version 1.0` exits 0 on build 58a100d3; verified zip in
   release/ (not published: the owner runs `gh release create`).
 - **Done:**
+  - Session 50 (2026-12-14): **dialog font -> Spleen 8x16 (D15)**, the owner found PT Sans squeezed to 7 px blurry.
+    `tools/enfont.py`: native 16 px, no anti-aliasing, `T * …` and em dash hand-drawn; docs/fonts.md and
+    release-readme.txt carry Spleen's BSD notice. Rebuilt (1692 pairs), check.py passes, warp shots of sc 1/2/3
+    dialog + backlog look clean. **Not yet:** QA re-tour (every text sheet changes) and the v1.0 release zip
+    (built before D15, so a re-release is needed, as v1.1 or replacing 1.0: ask the owner).
   - Phase 9, session 49 (2026-12-12), end: **release.py --version 1.0 --force exits 0** (every step: build, tests,
     smoke, markercheck, all 13 manifests, textcover 24,555/24,595 + 40 waived, boxes, polish, readme, debug_off,
     xdelta, re-apply, patchaudit "no original data", zip). First run failed patchaudit: carry 20.6 MB > 16 (ed.pmf

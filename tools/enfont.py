@@ -17,8 +17,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TTF = ROOT / "fonts" / "PT_Sans-Narrow-Web-Bold.ttf"
-SIZE = 17          # px size the TTF is rendered at
+TTF = ROOT / "fonts" / "spleen-8x16.otf"   # Spleen 8x16 (BSD-2-Clause), a pixel font: drawn without anti-aliasing
+SIZE = 16          # px size the font is rendered at (its native size: one font unit = one pixel)
 BASELINE = 13      # row of the baseline inside the 18 px cell
 INK = 7            # ink columns per half cell
 LEFT = 1           # first ink column of the left letter (the JP font leaves display columns 0 and 17 blank)
@@ -28,13 +28,14 @@ CELL = 162
 SHADOW = 3         # value of the lower-right shadow (the game's font uses 1-4 there)
 PRINTABLE = [chr(c) for c in range(0x20, 0x7F)] + ["…", "—", "’", "“", "”", "‘"]
 
-# Hand-drawn letters too wide to squeeze into INK columns (squeezed, "w" read as "#" in-game, phase 5 torture line).
-# Rows = cell rows from the first key; "@" = 15, "#" = 12, ":" = 6, else 0. Same x-height and cap rows as the TTF.
-_m = ["@@@@@@:", "@@@@@@@"] + ["@@ @ @@"] * 7
-_w = ["@@ @ @@"] * 7 + ["#@@@@@#", " @@ @@ "]
-_M = ["@@   @@", "@@@ @@@", "@@@@@@@", "@@ @ @@", "@@ @ @@", "@@ : @@"] + ["@@   @@"] * 6
-_W = ["@@   @@"] * 5 + ["@@ : @@"] + ["@@ @ @@"] * 4 + ["#@@@@@#", " @@ @@ "]
-PIXEL = {"m": (4, _m), "w": (4, _w), "M": (1, _M), "W": (1, _W)}
+# Hand-drawn letters: Spleen's T * … are 8 px wide (one over INK) and it has no em dash.
+# Rows = cell rows from the first key; "@" = 15, "#" = 12, ":" = 6, else 0. Spleen's rows: caps 3-12, x-height
+# 6-12, hyphen 8, period 11-12, descenders to 15.
+_T = [" @@@@@@"] + ["   @@  "] * 9
+_star = [" @   @ ", "  @@@  ", "@@@@@@@", "  @@@  ", " @   @ "]
+_ell = ["@  @  @"] * 2
+_dash = ["@@@@@@@"]
+PIXEL = {"T": (3, _T), "*": (5, _star), "…": (11, _ell), "—": (8, _dash)}
 _VAL = {"@": 15, "#": 12, ":": 6}
 
 
@@ -45,7 +46,9 @@ class Font:
         self.letters = {}
         for ch in PRINTABLE:
             im = Image.new("L", (40, 30), 0)
-            ImageDraw.Draw(im).text((10, BASELINE + 4), ch, font=f, fill=255, anchor="ls")
+            d = ImageDraw.Draw(im)
+            d.fontmode = "1"   # pixel font: whole pixels only
+            d.text((10, BASELINE + 4), ch, font=f, fill=255, anchor="ls")
             box = im.getbbox()
             px = [[0] * 8 for _ in range(18)]
             if box:
