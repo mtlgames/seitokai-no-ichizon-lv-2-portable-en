@@ -540,8 +540,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
       (`tools/primg.py`), movies (ED credits burned in). Biggest jobs: 77 cards (pr 20-96), nameplates (pr 13),
       system-text atlas (pr 0), menu atlases (union 1219-1231), ED credits.
   - RE helpers in `tools/re/` (VM handler summaries, PPSSPP breakpoint example `bp_tail.py`).
-- **Next:** the owner publishes v1.0 (`gh release create`, never by an agent) from release/, or reports bugs
-  (GitHub issues, AGENTS.md). Before any later release:
+- **Published:** GitHub release v1.0 (2026-12-16, tag on 39b7ba4, build 139e2e57; zip + xdelta from release/),
+  created by the agent on the owner's request. The repo stays PRIVATE (D16): only collaborators see the release.
+- **Next:** players' bug reports (GitHub issues, AGENTS.md). Before any later release:
   1. Hardware: ed.pmf / op.pmf re-encodes (and now padding packets with non-0xFF bodies, D14) are verified in
      PPSSPP only; a real-PSP check is welcome if anyone has one.
   2. A new version: `release.py --version 1.x` (`--force` only to redo an unpublished one).
