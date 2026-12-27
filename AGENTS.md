@@ -12,7 +12,7 @@ Sequel to the DS game: `../seitokai-no-ichizon-ds-suru-seitokai-en` (glossary, n
 - Saves:    `python -X utf8 tools/debug/save.py make NAME --at FILE:LABEL|show|set|test|stress` (plain saves via `--appendconfig` EncryptSave=False; work/saves; layout `tools/debug/save_layout.tsv`)
 - Cover:    `python -X utf8 tools/debug/textsweep.py strings|sc all|album|dialogs` (work/qa/cover), then `$SKILL/scripts/textcover.py work/qa/cover work/qa/cover/strings.tsv --waive docs/text_unshown.tsv`
 - Release:  `python -X utf8 tools/release.py` (xdelta patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 
 ## Paths
